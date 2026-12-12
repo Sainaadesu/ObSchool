@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="mn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>M10 transport test fixture</title><link rel="stylesheet" href="/style.css"></head>
+<body><main><h1>Session/API тестийн хяналттай UI</h1>
+<p>Энэ нь M09 API-г тестлэх жижиг тээвэрлэгч, суралцагчийн P2 шийдэл биш.</p>
+<p id="status" role="status">Бэлтгэж байна…</p>
+<form id="register"><h2>Шинэ demo хэрэглэгч</h2>
+<label for="register-email">Бүртгэх email</label><input id="register-email" type="email" autocomplete="username" required>
+<label for="register-password">Шинэ demo нууц үг</label><input id="register-password" type="password" autocomplete="new-password" minlength="15" required>
+<button>Бүртгэх</button></form>
+<form id="login"><h2>Нэвтрэх</h2>
+<label for="login-email">Нэвтрэх email</label><input id="login-email" type="email" autocomplete="username" required>
+<label for="login-password">Demo нууц үг</label><input id="login-password" type="password" autocomplete="current-password" required>
+<button>Нэвтрэх</button></form>
+<section id="work" hidden><h2>Өөрийн ажлууд</h2>
+<form id="create"><label for="title">Ажлын нэр</label><input id="title" maxlength="80" required><button>Ажил үүсгэх</button></form>
+<label for="search">Ажлын нэрээр хайх</label><input id="search" type="search">
+<ul id="tasks"></ul><button id="logout" type="button">Гарах</button></section>
+</main><script type="module" src="/app.js"></script></body></html>

@@ -1,0 +1,219 @@
+{
+  "date": "2026-11-13",
+  "scope": "Six courses/48 metadata entries and links; direct closure reading of13 changed lesson bodies. Previous worker full48 read is separately attributed in report.",
+  "directClosureIds": [
+    "NEURO-05",
+    "NEURO-08",
+    "SOCPSY-03",
+    "SOCPSY-05",
+    "SOCPSY-07",
+    "BEHAV-03",
+    "BEHAV-05",
+    "MIND-05",
+    "LING-04",
+    "LING-07",
+    "LING-08",
+    "RES-05",
+    "RES-06"
+  ],
+  "reportedPriorFullReadIds": [
+    "NEURO-01",
+    "NEURO-02",
+    "NEURO-03",
+    "NEURO-04",
+    "NEURO-05",
+    "NEURO-06",
+    "NEURO-07",
+    "NEURO-08",
+    "SOCPSY-01",
+    "SOCPSY-02",
+    "SOCPSY-03",
+    "SOCPSY-04",
+    "SOCPSY-05",
+    "SOCPSY-06",
+    "SOCPSY-07",
+    "SOCPSY-08",
+    "BEHAV-01",
+    "BEHAV-02",
+    "BEHAV-03",
+    "BEHAV-04",
+    "BEHAV-05",
+    "BEHAV-06",
+    "BEHAV-07",
+    "BEHAV-08",
+    "MIND-01",
+    "MIND-02",
+    "MIND-03",
+    "MIND-04",
+    "MIND-05",
+    "MIND-06",
+    "MIND-07",
+    "MIND-08",
+    "LING-01",
+    "LING-02",
+    "LING-03",
+    "LING-04",
+    "LING-05",
+    "LING-06",
+    "LING-07",
+    "LING-08",
+    "RES-01",
+    "RES-02",
+    "RES-03",
+    "RES-04",
+    "RES-05",
+    "RES-06",
+    "RES-07",
+    "RES-08"
+  ],
+  "lessonSha256": {
+    "courses/NEURO/lessons/NEURO-01.md": "fdfb2a120452eee61b2e21b2ad19e5f22623e6368e3b79ce29eeb9c484fff039",
+    "courses/NEURO/lessons/NEURO-02.md": "9c6c204dc7d8b330bbbef56555c85c3cdc3085003df95267be3b9c95d4da8d26",
+    "courses/NEURO/lessons/NEURO-03.md": "c6852c853c7d267301bedb91229551bd4f3564dcdeb4c34a6f64b8aa6f16f093",
+    "courses/NEURO/lessons/NEURO-04.md": "3e72407e00306f133e1f4247cc3ff04e92786c873024ba6784fdcb1feda13b1e",
+    "courses/NEURO/lessons/NEURO-05.md": "2898bdcf30b6d3773cb24d85638211844591b97c721c6d80c42ffc25f4dd87c6",
+    "courses/NEURO/lessons/NEURO-06.md": "8bbcf2f5e1bfade99727298709af64e06aa5ee5cdb25a9ca8e05ab873ed3f208",
+    "courses/NEURO/lessons/NEURO-07.md": "80d39b991680f762d8e6380f6531b9670487f8a5d4f33f52c2f8acd4e33eea49",
+    "courses/NEURO/lessons/NEURO-08.md": "a54782c6325085ce280ee0d25419e219b3dcba1901d1e56278bc57669836c1da",
+    "courses/SOCPSY/lessons/SOCPSY-01.md": "a4b8274b5bbf80b9739724ebf90da07c35518c74ed9076649c41e8330aeed317",
+    "courses/SOCPSY/lessons/SOCPSY-02.md": "652b9eef57f3897d5fc4587cd3fe8663fcfa2d69db603c0caeaad168d309b030",
+    "courses/SOCPSY/lessons/SOCPSY-03.md": "9b61f5292b2beb99f7fe009f63f624283a0efe29c8db8324641d18a4de4c14e7",
+    "courses/SOCPSY/lessons/SOCPSY-04.md": "53c9a3573f2ea898b064e66614c57780bb8b6a845785dfdef3c86719380f81e0",
+    "courses/SOCPSY/lessons/SOCPSY-05.md": "c34941bc7af9a2d5ff9ae249feeb28536ea465a961b00a9d409998b1538b4700",
+    "courses/SOCPSY/lessons/SOCPSY-06.md": "82757aeb4d4fbf133ef2315562c8d45f79d379fb80387fc2e245d5eca58910a4",
+    "courses/SOCPSY/lessons/SOCPSY-07.md": "55e62a90c974a3fc0d46d1d7a1bb994864a4ee78303e71ff3200c3bb24199c63",
+    "courses/SOCPSY/lessons/SOCPSY-08.md": "a811111154e5dc27257b7e347f8e58b58690f8d33bf2616510eafd451323e71c",
+    "courses/BEHAV/lessons/BEHAV-01.md": "75b10dd2688875765b6eceab2192a5c52d80a8ddc54240e462e54037ba2a69d7",
+    "courses/BEHAV/lessons/BEHAV-02.md": "9711b606dfb05175cf551c548d21d59922f3e7f4d398e898423f883780dd13d4",
+    "courses/BEHAV/lessons/BEHAV-03.md": "ed78bd861944671b2d7c435ca36286ea5a7a443c18ba125dbd83d993a31db98a",
+    "courses/BEHAV/lessons/BEHAV-04.md": "ebf802c055cf0344f9a8f14b4b8b17a328b4d0fa9f6b3b085692263fc10232f1",
+    "courses/BEHAV/lessons/BEHAV-05.md": "e411d192f0d282d91b64626efb28f522e254fb39d41d51351d984877bcb4a55a",
+    "courses/BEHAV/lessons/BEHAV-06.md": "a0e936fd97ba6f2a84dbf3aa08e58315ec42c17835c0a637650c9de3e3d6a3c0",
+    "courses/BEHAV/lessons/BEHAV-07.md": "03c5dc408bf4474613d66a0627fa54947ef2769660a6d27eecb8d5447f9e245b",
+    "courses/BEHAV/lessons/BEHAV-08.md": "32e75fac577a3ef2866d668d62a9c3a22a79060fc103dea6d91b66b7eccd00c4",
+    "courses/MIND/lessons/MIND-01.md": "d93c7c4486e5ccd1a16533d14c624f8ebf6784b531bbf68c1e78a7c3118d87ea",
+    "courses/MIND/lessons/MIND-02.md": "1d60ba596992fd4420362cbe778744c354091f3fac23fac84e2a192253faf4d6",
+    "courses/MIND/lessons/MIND-03.md": "777b09ad6d22a24ca5758da1f1092643e16712c445814f150bb3ddbeab8b43b7",
+    "courses/MIND/lessons/MIND-04.md": "8246e2cc8d0f8083cc3aa0da69154118b0842c48ab66a117c0acc35b0b9976fa",
+    "courses/MIND/lessons/MIND-05.md": "363b93d8b21622d6e5a91a1bfae939fdacf6133deab810c5371a70b87c7178d1",
+    "courses/MIND/lessons/MIND-06.md": "f2143d1bd1781b5e3e9ad336122b035f94227a1bf2a55646796c89e4978b020e",
+    "courses/MIND/lessons/MIND-07.md": "b72dae455d7a26f025859dbb1e7063dedc7c57d978dfe98bb293e2d6b0173b5a",
+    "courses/MIND/lessons/MIND-08.md": "2624fc24ab37ad276182533013a5e533631f86a9ba3bb1393314255f44f94dae",
+    "courses/LING/lessons/LING-01.md": "fdfa6458fd2f02f19de32ec18ebe6beec045bd126f5eda17552ca61f0009f219",
+    "courses/LING/lessons/LING-02.md": "04e4fced77975b0b58c5552404529e12155c80f44562b7ab6512280fe1d0dc5d",
+    "courses/LING/lessons/LING-03.md": "c1fdb8eb140647f367322000b0c5aef3625d4c1c4309871a2658fa9ce94f0e2f",
+    "courses/LING/lessons/LING-04.md": "99425a693daf8b187668f4db6862e24dd5f32a8310a41f70438ff155af5c2da1",
+    "courses/LING/lessons/LING-05.md": "2c7c0a8d44263f6cbe7b10d0f1f05f0c0a2fbceb5f21385bcec766998d1af694",
+    "courses/LING/lessons/LING-06.md": "9ce165c593dbb70b8b6d15ebce556503a0ab3762844a52488aa45b7e53ca8651",
+    "courses/LING/lessons/LING-07.md": "0b12610c713ab7198b98b921e6e5556576239fdfe2266f495b500ebd4e3a48bd",
+    "courses/LING/lessons/LING-08.md": "f7c888202b65d72916333c1df556dae0e7813b2917f47d7587bb3a77abf2b235",
+    "courses/RES/lessons/RES-01.md": "cfd406242524c8dd3ba5bbc0153754773a0213f5fd82cb1477e9d7d735a99592",
+    "courses/RES/lessons/RES-02.md": "355f517b188f7888c4b3bf62e9c23711cebf62815fb0a490350748dbbb37bb55",
+    "courses/RES/lessons/RES-03.md": "7b5ef30e1a12ff7acb27edee8de78f356a0a92403529e133cff01879bececa2c",
+    "courses/RES/lessons/RES-04.md": "9c3cebbe6842d214b39ec0f7d16b2d7b47af860e1fe664ee1921a0e6217bb76b",
+    "courses/RES/lessons/RES-05.md": "8f7d25ca48e70afceb7ff33afc6a7d2a0518870af9d90520da8251c86bb8e784",
+    "courses/RES/lessons/RES-06.md": "6df0749446f6475f12a2409ed3641faabcf74d581ad9167ceb918aa62c7d591a",
+    "courses/RES/lessons/RES-07.md": "f0919b07a98f4ac1429a86527f7f5c3e1c62c9f762964cd61aa1f9c064116de9",
+    "courses/RES/lessons/RES-08.md": "8d536268e86fc15b1f668865c995e857e0e59567b3542fa438f9a8d9a9e7be4d"
+  },
+  "directClosureSha256": {
+    "courses/NEURO/lessons/NEURO-05.md": "2898bdcf30b6d3773cb24d85638211844591b97c721c6d80c42ffc25f4dd87c6",
+    "courses/NEURO/lessons/NEURO-08.md": "a54782c6325085ce280ee0d25419e219b3dcba1901d1e56278bc57669836c1da",
+    "courses/SOCPSY/lessons/SOCPSY-03.md": "9b61f5292b2beb99f7fe009f63f624283a0efe29c8db8324641d18a4de4c14e7",
+    "courses/SOCPSY/lessons/SOCPSY-05.md": "c34941bc7af9a2d5ff9ae249feeb28536ea465a961b00a9d409998b1538b4700",
+    "courses/SOCPSY/lessons/SOCPSY-07.md": "55e62a90c974a3fc0d46d1d7a1bb994864a4ee78303e71ff3200c3bb24199c63",
+    "courses/BEHAV/lessons/BEHAV-03.md": "ed78bd861944671b2d7c435ca36286ea5a7a443c18ba125dbd83d993a31db98a",
+    "courses/BEHAV/lessons/BEHAV-05.md": "e411d192f0d282d91b64626efb28f522e254fb39d41d51351d984877bcb4a55a",
+    "courses/MIND/lessons/MIND-05.md": "363b93d8b21622d6e5a91a1bfae939fdacf6133deab810c5371a70b87c7178d1",
+    "courses/LING/lessons/LING-04.md": "99425a693daf8b187668f4db6862e24dd5f32a8310a41f70438ff155af5c2da1",
+    "courses/LING/lessons/LING-07.md": "0b12610c713ab7198b98b921e6e5556576239fdfe2266f495b500ebd4e3a48bd",
+    "courses/LING/lessons/LING-08.md": "f7c888202b65d72916333c1df556dae0e7813b2917f47d7587bb3a77abf2b235",
+    "courses/RES/lessons/RES-05.md": "8f7d25ca48e70afceb7ff33afc6a7d2a0518870af9d90520da8251c86bb8e784",
+    "courses/RES/lessons/RES-06.md": "6df0749446f6475f12a2409ed3641faabcf74d581ad9167ceb918aa62c7d591a"
+  },
+  "changedLessonSha256": {
+    "courses/NEURO/lessons/NEURO-02.md": {
+      "before": "0eaeefd5f46c726967e0f45b3349d80b6eee3cd2a3fdd158f7b5caf35004762d",
+      "after": "9c6c204dc7d8b330bbbef56555c85c3cdc3085003df95267be3b9c95d4da8d26"
+    },
+    "courses/NEURO/lessons/NEURO-05.md": {
+      "before": "8631320c8b18613e657fa1d22a11b2f66c0d43535e361f8a6e3f8b3a5f27835f",
+      "after": "2898bdcf30b6d3773cb24d85638211844591b97c721c6d80c42ffc25f4dd87c6"
+    },
+    "courses/NEURO/lessons/NEURO-08.md": {
+      "before": "f3012bfb113211ed373ad01083530b1c18ac637bd72a3f6dfd25a0357ecff2a6",
+      "after": "a54782c6325085ce280ee0d25419e219b3dcba1901d1e56278bc57669836c1da"
+    },
+    "courses/SOCPSY/lessons/SOCPSY-03.md": {
+      "before": "2988869e540f3d2c95163713f386fdc940dcc0a0b6f7852b26cac64a44cccf6d",
+      "after": "9b61f5292b2beb99f7fe009f63f624283a0efe29c8db8324641d18a4de4c14e7"
+    },
+    "courses/SOCPSY/lessons/SOCPSY-05.md": {
+      "before": "2c407dfeb020a291f60da568d6d7a5d4081b2b19b3a30d47b0b86186265af67e",
+      "after": "c34941bc7af9a2d5ff9ae249feeb28536ea465a961b00a9d409998b1538b4700"
+    },
+    "courses/SOCPSY/lessons/SOCPSY-07.md": {
+      "before": "e8e2d1fc1575dcadee5484798b61f4116b39f10754245e9794a42a7b16382c7e",
+      "after": "55e62a90c974a3fc0d46d1d7a1bb994864a4ee78303e71ff3200c3bb24199c63"
+    },
+    "courses/BEHAV/lessons/BEHAV-03.md": {
+      "before": "6945d2e1df7595b8256caf0ffce59e5927830ffbca2f6ffafb0d2990b192b932",
+      "after": "ed78bd861944671b2d7c435ca36286ea5a7a443c18ba125dbd83d993a31db98a"
+    },
+    "courses/BEHAV/lessons/BEHAV-05.md": {
+      "before": "9ede910ce6149b611fc58ff7f01df85d3de69e70741ff04d05f9e07101623cce",
+      "after": "e411d192f0d282d91b64626efb28f522e254fb39d41d51351d984877bcb4a55a"
+    },
+    "courses/MIND/lessons/MIND-03.md": {
+      "before": "7b96bdfc9ea1c96f9367cf6dc1a966cbf919f60c8b4444ca6db7402800142d66",
+      "after": "777b09ad6d22a24ca5758da1f1092643e16712c445814f150bb3ddbeab8b43b7"
+    },
+    "courses/MIND/lessons/MIND-05.md": {
+      "before": "005bfbc3de5587c563918fd7992ccb96a9f6315360c2042ab7cba2fc77e7bc11",
+      "after": "363b93d8b21622d6e5a91a1bfae939fdacf6133deab810c5371a70b87c7178d1"
+    },
+    "courses/MIND/lessons/MIND-06.md": {
+      "before": "031e05f899425798924453c9c01372d325a77bb79617a139e4a640b5952812f0",
+      "after": "f2143d1bd1781b5e3e9ad336122b035f94227a1bf2a55646796c89e4978b020e"
+    },
+    "courses/MIND/lessons/MIND-08.md": {
+      "before": "db10f4d6301f5f26527e8caeae3a5d63640907f77860af8c08a507d696dd322c",
+      "after": "2624fc24ab37ad276182533013a5e533631f86a9ba3bb1393314255f44f94dae"
+    },
+    "courses/LING/lessons/LING-04.md": {
+      "before": "7642bf052a81c64ca8dda5bf0c76753740d4f378fdc345309c4702f1cb858491",
+      "after": "99425a693daf8b187668f4db6862e24dd5f32a8310a41f70438ff155af5c2da1"
+    },
+    "courses/LING/lessons/LING-07.md": {
+      "before": "f1547a22978a734add83a4425e9f28ae1ad9d1abefb2c48c840f4e71f0a422a7",
+      "after": "0b12610c713ab7198b98b921e6e5556576239fdfe2266f495b500ebd4e3a48bd"
+    },
+    "courses/LING/lessons/LING-08.md": {
+      "before": "a80bc615e2777c050479272f5066d89f04b1bdbaa47a289af4c08661e028fef4",
+      "after": "f7c888202b65d72916333c1df556dae0e7813b2917f47d7587bb3a77abf2b235"
+    },
+    "courses/RES/lessons/RES-05.md": {
+      "before": "255253b6fabed905142f56f0ccd3ccfdd2199a131b2569aef26bd4c0b04a8645",
+      "after": "8f7d25ca48e70afceb7ff33afc6a7d2a0518870af9d90520da8251c86bb8e784"
+    },
+    "courses/RES/lessons/RES-06.md": {
+      "before": "64c1a56448eeb08826ac2188428144e5c88d24ee1e6f50c307cb5bec671861d3",
+      "after": "6df0749446f6475f12a2409ed3641faabcf74d581ad9167ceb918aa62c7d591a"
+    }
+  },
+  "localLinks": 555,
+  "errors": [],
+  "freshSourceScope": [
+    "Essentials6.4 replacement/question-answer tests",
+    "Essentials2.1 social identity/casual style",
+    "SEP Indexicals introduction/1.1/4.4",
+    "HHS Belmont selected consent principles",
+    "COS preregistration selected sections"
+  ],
+  "failedSourceAccessPreserved": [
+    "Essentials6.3 HTTP403",
+    "Essentials8.11 HTTP403",
+    "Essentials10.2 HTTP403"
+  ],
+  "noLearnerDataOrCatalogWrites": true
+}

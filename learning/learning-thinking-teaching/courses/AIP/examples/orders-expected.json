@@ -1,0 +1,10 @@
+{
+  "fixture": true,
+  "currency": "MNT",
+  "knownSubtotal": 11000,
+  "completeTotalKnown": false,
+  "exactDuplicateRowsExcluded": 1,
+  "unresolvedIds": ["P03"],
+  "knownLineTotals": {"P01": 6000, "P02": 5000, "P04": 0},
+  "rules": "Exact duplicate IDs with identical values count once; conflicting values require review; missing copies remains unknown; zero copies is valid for this fixture."
+}

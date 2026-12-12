@@ -1,0 +1,207 @@
+{
+  "schemaVersion": 1,
+  "course": "PLT",
+  "preparedOn": "2026-11-12",
+  "lessonCount": 8,
+  "lessons": [
+    {
+      "id": "PLT-01",
+      "unitId": "PLT-01",
+      "title": "Syntax ба semantics",
+      "path": "learning/extended-curriculum/courses/PLT/lessons/PLT-01.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "Cornell CS3110 Type Checking",
+          "url": "https://cs3110.github.io/textbook/chapters/interp/typecheck.html",
+          "section": "10.5.1 Static Type Checking; 10.5.2 Typing Rules",
+          "scope": "typing environment ба expression rules; манай toy хэлний дүрэм тусдаа"
+        },
+        {
+          "title": "Software Foundations Smallstep",
+          "url": "https://softwarefoundations.cis.upenn.edu/plf-current/Smallstep.html",
+          "section": "Small-Step Operational Semantics; values and normal forms",
+          "scope": "жижиг алхам, гацсан төлөв ба утгын ялгаа; Rocq script ажиллуулаагүй"
+        }
+      ],
+      "runtimeScope": "2026-11-13-нд багшийн tuple AST-ийн small-step evaluation, type checking, lexical/dynamic closure, fuel exhaustion ба immutable capture-ийн тестийг бодитоор ажиллуулав. Binder-гүй substitution, тоо/Bool/add/if гэсэн хязгаарласан загвар; polymorphic inference, capture-avoiding lambda substitution, soundness theorem/Rocq run хийгдээгүй.",
+      "plannedArtifact": "Жижиг хэлний syntax ба evaluation дүрмийг энгийн үгээр бичих",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "PLT-02",
+      "unitId": "PLT-02",
+      "title": "Evaluation, substitution",
+      "path": "learning/extended-curriculum/courses/PLT/lessons/PLT-02.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "Software Foundations Smallstep",
+          "url": "https://softwarefoundations.cis.upenn.edu/plf-current/Smallstep.html",
+          "section": "Small-Step Operational Semantics; values and normal forms",
+          "scope": "жижиг алхам, гацсан төлөв ба утгын ялгаа; Rocq script ажиллуулаагүй"
+        }
+      ],
+      "runtimeScope": "2026-11-13-нд багшийн tuple AST-ийн small-step evaluation, type checking, lexical/dynamic closure, fuel exhaustion ба immutable capture-ийн тестийг бодитоор ажиллуулав. Binder-гүй substitution, тоо/Bool/add/if гэсэн хязгаарласан загвар; polymorphic inference, capture-avoiding lambda substitution, soundness theorem/Rocq run хийгдээгүй.",
+      "plannedArtifact": "Төгсөх/алдах/үргэлжлэх гурван trace; strategy солих үр дагавар",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "PLT-03",
+      "unitId": "PLT-03",
+      "title": "Scope, environment, closure",
+      "path": "learning/extended-curriculum/courses/PLT/lessons/PLT-03.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "Cornell CS3110 Environment Model",
+          "url": "https://cs3110.github.io/textbook/chapters/interp/environment.html",
+          "section": "10.4 environment, lexical scope, closures",
+          "scope": "нэрийн орчин, lexical/dynamic scope-ийн текст ба evaluation жишээ; OCaml ажиллуулаагүй"
+        }
+      ],
+      "runtimeScope": "2026-11-13-нд багшийн tuple AST-ийн small-step evaluation, type checking, lexical/dynamic closure, fuel exhaustion ба immutable capture-ийн тестийг бодитоор ажиллуулав. Binder-гүй substitution, тоо/Bool/add/if гэсэн хязгаарласан загвар; polymorphic inference, capture-avoiding lambda substitution, soundness theorem/Rocq run хийгдээгүй.",
+      "plannedArtifact": "Shadowing, lexical/dynamic scope-ийн ялгааг шинэ кейсээр харуулах",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "PLT-04",
+      "unitId": "PLT-04",
+      "title": "Static ба dynamic type checks",
+      "path": "learning/extended-curriculum/courses/PLT/lessons/PLT-04.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "Cornell CS3110 Type Checking",
+          "url": "https://cs3110.github.io/textbook/chapters/interp/typecheck.html",
+          "section": "10.5.1 Static Type Checking; 10.5.2 Typing Rules",
+          "scope": "typing environment ба expression rules; манай toy хэлний дүрэм тусдаа"
+        }
+      ],
+      "runtimeScope": "2026-11-13-нд багшийн tuple AST-ийн small-step evaluation, type checking, lexical/dynamic closure, fuel exhaustion ба immutable capture-ийн тестийг бодитоор ажиллуулав. Binder-гүй substitution, тоо/Bool/add/if гэсэн хязгаарласан загвар; polymorphic inference, capture-avoiding lambda substitution, soundness theorem/Rocq run хийгдээгүй.",
+      "plannedArtifact": "Тоо/boolean/нөхцөлтэй жижиг хэлний type checker ба тайлбартай татгалзалт",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "PLT-05",
+      "unitId": "PLT-05",
+      "title": "Type inference, polymorphism-ийн эхлэл",
+      "path": "learning/extended-curriculum/courses/PLT/lessons/PLT-05.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "Cornell CS3110 Type Checking",
+          "url": "https://cs3110.github.io/textbook/chapters/interp/typecheck.html",
+          "section": "10.5.1 Static Type Checking; 10.5.2 Typing Rules",
+          "scope": "typing environment ба expression rules; манай toy хэлний дүрэм тусдаа"
+        },
+        {
+          "title": "Software Foundations Types",
+          "url": "https://softwarefoundations.cis.upenn.edu/plf-current/Types.html",
+          "section": "Typed Arithmetic Expressions; Progress; Preservation",
+          "scope": "хязгаарласан хэлний хоёр theorem-ийн нөхцөл/утга; өөрийн хэлд theorem баталсан гэж үзэхгүй"
+        }
+      ],
+      "runtimeScope": "2026-11-13-нд багшийн tuple AST-ийн small-step evaluation, type checking, lexical/dynamic closure, fuel exhaustion ба immutable capture-ийн тестийг бодитоор ажиллуулав. Binder-гүй substitution, тоо/Bool/add/if гэсэн хязгаарласан загвар; polymorphic inference, capture-avoiding lambda substitution, soundness theorem/Rocq run хийгдээгүй.",
+      "plannedArtifact": "Нэг function-ийн төрлийг inference хийх; үл нийцэх constraints-ийг тайлбарлах",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "PLT-06",
+      "unitId": "PLT-06",
+      "title": "State, effects, paradigm",
+      "path": "learning/extended-curriculum/courses/PLT/lessons/PLT-06.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "Cornell CS3110 Environment Model",
+          "url": "https://cs3110.github.io/textbook/chapters/interp/environment.html",
+          "section": "10.4 environment, lexical scope, closures",
+          "scope": "нэрийн орчин, lexical/dynamic scope-ийн текст ба evaluation жишээ; OCaml ажиллуулаагүй"
+        },
+        {
+          "title": "Software Foundations Smallstep",
+          "url": "https://softwarefoundations.cis.upenn.edu/plf-current/Smallstep.html",
+          "section": "Small-Step Operational Semantics; values and normal forms",
+          "scope": "жижиг алхам, гацсан төлөв ба утгын ялгаа; Rocq script ажиллуулаагүй"
+        }
+      ],
+      "runtimeScope": "2026-11-13-нд багшийн tuple AST-ийн small-step evaluation, type checking, lexical/dynamic closure, fuel exhaustion ба immutable capture-ийн тестийг бодитоор ажиллуулав. Binder-гүй substitution, тоо/Bool/add/if гэсэн хязгаарласан загвар; polymorphic inference, capture-avoiding lambda substitution, soundness theorem/Rocq run хийгдээгүй.",
+      "plannedArtifact": "Mutation/exception-ийн ажиглагдах нөлөө ба interface-ийн дүрэм",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "PLT-07",
+      "unitId": "PLT-07",
+      "title": "Type soundness ба нотолгооны эхлэл",
+      "path": "learning/extended-curriculum/courses/PLT/lessons/PLT-07.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "Software Foundations Types",
+          "url": "https://softwarefoundations.cis.upenn.edu/plf-current/Types.html",
+          "section": "Typed Arithmetic Expressions; Progress; Preservation",
+          "scope": "хязгаарласан хэлний хоёр theorem-ийн нөхцөл/утга; өөрийн хэлд theorem баталсан гэж үзэхгүй"
+        }
+      ],
+      "runtimeScope": "2026-11-13-нд багшийн tuple AST-ийн small-step evaluation, type checking, lexical/dynamic closure, fuel exhaustion ба immutable capture-ийн тестийг бодитоор ажиллуулав. Binder-гүй substitution, тоо/Bool/add/if гэсэн хязгаарласан загвар; polymorphic inference, capture-avoiding lambda substitution, soundness theorem/Rocq run хийгдээгүй.",
+      "plannedArtifact": "Жижиг дүрмийн progress/preservation санааны нөхцөл, эсрэг жишээ; бүрэн proof гэж нэрлэхгүй",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "PLT-08",
+      "unitId": "PLT-08",
+      "title": "Хэлний жижиг туршилт ба хамгаалалт",
+      "path": "learning/extended-curriculum/courses/PLT/lessons/PLT-08.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "Cornell CS3110 Environment Model",
+          "url": "https://cs3110.github.io/textbook/chapters/interp/environment.html",
+          "section": "10.4 environment, lexical scope, closures",
+          "scope": "нэрийн орчин, lexical/dynamic scope-ийн текст ба evaluation жишээ; OCaml ажиллуулаагүй"
+        },
+        {
+          "title": "Cornell CS3110 Type Checking",
+          "url": "https://cs3110.github.io/textbook/chapters/interp/typecheck.html",
+          "section": "10.5.1 Static Type Checking; 10.5.2 Typing Rules",
+          "scope": "typing environment ба expression rules; манай toy хэлний дүрэм тусдаа"
+        },
+        {
+          "title": "Software Foundations Smallstep",
+          "url": "https://softwarefoundations.cis.upenn.edu/plf-current/Smallstep.html",
+          "section": "Small-Step Operational Semantics; values and normal forms",
+          "scope": "жижиг алхам, гацсан төлөв ба утгын ялгаа; Rocq script ажиллуулаагүй"
+        },
+        {
+          "title": "Software Foundations Types",
+          "url": "https://softwarefoundations.cis.upenn.edu/plf-current/Types.html",
+          "section": "Typed Arithmetic Expressions; Progress; Preservation",
+          "scope": "хязгаарласан хэлний хоёр theorem-ийн нөхцөл/утга; өөрийн хэлд theorem баталсан гэж үзэхгүй"
+        }
+      ],
+      "runtimeScope": "2026-11-13-нд багшийн tuple AST-ийн small-step evaluation, type checking, lexical/dynamic closure, fuel exhaustion ба immutable capture-ийн тестийг бодитоор ажиллуулав. Binder-гүй substitution, тоо/Bool/add/if гэсэн хязгаарласан загвар; polymorphic inference, capture-avoiding lambda substitution, soundness theorem/Rocq run хийгдээгүй.",
+      "plannedArtifact": "Хэлний гэрээ, програмын багц, өөрчилсөн дүрмийн тайлбар, дараах сэргээн саналт",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    }
+  ],
+  "learnerProgressChanged": false,
+  "reviewedOn": "2026-11-13",
+  "verificationReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+}

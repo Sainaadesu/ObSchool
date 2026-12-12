@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="mn">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>M03-02 Event</title><link rel="stylesheet" href="/base.css">
+<h1>Form ба төлөв солих</h1>
+<form id="name-form" novalidate>
+  <label for="name">Тэмдэглэлийн нэр</label>
+  <input id="name" name="name" required maxlength="80" aria-describedby="name-error">
+  <p id="name-error" role="alert"></p>
+  <button type="submit">Шалгаж харуулах</button>
+</form>
+<p id="preview" role="status"></p>
+<ul id="tasks"></ul>
+<script type="module" src="app.js"></script>
+</html>

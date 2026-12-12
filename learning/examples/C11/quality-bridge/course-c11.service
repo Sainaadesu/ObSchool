@@ -1,0 +1,17 @@
+[Unit]
+Description=Course C11 isolated loopback exercise
+StartLimitIntervalSec=30
+StartLimitBurst=3
+
+[Service]
+Type=exec
+WorkingDirectory=%h/course-c11
+EnvironmentFile=%h/.config/course-c11/service.env
+ExecStart=/usr/bin/python3 %h/course-c11/service_app.py
+Restart=on-failure
+RestartSec=3
+UMask=0077
+NoNewPrivileges=true
+
+[Install]
+WantedBy=default.target

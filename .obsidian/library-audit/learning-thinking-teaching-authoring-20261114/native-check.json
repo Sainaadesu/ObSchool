@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-14",
+  "status": "partial",
+  "tool": "node_repl @oai/sky",
+  "window": "AI Course Library - full-stack - Obsidian1.15.1",
+  "observed": [
+    "Correct full-stack vault homepage loaded",
+    "New80lesson index links visible on homepage",
+    "Actual catalog panel displayed709 хичээл ·1/36"
+  ],
+  "notVerified": [
+    "opening individualnewlesson source inapp",
+    "newcourse overview rendering inapp",
+    "Bases rows and cardnavigation inapp",
+    "all80native renders"
+  ],
+  "interference": "Two set_value attempts rejected: user input was detected in this window; call get_window_state before continuing",
+  "action": "Stopped native input to avoid overlapping user activity; no learner state writes",
+  "limits": [
+    "static link tests are not native UI evidence",
+    "no screenshot payload or unrelatedappcontent saved"
+  ]
+}

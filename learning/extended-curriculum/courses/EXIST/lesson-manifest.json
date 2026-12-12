@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 1,
+  "course": "EXIST",
+  "preparedDate": "2026-11-12",
+  "entries": [
+    {
+      "id": "EXIST-01",
+      "title": "Ямар асуултыг экзистенциал гэж нэрлэх вэ?",
+      "path": "lessons/EXIST-01.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "SEP · Existentialism",
+          "url": "https://plato.stanford.edu/entries/existentialism/",
+          "section": "Introduction; freedom, facticity, authenticity, anxiety and situated existence"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Гурван асуулт ба хариулахад хэрэгтэй өөр төрлийн үндэслэл.",
+      "independentTask": "Зохиомол хүний ажил/суралцах сонголтыг өгөөд утга, эрх чөлөө, хариуцлагын гурван асуулт гарга. Хариулахад бодит судалгаа хэрэгтэй ба философийн үндэслэл хэрэгтэй хэсгийг ялга.",
+      "editorialReviewDate": "2026-11-13",
+      "editorialReviewScope": "Full lesson body and task alignment reviewed; see course-level scoped report."
+    },
+    {
+      "id": "EXIST-02",
+      "title": "Нөхцөл ба сонголт",
+      "path": "lessons/EXIST-02.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "SEP · Jean-Paul Sartre",
+          "url": "https://plato.stanford.edu/entries/sartre/",
+          "section": "4.1 Negation and Freedom; 4.2 Bad Faith; 4.3 Intersubjectivity"
+        },
+        {
+          "name": "SEP · Existentialism",
+          "url": "https://plato.stanford.edu/entries/existentialism/",
+          "section": "Introduction; freedom, facticity, authenticity, anxiety and situated existence"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Бодит хязгаарыг үгүйсгээгүй сонголтын зураг.",
+      "independentTask": "Өөр зохиомол хүний сонголтын зурагт facticity, бодит боломж, эрсдэл, бусдаас хамаарах нөхцөл, өөрийн хүлээх хариуцлагыг ялгаж тайлбарла.",
+      "editorialReviewDate": "2026-11-13",
+      "editorialReviewScope": "Full lesson body and task alignment reviewed; see course-level scoped report."
+    },
+    {
+      "id": "EXIST-03",
+      "title": "Өөртөө үнэнч байдал ба өөрийгөө хуурах",
+      "path": "lessons/EXIST-03.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "SEP · Jean-Paul Sartre",
+          "url": "https://plato.stanford.edu/entries/sartre/",
+          "section": "4.1 Negation and Freedom; 4.2 Bad Faith; 4.3 Intersubjectivity"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Нэг аргумент ба боломжит өөр тайлбар.",
+      "independentTask": "Нэг дүрд бүрэн нуугдах ба өнгөрсөн бодит үүргээ үгүйсгэх хоёр шинэ кейс зохио. Sartre-ийн асуултаар шинжлээд тус бүрт хүчтэй өөр тайлбар нэм.",
+      "editorialReviewDate": "2026-11-13",
+      "editorialReviewScope": "Full lesson body and task alignment reviewed; see course-level scoped report."
+    },
+    {
+      "id": "EXIST-04",
+      "title": "Сэтгэл түгших, төгсгөлтэй байх, ач холбогдол",
+      "path": "lessons/EXIST-04.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "SEP · Existentialism",
+          "url": "https://plato.stanford.edu/entries/existentialism/",
+          "section": "Introduction; freedom, facticity, authenticity, anxiety and situated existence"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Философийн тайлбар ба эмнэлзүйн мэдэгдлийн ялгаа.",
+      "independentTask": "Зохиомол хүний хугацаатай сонголтыг философийн аргумент болгоод өөр нэг хариутай харьцуул. Эмнэлзүйн хэллэгээр хүнийг оношлохгүй, бодит хязгаарыг үгүйсгэхгүй.",
+      "editorialReviewDate": "2026-11-13",
+      "editorialReviewScope": "Full lesson body and task alignment reviewed; see course-level scoped report."
+    },
+    {
+      "id": "EXIST-05",
+      "title": "Утга ба утгагүй мэт санагдах байдал",
+      "path": "lessons/EXIST-05.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "SEP · Albert Camus",
+          "url": "https://plato.stanford.edu/entries/camus/",
+          "section": "The Myth of Sisyphus; absurdity and revolt"
+        },
+        {
+          "name": "SEP · Kierkegaard",
+          "url": "https://plato.stanford.edu/entries/kierkegaard/",
+          "section": "Religious authorship, faith and subjectivity"
+        },
+        {
+          "name": "SEP · Existentialism",
+          "url": "https://plato.stanford.edu/entries/existentialism/",
+          "section": "Introduction; freedom, facticity, authenticity, anxiety and situated existence"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Шашны/шашингүй хоёр хариуг шударгаар тайлбарласан карт.",
+      "independentTask": "Зохиомол сурах төслийн утгын асуултад хоёр өөр хариу, тус бүрийн үндэслэл, хүчтэй эсэргүүцэл, өөрийн хязгаарлагдсан дүгнэлт бич.",
+      "editorialReviewDate": "2026-11-13",
+      "editorialReviewScope": "Full lesson body and task alignment reviewed; see course-level scoped report."
+    },
+    {
+      "id": "EXIST-06",
+      "title": "Бусад хүн, хариуцлага, нийгмийн нөхцөл",
+      "path": "lessons/EXIST-06.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "SEP · Simone de Beauvoir",
+          "url": "https://plato.stanford.edu/entries/beauvoir/",
+          "section": "Ethics of Ambiguity; freedom and oppression"
+        },
+        {
+          "name": "SEP · Jean-Paul Sartre",
+          "url": "https://plato.stanford.edu/entries/sartre/",
+          "section": "4.1 Negation and Freedom; 4.2 Bad Faith; 4.3 Intersubjectivity"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Зөвхөн хувь хүний хүслээр хязгаарлаагүй кейсийн засвар.",
+      "independentTask": "Шинэ зохиомол багийн кейст хувь хүний төсөл, бусдын эрх чөлөө, нийгмийн хоёр хязгаар, боломж нээх нэг хувилбар, тусалж байна гэсэн нэрээр хүний өмнөөс шийдэх эрсдэлийн тухай асуулт бич.",
+      "editorialReviewDate": "2026-11-13",
+      "editorialReviewScope": "Full lesson body and task alignment reviewed; see course-level scoped report."
+    },
+    {
+      "id": "EXIST-07",
+      "title": "Богино эхийг ойр унших",
+      "path": "lessons/EXIST-07.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "SEP · Jean-Paul Sartre",
+          "url": "https://plato.stanford.edu/entries/sartre/",
+          "section": "4.1 Negation and Freedom; 4.2 Bad Faith; 4.3 Intersubjectivity"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Эхийн байр суурь ба өөрийн санал тусдаа тэмдэглэл.",
+      "independentTask": "Сонгосон SEP өгүүллийн 4.1 эсвэл 4.3 хэсгийн 2 догол мөрийг ойр унш. Эхийн байр суурь, өөрийн шинэ кейс, хүчтэй эсэргүүцэл, орчуулгын нэг нэрийн хязгаарыг тусад нь бич.",
+      "editorialReviewDate": "2026-11-13",
+      "editorialReviewScope": "Full lesson body and task alignment reviewed; see course-level scoped report."
+    },
+    {
+      "id": "EXIST-08",
+      "title": "Нэгдсэн бүтээл ба хамгаалалт",
+      "path": "lessons/EXIST-08.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "SEP · Jean-Paul Sartre",
+          "url": "https://plato.stanford.edu/entries/sartre/",
+          "section": "4.1 Negation and Freedom; 4.2 Bad Faith; 4.3 Intersubjectivity"
+        },
+        {
+          "name": "SEP · Simone de Beauvoir",
+          "url": "https://plato.stanford.edu/entries/beauvoir/",
+          "section": "Ethics of Ambiguity; freedom and oppression"
+        },
+        {
+          "name": "SEP · Existentialism",
+          "url": "https://plato.stanford.edu/entries/existentialism/",
+          "section": "Introduction; freedom, facticity, authenticity, anxiety and situated existence"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "500–700 үгтэй эсээ, эсэргүүцэл ба өөрчилсөн кейс.",
+      "independentTask": "Зохиомол Ану долоо хоногт 10 цаг сурах боломжтой, хамтын төсөлд 2 цагийн үүрэгтэй, хоёр өөр сургалтын зам сонирхдог гэж үз. Нэг зам нь ажилд ойр, нөгөө нь урт хугацааны утгатай сонирхол. 500–700 үгт хоёр философичийн хариу, нөхцөл/эрх чөлөө/бусдын үүрэг, хүчтэй эсэргүүцэл, өөрийн хязгаарлагдсан дүгнэлт бич. Үнэлэгч ажлын цаг эсвэл хамтын үүргийг өөрчилбөл дүгнэлтээ дахин хамгаал.",
+      "editorialReviewDate": "2026-11-13",
+      "editorialReviewScope": "Full lesson body and task alignment reviewed; see course-level scoped report."
+    }
+  ],
+  "editorialReviewDate": "2026-11-13",
+  "editorialReview": {
+    "scope": "Full substantive bodies of all eight lessons read against PLAN; examples, task inputs, provenance, reasoning and limits. Not a fresh audit of every external source.",
+    "report": "../../research-notes/finish-philosophy-review.md",
+    "verification": "../../research-notes/finish-philosophy-review.json"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-09",
+  "scope": "teacher_arithmetic_and_synthetic_input_feasibility",
+  "measurement_rows": 12,
+  "association_rows": 10,
+  "stage2_rows": 16,
+  "ST02_teacher_mean_and_proportion": "passed",
+  "ST04_teacher_mean_difference": "passed",
+  "ST06_coin_exhaustive_cases": 16,
+  "ST06_coin_extreme_cases": 2,
+  "ST06_percentage_points_and_relative_change": "passed",
+  "ST08_teacher_relative_change": "passed",
+  "raw_data_CI_or_p_inference_computed": false,
+  "CI_interval_sketch": "invented_not_computed",
+  "answer_key_published": false,
+  "human_study_run": false,
+  "learner_assessed": false
+}

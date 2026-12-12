@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "course": "MEDIA",
+  "preparedDate": "2026-11-12",
+  "lessonCount": 8,
+  "lessons": [
+    {
+      "id": "MEDIA-01",
+      "title": "Мэдэгдэл, баримт, үзэл бодол, таамаг, сурталчилгаа",
+      "path": "lessons/MEDIA-01.md",
+      "sources": [
+        {
+          "name": "Mike Caulfield — SIFT (The Four Moves)",
+          "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/",
+          "section": "Stop; Investigate the source; Find better coverage; Trace original context",
+          "scope": "Зохиогчийн 2019-06-19 тайлбарын дөрвөн алхам нээгдсэн; бүх мэдээллийг автоматаар батлах арга гэсэн амлалт биш.",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending_parent_review",
+      "runtimeLimits": "document_only_no_human_experiment"
+    },
+    {
+      "id": "MEDIA-02",
+      "title": "Эхийг хөндлөн шалгах, анхаарлаа удирдах",
+      "path": "lessons/MEDIA-02.md",
+      "sources": [
+        {
+          "name": "Mike Caulfield — SIFT (The Four Moves)",
+          "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/",
+          "section": "Stop; Investigate the source; Find better coverage; Trace original context",
+          "scope": "Зохиогчийн 2019-06-19 тайлбарын дөрвөн алхам нээгдсэн; бүх мэдээллийг автоматаар батлах арга гэсэн амлалт биш.",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending_parent_review",
+      "runtimeLimits": "document_only_no_human_experiment"
+    },
+    {
+      "id": "MEDIA-03",
+      "title": "Анхны эх, огноо, эшлэл, нөхцөл",
+      "path": "lessons/MEDIA-03.md",
+      "sources": [
+        {
+          "name": "Mike Caulfield — SIFT (The Four Moves)",
+          "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/",
+          "section": "Stop; Investigate the source; Find better coverage; Trace original context",
+          "scope": "Зохиогчийн 2019-06-19 тайлбарын дөрвөн алхам нээгдсэн; бүх мэдээллийг автоматаар батлах арга гэсэн амлалт биш.",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending_parent_review",
+      "runtimeLimits": "document_only_no_human_experiment"
+    },
+    {
+      "id": "MEDIA-04",
+      "title": "Тоо, график, судалгааны мэдээ",
+      "path": "lessons/MEDIA-04.md",
+      "sources": [
+        {
+          "name": "OpenStax Psychology 2e",
+          "url": "https://openstax.org/books/psychology-2e/pages/2-3-analyzing-findings",
+          "section": "2.3, variables, comparisons, correlation/causation",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending_parent_review",
+      "runtimeLimits": "document_only_no_human_experiment"
+    },
+    {
+      "id": "MEDIA-05",
+      "title": "Зураг, видео, эвлүүлэг, буруу тайлбар, нийлэг агуулга",
+      "path": "lessons/MEDIA-05.md",
+      "sources": [
+        {
+          "name": "Google Search Help",
+          "url": "https://support.google.com/websearch/answer/1325808?hl=en",
+          "section": "Search with an image; results; URL/upload-ийн тайлбар",
+          "scope": "Албан заавар нээгдсэн; энэ удаа зураг upload эсвэл бодит хүний зураг хайгаагүй.",
+          "checkedDate": "2026-11-12"
+        },
+        {
+          "name": "C2PA Technical Specification 2.2",
+          "url": "https://spec.c2pa.org/specifications/specifications/2.2/specs/C2PA_Specification.html",
+          "section": "1 Introduction, 1.2 Scope; content provenance-ийн хүрээ",
+          "scope": "2.2 гэсэн тодорхой хувилбарыг нээсэн, хамгийн шинэ гэж зарлаагүй. Бодит файлын signature/manifest шалгаагүй.",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending_parent_review",
+      "runtimeLimits": "document_only_no_human_experiment"
+    },
+    {
+      "id": "MEDIA-06",
+      "title": "Платформ, алгоритм, зар сурталчилгаа, манипуляц",
+      "path": "lessons/MEDIA-06.md",
+      "sources": [
+        {
+          "name": "UNESCO MIL e-Platform",
+          "url": "https://www.unesco.org/mil4teachers/en",
+          "section": "MIL Curriculum-ийн хүрээ: misinformation, digital citizenship, AI",
+          "scope": "Нүүрийн албан хамрах хүрээ нээгдсэн; бүх сургалтын модулийг уншсан гэхгүй. Платформын нарийн ranking-г энэ эхээр нотлоогүй.",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending_parent_review",
+      "runtimeLimits": "document_only_no_human_experiment"
+    },
+    {
+      "id": "MEDIA-07",
+      "title": "AI-ийн хариу, эшлэл, гарал ба тодорхой бус байдал",
+      "path": "lessons/MEDIA-07.md",
+      "sources": [
+        {
+          "name": "NIST AI Risk Management Framework",
+          "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+          "section": "Overview: design/use/evaluation дэх risk management",
+          "scope": "AI RMF-ийн танилцуулга нээгдсэн; тодорхой model-ийн алдааны хувь, бүтээгдэхүүний хүчин чадлыг хэмжээгүй.",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending_parent_review",
+      "runtimeLimits": "document_only_no_human_experiment"
+    },
+    {
+      "id": "MEDIA-08",
+      "title": "Нэгдсэн шалгалтын тайлан ба хамгаалалт",
+      "path": "lessons/MEDIA-08.md",
+      "sources": [
+        {
+          "name": "Mike Caulfield — SIFT (The Four Moves)",
+          "url": "https://hapgood.us/2019/06/19/sift-the-four-moves/",
+          "section": "Stop; Investigate the source; Find better coverage; Trace original context",
+          "scope": "Зохиогчийн 2019-06-19 тайлбарын дөрвөн алхам нээгдсэн; бүх мэдээллийг автоматаар батлах арга гэсэн амлалт биш.",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending_parent_review",
+      "runtimeLimits": "document_only_no_human_experiment"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+record_id,assigned_card,seconds,correct_within_120
+S01,A,100,1
+S02,A,120,0
+S03,A,95,1
+S04,A,120,0
+S05,A,110,1
+S06,A,120,0
+S07,A,105,1
+S08,A,120,0
+S09,B,80,1
+S10,B,85,1
+S11,B,90,1
+S12,B,120,0
+S13,B,75,1
+S14,B,95,1
+S15,B,120,0
+S16,B,NA,NA

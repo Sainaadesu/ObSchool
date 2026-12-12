@@ -1,0 +1,69 @@
+{
+  "checked_at": "2026-11-14T10:40:37",
+  "scope": "READ",
+  "lesson_count": 8,
+  "markdown_count": 14,
+  "local_markdown_links": 84,
+  "title_ids_match_plan": true,
+  "lessons": [
+    {
+      "id": "READ-01",
+      "bytes": 7906,
+      "lines": 63,
+      "sha256": "f94829b4dfeaabdea3500299aa70841b672597a892e56ca3cdf3042e8c46b84e"
+    },
+    {
+      "id": "READ-02",
+      "bytes": 8307,
+      "lines": 54,
+      "sha256": "0c667aa765cd025353e07491ef5f67292f27093df955281e4095083fd4164412"
+    },
+    {
+      "id": "READ-03",
+      "bytes": 8234,
+      "lines": 55,
+      "sha256": "a791eb7e04c1a12f36965e347a1df49b0c3c5fcbad73f352155e8a3bf24abe5f"
+    },
+    {
+      "id": "READ-04",
+      "bytes": 8447,
+      "lines": 73,
+      "sha256": "5c6490e2a5d5262ed359e86d5486a0104209bd5572f8ab646e6dcdd5fff10e37"
+    },
+    {
+      "id": "READ-05",
+      "bytes": 7676,
+      "lines": 52,
+      "sha256": "5d0454fad8738773ee13852c38f1020f3cbce73e88a780df5ad2fdf752f2de53"
+    },
+    {
+      "id": "READ-06",
+      "bytes": 7399,
+      "lines": 48,
+      "sha256": "df0c73c65d2a3e85557ff7b92f8bc00dd577cfb49583bc0e1e86e3314a0b6032"
+    },
+    {
+      "id": "READ-07",
+      "bytes": 7647,
+      "lines": 59,
+      "sha256": "575ad0992992c5cbcf0d034eaee4f6c2e68c6e505a8e74a30120ba3bfff826d6"
+    },
+    {
+      "id": "READ-08",
+      "bytes": 8554,
+      "lines": 54,
+      "sha256": "6282c2efcf6ee053d807b9697645e26238aa8d59a485c5a46e7484836426959b"
+    }
+  ],
+  "errors": [],
+  "limits": [
+    "Static files and author self-review only",
+    "No learner performance or retention",
+    "No native Obsidian UI",
+    "Cross-author content review coordinated by root",
+    "Manually traced fictional examples; no pseudocode runtime claim"
+  ],
+  "corrections": [
+    "READ-04 includes actual 0,2,4,6 scaled text graph with 2/6/4 blocks; author counted blocks and compared table. External content review finding reinspection pending."
+  ]
+}

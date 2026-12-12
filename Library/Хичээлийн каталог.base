@@ -1,0 +1,115 @@
+filters:
+  and:
+    - file.inFolder("Library/Catalog")
+    - 'kind == "course-entry"'
+formulas:
+  lesson_link: 'link(source_path, title)'
+  card_title: 'title'
+  open_lesson: 'link(source_path, "Хичээлээ нээх →")'
+  course_group: 'course + " · " + course_title'
+  topic_group: 'topics.join(" · ")'
+  learning_group: 'learning_status'
+  material_label: 'if(material_status == "material_ready", "Материал бэлэн", "Лавлах материал")'
+  review_day: 'review_date'
+  recorded_minutes: 'study_minutes'
+properties:
+  formula.card_title:
+    displayName: Хичээл
+  formula.open_lesson:
+    displayName: Эх хичээл
+  formula.lesson_link:
+    displayName: Хичээлийг нээх
+  formula.course_group:
+    displayName: Курс
+  formula.topic_group:
+    displayName: Сэдэв
+  formula.learning_group:
+    displayName: Миний төлөв
+  formula.material_label:
+    displayName: Материалын төлөв
+  formula.review_day:
+    displayName: Давтах өдөр
+  formula.recorded_minutes:
+    displayName: Бүртгэсэн минут
+  order:
+    displayName: Дараалал
+views:
+  - type: table
+    name: Бүх хичээл
+    order:
+      - formula.lesson_link
+      - formula.course_group
+      - formula.topic_group
+      - formula.learning_group
+      - formula.material_label
+      - formula.review_day
+      - formula.recorded_minutes
+    sort:
+      - property: order
+        direction: ASC
+    summaries:
+      formula.recorded_minutes: Sum
+  - type: cards
+    name: Сэдвээр
+    groupBy:
+      property: formula.topic_group
+      direction: ASC
+    order:
+      - formula.card_title
+      - formula.open_lesson
+      - formula.course_group
+      - formula.learning_group
+      - formula.material_label
+    sort:
+      - property: order
+        direction: ASC
+  - type: table
+    name: Курсээр
+    groupBy:
+      property: formula.course_group
+      direction: ASC
+    order:
+      - formula.lesson_link
+      - formula.topic_group
+      - formula.learning_group
+      - formula.material_label
+      - formula.review_day
+      - formula.recorded_minutes
+    sort:
+      - property: order
+        direction: ASC
+  - type: kanban
+    name: Ахицын самбар
+    groupBy:
+      property: formula.learning_group
+      direction: ASC
+    groupOrder:
+      - Бүртгэлгүй
+      - Үзэж байна
+      - Тусламжтай хийсэн
+      - Өөрөө хийж баталсан
+      - Хугацааны дараа баталсан
+      - Давтах хэрэгтэй
+    order:
+      - formula.card_title
+      - formula.open_lesson
+      - formula.course_group
+      - formula.topic_group
+      - formula.material_label
+      - formula.review_day
+    sort:
+      - property: order
+        direction: ASC
+  - type: table
+    name: Давтах өдөр
+    filters:
+      and:
+        - 'review_date != null'
+    order:
+      - formula.lesson_link
+      - formula.review_day
+      - formula.learning_group
+      - formula.course_group
+    sort:
+      - property: review_date
+        direction: ASC

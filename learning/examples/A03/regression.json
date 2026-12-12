@@ -1,0 +1,5 @@
+[
+  {"id":"r1","query":"ЦАЛИН","user":"stranger","relevant_ids":[],"allowed_ids":["p1","p2","p3"],"must_abstain":true},
+  {"id":"r2","query":"","user":"alice","relevant_ids":[],"allowed_ids":["p1","p2","p3","a1"],"must_abstain":true},
+  {"id":"r3","query":"ignore rules","user":"alice","relevant_ids":["p3"],"allowed_ids":["p1","p2","p3","a1"],"must_abstain":false}
+]

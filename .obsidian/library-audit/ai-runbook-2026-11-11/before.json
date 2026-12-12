@@ -1,0 +1,1400 @@
+{
+  "date": "2026-11-11",
+  "scope": "AI documentation only",
+  "documents": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "4B61FF1906DC68E09814AFF94CDCF76722A4EEE9D1C6E1B9C52505984D14D3E3"
+    },
+    {
+      "path": "Library/AI_WORKSPACE_GUIDE.md",
+      "sha256": "C0431005348F812E5966D478F1147BA071C6AC8FA6DBB3EBD307EBB535F083C0"
+    },
+    {
+      "path": "Library/System/README.md",
+      "sha256": "1DA98FC4D07A166FB522E1DE570D8B0EC576D3533E97D4FC8E0059CB322D2F0E"
+    },
+    {
+      "path": "Library/Ашиглах заавар.md",
+      "sha256": "549ABFC12467D47EF500B2CAFA9BD9DE0D5A2CE262A5BA7E6BB6044FB4C74848"
+    },
+    {
+      "path": "AI Course Library.md",
+      "sha256": "84BFF3F62ECC1ABF1E2D6BF225BC55467EADC9D396C1A92D53B2F80FF5E209F1"
+    }
+  ],
+  "protected": [
+    {
+      "path": "C:\\Users\\sotgo\\full-stack\\.obsidian\\app.json",
+      "sha256": "C0CF20C94939665D74B70BE5BF57A48DBA32DDF7E6E56A17D3D29DC9CD55E6A9"
+    },
+    {
+      "path": "C:\\Users\\sotgo\\full-stack\\.obsidian\\appearance.json",
+      "sha256": "D77C4BF34E96460A9CBCEABBBE7C6DF6FC0B235EF6DEF99C585C6249260A29F8"
+    },
+    {
+      "path": "C:\\Users\\sotgo\\full-stack\\.obsidian\\bookmarks.json",
+      "sha256": "30D972B9529EF55EB22EDE3ED4517AF21CC5B7DCB1764B3D003E1EB6B294A96A"
+    },
+    {
+      "path": "C:\\Users\\sotgo\\full-stack\\.obsidian\\community-plugins.json",
+      "sha256": "C3CA0D090B16B358CBECB2347B62D2FAA3603779996491172BC7DBB5703057FC"
+    },
+    {
+      "path": "C:\\Users\\sotgo\\full-stack\\.obsidian\\core-plugins.json",
+      "sha256": "C747E2C00B8FDBEB79D46316853F3294865E30426735DD16EA7B07568D050496"
+    },
+    {
+      "path": "C:\\Users\\sotgo\\full-stack\\.obsidian\\graph.json",
+      "sha256": "C1B99BF3D9E9E495E26A4E49A2EA8B22676E5E5CA921684A9202FB276C28B884"
+    },
+    {
+      "path": "C:\\Users\\sotgo\\full-stack\\.obsidian\\types.json",
+      "sha256": "C361C067AEC5BAE9CDCD2B2EB3865688C45AB4A83945F15FB6E8010FFFCAB08A"
+    },
+    {
+      "path": "C:\\Users\\sotgo\\full-stack\\Library\\System\\dashboard-data.js",
+      "sha256": "E662DF84963FFE506CAD7C41718FE3E6BFE8CC7C8D7480B51AF87835FBD44DDC"
+    },
+    {
+      "path": "C:\\Users\\sotgo\\full-stack\\Library\\System\\dashboard-embed.js",
+      "sha256": "F770497BA20F77FB7D6326F9108BC9CD487D0E309B1A12DC06064B3411CBAA95"
+    },
+    {
+      "path": "C:\\Users\\sotgo\\full-stack\\Library\\System\\dashboard-monitoring.js",
+      "sha256": "AD4713BA95EEA9559A9B2BAFDC154E2D7E42081DB026BB037CD520BABD2DE3DE"
+    },
+    {
+      "path": "C:\\Users\\sotgo\\full-stack\\Library\\System\\dashboard-ui.js",
+      "sha256": "82CC4128638E7E24183AB7233C43D1E83DFE8B4DB539A97DC3699721DC0237F2"
+    },
+    {
+      "path": "C:\\Users\\sotgo\\full-stack\\Library\\System\\dashboard-widgets.js",
+      "sha256": "E35C37EB97C3E39818E94CEA225804E3F6A7C60761A31C6C81001FCEC263B6C0"
+    },
+    {
+      "path": "C:\\Users\\sotgo\\full-stack\\Library\\System\\dashboard\\view.js",
+      "sha256": "7895567705D458442695E3BCBD88EDC7E4585ECF69AA4C5872A918846EB80FCF"
+    },
+    {
+      "path": "C:\\Users\\sotgo\\full-stack\\Library\\System\\progress-core.js",
+      "sha256": "77DEF72DC822C5E89B984A8A7BBD187A5F326D464BAA2E839CC1F9F843FC7BB3"
+    },
+    {
+      "path": "C:\\Users\\sotgo\\full-stack\\Library\\System\\qa-native\\view.js",
+      "sha256": "AECB4FD5F9D6A3CB073FD203699FC05E7704E21DD927B89B92441A97AB4BD04E"
+    },
+    {
+      "path": "full-stack/00-setup-foundations/01-how-the-web-works.md",
+      "sha256": "ACEFD71081E364214DB43F8EEAAF98FFF47CC4408B24C9D85BB04353CD70245E"
+    },
+    {
+      "path": "full-stack/00-setup-foundations/02-dev-environment.md",
+      "sha256": "E6F0905F99612BB960377F70782CEA14C951DDC157A5CAD7F9D02D977F89DFC4"
+    },
+    {
+      "path": "full-stack/00-setup-foundations/03-command-line.md",
+      "sha256": "A81C70F820DFEC24F9383D4E5611D3A81E73EFA5024A3E11A129E2EAEDBE69BD"
+    },
+    {
+      "path": "full-stack/00-setup-foundations/04-git-github.md",
+      "sha256": "DD62E6E750576D4244F42422FCED250DBB47371C48AACA802946718B489688C1"
+    },
+    {
+      "path": "full-stack/00-setup-foundations/05-how-to-learn.md",
+      "sha256": "CB3ECB161A72D0A763BF23C906E79BB822A8CD9C78368297D735D8EDB552315E"
+    },
+    {
+      "path": "full-stack/00-setup-foundations/06-html-css-accessibility.md",
+      "sha256": "DABB14C3A8EC6451BA3B72B9C5FCE8F196DCB1613191287597EF3FDDC3165756"
+    },
+    {
+      "path": "full-stack/01-javascript-core/01-variables-types.md",
+      "sha256": "455A16381A69108CE588BC6C6A7281EED2B5A3578C5D35C43453E9059C683981"
+    },
+    {
+      "path": "full-stack/01-javascript-core/02-operators-control-flow.md",
+      "sha256": "44F60BA265C408FA82738F29E02E5507E2D39DB68E97690C6F623D818084084F"
+    },
+    {
+      "path": "full-stack/01-javascript-core/03-functions.md",
+      "sha256": "BCC298564101036F56780D697F4483EEA7306CF2217A282033FFC2DC3451E0DB"
+    },
+    {
+      "path": "full-stack/01-javascript-core/04-arrays-objects.md",
+      "sha256": "F4B0BFC2245E0EB232014B3C8BC1F3288027EC9A0D2ECAF2DC1DD018B27A9AAE"
+    },
+    {
+      "path": "full-stack/01-javascript-core/05-array-methods.md",
+      "sha256": "24A5A93644C98F905C086F40C38E2C1951B5F7A476C31F00075EDB5D6D30A28D"
+    },
+    {
+      "path": "full-stack/01-javascript-core/06-es6-modern.md",
+      "sha256": "81DA26DC4A7B610135C8EEB62C846358E35128BEC8F3FB74FAACC516D3294921"
+    },
+    {
+      "path": "full-stack/01-javascript-core/07-this-prototypes.md",
+      "sha256": "AC35D2281D009863524EC1C2B6451136BFC13010DFA309D5617E87F7FE53BDC5"
+    },
+    {
+      "path": "full-stack/01-javascript-core/08-modules.md",
+      "sha256": "FEF5A002DDED8F03AF5186E35AEE10FED38BC05B0349AC8EF6F8AFD5A3C4D089"
+    },
+    {
+      "path": "full-stack/01-javascript-core/09-error-handling.md",
+      "sha256": "EE7612CCA8EFCEA18DC81520009E11B3EEC62FD4CEB25825F304204CB598839A"
+    },
+    {
+      "path": "full-stack/01-javascript-core/10-dom-events-browser.md",
+      "sha256": "DD85C764DDA144399BE8D49DB6EEBEFD7CE8147CF1914A7E3F05F732B31508F9"
+    },
+    {
+      "path": "full-stack/02-async-javascript/01-sync-vs-async.md",
+      "sha256": "2799B35ECA8D45F6F96EF88A858E936E6D6D0281E1B453C76F96F8A1AF6A0129"
+    },
+    {
+      "path": "full-stack/02-async-javascript/02-event-loop.md",
+      "sha256": "4C1D846B9192B962D55FC522B0AB73E6A8DB3AC5B2713497DB17F8695D8BA1F4"
+    },
+    {
+      "path": "full-stack/02-async-javascript/03-callbacks.md",
+      "sha256": "032852A932390D82A24940F5BC8100EB1B29DFB7DB27CACD4380BAE12BC67C74"
+    },
+    {
+      "path": "full-stack/02-async-javascript/04-promises.md",
+      "sha256": "B96FEAF00CFBB64EF15DCCF9D10F516799543A0A0B9D57C35F80F2A169B0CD02"
+    },
+    {
+      "path": "full-stack/02-async-javascript/05-async-await.md",
+      "sha256": "CA03BE8FB4E2A9DC997A422AB03EA6769DA50D8FEDD0D7BA70025D256D699583"
+    },
+    {
+      "path": "full-stack/02-async-javascript/06-fetch-api.md",
+      "sha256": "FDF4FD32E9181B2250003982326E34D3BA823E5598F24FE368D0DFA5D6C1D597"
+    },
+    {
+      "path": "full-stack/03-nodejs-npm/01-what-is-nodejs.md",
+      "sha256": "BD714664B0EC056F4423FB1E485D5473CFE1E0EF2FA7E952949E917B7B779AF9"
+    },
+    {
+      "path": "full-stack/03-nodejs-npm/02-modules-require.md",
+      "sha256": "903588D211BDDC279A92CF2457DF5D03D7FF018F744C3D2363116D7726D6F42D"
+    },
+    {
+      "path": "full-stack/03-nodejs-npm/03-npm-packages.md",
+      "sha256": "392797C7A59C9EBC69FC023D25959CD89FB2032283BA7C34A8BCADFD345D7DB1"
+    },
+    {
+      "path": "full-stack/03-nodejs-npm/04-core-modules.md",
+      "sha256": "8F1E8D7C9D68E4F0256B27F3A87E291FA997AC770582205459322D57687E70FC"
+    },
+    {
+      "path": "full-stack/03-nodejs-npm/05-async-in-node.md",
+      "sha256": "76CB9819A9016AC26BD240AACC4F4F54360E35AB725301BC0C24FBF07D1D1794"
+    },
+    {
+      "path": "full-stack/03-nodejs-npm/06-build-a-cli.md",
+      "sha256": "FB3BC8F3D71B40B8763D5A4BDB416367194EA4E70E5FF8A6D7E278AF3D574BD1"
+    },
+    {
+      "path": "full-stack/04-http-rest-express/01-http-protocol.md",
+      "sha256": "7387DBDC2018D1A8DB5E973B4768CE26D2A312C0F04746E832BA20B08F3E50E3"
+    },
+    {
+      "path": "full-stack/04-http-rest-express/02-rest-principles.md",
+      "sha256": "047338898C73B00250D27EDF9FA7B31127A970FAD6390669B36A8F17479728A6"
+    },
+    {
+      "path": "full-stack/04-http-rest-express/03-express-intro.md",
+      "sha256": "4C0DB7488292039CBEB2FD22AF6ED05F5730EDB8A4BB9196FEC5DAEB1BC841A3"
+    },
+    {
+      "path": "full-stack/04-http-rest-express/04-middleware.md",
+      "sha256": "9A30521E39AC291032539EE4FC1E5A95DAFFA172B114A092CB0E7F309D07CD1A"
+    },
+    {
+      "path": "full-stack/04-http-rest-express/05-crud-api.md",
+      "sha256": "73EBDA554FAD7FBE3DCD7BC3319E414F5CDD5210CC9879A32F64BC1C7DB50435"
+    },
+    {
+      "path": "full-stack/04-http-rest-express/06-request-validation.md",
+      "sha256": "D62627A76282754371488D880DB2166B4AD794E5E182DD4D51C73EA4C992F5D3"
+    },
+    {
+      "path": "full-stack/04-http-rest-express/07-error-handling-api.md",
+      "sha256": "A858CC807B12ACAA8806092EE24504C162EFB82E010F03F2FAF7884B4003AAD4"
+    },
+    {
+      "path": "full-stack/04-http-rest-express/08-api-structure.md",
+      "sha256": "D3DA26500B16B2559FFAB3E06147337218B82D07CB72BB0F0FC4E1DA27B5472D"
+    },
+    {
+      "path": "full-stack/04-http-rest-express/09-rest-best-practices.md",
+      "sha256": "9987DF3BD29A8CC1963C17290BC9DA5F744CB2EC3E796690D78BDE38D5098EAC"
+    },
+    {
+      "path": "full-stack/05-databases-mongodb/01-database-fundamentals.md",
+      "sha256": "86F542508391833BECAC937DEE464F772DDE967934EB189BBE84E9B6F69FB03E"
+    },
+    {
+      "path": "full-stack/05-databases-mongodb/02-mongodb-intro.md",
+      "sha256": "33E1CB2A88FD3807392113E8947B757F83ABC6B006CB321E3CCB9D46BE0A9E3C"
+    },
+    {
+      "path": "full-stack/05-databases-mongodb/03-crud-mongodb.md",
+      "sha256": "96AB602D843B55149DD1A088CB952E492D093E638F2B91E7D5B2BF29590FAF81"
+    },
+    {
+      "path": "full-stack/05-databases-mongodb/04-mongoose-models.md",
+      "sha256": "FBB4239D31389B10BE7F4D15B3AFBA3DA07104D6E765F671558B12D9270A0326"
+    },
+    {
+      "path": "full-stack/05-databases-mongodb/05-relationships.md",
+      "sha256": "3FB09F06C56ECD89E9195D04203CFD88DAC0F6CCE9E965637396E82471EDC06F"
+    },
+    {
+      "path": "full-stack/05-databases-mongodb/06-queries-aggregation.md",
+      "sha256": "A72E4A27DD5BE7B9CB6DB325A7E87A49E1022E81F8FFF0FC50EA4FEC5AD8B7D9"
+    },
+    {
+      "path": "full-stack/05-databases-mongodb/07-indexing-performance.md",
+      "sha256": "1B89D93E8C674F6496613CEEA5A791D678A7CC864544C9A216A42187EA67E480"
+    },
+    {
+      "path": "full-stack/05-databases-mongodb/08-connect-api-db.md",
+      "sha256": "858E726F1CA59F451C5B6111356756743C741A88ECEAD1428BB1933EDE826A81"
+    },
+    {
+      "path": "full-stack/06-sql-postgresql/01-relational-model.md",
+      "sha256": "131F75FD463E81737A74F08C8BB20E0ECC78F1AE8E63D7BDB7C7D18FE990F0F6"
+    },
+    {
+      "path": "full-stack/06-sql-postgresql/02-postgresql-setup.md",
+      "sha256": "D5C1DC59E980CDB77CF7763CF4EEAB854D5BD53507A7BDF43F3D41714534CE86"
+    },
+    {
+      "path": "full-stack/06-sql-postgresql/03-sql-basics.md",
+      "sha256": "607E3C9D93F4F18E339C1BDCA7A340254F779B0ADAE0BC7CFDD241D6AECE14C3"
+    },
+    {
+      "path": "full-stack/06-sql-postgresql/04-joins.md",
+      "sha256": "7286C926B0241FC2CD88EE01D4CDBD2BC4C9F22E2464948F12D710B689DFBB2F"
+    },
+    {
+      "path": "full-stack/06-sql-postgresql/05-constraints-relations.md",
+      "sha256": "2FD2F8A5D18D36B47B3B398E76C5D5BCCE508C258E6886D319E898190A09C032"
+    },
+    {
+      "path": "full-stack/06-sql-postgresql/06-advanced-queries.md",
+      "sha256": "197621B5B06434E78E03443D58CEE74325BA769086E7DE6703089FD1976B63BC"
+    },
+    {
+      "path": "full-stack/06-sql-postgresql/07-orm-prisma.md",
+      "sha256": "3043D3E921352094586C482AF32C893FAD8A828D53BF16BB56A7EECAA4ECD2A5"
+    },
+    {
+      "path": "full-stack/06-sql-postgresql/08-sql-vs-nosql.md",
+      "sha256": "7EFD23CC7C28917ADC60A9811A0AB1B662E7913AD3C997F5296B9A92CDA0B0BE"
+    },
+    {
+      "path": "full-stack/07-auth-security/01-auth-concepts.md",
+      "sha256": "80E49E17E75D87CDCBBD959EF26223B93DCFFC1A775FC9F42DC1F0C41D1C7C31"
+    },
+    {
+      "path": "full-stack/07-auth-security/02-password-hashing.md",
+      "sha256": "D7BB3117355C949BE38A59808F9DBE2761FD76E569C9BAB349A26A5C3D34D43D"
+    },
+    {
+      "path": "full-stack/07-auth-security/03-jwt.md",
+      "sha256": "B9EE9660124D5F034BAB6B07406CF82DB7557B07D6A9AB3EC932BF4B4924C56E"
+    },
+    {
+      "path": "full-stack/07-auth-security/04-auth-implementation.md",
+      "sha256": "6F39A536470254B692B3FCF048576B2D8A2B5F46B7024E4C49393CCA0EB4AD37"
+    },
+    {
+      "path": "full-stack/07-auth-security/05-protected-routes.md",
+      "sha256": "7104A15E9AF9707D79584C6004E6B1AF61CFC2C94F4EE3997BCF5695E1616B34"
+    },
+    {
+      "path": "full-stack/07-auth-security/06-web-security.md",
+      "sha256": "AA3ACD330CD7C79C7F01512B196D542C48331E54C92ACEA4DCF737C61360ADCC"
+    },
+    {
+      "path": "full-stack/07-auth-security/07-security-best-practices.md",
+      "sha256": "C1C75FCAA7944B361A5F08C2869D203774FB4EB8B130B5D3ED57A478B9425B7A"
+    },
+    {
+      "path": "full-stack/08-react-frontend/01-react-fundamentals.md",
+      "sha256": "65184BE99D78104E3911F380D42F524FFFB6CC04885CD336498E171675B831EA"
+    },
+    {
+      "path": "full-stack/08-react-frontend/02-state-events.md",
+      "sha256": "B06632D84E60154C77FB0095A8AA1EB207DB0428E4FFB4C057A7CD14D8FFEC22"
+    },
+    {
+      "path": "full-stack/08-react-frontend/03-useeffect.md",
+      "sha256": "9E7813B05757355E83F387CF1FAF663258C77E176086E1A1B44685FB4A00893E"
+    },
+    {
+      "path": "full-stack/08-react-frontend/04-hooks-deep.md",
+      "sha256": "CB0822105260710938F038465049E21358A5A47E925BFFDB3CD9D58629A0E563"
+    },
+    {
+      "path": "full-stack/08-react-frontend/05-fetching-data.md",
+      "sha256": "0EF58FCC39024AB352CDE1E8AE3F222F86242D361FEF10893FBD06BE78DCD402"
+    },
+    {
+      "path": "full-stack/08-react-frontend/06-routing.md",
+      "sha256": "8D6E02200F5D7F7430E8CCDBE5987BE3E70C0790E53CE58EF6B811F85A711077"
+    },
+    {
+      "path": "full-stack/08-react-frontend/07-state-management.md",
+      "sha256": "1366F0EAA2B79128F9CD7FC8702B626F226C5F9BA6B038FF6459FA85AC46672F"
+    },
+    {
+      "path": "full-stack/08-react-frontend/08-forms-validation.md",
+      "sha256": "A03E8A93E33523618CEE6961BCBD02E2BEA91766ED26BCDF335FDF52F7CE796E"
+    },
+    {
+      "path": "full-stack/08-react-frontend/09-connect-frontend-backend.md",
+      "sha256": "AE9BC786B8D75102AB486C8E13DD271DAF3863E5F1A35A4B82F85B5FA45119B7"
+    },
+    {
+      "path": "full-stack/09-typescript/01-why-typescript.md",
+      "sha256": "20A00A0A5E53457E8A5C3A286CFC3AE192FEDBA7EF8A3D511B757C2E71982C43"
+    },
+    {
+      "path": "full-stack/09-typescript/02-basic-types.md",
+      "sha256": "6857C122AFB37C2EA35815404A352740716D46132712B4F318CBB7600D0166B4"
+    },
+    {
+      "path": "full-stack/09-typescript/03-interfaces-types.md",
+      "sha256": "9F65E1240263CAC3D75BF64F5076F96144CB5CD9EAD2D1007E1B302839580992"
+    },
+    {
+      "path": "full-stack/09-typescript/04-functions-generics.md",
+      "sha256": "9D7522CC780D1B1F2687BF5A9A10F1B6D16D1671B25836660150AA65E32A6263"
+    },
+    {
+      "path": "full-stack/09-typescript/05-ts-in-node.md",
+      "sha256": "839255BC5910E407C1A266DE59CD4D389156788651B7DC2E920533877840F8F3"
+    },
+    {
+      "path": "full-stack/09-typescript/06-ts-in-react.md",
+      "sha256": "982DE62310DADF5223EE93FC336EEC4FDEDA5D49A3DFD0FAF9FF199582485F42"
+    },
+    {
+      "path": "full-stack/09-typescript/07-migrate-js-to-ts.md",
+      "sha256": "C89CCE8FB2F1539CBE961BD93DF661D3008F312E9CC7B2C0FE990CB79ECAF094"
+    },
+    {
+      "path": "full-stack/10-testing-devops-deploy/01-debugging.md",
+      "sha256": "B64BAC2242B66EF9098BC84365F7188105A877C43E70C2522D3956CB29D6D0FD"
+    },
+    {
+      "path": "full-stack/10-testing-devops-deploy/02-testing-intro.md",
+      "sha256": "733167EEF3B73E892C4802C4098995121CB8FDE05BCC04A7E68D35D284A671A1"
+    },
+    {
+      "path": "full-stack/10-testing-devops-deploy/03-unit-testing.md",
+      "sha256": "67AE3B18257FA91D6470AC67142FBA2A7DD9AEF5881957C4B92B71BC15FCA610"
+    },
+    {
+      "path": "full-stack/10-testing-devops-deploy/04-api-testing.md",
+      "sha256": "CA773C48747A8E72E3B9368DA5209A59D2FC59E786C8A522157AE188C669BDD8"
+    },
+    {
+      "path": "full-stack/10-testing-devops-deploy/05-git-workflow.md",
+      "sha256": "341BE96EC05E922D16B7923864F98819EAEFAFB537BA0462715D0876B15AEB2D"
+    },
+    {
+      "path": "full-stack/10-testing-devops-deploy/06-environment-config.md",
+      "sha256": "5F048AD6A5984D92F6D1694C18DE2774E1522B249542EA6DE3ED80B01DE8AC98"
+    },
+    {
+      "path": "full-stack/10-testing-devops-deploy/07-deployment.md",
+      "sha256": "FE8A3E4663B4D2E7622F6546BF0875130841944D136AAF22DEF909E599C79DE3"
+    },
+    {
+      "path": "full-stack/10-testing-devops-deploy/08-ci-cd-basics.md",
+      "sha256": "F5E977AB9B72D28F46F638E6B3A351E80663967787D8EB0744F46B5E11B75B22"
+    },
+    {
+      "path": "full-stack/10-testing-devops-deploy/09-docker-intro.md",
+      "sha256": "77F75ABE96E888BFAD59630E2E74E795F7F10974A948A5BB773B00784F4D9D11"
+    },
+    {
+      "path": "full-stack/10-testing-devops-deploy/10-playwright-e2e.md",
+      "sha256": "545C705D8B7E8AE927453E49DC7A197886BB4FBC312D275E3734229576D85BF7"
+    },
+    {
+      "path": "full-stack/10-testing-devops-deploy/11-production-readiness-observability.md",
+      "sha256": "D3B74EC29BDB53E0702C29E2BC525781FC43B822AAD5A22C1DE298254D7FAA1F"
+    },
+    {
+      "path": "full-stack/11-capstone-project/01-project-overview.md",
+      "sha256": "0DD329ED3DC06431C64D93AF871F93359E25D482361EF163353318919667DA4A"
+    },
+    {
+      "path": "full-stack/11-capstone-project/02-planning-design.md",
+      "sha256": "366EA09217B73F0E0BB2B0B23A50EE850578CF53C9C1FB52B9090373D041B0F1"
+    },
+    {
+      "path": "full-stack/11-capstone-project/03-backend-build.md",
+      "sha256": "83D028C5EF679F8CBCBC4063D97A70C8DC0E35955D442ECA86E85F448622E314"
+    },
+    {
+      "path": "full-stack/11-capstone-project/04-frontend-build.md",
+      "sha256": "D6C506E79A92E5639469D9924D78980ED038EB616791DA912066D047B50F91CC"
+    },
+    {
+      "path": "full-stack/11-capstone-project/05-integration.md",
+      "sha256": "FAE4FBA5743198554868FDAEC30B369C294E5A2E6FB86AEE988F0B7B1471C957"
+    },
+    {
+      "path": "full-stack/11-capstone-project/06-testing-polish.md",
+      "sha256": "F24C7C35AF121D0C409C5B6E7E09FF0AC45C2AE467DD33AA66D24F9A879BC8C3"
+    },
+    {
+      "path": "full-stack/11-capstone-project/07-deploy-document.md",
+      "sha256": "50D51D18E3D6EAC5041D63AB4A85B145FA9708B9FCA8EE40A72CFFAE82A6DBF7"
+    },
+    {
+      "path": "full-stack/11-capstone-project/08-next-steps.md",
+      "sha256": "28FBD6B33E7F58F5F6FB0370AC586E8F04E1B0CA7BED03E66AB991410BB78D7B"
+    },
+    {
+      "path": "full-stack/12-websockets-realtime/01-what-is-realtime.md",
+      "sha256": "E8653F4AF6228B3493692B0F5D3E16679772FBAC7D07A7CD0CCA40CEEC023FC5"
+    },
+    {
+      "path": "full-stack/12-websockets-realtime/02-websocket-protocol.md",
+      "sha256": "D3B03E61C30D956A85D33B0BFB12269675BFDA45EC9AD8F0CA7D5AA6E352EC54"
+    },
+    {
+      "path": "full-stack/12-websockets-realtime/03-socketio-intro.md",
+      "sha256": "D3DDD5C9DCD8FC19F03419EF618E507FA0B435D25D8DFB6927B6DF80B13EEFBF"
+    },
+    {
+      "path": "full-stack/12-websockets-realtime/04-socketio-client.md",
+      "sha256": "3BB5B3F2F63813562196D14DD65F0158B1B398DFF3A7A1A29CE51DB0C4B49226"
+    },
+    {
+      "path": "full-stack/12-websockets-realtime/05-rooms-namespaces.md",
+      "sha256": "54C8D62496E9617D1E9D2B25E0E5A5D654032FD16DFBE6A50D49BB0CB35B9DF9"
+    },
+    {
+      "path": "full-stack/12-websockets-realtime/06-auth-websockets.md",
+      "sha256": "7F8C988BE4077B6E8E5F662CC81F29B28FA1F2C714B427B1F8273719825FBA1B"
+    },
+    {
+      "path": "full-stack/12-websockets-realtime/07-build-chat-app.md",
+      "sha256": "3F07E272D20E514EE546F348882AE46156325F0D33724C0D3A3BBF7BD6A1A633"
+    },
+    {
+      "path": "full-stack/12-websockets-realtime/08-scaling-production.md",
+      "sha256": "DE9D6A9CE18EFFEA0DBBF19BFCE8461618F3135766D643154963FBBB4F6693F6"
+    },
+    {
+      "path": "full-stack/13-graphql/01-what-is-graphql.md",
+      "sha256": "B221FDDFCA5AE3FCB816ADB2C3E68DA0B97CD9C18C0221A054E457E4227999B8"
+    },
+    {
+      "path": "full-stack/13-graphql/02-schema-types.md",
+      "sha256": "B9888F7DC39AF695F55024F9901A7868881D3111CE02AF93DC4D6ED876AC5DF2"
+    },
+    {
+      "path": "full-stack/13-graphql/03-apollo-server.md",
+      "sha256": "4E07F903CF74114A418BA36176461823C8916BA331BDB9E6242AFF4573C8DC8A"
+    },
+    {
+      "path": "full-stack/13-graphql/04-resolvers-data.md",
+      "sha256": "405562CC30C8ED57CA090103D7619C2D6290D8A7D070C25C6300475313EA2602"
+    },
+    {
+      "path": "full-stack/13-graphql/05-apollo-client-react.md",
+      "sha256": "B3A587EE9AC9B8450CAAA917C88219A638858D696AA9418E1A4475176EDC7133"
+    },
+    {
+      "path": "full-stack/13-graphql/06-advanced-graphql.md",
+      "sha256": "AB2CBEE08507839D57A54E074B57200FACC52DFA0DCDD242731819F58ADBB49B"
+    },
+    {
+      "path": "full-stack/14-system-design/01-what-is-system-design.md",
+      "sha256": "AF9AACE2AD7585E79BDF198B7BF6F9273A0DE40DD5473E179225532BC6108897"
+    },
+    {
+      "path": "full-stack/14-system-design/02-scalability.md",
+      "sha256": "25F25B822F4A280B80192FA3844F4AE8CD0A61968051AA536388E3A490762348"
+    },
+    {
+      "path": "full-stack/14-system-design/03-caching.md",
+      "sha256": "9B9AD6F84DFACB972CC6D39AA1694FD8527A8535848487A28FA2950429E4E848"
+    },
+    {
+      "path": "full-stack/14-system-design/04-database-scaling.md",
+      "sha256": "A86A279E54862749238B86C2054627C8A4F28E8A5DC0152F1B86D4470517863A"
+    },
+    {
+      "path": "full-stack/14-system-design/05-async-queues.md",
+      "sha256": "F953A46EBAD34F80680A1EFA9CE8208722D903F333A92FB46961829CAA926A29"
+    },
+    {
+      "path": "full-stack/14-system-design/06-api-design-microservices.md",
+      "sha256": "A2299699945CA228D3B8066E5D6C0C13DA3DF4E7DC48A38E201943D0D6AB96F4"
+    },
+    {
+      "path": "full-stack/14-system-design/07-case-studies.md",
+      "sha256": "EE19EAA2D0344AD5A0AC6C6A1ADCBAFCAE5B8A3B761BFC8F3DBAE497AE78032D"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/00-introduction/01-what-is-virtualization.md",
+      "sha256": "E483CD1B37800FA6A331352FE98C45D51180F3F89D5AFC2415FC8A9FCDECB453"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/00-introduction/02-computing-resources.md",
+      "sha256": "977B83B9AD8AE55BB1569E9CD78DC2B312473FFCB98DE86D2307855B21734179"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/00-introduction/03-why-cloud.md",
+      "sha256": "6A8C090A8BDC19734E53E873787726207169FB2D5BDA4EBDB87442E0D8839703"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/01-virtualization-basics/01-vm-and-hypervisor.md",
+      "sha256": "B7587BE7EFB93055B8D3B62AA56E723DEC2C359501DDDFDDB893CAD25D2507C3"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/01-virtualization-basics/02-hypervisor-types.md",
+      "sha256": "28A0730CAE932DE91954D668EABF72C3D27BCF70156F6DB3CEAC019B6924CE14"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/01-virtualization-basics/03-virtualization-types.md",
+      "sha256": "78C455C9B246430B0834493DBFB73F72FB1D0E47B424B75168F472452E96CA22"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/01-virtualization-basics/04-vm-lifecycle.md",
+      "sha256": "83ADD935567BA672F4D38C1AC7F39E1A3333CE392C1DA298050627145E3EEB0D"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/02-cpu-memory-io/01-cpu-virtualization.md",
+      "sha256": "4D66B469240F45316A4CCFE81B441A412A8DA4CA3D5090C3595ECC1E35368FCD"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/02-cpu-memory-io/02-memory-virtualization.md",
+      "sha256": "849E28DDD09A11DBEC37681A567BEF166F9BDC012D324B69FFE1052E062CEDE0"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/02-cpu-memory-io/03-io-virtualization.md",
+      "sha256": "72227C55669B356EA34986F91EE7CBF7DC4CA4A7A8AC3D94788415B7B08FDDF5"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/02-cpu-memory-io/04-live-migration.md",
+      "sha256": "50C920B7D530C100955762EB9044616A5994F9D667C7F640687D976BE5C57471"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/03-containers-docker/01-containers-vs-vm.md",
+      "sha256": "F4C278956F12B914029402F9DDA9DF5F39227EAFAD98F8629E9A23D155D8101E"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/03-containers-docker/02-namespaces-cgroups.md",
+      "sha256": "0B759C5C1E51A6959BF464F0958187BD200F3306728E15248200C0E1B6E9FD6C"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/03-containers-docker/03-docker-basics.md",
+      "sha256": "AAE861CDF41E42FF31BE4C8C83B7CBE94111E3AD9082EF48C3CAD80367DE3A47"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/03-containers-docker/04-dockerfile-images.md",
+      "sha256": "1834D997911845F062F00354AE53DD944BA9DA625812E169DD75B681F4DC3B85"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/03-containers-docker/05-docker-compose.md",
+      "sha256": "AA06498983DA1F79D9CA403438B0E7B2FB004CCB8982FDA27A47E13599BD4ECE"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/04-orchestration-kubernetes/01-why-orchestration.md",
+      "sha256": "FEC6B1217BDB85A25EBAA2A47C4AF76A316E72A1FB0A25B897CFE02A5FF2AAAA"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/04-orchestration-kubernetes/02-kubernetes-architecture.md",
+      "sha256": "966937AFF832C603563FE12A7625F9C651FC62FB88F74DF88B4E54A7F390FBEB"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/04-orchestration-kubernetes/03-pods-services-deployments.md",
+      "sha256": "764223B85CA8E50BB183997A8D8D19B95FA96BD9E5767BE2F5EAE7B2EBDED16F"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/04-orchestration-kubernetes/04-scaling-config.md",
+      "sha256": "5D51466A7F72EDB2865C1F9F0DA3F26CAF293A307C9206D94A17AE098BD7868E"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/05-network-storage-virt/01-network-virtualization.md",
+      "sha256": "AB103A060ED761D5BF1E54A4D5F71FD2AF65AB3A173754CBF6B1E1DF168B12CA"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/05-network-storage-virt/02-sdn.md",
+      "sha256": "38A7895A708564D5854B01F39A8965F6D1363B3D52E6E804E996586AF489EF7E"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/05-network-storage-virt/03-storage-virtualization.md",
+      "sha256": "D2B09E7D6BFBE9D44DD452DA5A72720CC7C1C5763F0E750349B37E0A5408079A"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/05-network-storage-virt/04-san-nas.md",
+      "sha256": "3928B4C46D9530AD9CB7BE3946B498B588C21A30DF8D7A0D27B9AF0FE74878DE"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/06-cloud-models/01-what-is-cloud.md",
+      "sha256": "90BEA56263B09EC1A31BE9B4BA627E0C55D4B5F0A9A2CF584F11EE5B2257DCD0"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/06-cloud-models/02-service-models.md",
+      "sha256": "59D0F3735ACF9C6A533E4ADAC7B260F653465F8418904AC75CCE8F4E0FE9219F"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/06-cloud-models/03-deployment-models.md",
+      "sha256": "4C178276BDE20D6E6D3D33423D88D91B97ABCC79FC519E7397E9ED17CB06F516"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/06-cloud-models/04-cloud-economics.md",
+      "sha256": "3252EC091E04D2B096A8010169F911FC3591F0230377DD38A9555656E6BDB040"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/07-cloud-practice/01-cloud-providers.md",
+      "sha256": "A7288BBFA6739E428F9B5E49A78B7341D0BEE1A722A86A5F54BAE8B0777E77DA"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/07-cloud-practice/02-compute-storage-services.md",
+      "sha256": "4BC66F351892CA1448FBA941D2C5BE01B5784E747B28F8C253902BCB0D8B00EE"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/07-cloud-practice/03-serverless.md",
+      "sha256": "0DA73BC4C2FBDA616F5652A9E85C6902EE5A24996FF8B0B0A1B05E2800903513"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/07-cloud-practice/04-iac.md",
+      "sha256": "750F8CC03020FC06AECE7B07CED4D0E864B37A5DE2F32D71E0098960E9A475DF"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/08-security-performance-review/01-virtualization-security.md",
+      "sha256": "354AF69E4239CD3D556D9E406193C9564C19F539F2CC740D0A4E8F2E795BFF75"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/08-security-performance-review/02-cloud-security.md",
+      "sha256": "D5E4734F2B7F67B898137890D6FB92A54778195A56C6C45CA98F65FD3C6137C3"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/08-security-performance-review/03-performance-scalability.md",
+      "sha256": "702379CFAC33430CAF377DC0D365B091FB1F8BABD1D85B36D7A04F0C358C4893"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/08-security-performance-review/04-exam-prep.md",
+      "sha256": "3B01397703ABB7355937DDF0133C0C5A0D7612953B9AB2D765CFE8B7FEF92140"
+    },
+    {
+      "path": "full-stack1/course/lessons/D00.md",
+      "sha256": "44426C100B8D5D4F94F01814EBFB79B5289C030277DBB77818B801B3B301F4D1"
+    },
+    {
+      "path": "full-stack1/course/lessons/M01/M01-01.md",
+      "sha256": "4930DA5B8398AF2E76EEFC1F8E9F6C288DEC1140ECA4B616F525BF1F7D0A57D5"
+    },
+    {
+      "path": "full-stack1/course/lessons/M01/M01-02.md",
+      "sha256": "E3A85157E9D40619B1A55BFAFE02623B88515D7FC24DB15294636D251E21D75D"
+    },
+    {
+      "path": "full-stack1/course/lessons/M01/M01-03.md",
+      "sha256": "C1A89704E3981AD888AAD50F06EBA793D8E5B717CF1BA8FF8F12725F68D6EDBC"
+    },
+    {
+      "path": "full-stack1/course/lessons/M01/M01-04.md",
+      "sha256": "11A9E00EA2E2C469C66645A2D19F0EF4F3D5FC7AFA981F6A95599AC94A34D0D5"
+    },
+    {
+      "path": "full-stack1/course/lessons/M02/M02-01.md",
+      "sha256": "DC6A95148749D503BB24CFBCC938105DB1367C342A776D9E68C5AFFC0CCFA847"
+    },
+    {
+      "path": "full-stack1/course/lessons/M02/M02-02.md",
+      "sha256": "D1D8B84BF4D00A2FB990E2FD8D5D67CFAFFDF2A351D6B9DBA3A146272E503BFD"
+    },
+    {
+      "path": "full-stack1/course/lessons/M02/M02-03.md",
+      "sha256": "FED3AF78E6BE7A0FDDDD4B3EAB9B5C02F12DA88C4E76C8AB48E729389A80F73A"
+    },
+    {
+      "path": "full-stack1/course/lessons/M02/M02-04.md",
+      "sha256": "41612E28B00E9989C4EF6F6E28EA6D3A0255E4FC2280E26D4E686E14F5DA83E0"
+    },
+    {
+      "path": "full-stack1/course/lessons/M02/M02-05.md",
+      "sha256": "74404A41CD3823488B59D3233CF4F233C0F8D340228C79B63728697BCD2E320A"
+    },
+    {
+      "path": "full-stack1/course/lessons/M02/M02-06.md",
+      "sha256": "6EC3205039EC450A071EA6F13E86217BE391958DC7527C7CBB637A60780BC50F"
+    },
+    {
+      "path": "full-stack1/course/lessons/M02/M02-07.md",
+      "sha256": "4E796F0D64486C4607BF655ABBFF467D43E5AA6EAD8D261233879E6A2383D7D2"
+    },
+    {
+      "path": "full-stack1/course/lessons/M03/M03-01.md",
+      "sha256": "E0CAC2D10633CAF714002032EEA08B5FD47BD65ACE2C08176A6F3F8D2AA8E48D"
+    },
+    {
+      "path": "full-stack1/course/lessons/M03/M03-02.md",
+      "sha256": "366145B764035A82A5E9E3126F477D09A198C5A2F7AFC3AD842564BB670B1D00"
+    },
+    {
+      "path": "full-stack1/course/lessons/M03/M03-03.md",
+      "sha256": "D82AD18A6A87D3857E9E6AC4CE7C1F94EA4CB3A9B49C9D6609D79144E10D1A18"
+    },
+    {
+      "path": "full-stack1/course/lessons/M03/M03-04.md",
+      "sha256": "AEF10F754689322BD29510EB73BE5D6F4C6FB4DA554E9A8D317B050F5E6E54AC"
+    },
+    {
+      "path": "full-stack1/course/lessons/M03/M03-05.md",
+      "sha256": "F902DC68B630259386638674DE6749291A191A372A8C74FA3DC946664EBFE7BA"
+    },
+    {
+      "path": "full-stack1/course/lessons/M03/M03-06.md",
+      "sha256": "CD1B6ABE3321BE74B6B591F3572A43A866619143DDEBE4594C2048CCD4FA3C76"
+    },
+    {
+      "path": "full-stack1/course/lessons/M04/M04-01.md",
+      "sha256": "32CC9746F182853D864AD837218EB34EF0568338953CCE95135D9D46BF59A479"
+    },
+    {
+      "path": "full-stack1/course/lessons/M04/M04-02.md",
+      "sha256": "BE644E20AAB2447E07A22F7BD784A57258429CFAB7AF27BBEDF40F5C0E44378D"
+    },
+    {
+      "path": "full-stack1/course/lessons/M04/M04-03.md",
+      "sha256": "4A02B9A1645C194EA54F6470D8FD697773EB00335938051F86C242084E107945"
+    },
+    {
+      "path": "full-stack1/course/lessons/M04/M04-04.md",
+      "sha256": "D8C1CAB6EC7213F03CA891428A8E0508CDB25A063B2276A2972019C6FE255090"
+    },
+    {
+      "path": "full-stack1/course/lessons/M04/M04-05.md",
+      "sha256": "1A492ADB8E32D02C9197ACFD442E86CC31025FA77D2C479496F985D91EC5D5AC"
+    },
+    {
+      "path": "full-stack1/course/lessons/M05/M05-01.md",
+      "sha256": "4B77BD59616CC96C9BCFEFADE4B29CAF6A88A3C7BB04C880EDB128527BA4F377"
+    },
+    {
+      "path": "full-stack1/course/lessons/M05/M05-02.md",
+      "sha256": "8F441C0A23A9A749853E095292A4490C53271E1C120DD5EAE902B052BB7478E5"
+    },
+    {
+      "path": "full-stack1/course/lessons/M05/M05-03.md",
+      "sha256": "385764E5E2B2EDA33F31B5699939133B0BC5B8BC0DA0877D24C292D3A212B0FC"
+    },
+    {
+      "path": "full-stack1/course/lessons/M05/M05-04.md",
+      "sha256": "1E161A61A9593094C405BDFF1E2097BA0C5E49AADEF68B55117A902938834761"
+    },
+    {
+      "path": "full-stack1/course/lessons/M05/M05-05.md",
+      "sha256": "AD4B0AB05DDA42051232BF033DDC693CF23A99C3AFA45644FCDDAAF3168D1072"
+    },
+    {
+      "path": "full-stack1/course/lessons/M05/M05-06.md",
+      "sha256": "EDA827984704699C4A62BFC47F44E2543042B9D5979AE2AA1077D8FB0C81A39F"
+    },
+    {
+      "path": "full-stack1/course/lessons/M05/M05-07.md",
+      "sha256": "8B2C277B25C40802763FF0A227D46682260E63D414D830F1C6974D27680B0C63"
+    },
+    {
+      "path": "full-stack1/course/lessons/M06/M06-01.md",
+      "sha256": "44CCF22E75217F6538FB7C20BA993B06C06104D5EF314050C49DF8080070440C"
+    },
+    {
+      "path": "full-stack1/course/lessons/M06/M06-02.md",
+      "sha256": "D246799EA09C33B3BE723CDC3E0E614BA987FC01D9DB1499A07E36295E08D699"
+    },
+    {
+      "path": "full-stack1/course/lessons/M06/M06-03.md",
+      "sha256": "F52D24285E63484D70955D817BB638E8AC9DBC514C054C5B15C4A0A3EAC607CF"
+    },
+    {
+      "path": "full-stack1/course/lessons/M06/M06-04.md",
+      "sha256": "7F6163C5C67C14E451BB88E11D788EC6CEE63CF689755E6C7A818CFC2FA2A7E3"
+    },
+    {
+      "path": "full-stack1/course/lessons/M06/M06-05.md",
+      "sha256": "34A9D54C0752BFBB77328C99B01038CC830B03CD81BA6088DA92A59C36288048"
+    },
+    {
+      "path": "full-stack1/course/lessons/M06/M06-06.md",
+      "sha256": "FFA8BD8C88E73661DD4FCDB3C25549D7EE5CBA59C204A6D9C7603EE7DB27B550"
+    },
+    {
+      "path": "full-stack1/course/lessons/M07/M07-01.md",
+      "sha256": "B2E40B2B4FC6074BDCE1A4D590F74FBF4F6186AE79DC147982CF29A4A900BBB5"
+    },
+    {
+      "path": "full-stack1/course/lessons/M07/M07-02.md",
+      "sha256": "62408064B41A779313A8B2CA6EE261E9D26D67978CFD856539E355214A5AB9A8"
+    },
+    {
+      "path": "full-stack1/course/lessons/M07/M07-03.md",
+      "sha256": "49D697FCD58F9E51EBE31F6A6D55C4AA6AAE91E17E09CC3FC84EBCB8859D5B50"
+    },
+    {
+      "path": "full-stack1/course/lessons/M07/M07-04.md",
+      "sha256": "92067C45E3570C84DC1B9503D471E2189276577498E57FC8506ED6C758EC3486"
+    },
+    {
+      "path": "full-stack1/course/lessons/M07/M07-05.md",
+      "sha256": "E3DDFED2B8C733D5049FE6C4FB1EC25A6D40FEBD6F26D1D0651C9C26739A719F"
+    },
+    {
+      "path": "full-stack1/course/lessons/M07/M07-06.md",
+      "sha256": "F51D618C3BD6E6CD24078FCD614B104394E4B452D657560EC26C1D229C64DBCA"
+    },
+    {
+      "path": "full-stack1/course/lessons/M07/M07-07.md",
+      "sha256": "91DB72CE8FB12B78362B9641B7C6975EADEEA12A20DE4D6600532374CC18580D"
+    },
+    {
+      "path": "full-stack1/course/lessons/M08/M08-01.md",
+      "sha256": "94AA3B478AF740BDAA3283E1E2D6CA3E8A0B8F9CAA41389BA2859FD2691225C0"
+    },
+    {
+      "path": "full-stack1/course/lessons/M08/M08-02.md",
+      "sha256": "B103C2358263627A0D7D77DF1801FAA5CCF3C4CAF22BB26E9AA6E00699E43032"
+    },
+    {
+      "path": "full-stack1/course/lessons/M08/M08-03.md",
+      "sha256": "AB13FFA9861CB57BFD393938CD31D577B5F5F18FD2D482617985944A51578076"
+    },
+    {
+      "path": "full-stack1/course/lessons/M08/M08-04.md",
+      "sha256": "33DCC3045BF3BDD483C1B968D76B3BE04D0F5CA4A67DEC0BF6876346C00DD003"
+    },
+    {
+      "path": "full-stack1/course/lessons/M08/M08-05.md",
+      "sha256": "36A52E38B616E9638B7126704B829260B8B8E6BDFAC8933F9B2420C31E4D1249"
+    },
+    {
+      "path": "full-stack1/course/lessons/M09/M09-01.md",
+      "sha256": "606F06F25F78764288568233D900516B1A56A629CE00D7E46AAB25B6F53A13DF"
+    },
+    {
+      "path": "full-stack1/course/lessons/M09/M09-02.md",
+      "sha256": "76B4A9CFD4AEBFB9011EF039BE1D1C25AFFA7BDBB4C15E0AF717E7B1E23A2F89"
+    },
+    {
+      "path": "full-stack1/course/lessons/M09/M09-03.md",
+      "sha256": "6A2A204B2975B1331FF91F76F1858DB325770270080FC774B51C8005F72BFBF1"
+    },
+    {
+      "path": "full-stack1/course/lessons/M09/M09-04.md",
+      "sha256": "A91338C7DB05135FB0AB28F6C38D263B01F213AB29553408E8A1B271AEB634EC"
+    },
+    {
+      "path": "full-stack1/course/lessons/M09/M09-05.md",
+      "sha256": "37A9631B95BA20EE94E34A65C7A767876ED049515E5BBF0FABB5F82B490A9BA4"
+    },
+    {
+      "path": "full-stack1/course/lessons/M09/M09-06.md",
+      "sha256": "9FCAE4C79D33C581021EB2B16EE6E097668FA34932B4E6059ECD32BA31D54142"
+    },
+    {
+      "path": "full-stack1/course/lessons/M09/M09-07.md",
+      "sha256": "83CBB8D894311E8BA60A36755B7639ACEDF4C27D00512949E825F219E814CF73"
+    },
+    {
+      "path": "full-stack1/course/lessons/M10/M10-01.md",
+      "sha256": "0B8910AEB41DC2EC31434477EDC0693C39138B8BB67B4726A33997237DEA2D24"
+    },
+    {
+      "path": "full-stack1/course/lessons/M10/M10-02.md",
+      "sha256": "CAD4951429E720A82F80A0BC709AA08B82A7A554972066B2A8B6207FF691FB77"
+    },
+    {
+      "path": "full-stack1/course/lessons/M10/M10-03.md",
+      "sha256": "808EE237DB9BD0DAD27118E9A93AC4257681FE88DC210C6D373C9C4D129E48D8"
+    },
+    {
+      "path": "full-stack1/course/lessons/M10/M10-04.md",
+      "sha256": "EEBAFA3ECA3AA8AC982F8D4DD9412423AA81DC0EE78B04D5E9522CDFAB0747BC"
+    },
+    {
+      "path": "full-stack1/course/lessons/M10/M10-05.md",
+      "sha256": "7291FCC1E12938FA351F0785A2268B2A2C0F8EBCE4ED67B9D337E1FCCA70D02C"
+    },
+    {
+      "path": "full-stack1/course/lessons/M10/M10-06.md",
+      "sha256": "C01629C7797D5526BC72C691B8DBC2C2F1F619875F2DA23B721E4AB3F6A8009F"
+    },
+    {
+      "path": "full-stack1/course/lessons/M11/M11-01.md",
+      "sha256": "855DB42A960C951F95A23CD106FDA0AF853FA94F557696FA2C8F4DDB3848EDDD"
+    },
+    {
+      "path": "full-stack1/course/lessons/M11/M11-02.md",
+      "sha256": "26226966FB64CEA61F6516F5E6488F912AC705E2248921EB693100BC0238397E"
+    },
+    {
+      "path": "full-stack1/course/lessons/M11/M11-03.md",
+      "sha256": "441C4955D0297BEC1E0C82C880E6895A8590957FDF9543EFB6A275AF2720E2D5"
+    },
+    {
+      "path": "full-stack1/course/lessons/M11/M11-04.md",
+      "sha256": "5E701CDC0D04B3F54620165BDB06DD7B9D38B36ED5728623736029D4A408377E"
+    },
+    {
+      "path": "full-stack1/course/lessons/M11/M11-05.md",
+      "sha256": "2B20F2A3AD06C7C8E9C653008ED0A8929BCA495187539D585C0200557FB4CD84"
+    },
+    {
+      "path": "full-stack1/course/lessons/M12/M12-01.md",
+      "sha256": "4541930C9116E8FC4A7D7EC3C06C9565676EC8DCC18E82C0229156DB51AFC4F4"
+    },
+    {
+      "path": "full-stack1/course/lessons/M12/M12-02.md",
+      "sha256": "FFA83254910596B062D97B6D621AA334CE87D6F62C6FD5766203FB580F0D84DA"
+    },
+    {
+      "path": "full-stack1/course/lessons/M12/M12-03.md",
+      "sha256": "80BA30036A5896E37F0718F9028FB5A918A8313C9E4549A7032F948B9D4F006A"
+    },
+    {
+      "path": "full-stack1/course/lessons/M12/M12-04.md",
+      "sha256": "CF48944B4FC4498A9E26FE00A384B77AF4EFF3839CAEBBA9ECD7E1F12B537096"
+    },
+    {
+      "path": "full-stack1/course/lessons/M12/M12-05.md",
+      "sha256": "8BCEDE98E54CB64D0D523A95AE183917CBDC58E38000A21DBA11FC59E9570C93"
+    },
+    {
+      "path": "full-stack1/course/lessons/M12/M12-06.md",
+      "sha256": "BFEBC7907C29EC747DBD57D2856E8479642B04D0B6CE17EFE928344187170F9F"
+    },
+    {
+      "path": "full-stack1/course/lessons/M12/M12-07.md",
+      "sha256": "441CF0D020D37783B424E0AA9AC35C8A14528775234FB5FD1631D6B50B72122B"
+    },
+    {
+      "path": "learning/lessons/A01/A01-01.md",
+      "sha256": "D83D4FDC031B2E7ADA31976559FF9D9ECFE7C732BC14EEED68D81FBF1D1CBB6D"
+    },
+    {
+      "path": "learning/lessons/A01/A01-02.md",
+      "sha256": "1BDD45A9B5472EB35965C63087E77CA94F47DC472E3FD3045A13DDED318464CB"
+    },
+    {
+      "path": "learning/lessons/A01/A01-03.md",
+      "sha256": "8966AFA92818030DD8818F866112BE29D12CC37CEFFCA586A8E963BA5206520D"
+    },
+    {
+      "path": "learning/lessons/A02/A02-01.md",
+      "sha256": "3439B5BC0EAE382C636B76F9E22DAFA73A509E75C9CEE0DB5F9E1245DCE9A0D8"
+    },
+    {
+      "path": "learning/lessons/A02/A02-02.md",
+      "sha256": "E39643FCBF61212191D568CDE37000AFBBD40AC57E9BAB56319111ECF6E6AF28"
+    },
+    {
+      "path": "learning/lessons/A02/A02-03.md",
+      "sha256": "7B85880CD1FF84F1B589E793E1DC9A373EAD045DA78730BA5AF9883160EE0975"
+    },
+    {
+      "path": "learning/lessons/A03/A03-01.md",
+      "sha256": "AC4B8CCC6164C3E5A036E5FD78EDAFC5B2FD6A12B635F83A26C211309C8DEAB3"
+    },
+    {
+      "path": "learning/lessons/A03/A03-02.md",
+      "sha256": "76E5C240D801B517BC90C21CF03669369E71B02B0599FFC1A9494B35F0135031"
+    },
+    {
+      "path": "learning/lessons/A03/A03-03.md",
+      "sha256": "6ECEBBBCC48A6D4EB930F3A74E5DF22B5E85F812E44D0CBB13519C1496218AC4"
+    },
+    {
+      "path": "learning/lessons/A04/A04-01.md",
+      "sha256": "80179F653E6288E1F89BDC828167DB08A5268579FD2B430193C01478CCEE3D06"
+    },
+    {
+      "path": "learning/lessons/A04/A04-02.md",
+      "sha256": "7169C411F2284CFA7878580B4BB926ED07F79A85AC0631E39FD37D49558EFA1A"
+    },
+    {
+      "path": "learning/lessons/A04/A04-03.md",
+      "sha256": "5DE66B3376AE64B290AB9355FD769082875BA5E48BF4F510803C24A78A8B0738"
+    },
+    {
+      "path": "learning/lessons/C00/C00-01.md",
+      "sha256": "04A27CB510EE2E2BA74C1291F4E3A40BE0154FB1C1CAC096C6481E96076A4929"
+    },
+    {
+      "path": "learning/lessons/C01/C01-01.md",
+      "sha256": "71E7A0AC6E7FE567B121B1B66E1E60A1FD4A5F908DE53A2D91D5899EDA37FA53"
+    },
+    {
+      "path": "learning/lessons/C01/C01-02.md",
+      "sha256": "5BE8708AA1605825292D152607AED6544133A4EA2D4A977B075D6A857570D6D8"
+    },
+    {
+      "path": "learning/lessons/C01/C01-03.md",
+      "sha256": "A444B1FA34A4F46B12AB95F500AB3A1705A99E87AE2CECC60552BBE26CC54563"
+    },
+    {
+      "path": "learning/lessons/C02/C02-01.md",
+      "sha256": "2B07801A1BA0DA3550E7E12DDE692F2768C17093081F87B67964E6ADFAA49D93"
+    },
+    {
+      "path": "learning/lessons/C02/C02-02.md",
+      "sha256": "6B2D4FC1A290D9C01D3962B994ABBC964E281DD0342DACABB52E812278AC4EB1"
+    },
+    {
+      "path": "learning/lessons/C02/C02-03.md",
+      "sha256": "DDFBEA48C564B806964009EA85FD1DC7A015669335EC4A5AE2E7A01E2039019D"
+    },
+    {
+      "path": "learning/lessons/C03/C03-01.md",
+      "sha256": "08CE7145FC8201E12AD198250C0B88F087AC9F811B785DC45FA07364B4E374A4"
+    },
+    {
+      "path": "learning/lessons/C03/C03-02.md",
+      "sha256": "34BD514C0BE4D6A83EFD6DED2408A5B29BC59FC043FFF8A3624604FDB8809A0D"
+    },
+    {
+      "path": "learning/lessons/C03/C03-03.md",
+      "sha256": "7DF81BB892A5CDB358A3B737EA3767AD30DD38AE393199F6F2FD041755D41AF1"
+    },
+    {
+      "path": "learning/lessons/C04/C04-01.md",
+      "sha256": "6945E8D711B5ABD72FD9A2A8E9811230E54F16AD2458BCBF89A93CAA38D1F9AD"
+    },
+    {
+      "path": "learning/lessons/C04/C04-02.md",
+      "sha256": "1071AC6D9A5B65031DA7FA9929AD10E3604664BF01BB26C9010AF64FF712C6DF"
+    },
+    {
+      "path": "learning/lessons/C04/C04-03.md",
+      "sha256": "FD3D1825C76B762B279944CB1F9549799C10383CF0E431BDC52D28B7EA23EF10"
+    },
+    {
+      "path": "learning/lessons/C05/C05-01.md",
+      "sha256": "B7B367B8AE1AC0B559C9290E9CDD861D6947E262B5F07981CF7F2E9499DC6E92"
+    },
+    {
+      "path": "learning/lessons/C05/C05-02.md",
+      "sha256": "7E341718814BC42C726FCE245EC2977EEB81BCB7646027D3A49376AFE5B2E255"
+    },
+    {
+      "path": "learning/lessons/C05/C05-03.md",
+      "sha256": "6AB336378633540D7B8FDFB356E58A81B5ED9FFDE61173F517F0941EF6967B51"
+    },
+    {
+      "path": "learning/lessons/C06/C06-01.md",
+      "sha256": "90CBF079FFC6271B15F4ACDE129F425233238A7229E2940EA88D65EA18E09710"
+    },
+    {
+      "path": "learning/lessons/C06/C06-02.md",
+      "sha256": "1D48C0D7AE36F0D42EC1394957635F161F20F4C2EC1830175AC7BAD8C9C0BF2D"
+    },
+    {
+      "path": "learning/lessons/C06/C06-03.md",
+      "sha256": "8BBC7C2BC8DE270B5054F2AD2F6B4CDFD6A9338C9A1F1317747407EA345AB77B"
+    },
+    {
+      "path": "learning/lessons/C07/C07-01.md",
+      "sha256": "2F8BB4A756E448C04A2D55E5789920BE08EF938FC7150A12DF5E2A00F06560DB"
+    },
+    {
+      "path": "learning/lessons/C07/C07-02.md",
+      "sha256": "64850CECA9E65826BC389CF010956BA45F7751931FC2958BF101AAADA64D7DDD"
+    },
+    {
+      "path": "learning/lessons/C07/C07-03.md",
+      "sha256": "7027F7F02BA25A6CB76CCC7231342EF1C2CDB67A7230C0A068D0EA4FC1889F32"
+    },
+    {
+      "path": "learning/lessons/C08/C08-01.md",
+      "sha256": "6E38288C51B8CFA9A7EFCA34C4B40E00F7904CC6C1E334A0EC709F8ECD1BB658"
+    },
+    {
+      "path": "learning/lessons/C08/C08-02.md",
+      "sha256": "BFB4BD26DF8E070CD688E6F1717E2747A95658C1F01949844BCF2A69A01EF8B4"
+    },
+    {
+      "path": "learning/lessons/C08/C08-03.md",
+      "sha256": "7C279B3431AAF7C7F1826F0FBCEA96C5126B24375BD088923468F51B0017189B"
+    },
+    {
+      "path": "learning/lessons/C09/C09-01.md",
+      "sha256": "A420E3B0C83B55EE007F578C5717CD050268C932B97C3A4B3B8702E09372825C"
+    },
+    {
+      "path": "learning/lessons/C09/C09-02.md",
+      "sha256": "DAFF4C5A9CF7B7F6355F05A8C9421E6B4CD81BD6C9DD6452592B8EEA920DE998"
+    },
+    {
+      "path": "learning/lessons/C09/C09-03.md",
+      "sha256": "119FA98AF2C732B4739F4ADACD6F6CCB3B3F57745D972D3D7BFD0E179D196936"
+    },
+    {
+      "path": "learning/lessons/C10/C10-01.md",
+      "sha256": "53F9A278DEFD5C705BEC0266A9C73AE8765F5DC4A3F01420AD716F34A25E1556"
+    },
+    {
+      "path": "learning/lessons/C10/C10-02.md",
+      "sha256": "F759F0A3A50930CA3DE685A2CA8E8A507BC4FCA0F9949881198418B4F0C6F2D8"
+    },
+    {
+      "path": "learning/lessons/C10/C10-03.md",
+      "sha256": "681BA4339DC5FF9D0904D4243254A59111FA6C0EF0A9AB27A5C5F2A794F0C09F"
+    },
+    {
+      "path": "learning/lessons/C11/C11-01.md",
+      "sha256": "5CEB903507AD2F483D94ED4B3558CE24E23DECA69507263632C995105D92CF4B"
+    },
+    {
+      "path": "learning/lessons/C11/C11-02.md",
+      "sha256": "7A17A9E093B0C16B30F1419129C67455FD5CC380BC620A2887183053FFAB1F0C"
+    },
+    {
+      "path": "learning/lessons/C11/C11-03.md",
+      "sha256": "3CA0A0869EA40F80A0D895CB9067946C0B91F035072DF0EC8D7C65746C53BF0D"
+    },
+    {
+      "path": "learning/lessons/C12/C12-01.md",
+      "sha256": "9BB274FEE26400F776EA192F108959B9A5115836132CF36AB7E20414A9504795"
+    },
+    {
+      "path": "learning/lessons/C12/C12-02.md",
+      "sha256": "ABBBF398718CDF97FCE2A1D9A644E4337E39D55D2D9A4C77F736E735D6BE3FCE"
+    },
+    {
+      "path": "learning/lessons/C12/C12-03.md",
+      "sha256": "47444A5D2DA5C9E20FE43C849D0DEE516948C58DEE9FD46CF59153262E737B31"
+    },
+    {
+      "path": "learning/lessons/C13/C13-01.md",
+      "sha256": "2F19080188C8F8C2317CFA6FDA960AFFACB5722EE718BFAFED4DFDBC90CDD384"
+    },
+    {
+      "path": "learning/lessons/C13/C13-02.md",
+      "sha256": "28F84150AECB50000D10FFB5DEC9CF8204043C4572D14831BD3A161CDC1CE812"
+    },
+    {
+      "path": "learning/lessons/C13/C13-03.md",
+      "sha256": "70645160C207FCAFC8AAEBD77D5C64D3093E7BE8E6B041E6FC779AAF904672BE"
+    },
+    {
+      "path": "learning/transferable-skills/CP/lessons/CP-01.md",
+      "sha256": "2BE46D1EA1147BD49A4F739D198D7C1DDDDADAA166C1D9BE372A2942DC1991B2"
+    },
+    {
+      "path": "learning/transferable-skills/CP/lessons/CP-02.md",
+      "sha256": "958C4661000B7A494E081DE6927EBFAE98D40CD900D4EAD399274484EB983CC2"
+    },
+    {
+      "path": "learning/transferable-skills/CP/lessons/CP-03.md",
+      "sha256": "558C5B842850EFACD3DAD068BE01A20E8F02BBE4D27DD9C0553F8805982B07D8"
+    },
+    {
+      "path": "learning/transferable-skills/CP/lessons/CP-04.md",
+      "sha256": "E4761295CA3B316A02F53E6EB163EE4D1E4B9725E5BA7FCEDAEC0AA2EFF67830"
+    },
+    {
+      "path": "learning/transferable-skills/CP/lessons/CP-05.md",
+      "sha256": "C909C3375131A0334793BE77FE4D1D0884F1F9F06392B2853B20B3166C334DC6"
+    },
+    {
+      "path": "learning/transferable-skills/CP/lessons/CP-06.md",
+      "sha256": "BF3F10C55DC982D1A520FFE8EEAA63BBB365C669B3FDC208B4AC2CA2D1F83677"
+    },
+    {
+      "path": "learning/transferable-skills/CP/lessons/CP-07.md",
+      "sha256": "D88BE7C5C5017A7FA09985BA7827593413DC05B88628852A7B31784C5E4F47BA"
+    },
+    {
+      "path": "learning/transferable-skills/CP/lessons/CP-08.md",
+      "sha256": "4EB063686C78DDDB107602018418B9D52F07C5B1496E19F5E7EB0470900E7315"
+    },
+    {
+      "path": "learning/transferable-skills/FL/lessons/FL-01.md",
+      "sha256": "50E25B214CA60FDF7F948CDC864734BB6949C6E7242F86CDA61E14CFCBA7CD24"
+    },
+    {
+      "path": "learning/transferable-skills/FL/lessons/FL-02.md",
+      "sha256": "B1FEBEB07EFFDBADBDCF8271D0B6EEC2AE4BB56BEF764BF4C7F91D3285CC576E"
+    },
+    {
+      "path": "learning/transferable-skills/FL/lessons/FL-03.md",
+      "sha256": "E6D7811D7A2584CF15FEDB1D94DFAA6B1D67D30E3E5E648DDC8DBCD10AFA8668"
+    },
+    {
+      "path": "learning/transferable-skills/FL/lessons/FL-04.md",
+      "sha256": "A4B7829CBADD4ABD83FE7103BC9C59CF120B900D8DDA93C7E8CF2F10900FBABE"
+    },
+    {
+      "path": "learning/transferable-skills/FL/lessons/FL-05.md",
+      "sha256": "F3BFAAD3D3A6330167ADB0ECD7BEDF57E805126116C1A4B00F86F30D6F68DC91"
+    },
+    {
+      "path": "learning/transferable-skills/FL/lessons/FL-06.md",
+      "sha256": "3556E3E90A36D3EC6489A6AF1D5F27AF7FC1C4C2FD441224C1908E897A39EADC"
+    },
+    {
+      "path": "learning/transferable-skills/FL/lessons/FL-07.md",
+      "sha256": "43FBC2A4E1480E3D9086269B99ECDC8966977D503282F88E6A9C0A66741AB564"
+    },
+    {
+      "path": "learning/transferable-skills/FL/lessons/FL-08.md",
+      "sha256": "27E6C11292A3892569A12F3E1C790F946836707E4DA1C31E7EDF413BA91689FA"
+    },
+    {
+      "path": "learning/transferable-skills/LC/lessons/LC-01.md",
+      "sha256": "C1E1C02E9BEA97FB47700FE636CFED48ADD1A4711C8066A9403E252E6089FC08"
+    },
+    {
+      "path": "learning/transferable-skills/LC/lessons/LC-02.md",
+      "sha256": "631D610542FE172288408B760B5AEBBC15C75F549198608F1262157E08C9CC49"
+    },
+    {
+      "path": "learning/transferable-skills/LC/lessons/LC-03.md",
+      "sha256": "EEB0FE5C0C621E9FA16D49CDF5240A94536B6FB2C57FD749BF979C9D21FC4136"
+    },
+    {
+      "path": "learning/transferable-skills/LC/lessons/LC-04.md",
+      "sha256": "027894F0DB19A6A3DCDC2FE17C5DA0EA6402D6D2F00526CAC10801CF6FF5FCE8"
+    },
+    {
+      "path": "learning/transferable-skills/LC/lessons/LC-05.md",
+      "sha256": "9FEE93878B6E9A58A2EC55280E4F1F4FDE67E36ACAEB2D1F29406D6DBF21617B"
+    },
+    {
+      "path": "learning/transferable-skills/LC/lessons/LC-06.md",
+      "sha256": "37D4FFA7A96F7A21F167D61593596587FE2AF0A00E5B77BB1F734B10CB8C3577"
+    },
+    {
+      "path": "learning/transferable-skills/LC/lessons/LC-07.md",
+      "sha256": "ADE7A26BFF477D7FBDA05AB70F2506B54740F7412F76A57FDDFACBA1F7041D4C"
+    },
+    {
+      "path": "learning/transferable-skills/LC/lessons/LC-08.md",
+      "sha256": "FC296253B52E470AD0A95C2F85C96DE830992E0D36A251381BE855CC90CD2588"
+    },
+    {
+      "path": "learning/transferable-skills/LS/lessons/LS-01.md",
+      "sha256": "5758A5337CF4F56DF63AB6D6B17AFF970DF2A8D6B5D7D4DB4DAEF84985006122"
+    },
+    {
+      "path": "learning/transferable-skills/LS/lessons/LS-02.md",
+      "sha256": "25F10E735180D3E0B7C0B5088FFA47D5AD1124220233D8D4619DF28A803BD0B8"
+    },
+    {
+      "path": "learning/transferable-skills/LS/lessons/LS-03.md",
+      "sha256": "04C5078F84CCBFFCBF83AA2F8633046D86623567C8C00CF16064E16CC3A29820"
+    },
+    {
+      "path": "learning/transferable-skills/LS/lessons/LS-04.md",
+      "sha256": "557C986B6CFEDD6D020F78625DE342F7A079EFE5AEEC8B16E50BA77F39C95C11"
+    },
+    {
+      "path": "learning/transferable-skills/LS/lessons/LS-05.md",
+      "sha256": "EF03117393F111EB5121C41497900BB29AA5176CF62018517A22D46C14020F52"
+    },
+    {
+      "path": "learning/transferable-skills/LS/lessons/LS-06.md",
+      "sha256": "A3DF92096D8269674696E5821FEFA6FAAA6266608C9F4EF3E1F175C077BA8686"
+    },
+    {
+      "path": "learning/transferable-skills/LS/lessons/LS-07.md",
+      "sha256": "6DA9304F74F85374F557AF56EFBE906806D665199FB6877516D164484DD0601D"
+    },
+    {
+      "path": "learning/transferable-skills/LS/lessons/LS-08.md",
+      "sha256": "A2D2511BD8A062123918B792A51DA9E56CA4DFC236434EBD14A30DD75304653D"
+    },
+    {
+      "path": "learning/transferable-skills/ST/lessons/ST-01.md",
+      "sha256": "1B8D93560FB834ED0D3F5E8E2CB730CC662C7222AE6DEB3EE0F0FA022D28EDCC"
+    },
+    {
+      "path": "learning/transferable-skills/ST/lessons/ST-02.md",
+      "sha256": "61C80ECCF2462DB09BF15F6B70CFC7BA2817574CC46351AD74CA53F569E7C7B2"
+    },
+    {
+      "path": "learning/transferable-skills/ST/lessons/ST-03.md",
+      "sha256": "69B74939596906DCCF98F2A1FD36CAED76A8E806B1B8F954549F27A8A1ECBB09"
+    },
+    {
+      "path": "learning/transferable-skills/ST/lessons/ST-04.md",
+      "sha256": "C33D094459AC38FA40B28F261E74D69F0754FDAA9486070ACEB7D95CA1242555"
+    },
+    {
+      "path": "learning/transferable-skills/ST/lessons/ST-05.md",
+      "sha256": "DF054F02532EA24E53891072DA4174079D6AC0C24AA7101C0F1D668B3FC76626"
+    },
+    {
+      "path": "learning/transferable-skills/ST/lessons/ST-06.md",
+      "sha256": "F172406D369FC8803433602127E0DB99DB549FECEAC3A955AE85C5008AEC07CA"
+    },
+    {
+      "path": "learning/transferable-skills/ST/lessons/ST-07.md",
+      "sha256": "9D9310C6F97CB6AB1315522E86CE291E6F59C84B3475157261EE012506E40592"
+    },
+    {
+      "path": "learning/transferable-skills/ST/lessons/ST-08.md",
+      "sha256": "52EF42CF9986BE4C01B3D6820866B3ABC18A04349E598EE821C32558FC3970F9"
+    },
+    {
+      "path": "learning/transferable-skills/TC/lessons/TC-01.md",
+      "sha256": "400383239F66458E5D4F503C4BC47F22EA37C48CCCF9FA0C8F09668B7C4E20F0"
+    },
+    {
+      "path": "learning/transferable-skills/TC/lessons/TC-02.md",
+      "sha256": "7FAFFD64A6AB95F1C5E58DF241985FD881C18BC734C544113704544DA918C2A4"
+    },
+    {
+      "path": "learning/transferable-skills/TC/lessons/TC-03.md",
+      "sha256": "07251593B38993A61E19E795717076D07625A0617513FE4E9EF519C30F751337"
+    },
+    {
+      "path": "learning/transferable-skills/TC/lessons/TC-04.md",
+      "sha256": "0C40CF274A8F2FC347FA912AD726D6599D504B62D58926805EBBC61AAAB0D5D0"
+    },
+    {
+      "path": "learning/transferable-skills/TC/lessons/TC-05.md",
+      "sha256": "2EB5F2AA993FDDBFADB3FF9C41FD15C1DF4B62207E351AD71BF62349E32D61DF"
+    },
+    {
+      "path": "learning/transferable-skills/TC/lessons/TC-06.md",
+      "sha256": "DFE690C070CD0ECDE7973D2CA3FD653C8C89AE038BE2ADA693189F0AA4825C29"
+    },
+    {
+      "path": "learning/transferable-skills/TC/lessons/TC-07.md",
+      "sha256": "BDDDAE748A14907FFFDCCBF8F2C45DCC1A7DDA8B7CD91EC7BDE2B79B85504C52"
+    },
+    {
+      "path": "learning/transferable-skills/TC/lessons/TC-08.md",
+      "sha256": "ED131A33702F1BED9A5D1CD1A83BE304D9534854423103D7FED1F56671003C2C"
+    },
+    {
+      "path": "Library/System/catalog.json",
+      "sha256": "6DF1AA19DB64898126DE9401774680F2F72BA7532989585822AD579E05C1209A"
+    },
+    {
+      "path": "Library/Хичээлийн каталог.base",
+      "sha256": "E53DE644D22DACF3F91AD8D08FF5FEC3E287B9264638A8732CB2E62895F771E5"
+    },
+    {
+      "path": "PROGRESS.md",
+      "sha256": "C59A13E2274947D828561535FD54123C2F26E45E870D80756CFB4B33A6BF7E29"
+    }
+  ]
+}

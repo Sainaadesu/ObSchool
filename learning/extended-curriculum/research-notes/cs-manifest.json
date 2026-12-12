@@ -1,0 +1,114 @@
+[
+  {
+    "code": "COMP",
+    "title": "Хөрвүүлэгч бүтээх",
+    "group": "computer-science",
+    "units": 10,
+    "minHours": 40,
+    "maxHours": 60,
+    "prerequisites": [
+      "C02: function/module/tests",
+      "C03: recursion/tree/logic",
+      "C04: process/memory; native stage C++/toolchain repair"
+    ],
+    "path": "courses/COMP/PLAN.md"
+  },
+  {
+    "code": "PLT",
+    "title": "Програмчлалын хэлний онол",
+    "group": "computer-science",
+    "units": 8,
+    "minHours": 32,
+    "maxHours": 48,
+    "prerequisites": [
+      "C02: function/recursion/tests",
+      "C03: sets/implication/AST"
+    ],
+    "path": "courses/PLT/PLAN.md"
+  },
+  {
+    "code": "DIST",
+    "title": "Тархмал систем",
+    "group": "computer-science",
+    "units": 10,
+    "minHours": 40,
+    "maxHours": 60,
+    "prerequisites": [
+      "C02: tests/logs",
+      "C04: process/HTTP/network timeout",
+      "C05: transaction/concurrency"
+    ],
+    "path": "courses/DIST/PLAN.md"
+  },
+  {
+    "code": "INFO",
+    "title": "Мэдээллийн онол",
+    "group": "computer-science",
+    "units": 8,
+    "minHours": 24,
+    "maxHours": 40,
+    "prerequisites": [
+      "Basic probability/expectation/logarithms",
+      "C03: sets/functions/sums",
+      "C06: conditional probability/sample; optional C02 code"
+    ],
+    "path": "courses/INFO/PLAN.md"
+  },
+  {
+    "code": "PAR",
+    "title": "Зэрэгцээ тооцоолол",
+    "group": "computer-science",
+    "units": 8,
+    "minHours": 32,
+    "maxHours": 48,
+    "prerequisites": [
+      "C02: serial baseline/tests",
+      "C03: complexity/reduction",
+      "C04: process/thread/memory"
+    ],
+    "path": "courses/PAR/PLAN.md"
+  },
+  {
+    "code": "FORM",
+    "title": "Формал арга ба зөв байдлын баталгаажуулалт",
+    "group": "computer-science",
+    "units": 8,
+    "minHours": 32,
+    "maxHours": 48,
+    "prerequisites": [
+      "C02: contracts/state/tests",
+      "C03: logic/sets/invariants",
+      "C04: interleaving for concurrency case"
+    ],
+    "path": "courses/FORM/PLAN.md"
+  },
+  {
+    "code": "ARCH",
+    "title": "Системийн архитектур ба дизайн",
+    "group": "computer-science",
+    "units": 10,
+    "minHours": 30,
+    "maxHours": 50,
+    "prerequisites": [
+      "C04: HTTP/network boundary",
+      "C05: data/transaction",
+      "C08: API/permissions",
+      "C10/C11: tests/operations/restore"
+    ],
+    "path": "courses/ARCH/PLAN.md"
+  },
+  {
+    "code": "REV",
+    "title": "Програм, файл, протоколын дотоод ажиллагааг шинжлэх",
+    "group": "computer-science",
+    "units": 8,
+    "minHours": 32,
+    "maxHours": 48,
+    "prerequisites": [
+      "C01: backup/diff/hash",
+      "C02: bytes/files/parser/tests",
+      "C04: process/memory; target-specific C/assembly repair"
+    ],
+    "path": "courses/REV/PLAN.md"
+  }
+]

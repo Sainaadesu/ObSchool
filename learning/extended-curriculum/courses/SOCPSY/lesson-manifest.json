@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "course": "SOCPSY",
+  "preparedDate": "2026-11-12",
+  "lessonCount": 8,
+  "lessons": [
+    {
+      "id": "SOCPSY-01",
+      "title": "Хүн ба нөхцөл",
+      "path": "lessons/SOCPSY-01.md",
+      "sources": [
+        {
+          "name": "OpenStax Psychology 2e",
+          "url": "https://openstax.org/books/psychology-2e/pages/12-1-what-is-social-psychology",
+          "section": "12.1, situational/dispositional influences ба attribution",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "reported_full_text_pedagogical_review_with_scoped_closure",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewScope": "Previous finish_human_review_a worker reported full48 PLAN/body read; closure worker directly reread13 changed units and checked metadata/links of48, not a fresh full48 scientific audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-full-a.md"
+    },
+    {
+      "id": "SOCPSY-02",
+      "title": "Өөрийн дүр ба бусдын тухай тайлбар",
+      "path": "lessons/SOCPSY-02.md",
+      "sources": [
+        {
+          "name": "OpenStax Psychology 2e",
+          "url": "https://openstax.org/books/psychology-2e/pages/12-1-what-is-social-psychology",
+          "section": "12.1, situational/dispositional influences ба attribution",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "reported_full_text_pedagogical_review_with_scoped_closure",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewScope": "Previous finish_human_review_a worker reported full48 PLAN/body read; closure worker directly reread13 changed units and checked metadata/links of48, not a fresh full48 scientific audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-full-a.md"
+    },
+    {
+      "id": "SOCPSY-03",
+      "title": "Хандлага ба ятгалга",
+      "path": "lessons/SOCPSY-03.md",
+      "sources": [
+        {
+          "name": "OpenStax Psychology 2e",
+          "url": "https://openstax.org/books/psychology-2e/pages/12-3-attitudes-and-persuasion",
+          "section": "12.3, attitudes, cognitive dissonance, persuasion routes",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "reported_full_text_pedagogical_review_with_scoped_closure",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewScope": "Previous finish_human_review_a worker reported full48 PLAN/body read; closure worker directly reread13 changed units and checked metadata/links of48, not a fresh full48 scientific audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-full-a.md"
+    },
+    {
+      "id": "SOCPSY-04",
+      "title": "Норм, дагалт, эрх мэдэл",
+      "path": "lessons/SOCPSY-04.md",
+      "sources": [
+        {
+          "name": "OpenStax Psychology 2e",
+          "url": "https://openstax.org/books/psychology-2e/pages/12-4-conformity-compliance-and-obedience",
+          "section": "12.4, conformity, informational/normative influence, group processes",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "reported_full_text_pedagogical_review_with_scoped_closure",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewScope": "Previous finish_human_review_a worker reported full48 PLAN/body read; closure worker directly reread13 changed units and checked metadata/links of48, not a fresh full48 scientific audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-full-a.md"
+    },
+    {
+      "id": "SOCPSY-05",
+      "title": "Бүлэг, хэвшмэл ойлголт, ялгаварлал",
+      "path": "lessons/SOCPSY-05.md",
+      "sources": [
+        {
+          "name": "OpenStax Psychology 2e",
+          "url": "https://openstax.org/books/psychology-2e/pages/12-5-prejudice-and-discrimination",
+          "section": "12.5, stereotype/prejudice/discrimination",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "reported_full_text_pedagogical_review_with_scoped_closure",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewScope": "Previous finish_human_review_a worker reported full48 PLAN/body read; closure worker directly reread13 changed units and checked metadata/links of48, not a fresh full48 scientific audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-full-a.md"
+    },
+    {
+      "id": "SOCPSY-06",
+      "title": "Хамтын ажиллагаа ба зөрчил",
+      "path": "lessons/SOCPSY-06.md",
+      "sources": [
+        {
+          "name": "Noba — Robert Biswas-Diener",
+          "url": "https://nobaproject.com/modules/an-introduction-to-the-science-of-social-psychology",
+          "section": "Levels of analysis; peace/conflict ба social influence",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "reported_full_text_pedagogical_review_with_scoped_closure",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewScope": "Previous finish_human_review_a worker reported full48 PLAN/body read; closure worker directly reread13 changed units and checked metadata/links of48, not a fresh full48 scientific audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-full-a.md"
+    },
+    {
+      "id": "SOCPSY-07",
+      "title": "Нотолгоо, давтагдах байдал, соёл",
+      "path": "lessons/SOCPSY-07.md",
+      "sources": [
+        {
+          "name": "Center for Open Science",
+          "url": "https://www.cos.io/research/assessing-research-practice",
+          "section": "Assessing Research Practice; replication/reproducibility төслийн тайлбар",
+          "scope": "Төслийн тайлбарын HTML нээгдсэн; бүх dataset эсвэл судалгааг дахин шинжилсэнгүй. Тоон амжилтын хувь зохиож ашиглаагүй.",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "reported_full_text_pedagogical_review_with_scoped_closure",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewScope": "Previous finish_human_review_a worker reported full48 PLAN/body read; closure worker directly reread13 changed units and checked metadata/links of48, not a fresh full48 scientific audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-full-a.md"
+    },
+    {
+      "id": "SOCPSY-08",
+      "title": "Нэгдсэн бүтээл ба хамгаалалт",
+      "path": "lessons/SOCPSY-08.md",
+      "sources": [
+        {
+          "name": "OpenStax Psychology 2e",
+          "url": "https://openstax.org/books/psychology-2e/pages/12-2-self-presentation",
+          "section": "12.2, social roles, norms, scripts",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "reported_full_text_pedagogical_review_with_scoped_closure",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewScope": "Previous finish_human_review_a worker reported full48 PLAN/body read; closure worker directly reread13 changed units and checked metadata/links of48, not a fresh full48 scientific audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-full-a.md"
+    }
+  ]
+}

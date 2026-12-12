@@ -1,0 +1,23 @@
+{
+  "alwaysUpdateLinks": false,
+  "newLinkFormat": "absolute",
+  "useMarkdownLinks": false,
+  "defaultViewMode": "preview",
+  "showUnsupportedFiles": false,
+  "readableLineLength": true,
+  "showInlineTitle": false,
+  "newFileLocation": "folder",
+  "newFileFolderPath": "practice",
+  "attachmentFolderPath": "practice/attachments",
+  "propertiesInDocument": "hidden",
+  "excludedFiles": [
+    "/node_modules/",
+    "/\\.venv[^/]*/",
+    "/venv/",
+    "/__pycache__/",
+    "/dist/",
+    "/build/"
+  ],
+  "strictLineBreaks": false,
+  "spellcheck": false
+}

@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "course": "NEG",
+  "preparedDate": "2026-11-12",
+  "lessonCount": 8,
+  "lessons": [
+    {
+      "id": "NEG-01",
+      "title": "Зорилго, ажигласан баримт, тайлбар, хүсэлт",
+      "path": "lessons/NEG-01.md",
+      "sources": [
+        {
+          "name": "Harvard PON — Principled Negotiation",
+          "url": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/principled-negotiation-focus-interests-create-value/",
+          "section": "The 4 Elements; interests, options, objective criteria",
+          "scope": "2026-11-03 нийтлэлийн сонгосон тайлбар нээгдсэн. Аргын хэрэгжих хүрээний зөвлөмж; бүх хэлэлцээр амжилттай гэсэн туршилтын баталгаа биш.",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "structural_metadata_review_completed",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewScope": "PLAN/title/H1/frontmatter/source metadata/local links; not an independent full-text factual audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-review.md"
+    },
+    {
+      "id": "NEG-02",
+      "title": "Сонсох, асуух, зөв ойлгосноо шалгах",
+      "path": "lessons/NEG-02.md",
+      "sources": [
+        {
+          "name": "University of Iowa — Active Listening",
+          "url": "https://conflictmanagement.org.uiowa.edu/active-listening",
+          "section": "Skill/Definition/Purpose хүснэгт: question, restate, reflect, summarize",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "structural_metadata_review_completed",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewScope": "PLAN/title/H1/frontmatter/source metadata/local links; not an independent full-text factual audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-review.md"
+    },
+    {
+      "id": "NEG-03",
+      "title": "Байр суурь ба цаадах ашиг сонирхол",
+      "path": "lessons/NEG-03.md",
+      "sources": [
+        {
+          "name": "Harvard PON — Principled Negotiation",
+          "url": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/principled-negotiation-focus-interests-create-value/",
+          "section": "The 4 Elements; interests, options, objective criteria",
+          "scope": "2026-11-03 нийтлэлийн сонгосон тайлбар нээгдсэн. Аргын хэрэгжих хүрээний зөвлөмж; бүх хэлэлцээр амжилттай гэсэн туршилтын баталгаа биш.",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "structural_metadata_review_completed",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewScope": "PLAN/title/H1/frontmatter/source metadata/local links; not an independent full-text factual audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-review.md"
+    },
+    {
+      "id": "NEG-04",
+      "title": "Тохиролцоонд хүрэхгүй үеийн сонголт — BATNA",
+      "path": "lessons/NEG-04.md",
+      "sources": [
+        {
+          "name": "Harvard PON — Guhan Subramanian, What is BATNA?",
+          "url": "https://www.pon.harvard.edu/daily/batna/translate-your-batna-to-the-current-deal/",
+          "section": "A Classic Definition; translating alternatives; reassessment",
+          "scope": "2026-09-30 гэсэн нийтлэлийн сонгосон HTML тайлбар нээгдсэн; багшийн бүх жишээ шинээр зохиосон.",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "structural_metadata_review_completed",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewScope": "PLAN/title/H1/frontmatter/source metadata/local links; not an independent full-text factual audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-review.md"
+    },
+    {
+      "id": "NEG-05",
+      "title": "Хувилбар үүсгэх, шалгуур, харилцан ашиг",
+      "path": "lessons/NEG-05.md",
+      "sources": [
+        {
+          "name": "Harvard PON — Crafting Joint Gains",
+          "url": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/crafting-joint-gains-in-negotiation/",
+          "section": "Identify and clarify interests; brainstorm opportunities; evaluate options",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "structural_metadata_review_completed",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewScope": "PLAN/title/H1/frontmatter/source metadata/local links; focused full lesson read, not full primary-research replication",
+      "independentReviewEvidence": "../../research-notes/finish-human-review.md"
+    },
+    {
+      "id": "NEG-06",
+      "title": "Сэтгэл хөдлөл, эрх мэдэл, хил хязгаар, зөрчил",
+      "path": "lessons/NEG-06.md",
+      "sources": [
+        {
+          "name": "University of Iowa — Active Listening",
+          "url": "https://conflictmanagement.org.uiowa.edu/active-listening",
+          "section": "Skill/Definition/Purpose хүснэгт: question, restate, reflect, summarize",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "structural_metadata_review_completed",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewScope": "PLAN/title/H1/frontmatter/source metadata/local links; not an independent full-text factual audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-review.md"
+    },
+    {
+      "id": "NEG-07",
+      "title": "Санал, тохиролцоо, хэрэгжилтийн шалгалт",
+      "path": "lessons/NEG-07.md",
+      "sources": [
+        {
+          "name": "Harvard PON — Principled Negotiation",
+          "url": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/principled-negotiation-focus-interests-create-value/",
+          "section": "The 4 Elements; interests, options, objective criteria",
+          "scope": "2026-11-03 нийтлэлийн сонгосон тайлбар нээгдсэн. Аргын хэрэгжих хүрээний зөвлөмж; бүх хэлэлцээр амжилттай гэсэн туршилтын баталгаа биш.",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "structural_metadata_review_completed",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewScope": "PLAN/title/H1/frontmatter/source metadata/local links; not an independent full-text factual audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-review.md"
+    },
+    {
+      "id": "NEG-08",
+      "title": "Нэгдсэн хэлэлцээр ба эргэцүүлэл",
+      "path": "lessons/NEG-08.md",
+      "sources": [
+        {
+          "name": "Harvard PON — Crafting Joint Gains",
+          "url": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/crafting-joint-gains-in-negotiation/",
+          "section": "Identify and clarify interests; brainstorm opportunities; evaluate options",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "structural_metadata_review_completed",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewScope": "PLAN/title/H1/frontmatter/source metadata/local links; not an independent full-text factual audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-review.md"
+    }
+  ]
+}

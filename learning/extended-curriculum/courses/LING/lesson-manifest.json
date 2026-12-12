@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "course": "LING",
+  "preparedDate": "2026-11-12",
+  "lessonCount": 8,
+  "lessons": [
+    {
+      "id": "LING-01",
+      "title": "Хэлийг судалгааны объект болгох",
+      "path": "lessons/LING-01.md",
+      "sources": [
+        {
+          "name": "UCLA Department of Linguistics",
+          "url": "https://linguistics.ucla.edu/undergraduate/what-is-linguistics/",
+          "section": "What is Linguistics; sub-fields phonetics, phonology, morphology, syntax, semantics",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "reported_full_text_pedagogical_review_with_scoped_closure",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewScope": "Previous finish_human_review_a worker reported full48 PLAN/body read; closure worker directly reread13 changed units and checked metadata/links of48, not a fresh full48 scientific audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-full-a.md"
+    },
+    {
+      "id": "LING-02",
+      "title": "Авиа ба ялгах үүрэг",
+      "path": "lessons/LING-02.md",
+      "sources": [
+        {
+          "name": "Essentials of Linguistics 2e",
+          "url": "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/chapter/4-1-phonemes-and-allophones/",
+          "section": "4.1, physical signals, phonological patterns, phones/phonemes",
+          "checkedDate": "2026-11-12"
+        },
+        {
+          "name": "Д.Бадамдорж, МУИС Mongolian Studies",
+          "url": "https://journal.num.edu.mn/ms/article/view/8810",
+          "section": "Abstract: Mongolian vowel symbols o/u/ö/ü, suffix variation",
+          "scope": "Анхдагч өгүүллийн abstract нээгдсэн; бүх PDF, акустик хэмжилт тулгаагүй. Нарийн IPA транскрипцийг энэ abstract-аар батлаагүй.",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "reported_full_text_pedagogical_review_with_scoped_closure",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewScope": "Previous finish_human_review_a worker reported full48 PLAN/body read; closure worker directly reread13 changed units and checked metadata/links of48, not a fresh full48 scientific audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-full-a.md"
+    },
+    {
+      "id": "LING-03",
+      "title": "Үгийн бүтэц",
+      "path": "lessons/LING-03.md",
+      "sources": [
+        {
+          "name": "OpenStax Psychology 2e",
+          "url": "https://openstax.org/books/psychology-2e/pages/7-2-language",
+          "section": "7.2, components of language; development; language/thinking",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "reported_full_text_pedagogical_review_with_scoped_closure",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewScope": "Previous finish_human_review_a worker reported full48 PLAN/body read; closure worker directly reread13 changed units and checked metadata/links of48, not a fresh full48 scientific audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-full-a.md"
+    },
+    {
+      "id": "LING-04",
+      "title": "Өгүүлбэрийн бүтэц",
+      "path": "lessons/LING-04.md",
+      "sources": [
+        {
+          "name": "Essentials of Linguistics 2e",
+          "url": "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/chapter/phrases-structure-within-the-sentence/",
+          "section": "6.3, From words to phrases, constituent substitution",
+          "checkedDate": "2026-11-12"
+        },
+        {
+          "name": "Essentials of Linguistics 2e · 6.4 Constituency tests",
+          "url": "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/chapter/identifying-phrases-constituency-tests/",
+          "section": "Replacement tests; Answers to questions",
+          "checkedDate": "2026-11-13"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "reported_full_text_pedagogical_review_with_scoped_closure",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewScope": "Previous finish_human_review_a worker reported full48 PLAN/body read; closure worker directly reread13 changed units and checked metadata/links of48, not a fresh full48 scientific audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-full-a.md"
+    },
+    {
+      "id": "LING-05",
+      "title": "Утга ба нөхцөл",
+      "path": "lessons/LING-05.md",
+      "sources": [
+        {
+          "name": "UCLA Department of Linguistics",
+          "url": "https://linguistics.ucla.edu/undergraduate/what-is-linguistics/",
+          "section": "What is Linguistics; sub-fields phonetics, phonology, morphology, syntax, semantics",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "reported_full_text_pedagogical_review_with_scoped_closure",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewScope": "Previous finish_human_review_a worker reported full48 PLAN/body read; closure worker directly reread13 changed units and checked metadata/links of48, not a fresh full48 scientific audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-full-a.md"
+    },
+    {
+      "id": "LING-06",
+      "title": "Хэл эзэмших ба хэл–сэтгэхүйн холбоо",
+      "path": "lessons/LING-06.md",
+      "sources": [
+        {
+          "name": "OpenStax Psychology 2e",
+          "url": "https://openstax.org/books/psychology-2e/pages/7-2-language",
+          "section": "7.2, components of language; development; language/thinking",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "reported_full_text_pedagogical_review_with_scoped_closure",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewScope": "Previous finish_human_review_a worker reported full48 PLAN/body read; closure worker directly reread13 changed units and checked metadata/links of48, not a fresh full48 scientific audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-full-a.md"
+    },
+    {
+      "id": "LING-07",
+      "title": "Хэлний ялгаа, өөрчлөлт, хэрэглээ",
+      "path": "lessons/LING-07.md",
+      "sources": [
+        {
+          "name": "Essentials of Linguistics 2e",
+          "url": "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/chapter/2-1-language-and-identity/",
+          "section": "2.1, language use ба social identity-ийн тайлбар",
+          "checkedDate": "2026-11-12",
+          "lastRecheckedDate": "2026-11-13",
+          "recheckScope": "Selected canonical section only; original access date retained"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "reported_full_text_pedagogical_review_with_scoped_closure",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewScope": "Previous finish_human_review_a worker reported full48 PLAN/body read; closure worker directly reread13 changed units and checked metadata/links of48, not a fresh full48 scientific audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-full-a.md"
+    },
+    {
+      "id": "LING-08",
+      "title": "Нэгдсэн бүтээл ба хамгаалалт",
+      "path": "lessons/LING-08.md",
+      "sources": [
+        {
+          "name": "Essentials of Linguistics 2e",
+          "url": "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/chapter/phrases-structure-within-the-sentence/",
+          "section": "6.3, From words to phrases, constituent substitution",
+          "checkedDate": "2026-11-12"
+        },
+        {
+          "name": "SEP · Indexicals",
+          "url": "https://plato.stanford.edu/entries/indexicals/",
+          "section": "Introduction; 1.1 context-sensitive reference; 4.4 Answering Machine Cases",
+          "checkedDate": "2026-11-13"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "reported_full_text_pedagogical_review_with_scoped_closure",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewScope": "Previous finish_human_review_a worker reported full48 PLAN/body read; closure worker directly reread13 changed units and checked metadata/links of48, not a fresh full48 scientific audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-full-a.md"
+    }
+  ]
+}

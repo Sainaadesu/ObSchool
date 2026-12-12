@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-12",
+  "requiredDbSuitePassed": true,
+  "browserPassed": true,
+  "actualDependencyFailure503Live200Recovery200": true,
+  "separateRestoreRowsConstraintsVersionPassed": true,
+  "dockerRuntime": false,
+  "linuxSystemdRuntime": false,
+  "hostedCi": false,
+  "output": ".qa\\36d5f7fe42334e44b1ed13c92c5329af"
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "Path": "C:\\Users\\sotgo\\full-stack\\learning\\course-quality-review\\implementation\\cloud-peer-62hs0gsq",
+    "Sddl": "O:S-1-5-21-1492813289-3112642800-11664063-1005G:S-1-5-21-1492813289-3112642800-11664063-513D:P(A;OICI;FA;;;OW)(A;OICI;FA;;;SY)(A;OICI;FA;;;BA)"
+  },
+  {
+    "Path": "C:\\Users\\sotgo\\full-stack\\learning\\course-quality-review\\implementation\\cloud-peer-62hs0gsq\\sqlite-new-run",
+    "Sddl": "O:S-1-5-21-1492813289-3112642800-11664063-1005G:S-1-5-21-1492813289-3112642800-11664063-513D:(A;OICIID;FA;;;SY)(A;OICIID;FA;;;BA)(A;OICIID;FA;;;OW)"
+  },
+  {
+    "Path": "C:\\Users\\sotgo\\full-stack\\learning\\course-quality-review\\implementation\\cloud-peer-62hs0gsq\\address.mjs",
+    "Sddl": "O:S-1-5-21-1492813289-3112642800-11664063-1005G:S-1-5-21-1492813289-3112642800-11664063-513D:(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;OW)"
+  },
+  {
+    "Path": "C:\\Users\\sotgo\\full-stack\\learning\\course-quality-review\\implementation\\cloud-peer-62hs0gsq\\contracts.mjs",
+    "Sddl": "O:S-1-5-21-1492813289-3112642800-11664063-1005G:S-1-5-21-1492813289-3112642800-11664063-513D:(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;OW)"
+  },
+  {
+    "Path": "C:\\Users\\sotgo\\full-stack\\learning\\course-quality-review\\implementation\\cloud-peer-62hs0gsq\\cost.mjs",
+    "Sddl": "O:S-1-5-21-1492813289-3112642800-11664063-1005G:S-1-5-21-1492813289-3112642800-11664063-513D:(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;OW)"
+  },
+  {
+    "Path": "C:\\Users\\sotgo\\full-stack\\learning\\course-quality-review\\implementation\\cloud-peer-62hs0gsq\\event_lab.py",
+    "Sddl": "O:S-1-5-21-1492813289-3112642800-11664063-1005G:S-1-5-21-1492813289-3112642800-11664063-513D:(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;OW)"
+  },
+  {
+    "Path": "C:\\Users\\sotgo\\full-stack\\learning\\course-quality-review\\implementation\\cloud-peer-62hs0gsq\\loopback.mjs",
+    "Sddl": "O:S-1-5-21-1492813289-3112642800-11664063-1005G:S-1-5-21-1492813289-3112642800-11664063-513D:(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;OW)"
+  },
+  {
+    "Path": "C:\\Users\\sotgo\\full-stack\\learning\\course-quality-review\\implementation\\cloud-peer-62hs0gsq\\snapshot.mjs",
+    "Sddl": "O:S-1-5-21-1492813289-3112642800-11664063-1005G:S-1-5-21-1492813289-3112642800-11664063-513D:(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;OW)"
+  },
+  {
+    "Path": "C:\\Users\\sotgo\\full-stack\\learning\\course-quality-review\\implementation\\cloud-peer-62hs0gsq\\sqlite-new-run\\ledger.sqlite3",
+    "Sddl": "O:S-1-5-21-1492813289-3112642800-11664063-1005G:S-1-5-21-1492813289-3112642800-11664063-513D:(A;ID;FA;;;SY)(A;ID;FA;;;BA)(A;ID;FA;;;OW)"
+  }
+]

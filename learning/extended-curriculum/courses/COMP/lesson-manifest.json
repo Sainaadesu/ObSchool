@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "course": "COMP",
+  "preparedOn": "2026-11-12",
+  "lessonCount": 10,
+  "lessons": [
+    {
+      "id": "COMP-01",
+      "unitId": "COMP-01",
+      "title": "Хэл, хөрвүүлэлт, ажиллуулалт",
+      "path": "learning/extended-curriculum/courses/COMP/lessons/COMP-01.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "LLVM Kaleidoscope 1",
+          "url": "https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/LangImpl01.html",
+          "section": "1.1 The Kaleidoscope Language; 1.2 The Lexer",
+          "scope": "хэлний оролт болон token таних механизмын текст; C++ кодыг ажиллуулаагүй"
+        },
+        {
+          "title": "LLVM Kaleidoscope 2",
+          "url": "https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/LangImpl02.html",
+          "section": "2.2 AST; 2.3 Parser Basics; 2.5 Binary Expression Parsing",
+          "scope": "мод ба precedence parsing-ийн бүтэц; өөрийн grammar нь доорх сургалтын сонголт"
+        }
+      ],
+      "runtimeScope": "2026-11-13-нд багшийн mini_language.py-ийн lexer → parser → interpreter → stack IR/VM → constant folding зам, буруу syntax/name/type/AST/IR болон input хадгалах тестийг бодитоор ажиллуулав. Энэ нь COMP-01–06,08-ийн хязгаарласан арифметик жишээ; source-span static checker, branch/function/native backend-ийг бүрэн хэрэгжүүлээгүй. C/LLVM IR/main эх ба команд бэлэн, native compile/link/runtime acceptance хүлээгдэнэ.",
+      "plannedArtifact": "Хэлний зөвшөөрөх/татгалзах 6 оролт, хүлээх утга, pipeline зураг",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "COMP-02",
+      "unitId": "COMP-02",
+      "title": "Lexing, байрлалтай алдаа",
+      "path": "learning/extended-curriculum/courses/COMP/lessons/COMP-02.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "LLVM Kaleidoscope 1",
+          "url": "https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/LangImpl01.html",
+          "section": "1.1 The Kaleidoscope Language; 1.2 The Lexer",
+          "scope": "хэлний оролт болон token таних механизмын текст; C++ кодыг ажиллуулаагүй"
+        }
+      ],
+      "runtimeScope": "2026-11-13-нд багшийн mini_language.py-ийн lexer → parser → interpreter → stack IR/VM → constant folding зам, буруу syntax/name/type/AST/IR болон input хадгалах тестийг бодитоор ажиллуулав. Энэ нь COMP-01–06,08-ийн хязгаарласан арифметик жишээ; source-span static checker, branch/function/native backend-ийг бүрэн хэрэгжүүлээгүй. C/LLVM IR/main эх ба команд бэлэн, native compile/link/runtime acceptance хүлээгдэнэ.",
+      "plannedArtifact": "Токенчлол, үл мэдэгдэх тэмдэгтийн мөр/баганын тест",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "COMP-03",
+      "unitId": "COMP-03",
+      "title": "Grammar, precedence, parsing",
+      "path": "learning/extended-curriculum/courses/COMP/lessons/COMP-03.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "LLVM Kaleidoscope 2",
+          "url": "https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/LangImpl02.html",
+          "section": "2.2 AST; 2.3 Parser Basics; 2.5 Binary Expression Parsing",
+          "scope": "мод ба precedence parsing-ийн бүтэц; өөрийн grammar нь доорх сургалтын сонголт"
+        }
+      ],
+      "runtimeScope": "2026-11-13-нд багшийн mini_language.py-ийн lexer → parser → interpreter → stack IR/VM → constant folding зам, буруу syntax/name/type/AST/IR болон input хадгалах тестийг бодитоор ажиллуулав. Энэ нь COMP-01–06,08-ийн хязгаарласан арифметик жишээ; source-span static checker, branch/function/native backend-ийг бүрэн хэрэгжүүлээгүй. C/LLVM IR/main эх ба команд бэлэн, native compile/link/runtime acceptance хүлээгдэнэ.",
+      "plannedArtifact": "Жижиг grammar, recursive-descent parser, буруу хаалтын онош",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "COMP-04",
+      "unitId": "COMP-04",
+      "title": "AST ба семантикийн шалгалт",
+      "path": "learning/extended-curriculum/courses/COMP/lessons/COMP-04.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "LLVM Kaleidoscope 2",
+          "url": "https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/LangImpl02.html",
+          "section": "2.2 AST; 2.3 Parser Basics; 2.5 Binary Expression Parsing",
+          "scope": "мод ба precedence parsing-ийн бүтэц; өөрийн grammar нь доорх сургалтын сонголт"
+        },
+        {
+          "title": "LLVM Kaleidoscope 3",
+          "url": "https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/LangImpl03.html",
+          "section": "3.2 Code Generation Setup; 3.3 Expression Code Generation; 3.4 Function Code Generation",
+          "scope": "AST→LLVM IR ба named values; манай stack IR нь LLVM IR биш"
+        }
+      ],
+      "runtimeScope": "2026-11-13-нд багшийн mini_language.py-ийн lexer → parser → interpreter → stack IR/VM → constant folding зам, буруу syntax/name/type/AST/IR болон input хадгалах тестийг бодитоор ажиллуулав. Энэ нь COMP-01–06,08-ийн хязгаарласан арифметик жишээ; source-span static checker, branch/function/native backend-ийг бүрэн хэрэгжүүлээгүй. C/LLVM IR/main эх ба команд бэлэн, native compile/link/runtime acceptance хүлээгдэнэ.",
+      "plannedArtifact": "Нэр олдохгүй, төрөл зөрөх кейсийг AST-ээс илрүүлэх",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "COMP-05",
+      "unitId": "COMP-05",
+      "title": "Reference interpreter ба runtime",
+      "path": "learning/extended-curriculum/courses/COMP/lessons/COMP-05.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "LLVM Kaleidoscope 3",
+          "url": "https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/LangImpl03.html",
+          "section": "3.2 Code Generation Setup; 3.3 Expression Code Generation; 3.4 Function Code Generation",
+          "scope": "AST→LLVM IR ба named values; манай stack IR нь LLVM IR биш"
+        }
+      ],
+      "runtimeScope": "2026-11-13-нд багшийн mini_language.py-ийн lexer → parser → interpreter → stack IR/VM → constant folding зам, буруу syntax/name/type/AST/IR болон input хадгалах тестийг бодитоор ажиллуулав. Энэ нь COMP-01–06,08-ийн хязгаарласан арифметик жишээ; source-span static checker, branch/function/native backend-ийг бүрэн хэрэгжүүлээгүй. C/LLVM IR/main эх ба команд бэлэн, native compile/link/runtime acceptance хүлээгдэнэ.",
+      "plannedArtifact": "Тайлбарлагч, scope ба overflow/тоо бодлогын бичмэл дүрэм",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "COMP-06",
+      "unitId": "COMP-06",
+      "title": "Завсрын дүрслэл, code generation",
+      "path": "learning/extended-curriculum/courses/COMP/lessons/COMP-06.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "LLVM Kaleidoscope 3",
+          "url": "https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/LangImpl03.html",
+          "section": "3.2 Code Generation Setup; 3.3 Expression Code Generation; 3.4 Function Code Generation",
+          "scope": "AST→LLVM IR ба named values; манай stack IR нь LLVM IR биш"
+        }
+      ],
+      "runtimeScope": "2026-11-13-нд багшийн mini_language.py-ийн lexer → parser → interpreter → stack IR/VM → constant folding зам, буруу syntax/name/type/AST/IR болон input хадгалах тестийг бодитоор ажиллуулав. Энэ нь COMP-01–06,08-ийн хязгаарласан арифметик жишээ; source-span static checker, branch/function/native backend-ийг бүрэн хэрэгжүүлээгүй. C/LLVM IR/main эх ба команд бэлэн, native compile/link/runtime acceptance хүлээгдэнэ.",
+      "plannedArtifact": "AST → хязгаарласан IR; interpreter-тай ижил гаралтын тест",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "COMP-07",
+      "unitId": "COMP-07",
+      "title": "Control flow, function call",
+      "path": "learning/extended-curriculum/courses/COMP/lessons/COMP-07.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "LLVM Kaleidoscope 3",
+          "url": "https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/LangImpl03.html",
+          "section": "3.2 Code Generation Setup; 3.3 Expression Code Generation; 3.4 Function Code Generation",
+          "scope": "AST→LLVM IR ба named values; манай stack IR нь LLVM IR биш"
+        }
+      ],
+      "runtimeScope": "2026-11-13-нд багшийн mini_language.py-ийн lexer → parser → interpreter → stack IR/VM → constant folding зам, буруу syntax/name/type/AST/IR болон input хадгалах тестийг бодитоор ажиллуулав. Энэ нь COMP-01–06,08-ийн хязгаарласан арифметик жишээ; source-span static checker, branch/function/native backend-ийг бүрэн хэрэгжүүлээгүй. C/LLVM IR/main эх ба команд бэлэн, native compile/link/runtime acceptance хүлээгдэнэ.",
+      "plannedArtifact": "Branch/function-ий нэг боломж, аль зам биелэх trace",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "COMP-08",
+      "unitId": "COMP-08",
+      "title": "Optimization ба утга хадгалах",
+      "path": "learning/extended-curriculum/courses/COMP/lessons/COMP-08.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "LLVM Kaleidoscope 3",
+          "url": "https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/LangImpl03.html",
+          "section": "3.2 Code Generation Setup; 3.3 Expression Code Generation; 3.4 Function Code Generation",
+          "scope": "AST→LLVM IR ба named values; манай stack IR нь LLVM IR биш"
+        }
+      ],
+      "runtimeScope": "2026-11-13-нд багшийн mini_language.py-ийн lexer → parser → interpreter → stack IR/VM → constant folding зам, буруу syntax/name/type/AST/IR болон input хадгалах тестийг бодитоор ажиллуулав. Энэ нь COMP-01–06,08-ийн хязгаарласан арифметик жишээ; source-span static checker, branch/function/native backend-ийг бүрэн хэрэгжүүлээгүй. C/LLVM IR/main эх ба команд бэлэн, native compile/link/runtime acceptance хүлээгдэнэ.",
+      "plannedArtifact": "Нэг жижиг pass, тэнцүү/тэнцүү бусын эсрэг жишээ",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "COMP-09",
+      "unitId": "COMP-09",
+      "title": "Object, linker, native executable",
+      "path": "learning/extended-curriculum/courses/COMP/lessons/COMP-09.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "LLVM Kaleidoscope 8",
+          "url": "https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/LangImpl08.html",
+          "section": "8.2 Choosing a target; 8.3 Emitting Object Code; 8.4 Putting It All Together",
+          "scope": "target/object/linking-ийн явц; native toolchain-ийг энэ бэлтгэлээр суулгаж ажиллуулаагүй"
+        },
+        {
+          "title": "Clang command guide",
+          "url": "https://clang.llvm.org/docs/CommandGuide/clang.html",
+          "section": "Description; Stage Selection Options; -S, -c, -emit-llvm",
+          "checkedOn": "2026-11-13",
+          "scope": "Command stages/flags re-opened; local native toolchain not present"
+        }
+      ],
+      "runtimeScope": "2026-11-13-нд багшийн mini_language.py-ийн lexer → parser → interpreter → stack IR/VM → constant folding зам, буруу syntax/name/type/AST/IR болон input хадгалах тестийг бодитоор ажиллуулав. Энэ нь COMP-01–06,08-ийн хязгаарласан арифметик жишээ; source-span static checker, branch/function/native backend-ийг бүрэн хэрэгжүүлээгүй. C/LLVM IR/main эх ба команд бэлэн, native compile/link/runtime acceptance хүлээгдэнэ.",
+      "plannedArtifact": "Тохирсон LLVM орчинд нэг илэрхийллийг object→executable болгосон команд/гаралт; боломжгүй бол энэ шалгуур хүлээгдэнэ",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "COMP-10",
+      "unitId": "COMP-10",
+      "title": "Нэгдсэн хөрвүүлэгч ба хамгаалалт",
+      "path": "learning/extended-curriculum/courses/COMP/lessons/COMP-10.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "LLVM Kaleidoscope 1",
+          "url": "https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/LangImpl01.html",
+          "section": "1.1 The Kaleidoscope Language; 1.2 The Lexer",
+          "scope": "хэлний оролт болон token таних механизмын текст; C++ кодыг ажиллуулаагүй"
+        },
+        {
+          "title": "LLVM Kaleidoscope 2",
+          "url": "https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/LangImpl02.html",
+          "section": "2.2 AST; 2.3 Parser Basics; 2.5 Binary Expression Parsing",
+          "scope": "мод ба precedence parsing-ийн бүтэц; өөрийн grammar нь доорх сургалтын сонголт"
+        },
+        {
+          "title": "LLVM Kaleidoscope 3",
+          "url": "https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/LangImpl03.html",
+          "section": "3.2 Code Generation Setup; 3.3 Expression Code Generation; 3.4 Function Code Generation",
+          "scope": "AST→LLVM IR ба named values; манай stack IR нь LLVM IR биш"
+        },
+        {
+          "title": "LLVM Kaleidoscope 8",
+          "url": "https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/LangImpl08.html",
+          "section": "8.2 Choosing a target; 8.3 Emitting Object Code; 8.4 Putting It All Together",
+          "scope": "target/object/linking-ийн явц; native toolchain-ийг энэ бэлтгэлээр суулгаж ажиллуулаагүй"
+        }
+      ],
+      "runtimeScope": "2026-11-13-нд багшийн mini_language.py-ийн lexer → parser → interpreter → stack IR/VM → constant folding зам, буруу syntax/name/type/AST/IR болон input хадгалах тестийг бодитоор ажиллуулав. Энэ нь COMP-01–06,08-ийн хязгаарласан арифметик жишээ; source-span static checker, branch/function/native backend-ийг бүрэн хэрэгжүүлээгүй. C/LLVM IR/main эх ба команд бэлэн, native compile/link/runtime acceptance хүлээгдэнэ.",
+      "plannedArtifact": "Хэлний spec, бүтээл, regression, өөрчилсөн ажил, хожмын дахин тайлбар",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    }
+  ],
+  "learnerProgressChanged": false,
+  "reviewedOn": "2026-11-13",
+  "verificationReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+}

@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-14",
+  "scope": "author static file/id/link checks; separate editorial review by another author is integrated by root",
+  "course": "THINK",
+  "markdownFiles": 14,
+  "lessons": 8,
+  "localMarkdownLinks": 87,
+  "errors": [],
+  "sha256": {
+    "BUILD_STATUS.md": "053091ae217d70104efd6f76f68b78d6e13fe71f46d8ee011a9395438c7e0ec8",
+    "CHECKPOINT.md": "daf2bc6bbd680ddc6269264d3f530009a31d05391c284e5fdbaa3a4de5ebc7c5",
+    "lessons\\THINK-01.md": "8de86cd104600c337118bcb016b60dd1d0c2c297135a4c0d1a237f1f16073ea1",
+    "lessons\\THINK-02.md": "c1a3f9a981a1c4132d47eb42aeffcc9a42630b6031b6cabe82cd811f1daac97d",
+    "lessons\\THINK-03.md": "d7f526166107f32684cd13073e12e466018cfc59554d7ce995ba553ff2a94a5b",
+    "lessons\\THINK-04.md": "4965776b9e89870e510d9d98cde57d7cc9f9d11daf1584876d2b4ca94658d600",
+    "lessons\\THINK-05.md": "d5d965f2c2c66d5f940b9c170797912e168335c612106b02e357a49612950d85",
+    "lessons\\THINK-06.md": "a1ae8908b37a8c630ee77f43074cde38aa517f8eabcf363612ca449e555b94b0",
+    "lessons\\THINK-07.md": "9ea18eab52974be0301e9c0d6b0e1bffdca97504d2daaaf5556c5b2cc8f7ebdc",
+    "lessons\\THINK-08.md": "1c6d7c5dc6829f56ef77dcda27fde72dace4f103686a0cd11184729da71802c6",
+    "PLAN.md": "2257200f57f1f01d30ad75c8c20828af5718a10e248b373e86bd4eaea2182794",
+    "README.md": "f167d1df1b68acf72a47c313e10fac40bbe01d34f0a6f479ddf2c7b3053b091d",
+    "SESSIONS.md": "b5f12173164e160e7e817816346bc4434b57f799bc8ddcbff989053fe45b1e55",
+    "SOURCES.md": "0a05cc9fb0430e4f140e5fa94020a6765343634a3e2e0367dbff60dc49f9c2e2"
+  },
+  "notVerified": [
+    "learner mastery",
+    "native Obsidian",
+    "live case runtime",
+    "delayed retention"
+  ]
+}

@@ -1,0 +1,564 @@
+{
+  "plan": "ROADMAP 2.0",
+  "scope": "C00-C13 and A01-A04; elective branches excluded",
+  "units": [
+    {
+      "id": "C00-01",
+      "module": "C00",
+      "path": "lessons/C00/C00-01.md",
+      "roadmap_scope": "Эхлэх түвшнээ бодит ажлаар тогтоох",
+      "checkpoint": "lessons/C00/CHECKPOINT.md",
+      "example_setup": "examples/C00/README.md",
+      "sessions": "lessons/C00/SESSIONS.md#c00-01"
+    },
+    {
+      "id": "C01-01",
+      "module": "C01",
+      "path": "lessons/C01/C01-01.md",
+      "roadmap_scope": "CPU/RAM/disk, program/process, файл/зам, UTF-8; програмын оролт ба хадгалалт",
+      "checkpoint": "lessons/C01/CHECKPOINT.md",
+      "example_setup": "examples/C01/README.md",
+      "sessions": "lessons/C01/SESSIONS.md#c01-01"
+    },
+    {
+      "id": "C01-02",
+      "module": "C01",
+      "path": "lessons/C01/C01-02.md",
+      "roadmap_scope": "editor, PowerShell, command/argument, PATH/env, exit status; Python ба тусгаарласан dependency",
+      "checkpoint": "lessons/C01/CHECKPOINT.md",
+      "example_setup": "examples/C01/README.md",
+      "sessions": "lessons/C01/SESSIONS.md#c01-02"
+    },
+    {
+      "id": "C01-03",
+      "module": "C01",
+      "path": "lessons/C01/C01-03.md",
+      "roadmap_scope": "Git diff/commit/branch, сэргээх, `.gitignore`, README; AI hint ба өөрчлөлтийг шалгах",
+      "checkpoint": "lessons/C01/CHECKPOINT.md",
+      "example_setup": "examples/C01/README.md",
+      "sessions": "lessons/C01/SESSIONS.md#c01-03"
+    },
+    {
+      "id": "C02-01",
+      "module": "C02",
+      "path": "lessons/C02/C02-01.md",
+      "roadmap_scope": "value/type, condition/loop/function/scope; асуудлыг оролт/гаралт ба жижиг алхамд задлах",
+      "checkpoint": "lessons/C02/CHECKPOINT.md",
+      "example_setup": "examples/C02/README.md",
+      "sessions": "lessons/C02/SESSIONS.md#c02-01"
+    },
+    {
+      "id": "C02-02",
+      "module": "C02",
+      "path": "lessons/C02/C02-02.md",
+      "roadmap_scope": "list/dict/set, reference/copy, module, CSV/JSON/file, exception; гаднын өгөгдөл шалгах",
+      "checkpoint": "lessons/C02/CHECKPOINT.md",
+      "example_setup": "examples/C02/README.md",
+      "sessions": "lessons/C02/SESSIONS.md#c02-02"
+    },
+    {
+      "id": "C02-03",
+      "module": "C02",
+      "path": "lessons/C02/C02-03.md",
+      "roadmap_scope": "debugger, pytest, valid/invalid/empty, test-first засвар; CLI argument, log, давтан ажиллуулах",
+      "checkpoint": "lessons/C02/CHECKPOINT.md",
+      "example_setup": "examples/C02/README.md",
+      "sessions": "lessons/C02/SESSIONS.md#c02-03"
+    },
+    {
+      "id": "C03-01",
+      "module": "C03",
+      "path": "lessons/C03/C03-01.md",
+      "roadmap_scope": "логик, олонлог, функц, invariant буюу алхам бүрд хадгалах дүрэм; тоолох/хувь/нийлбэр; Big O-г үйлдлийн тоогоор байгуулах",
+      "checkpoint": "lessons/C03/CHECKPOINT.md",
+      "example_setup": "examples/C03/README.md",
+      "sessions": "lessons/C03/SESSIONS.md#c03-01"
+    },
+    {
+      "id": "C03-02",
+      "module": "C03",
+      "path": "lessons/C03/C03-02.md",
+      "roadmap_scope": "list/hash map/set/stack/queue; linear/binary search, sorting, recursion; сонголтын өртөг",
+      "checkpoint": "lessons/C03/CHECKPOINT.md",
+      "example_setup": "examples/C03/README.md",
+      "sessions": "lessons/C03/SESSIONS.md#c03-02"
+    },
+    {
+      "id": "C03-03",
+      "module": "C03",
+      "path": "lessons/C03/C03-03.md",
+      "roadmap_scope": "мод/граф, dependency, BFS/DFS; зөв байдлыг тестээр, хурдыг хэмжилтээр харьцуулах",
+      "checkpoint": "lessons/C03/CHECKPOINT.md",
+      "example_setup": "examples/C03/README.md",
+      "sessions": "lessons/C03/SESSIONS.md#c03-03"
+    },
+    {
+      "id": "C04-01",
+      "module": "C04",
+      "path": "lessons/C04/C04-01.md",
+      "roadmap_scope": "process/thread-ийн эхний ялгаа, memory/file I/O, permission, blocking/concurrency, resource цэвэрлэх",
+      "checkpoint": "lessons/C04/CHECKPOINT.md",
+      "example_setup": "examples/C04/README.md",
+      "sessions": "lessons/C04/SESSIONS.md#c04-01"
+    },
+    {
+      "id": "C04-02",
+      "module": "C04",
+      "path": "lessons/C04/C04-02.md",
+      "roadmap_scope": "IP/port/DNS/TCP/TLS, HTTP method/status/header, JSON; хүсэлт client-ээс server хүрэх",
+      "checkpoint": "lessons/C04/CHECKPOINT.md",
+      "example_setup": "examples/C04/README.md",
+      "sessions": "lessons/C04/SESSIONS.md#c04-02"
+    },
+    {
+      "id": "C04-03",
+      "module": "C04",
+      "path": "lessons/C04/C04-03.md",
+      "roadmap_scope": "process/log/port оношлох; connection failure, timeout, HTTP алдаа, буруу өгөгдлийг ялгах",
+      "checkpoint": "lessons/C04/CHECKPOINT.md",
+      "example_setup": "examples/C04/README.md",
+      "sessions": "lessons/C04/SESSIONS.md#c04-03"
+    },
+    {
+      "id": "C05-01",
+      "module": "C05",
+      "path": "lessons/C05/C05-01.md",
+      "roadmap_scope": "table/row/key/type/NULL, SELECT/filter/sort, aggregate/JOIN; асуултаа энгийн хэлээр бичих",
+      "checkpoint": "lessons/C05/CHECKPOINT.md",
+      "example_setup": "examples/C05/README.md",
+      "sessions": "lessons/C05/SESSIONS.md#c05-01"
+    },
+    {
+      "id": "C05-02",
+      "module": "C05",
+      "path": "lessons/C05/C05-02.md",
+      "roadmap_scope": "relationship/normalization, UNIQUE/FK/CHECK, transaction; atomicity ба concurrency-г ялгах",
+      "checkpoint": "lessons/C05/CHECKPOINT.md",
+      "example_setup": "examples/C05/README.md",
+      "sessions": "lessons/C05/SESSIONS.md#c05-02"
+    },
+    {
+      "id": "C05-03",
+      "module": "C05",
+      "path": "lessons/C05/C05-03.md",
+      "roadmap_scope": "parameterized query, index/EXPLAIN-ийн эхлэл, migration, backup ба тусдаа санд restore",
+      "checkpoint": "lessons/C05/CHECKPOINT.md",
+      "example_setup": "examples/C05/README.md",
+      "sessions": "lessons/C05/SESSIONS.md#c05-03"
+    },
+    {
+      "id": "C06-01",
+      "module": "C06",
+      "path": "lessons/C06/C06-01.md",
+      "roadmap_scope": "pandas filtering/join/grouping; missing/duplicate/type/timezone; spreadsheet-ийн ижил үйлдэлтэй харьцуулах",
+      "checkpoint": "lessons/C06/CHECKPOINT.md",
+      "example_setup": "examples/C06/README.md",
+      "sessions": "lessons/C06/SESSIONS.md#c06-01"
+    },
+    {
+      "id": "C06-02",
+      "module": "C06",
+      "path": "lessons/C06/C06-02.md",
+      "roadmap_scope": "mean/median, тархалт, хувь/хуваарь, probability/conditional probability-ийн эхлэл; sample/bias, correlation/causation",
+      "checkpoint": "lessons/C06/CHECKPOINT.md",
+      "example_setup": "examples/C06/README.md",
+      "sessions": "lessons/C06/SESSIONS.md#c06-02"
+    },
+    {
+      "id": "C06-03",
+      "module": "C06",
+      "path": "lessons/C06/C06-03.md",
+      "roadmap_scope": "график, тайлангийн асуулт/хязгаар, reproducible script; өгөгдлийн эх/ашиглах зөвшөөрөл/license/attribution; train/test ба leakage-ийн ойлголтын эхлэл",
+      "checkpoint": "lessons/C06/CHECKPOINT.md",
+      "example_setup": "examples/C06/README.md",
+      "sessions": "lessons/C06/SESSIONS.md#c06-03"
+    },
+    {
+      "id": "C06-04",
+      "module": "C06",
+      "path": "lessons/C06/C06-04.md",
+      "roadmap_scope": "Нэг эхээс нэр/нэгж/n/missing тайлбартай хоёр график PNG/SVG экспортлох",
+      "checkpoint": "lessons/C06/CHECKPOINT.md",
+      "example_setup": "examples/C06/quality-bridge/README.md",
+      "sessions": "lessons/C06/SESSIONS.md#c06-04"
+    },
+    {
+      "id": "C07-01",
+      "module": "C07",
+      "path": "lessons/C07/C07-01.md",
+      "roadmap_scope": "батлагдаагүй HTML/CSS, form/label, responsive/keyboard/focus; хэрэглэгчийн ажлаас дэлгэц гаргах",
+      "checkpoint": "lessons/C07/CHECKPOINT.md",
+      "example_setup": "examples/C07/README.md",
+      "sessions": "lessons/C07/SESSIONS.md#c07-01"
+    },
+    {
+      "id": "C07-02",
+      "module": "C07",
+      "path": "lessons/C07/C07-02.md",
+      "roadmap_scope": "JS/module/DOM/event, Promise/fetch, loading/error/empty; Python-оос ялгаатай behavior",
+      "checkpoint": "lessons/C07/CHECKPOINT.md",
+      "example_setup": "examples/C07/README.md",
+      "sessions": "lessons/C07/SESSIONS.md#c07-02"
+    },
+    {
+      "id": "C07-03",
+      "module": "C07",
+      "path": "lessons/C07/C07-03.md",
+      "roadmap_scope": "TypeScript/narrowing, unknown ба runtime validation; build/toolchain, browser vs Node",
+      "checkpoint": "lessons/C07/CHECKPOINT.md",
+      "example_setup": "examples/C07/README.md",
+      "sessions": "lessons/C07/SESSIONS.md#c07-03"
+    },
+    {
+      "id": "C07-04",
+      "module": "C07",
+      "path": "lessons/C07/C07-04.md",
+      "roadmap_scope": "Оношлогоонд дутсан HTML/CSS/JS суурийг сонгон нөхөх",
+      "checkpoint": "lessons/C07/CHECKPOINT.md",
+      "example_setup": "examples/C07/quality-bridge/README.md",
+      "sessions": "lessons/C07/SESSIONS.md#c07-04"
+    },
+    {
+      "id": "C08-01",
+      "module": "C08",
+      "path": "lessons/C08/C08-01.md",
+      "roadmap_scope": "FastAPI request/response/validation/status/error/dependency; async ба blocking ялгаа",
+      "checkpoint": "lessons/C08/CHECKPOINT.md",
+      "example_setup": "examples/C08/README.md",
+      "sessions": "lessons/C08/SESSIONS.md#c08-01"
+    },
+    {
+      "id": "C08-02",
+      "module": "C08",
+      "path": "lessons/C08/C08-02.md",
+      "roadmap_scope": "PostgreSQL connection/pool, parameterized SQL, transaction/migration, API гэрээ; хариу тасарсан үеийн үр дүн",
+      "checkpoint": "lessons/C08/CHECKPOINT.md",
+      "example_setup": "examples/C08/README.md",
+      "sessions": "lessons/C08/SESSIONS.md#c08-02"
+    },
+    {
+      "id": "C08-03",
+      "module": "C08",
+      "path": "lessons/C08/C08-03.md",
+      "roadmap_scope": "таних ба эрх шалгах, server-side permission, secret, session/token сонголт; хоёр хэрэглэгчийн тест",
+      "checkpoint": "lessons/C08/CHECKPOINT.md",
+      "example_setup": "examples/C08/README.md",
+      "sessions": "lessons/C08/SESSIONS.md#c08-03"
+    },
+    {
+      "id": "C08-04",
+      "module": "C08",
+      "path": "lessons/C08/C08-04.md",
+      "roadmap_scope": "Password login→persistent registry/revoke/throttle→owner deny. Generic error, cookie-only deny, expiry, logout replay, ижил key-тэй restart, account/IP rollback, өөр owner deny ба secret-safe startup/response-ийг тайлбарлаж тестлэнэ.",
+      "checkpoint": "lessons/C08/CHECKPOINT.md",
+      "example_setup": "examples/C08/quality-bridge/README.md",
+      "sessions": "lessons/C08/SESSIONS.md#c08-04"
+    },
+    {
+      "id": "C09-01",
+      "module": "C09",
+      "path": "lessons/C09/C09-01.md",
+      "roadmap_scope": "component/props/state/form; нэг утга өөрчлөгдөхөөс ойлголт байгуулах",
+      "checkpoint": "lessons/C09/CHECKPOINT.md",
+      "example_setup": "examples/C09/README.md",
+      "sessions": "lessons/C09/SESSIONS.md#c09-01"
+    },
+    {
+      "id": "C09-02",
+      "module": "C09",
+      "path": "lessons/C09/C09-02.md",
+      "roadmap_scope": "API/routing/loading/error/empty, stale response/cleanup; client-д secret байхгүй",
+      "checkpoint": "lessons/C09/CHECKPOINT.md",
+      "example_setup": "examples/C09/README.md",
+      "sessions": "lessons/C09/SESSIONS.md#c09-02"
+    },
+    {
+      "id": "C09-03",
+      "module": "C09",
+      "path": "lessons/C09/C09-03.md",
+      "roadmap_scope": "accessibility, component test, хоёр хэрэглэгчийн бүтэн урсгал, шинэ шаардлага",
+      "checkpoint": "lessons/C09/CHECKPOINT.md",
+      "example_setup": "examples/C09/README.md",
+      "sessions": "lessons/C09/SESSIONS.md#c09-03"
+    },
+    {
+      "id": "C09-04",
+      "module": "C09",
+      "path": "lessons/C09/C09-04.md",
+      "roadmap_scope": "URL, deep link, Back/Forward, filter ба user-change/late-response төлөв",
+      "checkpoint": "lessons/C09/CHECKPOINT.md",
+      "example_setup": "examples/C09/quality-bridge/README.md",
+      "sessions": "lessons/C09/SESSIONS.md#c09-04"
+    },
+    {
+      "id": "C10-01",
+      "module": "C10",
+      "path": "lessons/C10/C10-01.md",
+      "roadmap_scope": "unit/integration/E2E, fixture/isolation, CI-д давтагдах тест; coverage ба шалгаагүй эрсдэлийг ялгах",
+      "checkpoint": "lessons/C10/CHECKPOINT.md",
+      "example_setup": "examples/C10/README.md",
+      "sessions": "lessons/C10/SESSIONS.md#c10-01"
+    },
+    {
+      "id": "C10-02",
+      "module": "C10",
+      "path": "lessons/C10/C10-02.md",
+      "roadmap_scope": "validation, injection/XSS, auth/authorization, session/CSRF, secret/dependency, least privilege; threat model",
+      "checkpoint": "lessons/C10/CHECKPOINT.md",
+      "example_setup": "examples/C10/README.md",
+      "sessions": "lessons/C10/SESSIONS.md#c10-02"
+    },
+    {
+      "id": "C10-03",
+      "module": "C10",
+      "path": "lessons/C10/C10-03.md",
+      "roadmap_scope": "review/refactor, schema/API өөрчлөлт, regression; тасалдал/буруу өгөгдлийн ойлгомжтой алдаа",
+      "checkpoint": "lessons/C10/CHECKPOINT.md",
+      "example_setup": "examples/C10/README.md",
+      "sessions": "lessons/C10/SESSIONS.md#c10-03"
+    },
+    {
+      "id": "C11-01",
+      "module": "C11",
+      "path": "lessons/C11/C11-01.md",
+      "roadmap_scope": "Linux shell/file/permission/process/service/env/log, DNS/TLS/proxy; PowerShell-оос ялгааг нэрлэх",
+      "checkpoint": "lessons/C11/CHECKPOINT.md",
+      "example_setup": "examples/C11/README.md",
+      "sessions": "lessons/C11/SESSIONS.md#c11-01"
+    },
+    {
+      "id": "C11-02",
+      "module": "C11",
+      "path": "lessons/C11/C11-02.md",
+      "roadmap_scope": "image/container/volume, Docker Compose, build/config, GitHub Actions CI; давтагдах орчин",
+      "checkpoint": "lessons/C11/CHECKPOINT.md",
+      "example_setup": "examples/C11/README.md",
+      "sessions": "lessons/C11/SESSIONS.md#c11-02"
+    },
+    {
+      "id": "C11-03",
+      "module": "C11",
+      "path": "lessons/C11/C11-03.md",
+      "roadmap_scope": "deploy/health/log/metric, backup/restore, migration/rollback; resource/үнэ, incident тэмдэглэл",
+      "checkpoint": "lessons/C11/CHECKPOINT.md",
+      "example_setup": "examples/C11/README.md",
+      "sessions": "lessons/C11/SESSIONS.md#c11-03"
+    },
+    {
+      "id": "C11-04",
+      "module": "C11",
+      "path": "lessons/C11/C11-04.md",
+      "roadmap_scope": "Linux user service-ийн бодит start/stop, user/path/env, config ба permission failure, journal diagnosis, scoped recovery/HTTP200. Linux runtime байхгүйг Windows fixture PASS-аар орлуулахгүй.",
+      "checkpoint": "lessons/C11/CHECKPOINT.md",
+      "example_setup": "examples/C11/quality-bridge/README.md",
+      "sessions": "lessons/C11/SESSIONS.md#c11-04"
+    },
+    {
+      "id": "C11-05",
+      "module": "C11",
+      "path": "lessons/C11/C11-05.md",
+      "roadmap_scope": "Actual app SQL, narrowly limited role, fail-safe versioned migration, readiness/dependency recovery, no-skip DB/browser gate, шинэ target ordered data/constraint/version restore. Docker/Linux/hosted CI runtime pending бол түүнийг PASS гэж үзэхгүй.",
+      "checkpoint": "lessons/C11/CHECKPOINT.md",
+      "example_setup": "examples/C11/quality-bridge/README.md",
+      "sessions": "lessons/C11/SESSIONS.md#c11-05"
+    },
+    {
+      "id": "C12-01",
+      "module": "C12",
+      "path": "lessons/C12/C12-01.md",
+      "roadmap_scope": "LLM-ийн ерөнхий механизм, context/тодорхойгүй хариу, prompt/source/privacy/hallucination; шалгах кейс",
+      "checkpoint": "lessons/C12/CHECKPOINT.md",
+      "example_setup": "examples/C12/README.md",
+      "sessions": "lessons/C12/SESSIONS.md#c12-01"
+    },
+    {
+      "id": "C12-02",
+      "module": "C12",
+      "path": "lessons/C12/C12-02.md",
+      "roadmap_scope": "нэг AI API, structured output, server-side key, timeout/retry/budget, хязгаарлагдсан эрх; prompt injection",
+      "checkpoint": "lessons/C12/CHECKPOINT.md",
+      "example_setup": "examples/C12/README.md",
+      "sessions": "lessons/C12/SESSIONS.md#c12-02"
+    },
+    {
+      "id": "C12-03",
+      "module": "C12",
+      "path": "lessons/C12/C12-03.md",
+      "roadmap_scope": "хүний хянасан хүлээгдэх үр дүнтэй 20–30 тогтмол сорил; зөв/буруу/татгалзах; дүрмийн baseline-тай чанар/хугацаа/зардал харьцуулах",
+      "checkpoint": "lessons/C12/CHECKPOINT.md",
+      "example_setup": "examples/C12/README.md",
+      "sessions": "lessons/C12/SESSIONS.md#c12-03"
+    },
+    {
+      "id": "C13-01",
+      "module": "C13",
+      "path": "lessons/C13/C13-01.md",
+      "roadmap_scope": "хэрэглэгчийн асуудал, acceptance criteria/scope, schema/API/UI, эрэмбэлэлт ба security/test төлөвлөгөө",
+      "checkpoint": "lessons/C13/CHECKPOINT.md",
+      "example_setup": "examples/C13/README.md",
+      "sessions": "lessons/C13/SESSIONS.md#c13-01"
+    },
+    {
+      "id": "C13-02",
+      "module": "C13",
+      "path": "lessons/C13/C13-02.md",
+      "roadmap_scope": "нэг бүтэн жижиг урсгал → үлдсэн боломж; branch/PR/review, өөрчлөгдсөн шаардлага, demo/шийдвэрийн тэмдэглэл",
+      "checkpoint": "lessons/C13/CHECKPOINT.md",
+      "example_setup": "examples/C13/README.md",
+      "sessions": "lessons/C13/SESSIONS.md#c13-02"
+    },
+    {
+      "id": "C13-03",
+      "module": "C13",
+      "path": "lessons/C13/C13-03.md",
+      "roadmap_scope": "test/runbook/demo, гэнэтийн шинэ шаардлага, өөрийн кодоо хамгаалах; ажилтай нотолгоогоо тулгах",
+      "checkpoint": "lessons/C13/CHECKPOINT.md",
+      "example_setup": "examples/C13/README.md",
+      "sessions": "lessons/C13/SESSIONS.md#c13-03"
+    },
+    {
+      "id": "A01-01",
+      "module": "A01",
+      "path": "lessons/A01/A01-01.md",
+      "roadmap_scope": "modular monolith, component/data boundary",
+      "checkpoint": "lessons/A01/CHECKPOINT.md",
+      "example_setup": "examples/A01/README.md",
+      "sessions": "lessons/A01/SESSIONS.md#a01-01"
+    },
+    {
+      "id": "A01-02",
+      "module": "A01",
+      "path": "lessons/A01/A01-02.md",
+      "roadmap_scope": "concurrency/isolation/idempotency",
+      "checkpoint": "lessons/A01/CHECKPOINT.md",
+      "example_setup": "examples/A01/README.md",
+      "sessions": "lessons/A01/SESSIONS.md#a01-02"
+    },
+    {
+      "id": "A01-03",
+      "module": "A01",
+      "path": "lessons/A01/A01-03.md",
+      "roadmap_scope": "query/load profiling, cache хэрэгцээ/хүчингүй болгох",
+      "checkpoint": "lessons/A01/CHECKPOINT.md",
+      "example_setup": "examples/A01/README.md",
+      "sessions": "lessons/A01/SESSIONS.md#a01-03"
+    },
+    {
+      "id": "A01-04",
+      "module": "A01",
+      "path": "lessons/A01/A01-04.md",
+      "roadmap_scope": "Хоёр бодит PostgreSQL connection: oversell, atomic receipt/replay/conflict, бүх transaction retry",
+      "checkpoint": "lessons/A01/CHECKPOINT.md",
+      "example_setup": "examples/A01/quality-bridge/README.md",
+      "sessions": "lessons/A01/SESSIONS.md#a01-04"
+    },
+    {
+      "id": "A02-01",
+      "module": "A02",
+      "path": "lessons/A02/A02-01.md",
+      "roadmap_scope": "файл/API → staging → SQL pipeline",
+      "checkpoint": "lessons/A02/CHECKPOINT.md",
+      "example_setup": "examples/A02/README.md",
+      "sessions": "lessons/A02/SESSIONS.md#a02-01"
+    },
+    {
+      "id": "A02-02",
+      "module": "A02",
+      "path": "lessons/A02/A02-02.md",
+      "roadmap_scope": "job/checkpoint/retry/дедупликац/schema evolution",
+      "checkpoint": "lessons/A02/CHECKPOINT.md",
+      "example_setup": "examples/A02/README.md",
+      "sessions": "lessons/A02/SESSIONS.md#a02-02"
+    },
+    {
+      "id": "A02-03",
+      "module": "A02",
+      "path": "lessons/A02/A02-03.md",
+      "roadmap_scope": "monitoring/data-quality/restore",
+      "checkpoint": "lessons/A02/CHECKPOINT.md",
+      "example_setup": "examples/A02/README.md",
+      "sessions": "lessons/A02/SESSIONS.md#a02-03"
+    },
+    {
+      "id": "A03-01",
+      "module": "A03",
+      "path": "lessons/A03/A03-01.md",
+      "roadmap_scope": "keyword baseline ба retrieval/RAG хэрэгцээ",
+      "checkpoint": "lessons/A03/CHECKPOINT.md",
+      "example_setup": "examples/A03/README.md",
+      "sessions": "lessons/A03/SESSIONS.md#a03-01"
+    },
+    {
+      "id": "A03-02",
+      "module": "A03",
+      "path": "lessons/A03/A03-02.md",
+      "roadmap_scope": "source/access filtering/injection",
+      "checkpoint": "lessons/A03/CHECKPOINT.md",
+      "example_setup": "examples/A03/README.md",
+      "sessions": "lessons/A03/SESSIONS.md#a03-02"
+    },
+    {
+      "id": "A03-03",
+      "module": "A03",
+      "path": "lessons/A03/A03-03.md",
+      "roadmap_scope": "evaluation/regression/latency/cost",
+      "checkpoint": "lessons/A03/CHECKPOINT.md",
+      "example_setup": "examples/A03/README.md",
+      "sessions": "lessons/A03/SESSIONS.md#a03-03"
+    },
+    {
+      "id": "A04-01",
+      "module": "A04",
+      "path": "lessons/A04/A04-01.md",
+      "roadmap_scope": "хэрэгцээ/design review",
+      "checkpoint": "lessons/A04/CHECKPOINT.md",
+      "example_setup": "examples/A04/README.md",
+      "sessions": "lessons/A04/SESSIONS.md#a04-01"
+    },
+    {
+      "id": "A04-02",
+      "module": "A04",
+      "path": "lessons/A04/A04-02.md",
+      "roadmap_scope": "implementation/CI/release/runbook",
+      "checkpoint": "lessons/A04/CHECKPOINT.md",
+      "example_setup": "examples/A04/README.md",
+      "sessions": "lessons/A04/SESSIONS.md#a04-02"
+    },
+    {
+      "id": "A04-03",
+      "module": "A04",
+      "path": "lessons/A04/A04-03.md",
+      "roadmap_scope": "load/failure drill/шинэ шаардлага/хамгаалалт",
+      "checkpoint": "lessons/A04/CHECKPOINT.md",
+      "example_setup": "examples/A04/README.md",
+      "sessions": "lessons/A04/SESSIONS.md#a04-03"
+    },
+    {
+      "id": "A04-04",
+      "module": "A04",
+      "path": "lessons/A04/A04-04.md",
+      "roadmap_scope": "Бодит loopback HTTP raw latency/error/throughput ба business correctness-ийг ялгах",
+      "checkpoint": "lessons/A04/CHECKPOINT.md",
+      "example_setup": "examples/A04/quality-bridge/README.md",
+      "sessions": "lessons/A04/SESSIONS.md#a04-04"
+    }
+  ],
+  "teacher_reference": {
+    "path": "examples/bridge_demo/README.md",
+    "use_after": [
+      "C08-03",
+      "C09-02"
+    ],
+    "counts_as_learner_work": false
+  },
+  "supplemental_units": [
+    "C06-04",
+    "C07-04",
+    "C09-04",
+    "A04-04",
+    "A01-04",
+    "C08-04",
+    "C11-04",
+    "C11-05"
+  ]
+}

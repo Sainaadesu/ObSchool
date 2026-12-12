@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "course": "SLEEP",
+  "preparedDate": "2026-11-12",
+  "lessonCount": 8,
+  "lessons": [
+    {
+      "id": "SLEEP-01",
+      "title": "Нойр гэж ямар төлөв вэ? Хэрэгцээ, чанар, хугацаа",
+      "path": "lessons/SLEEP-01.md",
+      "sources": [
+        {
+          "name": "NHLBI — How Sleep Works",
+          "url": "https://www.nhlbi.nih.gov/health/sleep",
+          "section": "How Sleep Works, sleep/wakefulness ба internal clocks",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending_parent_review",
+      "runtimeLimits": "document_only_no_human_experiment"
+    },
+    {
+      "id": "SLEEP-02",
+      "title": "Homeostatic sleep pressure ба circadian хэмнэл",
+      "path": "lessons/SLEEP-02.md",
+      "sources": [
+        {
+          "name": "NHLBI — Your Sleep/Wake Cycle",
+          "url": "https://www.nhlbi.nih.gov/health/sleep/sleep-wake-cycle",
+          "section": "Your body's need for sleep; Light-dark cycle; body clock differences",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending_parent_review",
+      "runtimeLimits": "document_only_no_human_experiment"
+    },
+    {
+      "id": "SLEEP-03",
+      "title": "Гэрэл, цагийн дохио, хронотип, насны ялгаа",
+      "path": "lessons/SLEEP-03.md",
+      "sources": [
+        {
+          "name": "NHLBI — Your Sleep/Wake Cycle",
+          "url": "https://www.nhlbi.nih.gov/health/sleep/sleep-wake-cycle",
+          "section": "Your body's need for sleep; Light-dark cycle; body clock differences",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending_parent_review",
+      "runtimeLimits": "document_only_no_human_experiment"
+    },
+    {
+      "id": "SLEEP-04",
+      "title": "Non-REM, REM, үе шат, шөнийн мөчлөг",
+      "path": "lessons/SLEEP-04.md",
+      "sources": [
+        {
+          "name": "NHLBI — Sleep Phases and Stages",
+          "url": "https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep",
+          "section": "Non-REM stages1–3; REM; sensor-based classification",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending_parent_review",
+      "runtimeLimits": "document_only_no_human_experiment"
+    },
+    {
+      "id": "SLEEP-05",
+      "title": "Анхаарал, ой тогтоолт, суралцах ба гүйцэтгэл",
+      "path": "lessons/SLEEP-05.md",
+      "sources": [
+        {
+          "name": "Nishida & Walker (2007), PLOS ONE",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0000341",
+          "section": "Methodology; motor memory performance; Offline, practice-independent learning; Figure2",
+          "scope": "Анхдагч өгүүллийн арга ба үр дүнгийн сонгосон HTML хэсгийг нээсэн. Nap/no-nap хоорондын өөрчлөлтийн шууд харьцуулалт p=0.058 гэдгийг үлдээсэн; raw өгөгдлийг дахин шинжлээгүй.",
+          "checkedDate": "2026-11-12"
+        },
+        {
+          "name": "NHLBI — Why Is Sleep Important?",
+          "url": "https://www.nhlbi.nih.gov/health/sleep/why-sleep-important",
+          "section": "Healthy brain function, learning/attention; general importance",
+          "scope": "Албан ерөнхий тайлбар нээгдсэн; хүний хувийн хэрэгцээ, өвчин, эмчилгээний дүгнэлт гаргаагүй.",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending_parent_review",
+      "runtimeLimits": "document_only_no_human_experiment"
+    },
+    {
+      "id": "SLEEP-06",
+      "title": "Тэмдэглэл, төхөөрөмж, лабораторийн хэмжилт",
+      "path": "lessons/SLEEP-06.md",
+      "sources": [
+        {
+          "name": "NHLBI — Sleep Studies",
+          "url": "https://www.nhlbi.nih.gov/health/sleep-studies",
+          "section": "Polysomnography; brain waves, breathing, heart rate ба other tests",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending_parent_review",
+      "runtimeLimits": "document_only_no_human_experiment"
+    },
+    {
+      "id": "SLEEP-07",
+      "title": "Нойрны тухай мэдээ, нийтлэг өөрчлөлт ба тусламжийн хил",
+      "path": "lessons/SLEEP-07.md",
+      "sources": [
+        {
+          "name": "NHLBI — How Much Sleep Is Enough?",
+          "url": "https://www.nhlbi.nih.gov/health/sleep/how-much-sleep",
+          "section": "Age-group recommendations ба sleep need",
+          "scope": "Албан насны бүлгийн ерөнхий зөвлөмж нээгдсэн; хүн бүрийн яг хэрэгцээ/эмчилгээний жор болгож хэрэглээгүй.",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending_parent_review",
+      "runtimeLimits": "document_only_no_human_experiment"
+    },
+    {
+      "id": "SLEEP-08",
+      "title": "Нэгдсэн механизм, өгөгдөл ба тайлбар",
+      "path": "lessons/SLEEP-08.md",
+      "sources": [
+        {
+          "name": "NHLBI — Your Sleep/Wake Cycle",
+          "url": "https://www.nhlbi.nih.gov/health/sleep/sleep-wake-cycle",
+          "section": "Your body's need for sleep; Light-dark cycle; body clock differences",
+          "checkedDate": "2026-11-12"
+        },
+        {
+          "name": "NHLBI — Sleep Phases and Stages",
+          "url": "https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep",
+          "section": "Non-REM stages1–3; REM; sensor-based classification",
+          "checkedDate": "2026-11-12"
+        },
+        {
+          "name": "NHLBI — Sleep Studies",
+          "url": "https://www.nhlbi.nih.gov/health/sleep-studies",
+          "section": "Polysomnography; brain waves, breathing, heart rate ба other tests",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending_parent_review",
+      "runtimeLimits": "document_only_no_human_experiment"
+    }
+  ]
+}

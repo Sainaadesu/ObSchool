@@ -1,0 +1,28 @@
+{
+  "name": "m02-javascript-worked-examples",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24.13.1 <25" },
+  "scripts": {
+    "demo:01": "node 01-values.mjs",
+    "demo:02": "node 02-functions.mjs",
+    "demo:03": "node 03-references.mjs",
+    "demo:04": "node 04-arrays.mjs",
+    "demo:05": "node 05-errors.mjs",
+    "demo:06": "node 06-collections.mjs",
+    "smoke": "node smoke.mjs",
+    "test": "vitest run",
+    "test:red": "vitest run --config red.config.mjs",
+    "test:coverage": "vitest run --coverage",
+    "lint": "eslint src test *.config.mjs",
+    "format:check": "prettier src test *.config.mjs --check",
+    "format": "prettier src test *.config.mjs --write"
+  },
+  "devDependencies": {
+    "@vitest/coverage-v8": "5.0.5",
+    "eslint": "10.13.0",
+    "prettier": "3.9.10",
+    "vitest": "5.0.5"
+  }
+}

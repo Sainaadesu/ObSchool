@@ -1,0 +1,1153 @@
+{
+  "schemaVersion": 1,
+  "courses": [
+    {
+      "key": "01:C00",
+      "shelf": "01",
+      "course": "C00",
+      "title": "Одоогийн чадвар ба хэрэгцээ",
+      "audience": "Нийт ур чадварын үндсэн замаар сууриа дарааллаар байгуулах уншигч.",
+      "outcomes": [
+        "Мэддэг зүйлээ жижиг ажлаар нотлох.",
+        "Мэдэхгүй болон нөхөх зүйлээ ялгах.",
+        "Эхний тохирох нэгжээ сонгох."
+      ],
+      "prerequisite": "Урьдчилсан хичээл шаардахгүй. Мэддэг болон нөхөх зүйлээ бодит жижиг ажлаар ялгаж эхэлнэ.",
+      "route": "Энэ курсын нэгжүүдийг доорх дарааллаар үзэж, SESSIONS-ийн жижиг суулт, CHECKPOINT-ийн шалгуурыг дагана. Өмнө баталсан чадварыг нотолгоотой товчилж болно.",
+      "sourceRefs": [
+        "ROADMAP.md",
+        "learning/lessons/C00/C00-01.md",
+        "learning/lessons/C00/CHECKPOINT.md"
+      ]
+    },
+    {
+      "key": "01:C01",
+      "shelf": "01",
+      "course": "C01",
+      "title": "Компьютер, файл, хэрэгсэл, Git",
+      "audience": "Нийт ур чадварын үндсэн замаар сууриа дарааллаар байгуулах уншигч.",
+      "outcomes": [
+        "Файл хаана байдаг, програм юуг өөрчилдөг вэ?",
+        "Команд өгөөд үр дүнг нь шалгах",
+        "Өөрчлөлтөө харах, хадгалах, буцаах"
+      ],
+      "prerequisite": "C00-ийн файл нээх, хадгалах чадварыг тулгана.",
+      "route": "Энэ курсын нэгжүүдийг доорх дарааллаар үзэж, SESSIONS-ийн жижиг суулт, CHECKPOINT-ийн шалгуурыг дагана. Өмнө баталсан чадварыг нотолгоотой товчилж болно.",
+      "sourceRefs": [
+        "ROADMAP.md",
+        "learning/lessons/C01/C01-01.md",
+        "learning/lessons/C01/CHECKPOINT.md"
+      ]
+    },
+    {
+      "key": "01:C02",
+      "shelf": "01",
+      "course": "C02",
+      "title": "Python ба програмчлал",
+      "audience": "Нийт ур чадварын үндсэн замаар сууриа дарааллаар байгуулах уншигч.",
+      "outcomes": [
+        "Нэг дүрмийг жижиг алхмуудаар програм болгох",
+        "Нэг утгаас файл дахь олон мөр рүү",
+        "Алдааг баримтаар олоод дахин гарахгүй болгох"
+      ],
+      "prerequisite": "C01; script ажиллуулж, stdout ба exit status-ийг ялгах.",
+      "route": "Энэ курсын нэгжүүдийг доорх дарааллаар үзэж, SESSIONS-ийн жижиг суулт, CHECKPOINT-ийн шалгуурыг дагана. Өмнө баталсан чадварыг нотолгоотой товчилж болно.",
+      "sourceRefs": [
+        "ROADMAP.md",
+        "learning/lessons/C02/C02-01.md",
+        "learning/lessons/C02/CHECKPOINT.md"
+      ]
+    },
+    {
+      "key": "01:C03",
+      "shelf": "01",
+      "course": "C03",
+      "title": "Алгоритм, өгөгдлийн бүтэц, математик сэтгэлгээ",
+      "audience": "Нийт ур чадварын үндсэн замаар сууриа дарааллаар байгуулах уншигч.",
+      "outcomes": [
+        "Тоолж байгаа зүйлээ алдахгүй байх",
+        "Хайх, дарааллуулах, хэрэгтэй бүтцээ сонгох",
+        "Холбоотой ажлыг графаар харж, зөв ба хурданыг тусад нь шалгах"
+      ],
+      "prerequisite": "C02; харьцуулах үйлдэл, function, loop, list.",
+      "route": "Энэ курсын нэгжүүдийг доорх дарааллаар үзэж, SESSIONS-ийн жижиг суулт, CHECKPOINT-ийн шалгуурыг дагана. Өмнө баталсан чадварыг нотолгоотой товчилж болно.",
+      "sourceRefs": [
+        "ROADMAP.md",
+        "learning/lessons/C03/C03-01.md",
+        "learning/lessons/C03/CHECKPOINT.md"
+      ]
+    },
+    {
+      "key": "01:C04",
+      "shelf": "01",
+      "course": "C04",
+      "title": "OS, сүлжээ, HTTP, оношлогоо",
+      "audience": "Нийт ур чадварын үндсэн замаар сууриа дарааллаар байгуулах уншигч.",
+      "outcomes": [
+        "Ажиллаж буй програм нөөцөө хэзээ ашиглаж, хэзээ чөлөөлдөг вэ?",
+        "Нэг хүсэлт client-ээс server хүрэх нь",
+        "“Ажиллахгүй” гэдгийг дөрвөн өөр шалтгаанд задлах"
+      ],
+      "prerequisite": "C02; function, exception, with, файл ба зам.",
+      "route": "Энэ курсын нэгжүүдийг доорх дарааллаар үзэж, SESSIONS-ийн жижиг суулт, CHECKPOINT-ийн шалгуурыг дагана. Өмнө баталсан чадварыг нотолгоотой товчилж болно.",
+      "sourceRefs": [
+        "ROADMAP.md",
+        "learning/lessons/C04/C04-01.md",
+        "learning/lessons/C04/CHECKPOINT.md"
+      ]
+    },
+    {
+      "key": "01:C05",
+      "shelf": "01",
+      "course": "C05",
+      "title": "SQL ба найдвартай өгөгдөл",
+      "audience": "Нийт ур чадварын үндсэн замаар сууриа дарааллаар байгуулах уншигч.",
+      "outcomes": [
+        "Хүснэгтээс асуултынхаа хариуг авах",
+        "Сан өөрөө буруу өгөгдлийг хориглох",
+        "Аюулгүй query, хэмжсэн хайлт, шалгасан сэргээх"
+      ],
+      "prerequisite": "C02; төрөл, collection, validation. React эсвэл API урьдчилан шаардахгүй.",
+      "route": "Энэ курсын нэгжүүдийг доорх дарааллаар үзэж, SESSIONS-ийн жижиг суулт, CHECKPOINT-ийн шалгуурыг дагана. Өмнө баталсан чадварыг нотолгоотой товчилж болно.",
+      "sourceRefs": [
+        "ROADMAP.md",
+        "learning/lessons/C05/C05-01.md",
+        "learning/lessons/C05/CHECKPOINT.md"
+      ]
+    },
+    {
+      "key": "01:C06",
+      "shelf": "01",
+      "course": "C06",
+      "title": "Өгөгдөл шинжлэх, статистик",
+      "audience": "Нийт ур чадварын үндсэн замаар сууриа дарааллаар байгуулах уншигч.",
+      "outcomes": [
+        "Хүснэгт цэвэрлээд, холбож, нэгтгэх",
+        "Дундаж тоо юу хэлж, юу нууж байна вэ?",
+        "Нэг эхээс хоёр график экспортлож, нэгж, missing ба дүгнэлтийн хязгаарыг хамгаалах"
+      ],
+      "prerequisite": "C03 ба C05; list/dict, хувь, JOIN, NULL, бүлэглэлт.",
+      "route": "Энэ курсын нэгжүүдийг доорх дарааллаар үзэж, SESSIONS-ийн жижиг суулт, CHECKPOINT-ийн шалгуурыг дагана. Өмнө баталсан чадварыг нотолгоотой товчилж болно.",
+      "sourceRefs": [
+        "ROADMAP.md",
+        "learning/lessons/C06/C06-01.md",
+        "learning/lessons/C06/CHECKPOINT.md",
+        "learning/lessons/C06/C06-04.md"
+      ]
+    },
+    {
+      "key": "01:C07",
+      "shelf": "01",
+      "course": "C07",
+      "title": "Вебийн нөхөлт, JavaScript/TypeScript",
+      "audience": "Нийт ур чадварын үндсэн замаар сууриа дарааллаар байгуулах уншигч.",
+      "outcomes": [
+        "Номын нэр оруулах хүртээмжтэй дэлгэц",
+        "Browser-ийн үйлдэл ба хариу хүлээх хугацаа",
+        "Оношлогоонд дутсан HTML/CSS/JS суурийг сонгон нөхөж, runtime утга шалгах"
+      ],
+      "prerequisite": "C02, C04-ийн суурь.",
+      "route": "Эхлээд C07-04-ийн оношлогоогоор HTML/CSS/JS-ийн дутуу суурийг ялгана; зөвхөн шаардлагатай хэсгийг нөхөөд C07-01–03-ыг үргэлжлүүлнэ. Батлагдсан чадварыг дахин албадан үзэхгүй. Энэ курсын нэгжүүдийг доорх дарааллаар үзэж, SESSIONS-ийн жижиг суулт, CHECKPOINT-ийн шалгуурыг дагана. Өмнө баталсан чадварыг нотолгоотой товчилж болно.",
+      "sourceRefs": [
+        "ROADMAP.md",
+        "learning/lessons/C07/C07-01.md",
+        "learning/lessons/C07/CHECKPOINT.md",
+        "learning/lessons/C07/C07-04.md"
+      ]
+    },
+    {
+      "key": "01:C08",
+      "shelf": "01",
+      "course": "C08",
+      "title": "Python API ба PostgreSQL",
+      "audience": "Нийт ур чадварын үндсэн замаар сууриа дарааллаар байгуулах уншигч.",
+      "outcomes": [
+        "Хэвлэх үнийн хүсэлтээс FastAPI хариу хүртэл",
+        "PostgreSQL-д нэг хүсэлтийн үр дүнг найдвартай хадгалах",
+        "Password login→persistent registry/revoke/throttle→owner deny. Generic error, cookie-only deny, expiry, logout replay, ижил key-тэй restart, account/IP rollback, өөр owner deny ба secret-safe startup/response-ийг тайлбарлаж тестлэнэ."
+      ],
+      "prerequisite": "C04, C05-ийн суурь.",
+      "route": "Энэ курсын нэгжүүдийг доорх дарааллаар үзэж, SESSIONS-ийн жижиг суулт, CHECKPOINT-ийн шалгуурыг дагана. Өмнө баталсан чадварыг нотолгоотой товчилж болно.",
+      "sourceRefs": [
+        "ROADMAP.md",
+        "learning/lessons/C08/C08-01.md",
+        "learning/lessons/C08/CHECKPOINT.md",
+        "learning/lessons/C08/C08-04.md"
+      ]
+    },
+    {
+      "key": "01:C09",
+      "shelf": "01",
+      "course": "C09",
+      "title": "React ба системийн холбоо",
+      "audience": "Нийт ур чадварын үндсэн замаар сууриа дарааллаар байгуулах уншигч.",
+      "outcomes": [
+        "Нэг талбарын өөрчлөлтөөс React state ойлгох",
+        "Хуучин хариу шинэ хайлтыг дарахгүй байх",
+        "URL/Back/refresh/filter ба хэрэглэгч солигдох үеийн хуучин хариуг зөв удирдах"
+      ],
+      "prerequisite": "C07, C08-ийн суурь.",
+      "route": "Энэ курсын нэгжүүдийг доорх дарааллаар үзэж, SESSIONS-ийн жижиг суулт, CHECKPOINT-ийн шалгуурыг дагана. Өмнө баталсан чадварыг нотолгоотой товчилж болно.",
+      "sourceRefs": [
+        "ROADMAP.md",
+        "learning/lessons/C09/C09-01.md",
+        "learning/lessons/C09/CHECKPOINT.md",
+        "learning/lessons/C09/C09-04.md"
+      ]
+    },
+    {
+      "key": "01:C10",
+      "shelf": "01",
+      "course": "C10",
+      "title": "Найдвартай код, тест, эрх, security",
+      "audience": "Нийт ур чадварын үндсэн замаар сууриа дарааллаар байгуулах уншигч.",
+      "outcomes": [
+        "Тестийн хүрээ, тусгаарлалт, coverage",
+        "Өгөгдөл ба эрхийг аль хил дээр хамгаалах вэ?",
+        "Behavior хадгалж refactor хийх, гэрээ өөрчлөх"
+      ],
+      "prerequisite": "C08; browser-ийн кейст C09.",
+      "route": "Энэ курсын нэгжүүдийг доорх дарааллаар үзэж, SESSIONS-ийн жижиг суулт, CHECKPOINT-ийн шалгуурыг дагана. Өмнө баталсан чадварыг нотолгоотой товчилж болно.",
+      "sourceRefs": [
+        "ROADMAP.md",
+        "learning/lessons/C10/C10-01.md",
+        "learning/lessons/C10/CHECKPOINT.md"
+      ]
+    },
+    {
+      "key": "01:C11",
+      "shelf": "01",
+      "course": "C11",
+      "title": "Linux, deploy, CI, арчилгаа",
+      "audience": "Нийт ур чадварын үндсэн замаар сууриа дарааллаар байгуулах уншигч.",
+      "outcomes": [
+        "Ажиллаж буй үйлчилгээг процесс, лог, сүлжээгээр мөрдөх",
+        "Нэг орчныг дахин байгуулж, шалгалтыг автоматжуулах",
+        "Actual app SQL, narrowly limited role, fail-safe versioned migration, readiness/dependency recovery, no-skip DB/browser gate, шинэ target ordered data/constraint/version restore. Docker/Linux/hosted CI runtime pending бол түүнийг PASS гэж үзэхгүй."
+      ],
+      "prerequisite": "C04, C10-ийн суурь.",
+      "route": "Энэ курсын нэгжүүдийг доорх дарааллаар үзэж, SESSIONS-ийн жижиг суулт, CHECKPOINT-ийн шалгуурыг дагана. Өмнө баталсан чадварыг нотолгоотой товчилж болно.",
+      "sourceRefs": [
+        "ROADMAP.md",
+        "learning/lessons/C11/C11-01.md",
+        "learning/lessons/C11/CHECKPOINT.md",
+        "learning/lessons/C11/C11-04.md",
+        "learning/lessons/C11/C11-05.md"
+      ]
+    },
+    {
+      "key": "01:C12",
+      "shelf": "01",
+      "course": "C12",
+      "title": "AI интеграц ба үнэлгээ",
+      "audience": "Нийт ур чадварын үндсэн замаар сууриа дарааллаар байгуулах уншигч.",
+      "outcomes": [
+        "AI-ийн өгсөн ангиллыг юугаар итгэх вэ?",
+        "AI хариуг програмдаа аюулгүй хүлээн авах",
+        "AI нэмэхэд үнэхээр дээрдсэн үү?"
+      ],
+      "prerequisite": "C06, C08, C10-ийн нотолгоо.",
+      "route": "Энэ курсын нэгжүүдийг доорх дарааллаар үзэж, SESSIONS-ийн жижиг суулт, CHECKPOINT-ийн шалгуурыг дагана. Өмнө баталсан чадварыг нотолгоотой товчилж болно.",
+      "sourceRefs": [
+        "ROADMAP.md",
+        "learning/lessons/C12/C12-01.md",
+        "learning/lessons/C12/CHECKPOINT.md"
+      ]
+    },
+    {
+      "key": "01:C13",
+      "shelf": "01",
+      "course": "C13",
+      "title": "Бүтээгдэхүүн, хамтын ажил, бие даасан төсөл",
+      "audience": "Нийт ур чадварын үндсэн замаар сууриа дарааллаар байгуулах уншигч.",
+      "outcomes": [
+        "Хийх зүйлээ шалгаж болох хэмжээнд тогтоох",
+        "Нэг бүтэн урсгалыг review хийж өөрчлөх",
+        "Өөр хүн ажиллуулж, өөрөө тайлбарлаж дуусгах"
+      ],
+      "prerequisite": "C09–C12-ийн гол урсгал, эрх ба тестийн нотолгоо.",
+      "route": "Энэ курсын нэгжүүдийг доорх дарааллаар үзэж, SESSIONS-ийн жижиг суулт, CHECKPOINT-ийн шалгуурыг дагана. Өмнө баталсан чадварыг нотолгоотой товчилж болно.",
+      "sourceRefs": [
+        "ROADMAP.md",
+        "learning/lessons/C13/C13-01.md",
+        "learning/lessons/C13/CHECKPOINT.md"
+      ]
+    },
+    {
+      "key": "01:A01",
+      "shelf": "01",
+      "course": "A01",
+      "title": "Системийн зааг, зэрэг хүсэлт ба гүйцэтгэл",
+      "audience": "Нийт ур чадварын үндсэн замаар баталсан сууриа сонгосон ахисан чиглэлд хэрэглэх уншигч.",
+      "outcomes": [
+        "Нэг системийн доторх хариуцлагын зааг",
+        "Зэрэг ба давтан хүсэлтэд нэг суудлыг зөв хуваарилах",
+        "Хоёр бодит connection дээр atomic receipt, rollback/replay/conflict ба бүх transaction retry-г хамгаалах"
+      ],
+      "prerequisite": "C13 эсвэл түүнтэй дүйх бодит W5 нотолгоо.",
+      "route": "Энэ курсын нэгжүүдийг доорх дарааллаар үзэж, SESSIONS-ийн жижиг суулт, CHECKPOINT-ийн шалгуурыг дагана. Өмнө баталсан чадварыг нотолгоотой товчилж болно.",
+      "sourceRefs": [
+        "ROADMAP.md",
+        "learning/lessons/A01/A01-01.md",
+        "learning/lessons/A01/CHECKPOINT.md",
+        "learning/lessons/A01/A01-04.md"
+      ]
+    },
+    {
+      "key": "01:A02",
+      "shelf": "01",
+      "course": "A02",
+      "title": "Найдвартай өгөгдлийн урсгал",
+      "audience": "Нийт ур чадварын үндсэн замаар баталсан сууриа сонгосон ахисан чиглэлд хэрэглэх уншигч.",
+      "outcomes": [
+        "Файл ба API-ийн өгөгдлийг шууд үндсэн хүснэгтэд хийхгүй байх",
+        "Тасарсан ажлыг давтах, эх өөрчлөгдсөнийг таних",
+        "Урсгал амжилттай гэсэн ч өгөгдөл зөв үү?"
+      ],
+      "prerequisite": "A01, C06; SQL transaction ба эх өгөгдлийн чанарыг тайлбарладаг байх.",
+      "route": "Энэ курсын нэгжүүдийг доорх дарааллаар үзэж, SESSIONS-ийн жижиг суулт, CHECKPOINT-ийн шалгуурыг дагана. Өмнө баталсан чадварыг нотолгоотой товчилж болно.",
+      "sourceRefs": [
+        "ROADMAP.md",
+        "learning/lessons/A02/A02-01.md",
+        "learning/lessons/A02/CHECKPOINT.md"
+      ]
+    },
+    {
+      "key": "01:A03",
+      "shelf": "01",
+      "course": "A03",
+      "title": "Эхтэй AI хариу ба үнэлгээ",
+      "audience": "Нийт ур чадварын үндсэн замаар баталсан сууриа сонгосон ахисан чиглэлд хэрэглэх уншигч.",
+      "outcomes": [
+        "Баримтаас хариу олохдоо эхлээд keyword baseline хийх",
+        "Хариулах эрхгүй эхийг модельд хүргэхгүй байх",
+        "Хөгжүүлэх сорил, эцсийн сорил, regression-ийг салгах"
+      ],
+      "prerequisite": "A01, C12; тогтмол сорил, эрх ба хэмжилтийн нотолгоо.",
+      "route": "Энэ курсын нэгжүүдийг доорх дарааллаар үзэж, SESSIONS-ийн жижиг суулт, CHECKPOINT-ийн шалгуурыг дагана. Өмнө баталсан чадварыг нотолгоотой товчилж болно.",
+      "sourceRefs": [
+        "ROADMAP.md",
+        "learning/lessons/A03/A03-01.md",
+        "learning/lessons/A03/CHECKPOINT.md"
+      ]
+    },
+    {
+      "key": "01:A04",
+      "shelf": "01",
+      "course": "A04",
+      "title": "Нэгдсэн бие даасан төсөл",
+      "audience": "Нийт ур чадварын үндсэн замаар баталсан сууриа сонгосон ахисан чиглэлд хэрэглэх уншигч.",
+      "outcomes": [
+        "W6-ийн хэрэгцээ ба дизайныг нотолгоогоор хамгаалах",
+        "Хэрэгжүүлэлтээс давтагдах release хүртэл",
+        "Бодит HTTP хэмжилтийг business correctness, recovery ба review-ийн нотолгоотой хамгаалах"
+      ],
+      "prerequisite": "A02, A03; C10-ийн coverage/permission, A01-ийн concurrency нотолгоо.",
+      "route": "Энэ курсын нэгжүүдийг доорх дарааллаар үзэж, SESSIONS-ийн жижиг суулт, CHECKPOINT-ийн шалгуурыг дагана. Өмнө баталсан чадварыг нотолгоотой товчилж болно.",
+      "sourceRefs": [
+        "ROADMAP.md",
+        "learning/lessons/A04/A04-01.md",
+        "learning/lessons/A04/CHECKPOINT.md",
+        "learning/lessons/A04/A04-04.md"
+      ]
+    },
+    {
+      "key": "02:D00",
+      "shelf": "02",
+      "course": "D00",
+      "title": "Түвшин тогтоох",
+      "audience": "Өмнөх веб курсын энэ хэсгээ үргэлжлүүлэх эсвэл хэрэгтэй сууриа нөхөх уншигч.",
+      "outcomes": [
+        "Өөрийн эхлэх түвшнийг тогтоох"
+      ],
+      "prerequisite": "Editor, browser ашиглаж чаддаг байх. Сураагүй ажлыг ялгаж тэмдэглэж болно; нэмэлт package, backend, account шаардахгүй.",
+      "route": "Өмнөх веб замын материал. Доорх нэгж ба өөрийн checkpoint-ийг дагана; нийт ROADMAP-ийн оронд энэ замыг бүхэлд нь заавал дуусгахгүй.",
+      "sourceRefs": [
+        "full-stack1/course/README.md",
+        "full-stack1/course/lessons/D00.md"
+      ]
+    },
+    {
+      "key": "02:M01",
+      "shelf": "02",
+      "course": "M01",
+      "title": "Веб, HTML/CSS-ийн нөхөлт, Git, орчин",
+      "audience": "Өмнөх веб курсын энэ хэсгээ үргэлжлүүлэх эсвэл хэрэгтэй сууриа нөхөх уншигч.",
+      "outcomes": [
+        "Хаяг бичсэнээс хуудас харагдах хүртэл",
+        "CSS-ийн дүрэм, зай ба дэлгэцэд таарах байрлал",
+        "Өөрчлөлтөө Git-д хадгалах, README-ээр дахин ажиллуулах"
+      ],
+      "prerequisite": "D00-ийн оношийн тэмдэглэл; файл үүсгэж editor-т нээх.",
+      "route": "Өмнөх веб замын материал. Доорх нэгж ба өөрийн checkpoint-ийг дагана; нийт ROADMAP-ийн оронд энэ замыг бүхэлд нь заавал дуусгахгүй.",
+      "sourceRefs": [
+        "full-stack1/course/README.md",
+        "full-stack1/course/lessons/M01/M01-01.md",
+        "full-stack1/course/lessons/M01/CHECKPOINT.md"
+      ]
+    },
+    {
+      "key": "02:M02",
+      "shelf": "02",
+      "course": "M02",
+      "title": "JavaScript-ийн найдвартай суурь",
+      "audience": "Өмнөх веб курсын энэ хэсгээ үргэлжлүүлэх эсвэл хэрэгтэй сууриа нөхөх уншигч.",
+      "outcomes": [
+        "Утгыг нь харахаас гадна төрлийг нь шалгах",
+        "Жагсаалтаас сонгох, хувиргах, нэгтгэх ба module",
+        "npm, давтагдах шалгалт, Vitest ба RED → GREEN"
+      ],
+      "prerequisite": "M01-ийн checkpoint эсвэл D00-оор баталсан дүйцэх суурь; terminal, файл, Node процесс, HTML input.",
+      "route": "Өмнөх веб замын материал. Доорх нэгж ба өөрийн checkpoint-ийг дагана; нийт ROADMAP-ийн оронд энэ замыг бүхэлд нь заавал дуусгахгүй.",
+      "sourceRefs": [
+        "full-stack1/course/README.md",
+        "full-stack1/course/lessons/M02/M02-01.md",
+        "full-stack1/course/lessons/M02/CHECKPOINT.md"
+      ]
+    },
+    {
+      "key": "02:M03",
+      "shelf": "02",
+      "course": "M03",
+      "title": "DOM, async, HTTP, browser",
+      "audience": "Өмнөх веб курсын энэ хэсгээ үргэлжлүүлэх эсвэл хэрэгтэй сууриа нөхөх уншигч.",
+      "outcomes": [
+        "Өгөгдлийн жагсаалтаас хуудасны элемент рүү",
+        "Одоо эхэлж, дараа үр дүн авах: callback → Promise → async/await",
+        "Browser дахь нэгтгэл ба эхний Playwright шалгалт"
+      ],
+      "prerequisite": "M02-ийн array/object, map, function, module; M01-ийн HTML list ба selector.",
+      "route": "Өмнөх веб замын материал. Доорх нэгж ба өөрийн checkpoint-ийг дагана; нийт ROADMAP-ийн оронд энэ замыг бүхэлд нь заавал дуусгахгүй.",
+      "sourceRefs": [
+        "full-stack1/course/README.md",
+        "full-stack1/course/lessons/M03/M03-01.md",
+        "full-stack1/course/lessons/M03/CHECKPOINT.md"
+      ]
+    },
+    {
+      "key": "02:M04",
+      "shelf": "02",
+      "course": "M04",
+      "title": "TypeScript",
+      "audience": "Өмнөх веб курсын энэ хэсгээ үргэлжлүүлэх эсвэл хэрэгтэй сууриа нөхөх уншигч.",
+      "outcomes": [
+        "Код ажиллахаас өмнө төрлийн алдааг олох",
+        "Байж болох төлөвүүдийг салгаж, зөв утгад хандах",
+        "Typecheck, build, test гурвыг тусад нь ажиллуулах"
+      ],
+      "prerequisite": "M03-ийн гарах шалгуур; function, object, module, npm script.",
+      "route": "Өмнөх веб замын материал. Доорх нэгж ба өөрийн checkpoint-ийг дагана; нийт ROADMAP-ийн оронд энэ замыг бүхэлд нь заавал дуусгахгүй.",
+      "sourceRefs": [
+        "full-stack1/course/README.md",
+        "full-stack1/course/lessons/M04/M04-01.md",
+        "full-stack1/course/lessons/M04/CHECKPOINT.md"
+      ]
+    },
+    {
+      "key": "02:M05",
+      "shelf": "02",
+      "course": "M05",
+      "title": "React дэлгэц",
+      "audience": "Өмнөх веб курсын энэ хэсгээ үргэлжлүүлэх эсвэл хэрэгтэй сууриа нөхөх уншигч.",
+      "outcomes": [
+        "Өгөгдлөөс React component зурж гаргах",
+        "State-ийн нэг эзэмшигч, reducer ба custom hook",
+        "Component-ийн зан төлөвийг хэрэглэгчийн үйлдлээр шалгах"
+      ],
+      "prerequisite": "M04-ийн гарах шалгуур; function/object/array, ESM import/export, semantic HTML.",
+      "route": "Өмнөх веб замын материал. Доорх нэгж ба өөрийн checkpoint-ийг дагана; нийт ROADMAP-ийн оронд энэ замыг бүхэлд нь заавал дуусгахгүй.",
+      "sourceRefs": [
+        "full-stack1/course/README.md",
+        "full-stack1/course/lessons/M05/M05-01.md",
+        "full-stack1/course/lessons/M05/CHECKPOINT.md"
+      ]
+    },
+    {
+      "key": "02:M06",
+      "shelf": "02",
+      "course": "M06",
+      "title": "Node/Express API",
+      "audience": "Өмнөх веб курсын энэ хэсгээ үргэлжлүүлэх эсвэл хэрэгтэй сууриа нөхөх уншигч.",
+      "outcomes": [
+        "JavaScript-ийг Node процесс дотор ажиллуулах",
+        "Middleware ба runtime schema: UI-г тойрсон input-ийг шалгах",
+        "API integration test: HTTP-ийн цаанаас шалгах"
+      ],
+      "prerequisite": "M02 functions/modules/tests, M03 Promise/async/await/HTTP client; M05 хүртэлх checkpoint эсвэл дүйцэх нотолгоо.",
+      "route": "Өмнөх веб замын материал. Доорх нэгж ба өөрийн checkpoint-ийг дагана; нийт ROADMAP-ийн оронд энэ замыг бүхэлд нь заавал дуусгахгүй.",
+      "sourceRefs": [
+        "full-stack1/course/README.md",
+        "full-stack1/course/lessons/M06/M06-01.md",
+        "full-stack1/course/lessons/M06/CHECKPOINT.md"
+      ]
+    },
+    {
+      "key": "02:M07",
+      "shelf": "02",
+      "course": "M07",
+      "title": "SQL, PostgreSQL, өгөгдлийн найдвартай байдал",
+      "audience": "Өмнөх веб курсын энэ хэсгээ үргэлжлүүлэх эсвэл хэрэгтэй сууриа нөхөх уншигч.",
+      "outcomes": [
+        "Array-аас холбоотой хүснэгтүүд рүү",
+        "Өгөгдлийн дүрэм, давхардал, schema өөрчлөлт",
+        "Node-оос SQL ажиллуулах: pool, parameters, repository"
+      ],
+      "prerequisite": "M06 API-ийн memory storage, request/response, environment variable ба Task загвар.",
+      "route": "Өмнөх веб замын материал. Доорх нэгж ба өөрийн checkpoint-ийг дагана; нийт ROADMAP-ийн оронд энэ замыг бүхэлд нь заавал дуусгахгүй.",
+      "sourceRefs": [
+        "full-stack1/course/README.md",
+        "full-stack1/course/lessons/M07/M07-01.md",
+        "full-stack1/course/lessons/M07/CHECKPOINT.md"
+      ]
+    },
+    {
+      "key": "02:M08",
+      "shelf": "02",
+      "course": "M08",
+      "title": "Frontend–API–DB холболт",
+      "audience": "Өмнөх веб курсын энэ хэсгээ үргэлжлүүлэх эсвэл хэрэгтэй сууриа нөхөх уншигч.",
+      "outcomes": [
+        "Нэг хүсэлт бүх системээр яаж явдаг вэ?",
+        "URL, шүүлт, хуудаслалт, огноог нийцүүлэх",
+        "Өөрчлөлтөө review-д ойлгомжтой өгөх"
+      ],
+      "prerequisite": "M05–M07-ийн гарах шалгуур; React state/effect, HTTP, Express, SQL/pg pooled query.",
+      "route": "Өмнөх веб замын материал. Доорх нэгж ба өөрийн checkpoint-ийг дагана; нийт ROADMAP-ийн оронд энэ замыг бүхэлд нь заавал дуусгахгүй.",
+      "sourceRefs": [
+        "full-stack1/course/README.md",
+        "full-stack1/course/lessons/M08/M08-01.md",
+        "full-stack1/course/lessons/M08/CHECKPOINT.md"
+      ]
+    },
+    {
+      "key": "02:M09",
+      "shelf": "02",
+      "course": "M09",
+      "title": "Нэвтрэлт, эрх, аюулгүй байдал",
+      "audience": "Өмнөх веб курсын энэ хэсгээ үргэлжлүүлэх эсвэл хэрэгтэй сууриа нөхөх уншигч.",
+      "outcomes": [
+        "Хэний ямар өгөгдлийг, ямар үйлдлээс хамгаалах вэ?",
+        "Request бүрд тухайн өгөгдлийн эрхийг шалгах",
+        "Account lifecycle, password change, reset ба session revoke"
+      ],
+      "prerequisite": "M08-ийн гарах шалгуур; browser → API → PostgreSQL хүсэлт, runtime validation, cookie суурь.",
+      "route": "Өмнөх веб замын материал. Доорх нэгж ба өөрийн checkpoint-ийг дагана; нийт ROADMAP-ийн оронд энэ замыг бүхэлд нь заавал дуусгахгүй.",
+      "sourceRefs": [
+        "full-stack1/course/README.md",
+        "full-stack1/course/lessons/M09/M09-01.md",
+        "full-stack1/course/lessons/M09/CHECKPOINT.md"
+      ]
+    },
+    {
+      "key": "02:M10",
+      "shelf": "02",
+      "course": "M10",
+      "title": "Бүтэн тест, гүйцэтгэл, CI",
+      "audience": "Өмнөх веб курсын энэ хэсгээ үргэлжлүүлэх эсвэл хэрэгтэй сууриа нөхөх уншигч.",
+      "outcomes": [
+        "Ямар эрсдэлийг ямар тестээр шалгах вэ?",
+        "Browser-оор бүтэн урсгал шалгаж trace-аас оношлох",
+        "Clean install-аас CI-ийн ногоон шалгалт хүртэл"
+      ],
+      "prerequisite": "M09-ийн session/owner/CSRF шалгуур; unit/component/API/browser тест хэрэглэж үзсэн байх.",
+      "route": "Өмнөх веб замын материал. Доорх нэгж ба өөрийн checkpoint-ийг дагана; нийт ROADMAP-ийн оронд энэ замыг бүхэлд нь заавал дуусгахгүй.",
+      "sourceRefs": [
+        "full-stack1/course/README.md",
+        "full-stack1/course/lessons/M10/M10-01.md",
+        "full-stack1/course/lessons/M10/CHECKPOINT.md"
+      ]
+    },
+    {
+      "key": "02:M11",
+      "shelf": "02",
+      "course": "M11",
+      "title": "Нийтэд ажиллуулах ба арчлах",
+      "audience": "Өмнөх веб курсын энэ хэсгээ үргэлжлүүлэх эсвэл хэрэгтэй сууриа нөхөх уншигч.",
+      "outcomes": [
+        "Хөгжүүлэлтийн компьютероос давтагдах ажиллах орчин руу",
+        "Ассан, бэлэн, алдаатай, зогсож байгаа төлөвүүд",
+        "Release-ийг хэрэглэгчийн урсгал ба runbook-оор батлах"
+      ],
+      "prerequisite": "M10-ийн P2 тест/build, M07 DB, M09 secret/session.",
+      "route": "Өмнөх веб замын материал. Доорх нэгж ба өөрийн checkpoint-ийг дагана; нийт ROADMAP-ийн оронд энэ замыг бүхэлд нь заавал дуусгахгүй.",
+      "sourceRefs": [
+        "full-stack1/course/README.md",
+        "full-stack1/course/lessons/M11/M11-01.md",
+        "full-stack1/course/lessons/M11/CHECKPOINT.md"
+      ]
+    },
+    {
+      "key": "02:M12",
+      "shelf": "02",
+      "course": "M12",
+      "title": "Шинэ шаардлагатай бие даасан төгсгөлийн төсөл",
+      "audience": "Өмнөх веб курсын энэ хэсгээ үргэлжлүүлэх эсвэл хэрэгтэй сууриа нөхөх уншигч.",
+      "outcomes": [
+        "Санааг туршиж болох шаардлага болгох",
+        "Бизнес дүрмийг зэрэг хүсэлтэд ч хадгалах",
+        "Өөрөө хийж чаддагаа хамгаалж, дараа нь дахин батлах"
+      ],
+      "prerequisite": "M11-ийн гарах шалгуур; өмнөх P2 аппын тест, security, deployment нотолгоо.",
+      "route": "Өмнөх веб замын материал. Доорх нэгж ба өөрийн checkpoint-ийг дагана; нийт ROADMAP-ийн оронд энэ замыг бүхэлд нь заавал дуусгахгүй.",
+      "sourceRefs": [
+        "full-stack1/course/README.md",
+        "full-stack1/course/lessons/M12/M12-01.md",
+        "full-stack1/course/lessons/M12/CHECKPOINT.md"
+      ]
+    },
+    {
+      "key": "03:WEB-00",
+      "shelf": "03",
+      "course": "WEB-00",
+      "title": "Модуль 00 — Орчин ба суурь ойлголт",
+      "audience": "Веб хөгжүүлэлтийн тодорхой сэдвийг лавлаж унших, өмнөх ойлголтоо сэргээх уншигч.",
+      "outcomes": [
+        "Веб хэрхэн ажилладаг вэ?",
+        "Git ба GitHub (Хувилбар хяналт)",
+        "HTML, CSS ба accessibility-ийн суурь"
+      ],
+      "prerequisite": "Эхний нэгжийн суурь ойлголт, жишээний орчны шаардлагыг эхээс тулга. Энэ лавлахын дугаар нь C/A prerequisite-ийг орлохгүй.",
+      "route": "Лавлах материал: хэрэгтэй нэгжээ сонгож эсвэл энэ модулийн доорх дарааллаар унш. Энэ цуглуулгын дугаар, цагийг C/A замтай нэгтгэхгүй; эхийн жишээ, орчны шаардлагыг ажиллуулахын өмнө шалгана.",
+      "sourceRefs": [
+        "full-stack/00-setup-foundations/README.md",
+        "full-stack/00-setup-foundations/01-how-the-web-works.md"
+      ]
+    },
+    {
+      "key": "03:WEB-01",
+      "shelf": "03",
+      "course": "WEB-01",
+      "title": "Модуль 01 — JavaScript-ийн бат суурь",
+      "audience": "Веб хөгжүүлэлтийн тодорхой сэдвийг лавлаж унших, өмнөх ойлголтоо сэргээх уншигч.",
+      "outcomes": [
+        "Хувьсагч ба өгөгдлийн төрлүүд",
+        "Орчин үеийн JavaScript (ES6+)",
+        "DOM, events, form ба browser storage"
+      ],
+      "prerequisite": "Эхний нэгжийн суурь ойлголт, жишээний орчны шаардлагыг эхээс тулга. Энэ лавлахын дугаар нь C/A prerequisite-ийг орлохгүй.",
+      "route": "Лавлах материал: хэрэгтэй нэгжээ сонгож эсвэл энэ модулийн доорх дарааллаар унш. Энэ цуглуулгын дугаар, цагийг C/A замтай нэгтгэхгүй; эхийн жишээ, орчны шаардлагыг ажиллуулахын өмнө шалгана.",
+      "sourceRefs": [
+        "full-stack/01-javascript-core/README.md",
+        "full-stack/01-javascript-core/01-variables-types.md"
+      ]
+    },
+    {
+      "key": "03:WEB-02",
+      "shelf": "03",
+      "course": "WEB-02",
+      "title": "Модуль 02 — Асинхрон JavaScript",
+      "audience": "Веб хөгжүүлэлтийн тодорхой сэдвийг лавлаж унших, өмнөх ойлголтоо сэргээх уншигч.",
+      "outcomes": [
+        "Синхрон ба асинхрон",
+        "Promises",
+        "fetch — сүлжээний хүсэлт"
+      ],
+      "prerequisite": "Эхний нэгжийн суурь ойлголт, жишээний орчны шаардлагыг эхээс тулга. Энэ лавлахын дугаар нь C/A prerequisite-ийг орлохгүй.",
+      "route": "Лавлах материал: хэрэгтэй нэгжээ сонгож эсвэл энэ модулийн доорх дарааллаар унш. Энэ цуглуулгын дугаар, цагийг C/A замтай нэгтгэхгүй; эхийн жишээ, орчны шаардлагыг ажиллуулахын өмнө шалгана.",
+      "sourceRefs": [
+        "full-stack/02-async-javascript/README.md",
+        "full-stack/02-async-javascript/01-sync-vs-async.md"
+      ]
+    },
+    {
+      "key": "03:WEB-03",
+      "shelf": "03",
+      "course": "WEB-03",
+      "title": "Модуль 03 — Node.js ба npm",
+      "audience": "Веб хөгжүүлэлтийн тодорхой сэдвийг лавлаж унших, өмнөх ойлголтоо сэргээх уншигч.",
+      "outcomes": [
+        "Node.js гэж юу вэ?",
+        "Node-ийн суурь модулиуд (fs, path, os ...)",
+        "Дадлага: жижиг CLI хэрэгсэл бүтээх"
+      ],
+      "prerequisite": "Эхний нэгжийн суурь ойлголт, жишээний орчны шаардлагыг эхээс тулга. Энэ лавлахын дугаар нь C/A prerequisite-ийг орлохгүй.",
+      "route": "Лавлах материал: хэрэгтэй нэгжээ сонгож эсвэл энэ модулийн доорх дарааллаар унш. Энэ цуглуулгын дугаар, цагийг C/A замтай нэгтгэхгүй; эхийн жишээ, орчны шаардлагыг ажиллуулахын өмнө шалгана.",
+      "sourceRefs": [
+        "full-stack/03-nodejs-npm/README.md",
+        "full-stack/03-nodejs-npm/01-what-is-nodejs.md"
+      ]
+    },
+    {
+      "key": "03:WEB-04",
+      "shelf": "03",
+      "course": "WEB-04",
+      "title": "Модуль 04 — HTTP, REST API ба Express.js",
+      "audience": "Веб хөгжүүлэлтийн тодорхой сэдвийг лавлаж унших, өмнөх ойлголтоо сэргээх уншигч.",
+      "outcomes": [
+        "HTTP протокол (гүнзгий)",
+        "Бүрэн CRUD API бүтээх",
+        "REST best practices (pagination, filtering, versioning)"
+      ],
+      "prerequisite": "Эхний нэгжийн суурь ойлголт, жишээний орчны шаардлагыг эхээс тулга. Энэ лавлахын дугаар нь C/A prerequisite-ийг орлохгүй.",
+      "route": "Лавлах материал: хэрэгтэй нэгжээ сонгож эсвэл энэ модулийн доорх дарааллаар унш. Энэ цуглуулгын дугаар, цагийг C/A замтай нэгтгэхгүй; эхийн жишээ, орчны шаардлагыг ажиллуулахын өмнө шалгана.",
+      "sourceRefs": [
+        "full-stack/04-http-rest-express/README.md",
+        "full-stack/04-http-rest-express/01-http-protocol.md"
+      ]
+    },
+    {
+      "key": "03:WEB-05",
+      "shelf": "03",
+      "course": "WEB-05",
+      "title": "Модуль 05 — Өгөгдлийн сан ба MongoDB",
+      "audience": "Веб хөгжүүлэлтийн тодорхой сэдвийг лавлаж унших, өмнөх ойлголтоо сэргээх уншигч.",
+      "outcomes": [
+        "Өгөгдлийн сангийн суурь (SQL vs NoSQL)",
+        "Баримтуудын хамаарал (embedding vs referencing)",
+        "Дадлага: API-аа MongoDB-тэй холбох"
+      ],
+      "prerequisite": "Эхний нэгжийн суурь ойлголт, жишээний орчны шаардлагыг эхээс тулга. Энэ лавлахын дугаар нь C/A prerequisite-ийг орлохгүй.",
+      "route": "Лавлах материал: хэрэгтэй нэгжээ сонгож эсвэл энэ модулийн доорх дарааллаар унш. Энэ цуглуулгын дугаар, цагийг C/A замтай нэгтгэхгүй; эхийн жишээ, орчны шаардлагыг ажиллуулахын өмнө шалгана.",
+      "sourceRefs": [
+        "full-stack/05-databases-mongodb/README.md",
+        "full-stack/05-databases-mongodb/01-database-fundamentals.md"
+      ]
+    },
+    {
+      "key": "03:WEB-06",
+      "shelf": "03",
+      "course": "WEB-06",
+      "title": "Модуль 06 — SQL ба PostgreSQL",
+      "audience": "Веб хөгжүүлэлтийн тодорхой сэдвийг лавлаж унших, өмнөх ойлголтоо сэргээх уншигч.",
+      "outcomes": [
+        "Relational загвар (хүснэгт, түлхүүр, хамаарал)",
+        "Constraints, foreign key, normalization",
+        "Хэзээ SQL, хэзээ NoSQL (шийдвэрийн гарын авлага)"
+      ],
+      "prerequisite": "Эхний нэгжийн суурь ойлголт, жишээний орчны шаардлагыг эхээс тулга. Энэ лавлахын дугаар нь C/A prerequisite-ийг орлохгүй.",
+      "route": "Лавлах материал: хэрэгтэй нэгжээ сонгож эсвэл энэ модулийн доорх дарааллаар унш. Энэ цуглуулгын дугаар, цагийг C/A замтай нэгтгэхгүй; эхийн жишээ, орчны шаардлагыг ажиллуулахын өмнө шалгана.",
+      "sourceRefs": [
+        "full-stack/06-sql-postgresql/README.md",
+        "full-stack/06-sql-postgresql/01-relational-model.md"
+      ]
+    },
+    {
+      "key": "03:WEB-07",
+      "shelf": "03",
+      "course": "WEB-07",
+      "title": "Модуль 07 — Authentication ба аюулгүй байдал",
+      "audience": "Веб хөгжүүлэлтийн тодорхой сэдвийг лавлаж унших, өмнөх ойлголтоо сэргээх уншигч.",
+      "outcomes": [
+        "Authentication vs Authorization, session vs token",
+        "Бүртгэл/нэвтрэлт бүрэн хэрэгжүүлэх",
+        ".env, secrets, аюулгүйн зөвлөмж"
+      ],
+      "prerequisite": "Эхний нэгжийн суурь ойлголт, жишээний орчны шаардлагыг эхээс тулга. Энэ лавлахын дугаар нь C/A prerequisite-ийг орлохгүй.",
+      "route": "Лавлах материал: хэрэгтэй нэгжээ сонгож эсвэл энэ модулийн доорх дарааллаар унш. Энэ цуглуулгын дугаар, цагийг C/A замтай нэгтгэхгүй; эхийн жишээ, орчны шаардлагыг ажиллуулахын өмнө шалгана.",
+      "sourceRefs": [
+        "full-stack/07-auth-security/README.md",
+        "full-stack/07-auth-security/01-auth-concepts.md"
+      ]
+    },
+    {
+      "key": "03:WEB-08",
+      "shelf": "03",
+      "course": "WEB-08",
+      "title": "Модуль 08 — React frontend (гүнзгий)",
+      "audience": "Веб хөгжүүлэлтийн тодорхой сэдвийг лавлаж унших, өмнөх ойлголтоо сэргээх уншигч.",
+      "outcomes": [
+        "React суурь: Component, JSX, props",
+        "API-аас өгөгдөл татах",
+        "Дадлага: Frontend + Backend бүрэн холбох"
+      ],
+      "prerequisite": "Эхний нэгжийн суурь ойлголт, жишээний орчны шаардлагыг эхээс тулга. Энэ лавлахын дугаар нь C/A prerequisite-ийг орлохгүй.",
+      "route": "Лавлах материал: хэрэгтэй нэгжээ сонгож эсвэл энэ модулийн доорх дарааллаар унш. Энэ цуглуулгын дугаар, цагийг C/A замтай нэгтгэхгүй; эхийн жишээ, орчны шаардлагыг ажиллуулахын өмнө шалгана.",
+      "sourceRefs": [
+        "full-stack/08-react-frontend/README.md",
+        "full-stack/08-react-frontend/01-react-fundamentals.md"
+      ]
+    },
+    {
+      "key": "03:WEB-09",
+      "shelf": "03",
+      "course": "WEB-09",
+      "title": "Модуль 09 — TypeScript",
+      "audience": "Веб хөгжүүлэлтийн тодорхой сэдвийг лавлаж унших, өмнөх ойлголтоо сэргээх уншигч.",
+      "outcomes": [
+        "Яагаад TypeScript?",
+        "Функцийн төрөл, generics",
+        "JS төслийг TS рүү шилжүүлэх"
+      ],
+      "prerequisite": "Эхний нэгжийн суурь ойлголт, жишээний орчны шаардлагыг эхээс тулга. Энэ лавлахын дугаар нь C/A prerequisite-ийг орлохгүй.",
+      "route": "Лавлах материал: хэрэгтэй нэгжээ сонгож эсвэл энэ модулийн доорх дарааллаар унш. Энэ цуглуулгын дугаар, цагийг C/A замтай нэгтгэхгүй; эхийн жишээ, орчны шаардлагыг ажиллуулахын өмнө шалгана.",
+      "sourceRefs": [
+        "full-stack/09-typescript/README.md",
+        "full-stack/09-typescript/01-why-typescript.md"
+      ]
+    },
+    {
+      "key": "03:WEB-10",
+      "shelf": "03",
+      "course": "WEB-10",
+      "title": "Модуль 10 — Тест, debug, deploy, DevOps",
+      "audience": "Веб хөгжүүлэлтийн тодорхой сэдвийг лавлаж унших, өмнөх ойлголтоо сэргээх уншигч.",
+      "outcomes": [
+        "Debug хийх арга барил",
+        "Орчны тохиргоо (dev / test / prod)",
+        "Production readiness ба observability"
+      ],
+      "prerequisite": "Эхний нэгжийн суурь ойлголт, жишээний орчны шаардлагыг эхээс тулга. Энэ лавлахын дугаар нь C/A prerequisite-ийг орлохгүй.",
+      "route": "Лавлах материал: хэрэгтэй нэгжээ сонгож эсвэл энэ модулийн доорх дарааллаар унш. Энэ цуглуулгын дугаар, цагийг C/A замтай нэгтгэхгүй; эхийн жишээ, орчны шаардлагыг ажиллуулахын өмнө шалгана.",
+      "sourceRefs": [
+        "full-stack/10-testing-devops-deploy/README.md",
+        "full-stack/10-testing-devops-deploy/01-debugging.md"
+      ]
+    },
+    {
+      "key": "03:WEB-11",
+      "shelf": "03",
+      "course": "WEB-11",
+      "title": "Модуль 11 — Capstone төсөл",
+      "audience": "Веб хөгжүүлэлтийн тодорхой сэдвийг лавлаж унших, өмнөх ойлголтоо сэргээх уншигч.",
+      "outcomes": [
+        "Төслийн санаа, шаардлага",
+        "Холбож нэгтгэх, auth",
+        "Цаашид юу сурах, карьерын зөвлөмж"
+      ],
+      "prerequisite": "Эхний нэгжийн суурь ойлголт, жишээний орчны шаардлагыг эхээс тулга. Энэ лавлахын дугаар нь C/A prerequisite-ийг орлохгүй.",
+      "route": "Лавлах материал: хэрэгтэй нэгжээ сонгож эсвэл энэ модулийн доорх дарааллаар унш. Энэ цуглуулгын дугаар, цагийг C/A замтай нэгтгэхгүй; эхийн жишээ, орчны шаардлагыг ажиллуулахын өмнө шалгана.",
+      "sourceRefs": [
+        "full-stack/11-capstone-project/README.md",
+        "full-stack/11-capstone-project/01-project-overview.md"
+      ]
+    },
+    {
+      "key": "03:WEB-12",
+      "shelf": "03",
+      "course": "WEB-12",
+      "title": "Модуль 12 — WebSockets ба Real-time (нэмэлт гүнзгий)",
+      "audience": "Веб хөгжүүлэлтийн тодорхой сэдвийг лавлаж унших, өмнөх ойлголтоо сэргээх уншигч.",
+      "outcomes": [
+        "Real-time гэж юу вэ; polling vs SSE vs WebSocket",
+        "Broadcasting, rooms, namespaces",
+        "Reconnection, Redis, масштаб, production"
+      ],
+      "prerequisite": "Энэ лавлахын Module 03 Node.js, 04 Express/HTTP, 07 authentication, 08 React суурь.",
+      "route": "Лавлах материал: хэрэгтэй нэгжээ сонгож эсвэл энэ модулийн доорх дарааллаар унш. Энэ цуглуулгын дугаар, цагийг C/A замтай нэгтгэхгүй; эхийн жишээ, орчны шаардлагыг ажиллуулахын өмнө шалгана.",
+      "sourceRefs": [
+        "full-stack/12-websockets-realtime/README.md",
+        "full-stack/12-websockets-realtime/01-what-is-realtime.md"
+      ]
+    },
+    {
+      "key": "03:WEB-13",
+      "shelf": "03",
+      "course": "WEB-13",
+      "title": "Модуль 13 — GraphQL (нэмэлт гүнзгий)",
+      "audience": "Веб хөгжүүлэлтийн тодорхой сэдвийг лавлаж унших, өмнөх ойлголтоо сэргээх уншигч.",
+      "outcomes": [
+        "GraphQL гэж юу вэ; REST-тэй харьцуулалт",
+        "Resolvers, DB холболт",
+        "Subscriptions, N+1, DataLoader, REST vs GraphQL"
+      ],
+      "prerequisite": "Энэ лавлахын Module 04 HTTP/REST, 05 MongoDB ба/эсвэл 06 SQL, 08 React суурь.",
+      "route": "Лавлах материал: хэрэгтэй нэгжээ сонгож эсвэл энэ модулийн доорх дарааллаар унш. Энэ цуглуулгын дугаар, цагийг C/A замтай нэгтгэхгүй; эхийн жишээ, орчны шаардлагыг ажиллуулахын өмнө шалгана.",
+      "sourceRefs": [
+        "full-stack/13-graphql/README.md",
+        "full-stack/13-graphql/01-what-is-graphql.md"
+      ]
+    },
+    {
+      "key": "03:WEB-14",
+      "shelf": "03",
+      "course": "WEB-14",
+      "title": "Модуль 14 — System Design (нэмэлт гүнзгий)",
+      "audience": "Веб хөгжүүлэлтийн тодорхой сэдвийг лавлаж унших, өмнөх ойлголтоо сэргээх уншигч.",
+      "outcomes": [
+        "System Design гэж юу вэ; үндсэн ойлголтууд",
+        "Database scaling (replication, sharding)",
+        "Бодит жишээ (URL shortener, чат, news feed)"
+      ],
+      "prerequisite": "Энэ лавлахын гол курс, ялангуяа API, өгөгдлийн сан, auth, deploy, WebSocket-ийн суурь.",
+      "route": "Лавлах материал: хэрэгтэй нэгжээ сонгож эсвэл энэ модулийн доорх дарааллаар унш. Энэ цуглуулгын дугаар, цагийг C/A замтай нэгтгэхгүй; эхийн жишээ, орчны шаардлагыг ажиллуулахын өмнө шалгана.",
+      "sourceRefs": [
+        "full-stack/14-system-design/README.md",
+        "full-stack/14-system-design/01-what-is-system-design.md"
+      ]
+    },
+    {
+      "key": "04:CLOUD-00",
+      "shelf": "04",
+      "course": "CLOUD-00",
+      "title": "Модуль 00 — Танилцуулга ба суурь ойлголт",
+      "audience": "Виртуал систем, cloud-ийн тодорхой сэдвийг лавлаж унших, өмнөх ойлголтоо сэргээх уншигч.",
+      "outcomes": [
+        "Виртуалчлал гэж юу вэ, түүх, яагаад",
+        "Тооцоолох нөөц (CPU, санах ой, хадгалалт, сүлжээ)",
+        "Уламжлалт сервер vs Cloud"
+      ],
+      "prerequisite": "Эхний нэгжийн суурь ойлголт, жишээний орчны шаардлагыг эхээс тулга. Энэ лавлахын дугаар нь C/A prerequisite-ийг орлохгүй.",
+      "route": "Лавлах материал: хэрэгтэй нэгжээ сонгож эсвэл энэ модулийн доорх дарааллаар унш. Энэ цуглуулгын дугаар, цагийг C/A замтай нэгтгэхгүй; эхийн жишээ, орчны шаардлагыг ажиллуулахын өмнө шалгана.",
+      "sourceRefs": [
+        "full-stack/virtual-systems-services/00-introduction/README.md",
+        "full-stack/virtual-systems-services/00-introduction/01-what-is-virtualization.md"
+      ]
+    },
+    {
+      "key": "04:CLOUD-01",
+      "shelf": "04",
+      "course": "CLOUD-01",
+      "title": "Модуль 01 — Виртуалчлалын үндэс",
+      "audience": "Виртуал систем, cloud-ийн тодорхой сэдвийг лавлаж унших, өмнөх ойлголтоо сэргээх уншигч.",
+      "outcomes": [
+        "Виртуал машин ба Hypervisor",
+        "Виртуалчлалын төрлүүд (full, para, hardware-assisted)",
+        "Snapshot/clone-ийн state ба хамаарах disk chain, guest шалгалт, гадаад өгөгдлийн хязгаар; model PASS-г VM runtime гэж нэрлэхгүй."
+      ],
+      "prerequisite": "Эхний нэгжийн суурь ойлголт, жишээний орчны шаардлагыг эхээс тулга. Энэ лавлахын дугаар нь C/A prerequisite-ийг орлохгүй.",
+      "route": "Лавлах материал: хэрэгтэй нэгжээ сонгож эсвэл энэ модулийн доорх дарааллаар унш. Энэ цуглуулгын дугаар, цагийг C/A замтай нэгтгэхгүй; эхийн жишээ, орчны шаардлагыг ажиллуулахын өмнө шалгана. Нэмэлт ажиллагааны лабораторийг SESSIONS/CHECKPOINT-тай үзэж, static/model ба actual runtime-ийн хилийг ил тэмдэглэнэ.",
+      "sourceRefs": [
+        "full-stack/virtual-systems-services/01-virtualization-basics/README.md",
+        "full-stack/virtual-systems-services/01-virtualization-basics/01-vm-and-hypervisor.md",
+        "full-stack/virtual-systems-services/01-virtualization-basics/05-isolated-snapshot-lab.md"
+      ]
+    },
+    {
+      "key": "04:CLOUD-02",
+      "shelf": "04",
+      "course": "CLOUD-02",
+      "title": "Модуль 02 — CPU, санах ой, I/O виртуалчлал",
+      "audience": "Виртуал систем, cloud-ийн тодорхой сэдвийг лавлаж унших, өмнөх ойлголтоо сэргээх уншигч.",
+      "outcomes": [
+        "CPU виртуалчлал, protection rings",
+        "I/O виртуалчлал",
+        "Offset ба permission, device request/VM exit, dirty-rate тооцоо ба convergence; тоон fixture-ийг actual live migration гэж нэрлэхгүй."
+      ],
+      "prerequisite": "Эхний нэгжийн суурь ойлголт, жишээний орчны шаардлагыг эхээс тулга. Энэ лавлахын дугаар нь C/A prerequisite-ийг орлохгүй.",
+      "route": "Лавлах материал: хэрэгтэй нэгжээ сонгож эсвэл энэ модулийн доорх дарааллаар унш. Энэ цуглуулгын дугаар, цагийг C/A замтай нэгтгэхгүй; эхийн жишээ, орчны шаардлагыг ажиллуулахын өмнө шалгана. Нэмэлт ажиллагааны лабораторийг SESSIONS/CHECKPOINT-тай үзэж, static/model ба actual runtime-ийн хилийг ил тэмдэглэнэ.",
+      "sourceRefs": [
+        "full-stack/virtual-systems-services/02-cpu-memory-io/README.md",
+        "full-stack/virtual-systems-services/02-cpu-memory-io/01-cpu-virtualization.md",
+        "full-stack/virtual-systems-services/02-cpu-memory-io/05-page-device-migration-lab.md"
+      ]
+    },
+    {
+      "key": "04:CLOUD-03",
+      "shelf": "04",
+      "course": "CLOUD-03",
+      "title": "Модуль 03 — Контейнер ба Docker",
+      "audience": "Виртуал систем, cloud-ийн тодорхой сэдвийг лавлаж унших, өмнөх ойлголтоо сэргээх уншигч.",
+      "outcomes": [
+        "Контейнер гэж юу вэ, VM-ээс ялгаа",
+        "Docker: image, container, командууд",
+        "PG18 data mount зөв, recreate дараах хадгалалт, source-оос тусдаа шинэ restore target, ordered content/constraints; config PASS нь Docker runtime биш."
+      ],
+      "prerequisite": "Эхний нэгжийн суурь ойлголт, жишээний орчны шаардлагыг эхээс тулга. Энэ лавлахын дугаар нь C/A prerequisite-ийг орлохгүй.",
+      "route": "Лавлах материал: хэрэгтэй нэгжээ сонгож эсвэл энэ модулийн доорх дарааллаар унш. Энэ цуглуулгын дугаар, цагийг C/A замтай нэгтгэхгүй; эхийн жишээ, орчны шаардлагыг ажиллуулахын өмнө шалгана. Нэмэлт ажиллагааны лабораторийг SESSIONS/CHECKPOINT-тай үзэж, static/model ба actual runtime-ийн хилийг ил тэмдэглэнэ.",
+      "sourceRefs": [
+        "full-stack/virtual-systems-services/03-containers-docker/README.md",
+        "full-stack/virtual-systems-services/03-containers-docker/01-containers-vs-vm.md",
+        "full-stack/virtual-systems-services/03-containers-docker/06-persistence-recovery-lab.md"
+      ]
+    },
+    {
+      "key": "04:CLOUD-04",
+      "shelf": "04",
+      "course": "CLOUD-04",
+      "title": "Модуль 04 — Container orchestration (Kubernetes)",
+      "audience": "Виртуал систем, cloud-ийн тодорхой сэдвийг лавлаж унших, өмнөх ойлголтоо сэргээх уншигч.",
+      "outcomes": [
+        "Яагаад orchestration хэрэгтэй вэ",
+        "Pod, Service, Deployment",
+        "Зөв context/namespace, rollout/probe/service fault ялгалт, restore/cleanup; offline YAML/kustomize нь API admission/scheduling/runtime биш."
+      ],
+      "prerequisite": "Эхний нэгжийн суурь ойлголт, жишээний орчны шаардлагыг эхээс тулга. Энэ лавлахын дугаар нь C/A prerequisite-ийг орлохгүй.",
+      "route": "Лавлах материал: хэрэгтэй нэгжээ сонгож эсвэл энэ модулийн доорх дарааллаар унш. Энэ цуглуулгын дугаар, цагийг C/A замтай нэгтгэхгүй; эхийн жишээ, орчны шаардлагыг ажиллуулахын өмнө шалгана. Нэмэлт ажиллагааны лабораторийг SESSIONS/CHECKPOINT-тай үзэж, static/model ба actual runtime-ийн хилийг ил тэмдэглэнэ.",
+      "sourceRefs": [
+        "full-stack/virtual-systems-services/04-orchestration-kubernetes/README.md",
+        "full-stack/virtual-systems-services/04-orchestration-kubernetes/01-why-orchestration.md",
+        "full-stack/virtual-systems-services/04-orchestration-kubernetes/05-namespace-fault-rollout-lab.md"
+      ]
+    },
+    {
+      "key": "04:CLOUD-05",
+      "shelf": "04",
+      "course": "CLOUD-05",
+      "title": "Модуль 05 — Сүлжээ ба хадгалалтын виртуалчлал",
+      "audience": "Виртуал систем, cloud-ийн тодорхой сэдвийг лавлаж унших, өмнөх ойлголтоо сэргээх уншигч.",
+      "outcomes": [
+        "Сүлжээний виртуалчлал, VLAN, virtual switch",
+        "Хадгалалтын виртуалчлал (block/file/object)",
+        "OS name lookup-г заавал DNS packet гэж үзэхгүй; route/NAT/filter/listener-ийн нотолгоо тусдаа; storage API/failure contract ба сонголтын учир ил."
+      ],
+      "prerequisite": "Эхний нэгжийн суурь ойлголт, жишээний орчны шаардлагыг эхээс тулга. Энэ лавлахын дугаар нь C/A prerequisite-ийг орлохгүй.",
+      "route": "Лавлах материал: хэрэгтэй нэгжээ сонгож эсвэл энэ модулийн доорх дарааллаар унш. Энэ цуглуулгын дугаар, цагийг C/A замтай нэгтгэхгүй; эхийн жишээ, орчны шаардлагыг ажиллуулахын өмнө шалгана. Нэмэлт ажиллагааны лабораторийг SESSIONS/CHECKPOINT-тай үзэж, static/model ба actual runtime-ийн хилийг ил тэмдэглэнэ.",
+      "sourceRefs": [
+        "full-stack/virtual-systems-services/05-network-storage-virt/README.md",
+        "full-stack/virtual-systems-services/05-network-storage-virt/01-network-virtualization.md",
+        "full-stack/virtual-systems-services/05-network-storage-virt/05-network-storage-contract-lab.md"
+      ]
+    },
+    {
+      "key": "04:CLOUD-06",
+      "shelf": "04",
+      "course": "CLOUD-06",
+      "title": "Модуль 06 — Үүлэн тооцооллын загвар",
+      "audience": "Виртуал систем, cloud-ийн тодорхой сэдвийг лавлаж унших, өмнөх ойлголтоо сэргээх уншигч.",
+      "outcomes": [
+        "Cloud гэж юу вэ, онцлог шинжүүд",
+        "Public, private, hybrid, community (байршуулалтын загвар)",
+        "Зардлын мөр бүр rate/unit/usage ба assumption-тай, omitted costs ил; зохиомол rates-ийг одоогийн үнэ гэж хэлэхгүй; responsibility matrix contract-тай нийцнэ."
+      ],
+      "prerequisite": "Эхний нэгжийн суурь ойлголт, жишээний орчны шаардлагыг эхээс тулга. Энэ лавлахын дугаар нь C/A prerequisite-ийг орлохгүй.",
+      "route": "Лавлах материал: хэрэгтэй нэгжээ сонгож эсвэл энэ модулийн доорх дарааллаар унш. Энэ цуглуулгын дугаар, цагийг C/A замтай нэгтгэхгүй; эхийн жишээ, орчны шаардлагыг ажиллуулахын өмнө шалгана. Нэмэлт ажиллагааны лабораторийг SESSIONS/CHECKPOINT-тай үзэж, static/model ба actual runtime-ийн хилийг ил тэмдэглэнэ.",
+      "sourceRefs": [
+        "full-stack/virtual-systems-services/06-cloud-models/README.md",
+        "full-stack/virtual-systems-services/06-cloud-models/01-what-is-cloud.md",
+        "full-stack/virtual-systems-services/06-cloud-models/05-responsibility-cost-lab.md"
+      ]
+    },
+    {
+      "key": "04:CLOUD-07",
+      "shelf": "04",
+      "course": "CLOUD-07",
+      "title": "Модуль 07 — Cloud практик",
+      "audience": "Виртуал систем, cloud-ийн тодорхой сэдвийг лавлаж унших, өмнөх ойлголтоо сэргээх уншигч.",
+      "outcomes": [
+        "AWS, Azure, GCP — танилцуулга",
+        "Serverless, FaaS (AWS Lambda)",
+        "Persistent key scope/payload conflict, effect+receipt нэг transaction, шинэ process replay ба restore; Terraform model/static-г CLI/cloud runtime гэж нэрлэхгүй."
+      ],
+      "prerequisite": "Эхний нэгжийн суурь ойлголт, жишээний орчны шаардлагыг эхээс тулга. Энэ лавлахын дугаар нь C/A prerequisite-ийг орлохгүй.",
+      "route": "Лавлах материал: хэрэгтэй нэгжээ сонгож эсвэл энэ модулийн доорх дарааллаар унш. Энэ цуглуулгын дугаар, цагийг C/A замтай нэгтгэхгүй; эхийн жишээ, орчны шаардлагыг ажиллуулахын өмнө шалгана. Нэмэлт ажиллагааны лабораторийг SESSIONS/CHECKPOINT-тай үзэж, static/model ба actual runtime-ийн хилийг ил тэмдэглэнэ.",
+      "sourceRefs": [
+        "full-stack/virtual-systems-services/07-cloud-practice/README.md",
+        "full-stack/virtual-systems-services/07-cloud-practice/01-cloud-providers.md",
+        "full-stack/virtual-systems-services/07-cloud-practice/05-durable-event-iac-lab.md"
+      ]
+    },
+    {
+      "key": "04:CLOUD-08",
+      "shelf": "04",
+      "course": "CLOUD-08",
+      "title": "Модуль 08 — Аюулгүй байдал, гүйцэтгэл, шалгалт",
+      "audience": "Виртуал систем, cloud-ийн тодорхой сэдвийг лавлаж унших, өмнөх ойлголтоо сэргээх уншигч.",
+      "outcomes": [
+        "Виртуалчлалын аюулгүй байдал",
+        "Гүйцэтгэл, масштаб, availability",
+        "Алдааны latency бодитоор хэмжигдсэн, errors тусдаа; read-only load-ийн хил ил, RPO/RTO ба source/restore content тулгалт, permission/secret negative кейс; production SLO амлахгүй."
+      ],
+      "prerequisite": "Эхний нэгжийн суурь ойлголт, жишээний орчны шаардлагыг эхээс тулга. Энэ лавлахын дугаар нь C/A prerequisite-ийг орлохгүй.",
+      "route": "Лавлах материал: хэрэгтэй нэгжээ сонгож эсвэл энэ модулийн доорх дарааллаар унш. Энэ цуглуулгын дугаар, цагийг C/A замтай нэгтгэхгүй; эхийн жишээ, орчны шаардлагыг ажиллуулахын өмнө шалгана. Нэмэлт ажиллагааны лабораторийг SESSIONS/CHECKPOINT-тай үзэж, static/model ба actual runtime-ийн хилийг ил тэмдэглэнэ.",
+      "sourceRefs": [
+        "full-stack/virtual-systems-services/08-security-performance-review/README.md",
+        "full-stack/virtual-systems-services/08-security-performance-review/01-virtualization-security.md",
+        "full-stack/virtual-systems-services/08-security-performance-review/05-security-load-recovery-dossier.md"
+      ]
+    },
+    {
+      "key": "05:LC",
+      "shelf": "05",
+      "course": "LC",
+      "title": "Логик, шүүмжлэлт сэтгэлгээ",
+      "audience": "Өдөр тутмын санал, нийтлэл, AI-ийн хариуг үндэслэлтэй уншихыг хүссэн хүн.",
+      "outcomes": [
+        "Мэдэгдэл, үндэслэл, дүгнэлтийн холбоог ялгах.",
+        "Баримт, эсрэг тайлбар, тодорхой бус байдлыг шалгах.",
+        "Өөрийн дүгнэлтийн шалтгаан ба хязгаарыг тайлбарлах."
+      ],
+      "prerequisite": "Програмчлал, философийн түүх, математик логикийн курс урьдчилан дуусгах шаардлагагүй.",
+      "route": "LC-01-ээс LC-08 хүртэлх дарааллыг SESSIONS-ийн жижиг ажлаар дагана. Өмнө баталсан чадварыг товчилж болно. Төлөвлөгөө эсвэл уншсан хугацаа нь эзэмшлийн баталгаа биш.",
+      "sourceRefs": [
+        "learning/transferable-skills/LC/PLAN.md",
+        "learning/transferable-skills/LC/lessons/LC-01.md",
+        "learning/transferable-skills/LC/CHECKPOINT.md"
+      ]
+    },
+    {
+      "key": "05:CP",
+      "shelf": "05",
+      "course": "CP",
+      "title": "Танин мэдэхүйн сэтгэл судлал",
+      "audience": "Хүн мэдээлэлд хэрхэн анхаарч, ойлгож, санадаг тухай бодит жишээнээс сурах хүн.",
+      "outcomes": [
+        "Анхаарах, хүртэх, санах, шийдвэр гаргах жишээг задлах.",
+        "Ажигласан үйлдлийг таамагласан тайлбараас ялгах.",
+        "Жижиг ажлын орчны өөрчлөлтийг эх, хязгаартай нь санал болгох."
+      ],
+      "prerequisite": "Өмнөх курс шаардахгүй. Эхлэх жижиг ажиглалтаар тайлбар ба бодит үйлдлийг ялгана.",
+      "route": "CP-01-ээс CP-08 хүртэлх дарааллыг SESSIONS-ийн жижиг ажлаар дагана. Өмнө баталсан чадварыг товчилж болно. Төлөвлөгөө эсвэл уншсан хугацаа нь эзэмшлийн баталгаа биш.",
+      "sourceRefs": [
+        "learning/transferable-skills/CP/PLAN.md",
+        "learning/transferable-skills/CP/lessons/CP-01.md",
+        "learning/transferable-skills/CP/CHECKPOINT.md"
+      ]
+    },
+    {
+      "key": "05:LS",
+      "shelf": "05",
+      "course": "LS",
+      "title": "Үр дүнтэй суралцах шинжлэх ухаан",
+      "audience": "Уншсанаа хэрэглэх, эргэн шалгах сурах аргаа сайжруулахыг хүссэн хүн.",
+      "outcomes": [
+        "Сурах зорилго ба бодит нотолгоогоо тодорхойлох.",
+        "Сэргээх, зайтай давтах, жишээ ба feedback-ийг зорилгодоо тохируулах.",
+        "Нэг хичээлд хэрэглэх хоёр долоо хоногийн сурах систем боловсруулах."
+      ],
+      "prerequisite": "Өмнөх курс шаардахгүй; CP-г төгсөх шаардлагагүй.",
+      "route": "LS-01-ээс LS-08 хүртэлх дарааллыг SESSIONS-ийн жижиг ажлаар дагана. Өмнө баталсан чадварыг товчилж болно. Төлөвлөгөө эсвэл уншсан хугацаа нь эзэмшлийн баталгаа биш.",
+      "sourceRefs": [
+        "learning/transferable-skills/LS/PLAN.md",
+        "learning/transferable-skills/LS/lessons/LS-01.md",
+        "learning/transferable-skills/LS/CHECKPOINT.md"
+      ]
+    },
+    {
+      "key": "05:ST",
+      "shelf": "05",
+      "course": "ST",
+      "title": "Шинжлэх ухаанч сэтгэлгээ",
+      "audience": "Мэдэгдэл, судалгаа, тоон мэдээллийн нотолгоог асуулттай уншихыг хүссэн хүн.",
+      "outcomes": [
+        "Мэдэгдлийг шалгаж болох асуулт, хэмжих зүйл болгох.",
+        "Өрсөлдөгч тайлбар ба судалгааны хязгаарыг ялгах.",
+        "Өгөгдөлд тохирсон хязгаартай дүгнэлт гаргах."
+      ],
+      "prerequisite": "Ахисан математик эсвэл C/A зам шаардахгүй; хувь, харьцаа, хүснэгтийг эхний кейс дээр тулгаж нөхнө.",
+      "route": "ST-01-ээс ST-08 хүртэлх дарааллыг SESSIONS-ийн жижиг ажлаар дагана. Өмнө баталсан чадварыг товчилж болно. Төлөвлөгөө эсвэл уншсан хугацаа нь эзэмшлийн баталгаа биш.",
+      "sourceRefs": [
+        "learning/transferable-skills/ST/PLAN.md",
+        "learning/transferable-skills/ST/lessons/ST-01.md",
+        "learning/transferable-skills/ST/CHECKPOINT.md"
+      ]
+    },
+    {
+      "key": "05:FL",
+      "shelf": "05",
+      "course": "FL",
+      "title": "Санхүүгийн суурь мэдлэг",
+      "audience": "Санхүүгийн суурийг зохиомол тооцоогоор ойлгох хүн; хувийн хөрөнгө оруулалтын зөвлөгөө биш.",
+      "outcomes": [
+        "Зохиомол өрхийн орлого, зарлага, мөнгөний хугацааг тооцох.",
+        "Зээл, хуримтлал, эрсдэлийн тайлбарыг нөхцөлтэй нь харьцуулах.",
+        "Шийдвэрийн нөхцөл ба мэдэхгүй зүйлээ ил тод бичих."
+      ],
+      "prerequisite": "Өмнөх курс, код шаардахгүй. Хувь, хүснэгт унших суурийг жижиг зохиомол жишээгээр тулгана.",
+      "route": "FL-01-ээс FL-08 хүртэлх дарааллыг SESSIONS-ийн жижиг ажлаар дагана. Өмнө баталсан чадварыг товчилж болно. Төлөвлөгөө эсвэл уншсан хугацаа нь эзэмшлийн баталгаа биш.",
+      "sourceRefs": [
+        "learning/transferable-skills/FL/PLAN.md",
+        "learning/transferable-skills/FL/lessons/FL-01.md",
+        "learning/transferable-skills/FL/CHECKPOINT.md"
+      ]
+    },
+    {
+      "key": "05:TC",
+      "shelf": "05",
+      "course": "TC",
+      "title": "Техникийн англи хэл, харилцаа",
+      "audience": "Техникийн англи эх унших, ойлгосноо тайлбарлах, богино ажлын бичвэр бэлтгэх хүн.",
+      "outcomes": [
+        "Техникийн эхээс хэрэгтэй шаардлага, алхам, хязгаарыг олох.",
+        "Ойлгосноо Монгол хэлээр эхтэй нь холбож тайлбарлах.",
+        "Богино англи асуулт, заавар, алдааны тайланг локал draft болгон бичих."
+      ],
+      "prerequisite": "Програм бичих болон бусад курс төгсөхийг шаардахгүй; эхлэх зураглалаас шаардлагатай нөхөлтийг сонгоно.",
+      "route": "TC-01-ээс TC-08 хүртэлх дарааллыг SESSIONS-ийн жижиг ажлаар дагана. Өмнө баталсан чадварыг товчилж болно. Төлөвлөгөө эсвэл уншсан хугацаа нь эзэмшлийн баталгаа биш.",
+      "sourceRefs": [
+        "learning/transferable-skills/TC/PLAN.md",
+        "learning/transferable-skills/TC/lessons/TC-01.md",
+        "learning/transferable-skills/TC/CHECKPOINT.md"
+      ]
+    }
+  ]
+}

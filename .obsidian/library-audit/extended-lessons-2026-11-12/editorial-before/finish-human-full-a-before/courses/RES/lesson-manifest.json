@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "course": "RES",
+  "preparedDate": "2026-11-12",
+  "lessonCount": 8,
+  "lessons": [
+    {
+      "id": "RES-01",
+      "title": "Ямар асуултад ямар хариу хэрэгтэй вэ? Асуудал, судалгааны асуулт, таамаглал",
+      "path": "lessons/RES-01.md",
+      "sources": [
+        {
+          "name": "OpenStax Psychology 2e",
+          "url": "https://openstax.org/books/psychology-2e/pages/2-1-why-is-research-important",
+          "section": "2.1, scientific research ба testable questions",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "structural_metadata_review_completed",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewScope": "PLAN/title/H1/frontmatter/source metadata/local links; not an independent full-text factual audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-review.md"
+    },
+    {
+      "id": "RES-02",
+      "title": "Өмнө нь юу мэдэгдсэн бэ? Эх хайх, тэмдэглэх, эшлэх",
+      "path": "lessons/RES-02.md",
+      "sources": [
+        {
+          "name": "OpenStax Psychology 2e",
+          "url": "https://openstax.org/books/psychology-2e/pages/2-1-why-is-research-important",
+          "section": "2.1, scientific research ба testable questions",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "structural_metadata_review_completed",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewScope": "PLAN/title/H1/frontmatter/source metadata/local links; not an independent full-text factual audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-review.md"
+    },
+    {
+      "id": "RES-03",
+      "title": "Асуултад тохирох загвар юу вэ? Тоон, чанарын, холимог арга",
+      "path": "lessons/RES-03.md",
+      "sources": [
+        {
+          "name": "OpenStax Psychology 2e",
+          "url": "https://openstax.org/books/psychology-2e/pages/2-2-approaches-to-research",
+          "section": "2.2, case study, observation, survey, archival, longitudinal/cross-sectional methods",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "structural_metadata_review_completed",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewScope": "PLAN/title/H1/frontmatter/source metadata/local links; not an independent full-text factual audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-review.md"
+    },
+    {
+      "id": "RES-04",
+      "title": "Юуг, хэнээс, хэрхэн хэмжих вэ? Түүвэр, хэмжүүр, хүчин төгөлдөр байдал",
+      "path": "lessons/RES-04.md",
+      "sources": [
+        {
+          "name": "OpenStax Psychology 2e",
+          "url": "https://openstax.org/books/psychology-2e/pages/2-3-analyzing-findings",
+          "section": "2.3, sample/assignment, variables, causality ба bias",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "structural_metadata_review_completed",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewScope": "PLAN/title/H1/frontmatter/source metadata/local links; not an independent full-text factual audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-review.md"
+    },
+    {
+      "id": "RES-05",
+      "title": "Хүнд болон мэдээлэлд ямар хариуцлагатай вэ? Зөвшөөрөл, нууцлал, эрсдэл",
+      "path": "lessons/RES-05.md",
+      "sources": [
+        {
+          "name": "HHS — Belmont Report",
+          "url": "https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/read-the-belmont-report/index.html",
+          "section": "Basic Ethical Principles; Applications: consent, risks/benefits, selection",
+          "scope": "АНУ-ын албан эхийн сонгосон тайлбар нээгдсэн. Монголын хууль, байгууллагын ёс зүйн зөвшөөрлийг орлохгүй.",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "structural_metadata_review_completed",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewScope": "PLAN/title/H1/frontmatter/source metadata/local links; not an independent full-text factual audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-review.md"
+    },
+    {
+      "id": "RES-06",
+      "title": "Өгөгдлөөс юуг дүгнэж болох вэ? Тоон ба чанарын шинжилгээ",
+      "path": "lessons/RES-06.md",
+      "sources": [
+        {
+          "name": "OpenStax Psychology 2e",
+          "url": "https://openstax.org/books/psychology-2e/pages/2-3-analyzing-findings",
+          "section": "2.3, sample/assignment, variables, causality ба bias",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "structural_metadata_review_completed",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewScope": "PLAN/title/H1/frontmatter/source metadata/local links; not an independent full-text factual audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-review.md"
+    },
+    {
+      "id": "RES-07",
+      "title": "Өөр хүн шалгаж, давтаж чадах уу? Протокол, урьдчилсан төлөвлөгөө, тайлан",
+      "path": "lessons/RES-07.md",
+      "sources": [
+        {
+          "name": "Center for Open Science — Preregistration",
+          "url": "https://www.cos.io/initiatives/prereg",
+          "section": "What is Preregistration; planned/unplanned work; transparent changes",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "structural_metadata_review_completed",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewScope": "PLAN/title/H1/frontmatter/source metadata/local links; not an independent full-text factual audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-review.md"
+    },
+    {
+      "id": "RES-08",
+      "title": "Нэгдсэн бүтээл ба хамгаалалт",
+      "path": "lessons/RES-08.md",
+      "sources": [
+        {
+          "name": "OpenStax Psychology 2e",
+          "url": "https://openstax.org/books/psychology-2e/pages/2-2-approaches-to-research",
+          "section": "2.2, case study, observation, survey, archival, longitudinal/cross-sectional methods",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "structural_metadata_review_completed",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewScope": "PLAN/title/H1/frontmatter/source metadata/local links; not an independent full-text factual audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-review.md"
+    }
+  ]
+}

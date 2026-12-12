@@ -1,0 +1,726 @@
+{
+  "date": "2026-11-12",
+  "originalSnapshotFiles": 535,
+  "missingOriginalFiles": [],
+  "changedOriginalFiles": [
+    {
+      "path": "AGENTS.md",
+      "beforeSha256": "e5f742fef04f4152593ece7c60d1b0925193a6211df6811ddc16e877af62dfb0",
+      "afterSha256": "024af723a2851492ea3a83dd92ffa74c11f75867be69e20aa6bd1fc543fc3c3d"
+    },
+    {
+      "path": "AI_GUIDE.md",
+      "beforeSha256": "6a2cdc3c3a3eba24b48a50dd720dbe7cf569776608e3053fbf1ccaf1c8cd590f",
+      "afterSha256": "36701bdc5c39594d732c990d9ce27f6e070f0154e94ed8eb6e52ec15fa18f6c1"
+    },
+    {
+      "path": "full-stack/01-javascript-core/02-operators-control-flow.md",
+      "beforeSha256": "44f60ba265c408fa82738f29e02e5507e2d39db68e97690c6f623d818084084f",
+      "afterSha256": "6333a29c572cdfba9599bb1f12e8ed7d94aaed02ef4a66b21aeef67de3efe073"
+    },
+    {
+      "path": "full-stack/02-async-javascript/06-fetch-api.md",
+      "beforeSha256": "fdf4fd32e9181b2250003982326e34d3ba823e5598f24fe368d0dfa5d6c1d597",
+      "afterSha256": "dfa50d51a2f2cdbb17ccf163bae254381f72e07863e6cd0481449fad60642f02"
+    },
+    {
+      "path": "full-stack/05-databases-mongodb/07-indexing-performance.md",
+      "beforeSha256": "1b89d93e8c674f6496613ceea5a791d678a7cc864544c9a216a42187ea67e480",
+      "afterSha256": "8c9904aa04c3aa2ec3a13e20fb396a5822360c928dea78b5c23da71fea2e7827"
+    },
+    {
+      "path": "full-stack/12-websockets-realtime/08-scaling-production.md",
+      "beforeSha256": "de9d6a9ce18effea0dbbf19bfce8461618f3135766d643154963fbbb4f6693f6",
+      "afterSha256": "21a566d77a8d805f15cef105d6c3da80807e0ab823835fb837411f1c9637741b"
+    },
+    {
+      "path": "full-stack/13-graphql/06-advanced-graphql.md",
+      "beforeSha256": "ab2cbee08507839d57a54e074b57200facc52dfa0dcdd242731819f58adbb49b",
+      "afterSha256": "4d24b11d595642eeaca8e58293b3828fd5a0e580c28ac67ffa43ee147252e508"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/01-virtualization-basics/01-vm-and-hypervisor.md",
+      "beforeSha256": "b7587be7efb93055b8d3b62aa56e723dec2c359501dddfddb893cad25d2507c3",
+      "afterSha256": "d23ac66b3f9650204fb04f4690b976058e1f6b43758af5b3794d7d13dee0cfba"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/01-virtualization-basics/03-virtualization-types.md",
+      "beforeSha256": "78c455c9b246430b0834493dbfb73f72fb1d0e47b424b75168f472452e96ca22",
+      "afterSha256": "cd716afb3721476289be671ee1069d197b96572c749d536df0893d8eaebdfe1f"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/01-virtualization-basics/04-vm-lifecycle.md",
+      "beforeSha256": "83add935567ba672f4d38c1ac7f39e1a3333ce392c1da298050627145e3eeb0d",
+      "afterSha256": "aca6ff905b013fe2e5a130b67a118c6d7a236f3080f8a3271d4ecd5c778139b9"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/01-virtualization-basics/README.md",
+      "beforeSha256": "9a1d655cff8eda143a450b3e75125cadb1f397cbe60a8e124a2b3878b10def9c",
+      "afterSha256": "2b5dedad7cbc401c2d9ed1d4979fe01e0ef882cbadf8c7cfe421594e892ab595"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/02-cpu-memory-io/04-live-migration.md",
+      "beforeSha256": "50c920b7d530c100955762eb9044616a5994f9d667c7f640687d976be5c57471",
+      "afterSha256": "60df349f00565cae58ee108d28af882adc84da3427bed6cac78ab50d38fb8312"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/02-cpu-memory-io/README.md",
+      "beforeSha256": "deffc922f4dbef0032ccb631dae2ed4dcc10aa047e25fa2afb406b2800866394",
+      "afterSha256": "eefea53bc165348db12127af54a85834abf92a52e8093675926b3eab356c9291"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/03-containers-docker/03-docker-basics.md",
+      "beforeSha256": "aae861cdf41e42ff31be4c8c83b7cbe94111e3ad9082ef48c3cad80367de3a47",
+      "afterSha256": "51e10a95c59a56de38cef4f1b71532bcb3114ac3cb7c7bcbfe79017fc53922f8"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/03-containers-docker/05-docker-compose.md",
+      "beforeSha256": "aa06498983da1f79d9ca403438b0e7b2fb004ccb8982fda27a47e13599bd4ece",
+      "afterSha256": "76ff8bc6e369e6ec174a4976da638873fbf3eca1a8a81c08fccf8d81c90a462c"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/03-containers-docker/README.md",
+      "beforeSha256": "9ddf88279142047c1fa59e284b77b368211936fcc8a3b92a406e57a7f3f97462",
+      "afterSha256": "ecc694332649006fdfe6fcb7be24e219d614eb87b1f7d68377f4ef0afca31a43"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/04-orchestration-kubernetes/04-scaling-config.md",
+      "beforeSha256": "5d51466a7f72edb2865c1f9f0da3f26caf293a307c9206d94a17ae098bd7868e",
+      "afterSha256": "0105265ef5d93c5895aeefa4eee83623838fed79997c8cd8a8946007772b4b69"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/04-orchestration-kubernetes/README.md",
+      "beforeSha256": "700e5c00190925f5ad0cd6d1f93fe3b0d22e3a17d663e3b2bbe85ee727bfae3d",
+      "afterSha256": "e754007c29e5581b5db0237aa9be0eb27b666e2959648a834b7d21f09263d6e6"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/05-network-storage-virt/04-san-nas.md",
+      "beforeSha256": "3928b4c46d9530ad9cb7be3946b498b588c21a30df8d7a0d27b9af0fe74878de",
+      "afterSha256": "eaec194fc2c93d497c279f239c83ed228bf72bdaadd2f13761ccc130f0a6f06e"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/05-network-storage-virt/README.md",
+      "beforeSha256": "4b39698644fb2c1b916e611554a3b993d59f18e5f314aeadcc6b194c071328cd",
+      "afterSha256": "bd4e0dbf7c13607f2e7ebb13dbedab95ee150c6c5ecb25cc3e3bb406e0f892d3"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/06-cloud-models/01-what-is-cloud.md",
+      "beforeSha256": "90bea56263b09ec1a31be9b4ba627e0c55d4b5f0a9a2cf584f11ee5b2257dcd0",
+      "afterSha256": "9aca9e3c3d2b23c0cb97c2e55337adeb76fa961fe293a66482a87c4b47c1eb93"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/06-cloud-models/02-service-models.md",
+      "beforeSha256": "59d0f3735acf9c6a533e4adac7b260f653465f8418904ac75cce8f4e0fe9219f",
+      "afterSha256": "af391a2946b3edc7b8d2806f4c47732ec85ffdc911dd9d70872c18033a888d5b"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/06-cloud-models/03-deployment-models.md",
+      "beforeSha256": "4c178276bde20d6e6d3d33423d88d91b97abcc79fc519e7397e9ed17cb06f516",
+      "afterSha256": "64337f2d818ace3d2c537fc8a4ddf6d677fc65b0ea6fff934869f076513ab922"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/06-cloud-models/04-cloud-economics.md",
+      "beforeSha256": "3252ec091e04d2b096a8010169f911fc3591f0230377dd38a9555656e6bdb040",
+      "afterSha256": "c6d7a88011354e1bdcc1efb25d6c7f085ecd0ec8d8bacfd50540ab0bd057db2f"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/06-cloud-models/README.md",
+      "beforeSha256": "f285565358c89cdfe5df4455b0e5dbf9450b49bdfc076c5102253c07d381f0e7",
+      "afterSha256": "7f23395e44826aafd8b3fd8d5da1f364fd8d21aa49d91df0a2899e85a04c7a67"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/07-cloud-practice/03-serverless.md",
+      "beforeSha256": "0da73bc4c2fbda616f5652a9e85c6902ee5a24996ff8b0b0a1b05e2800903513",
+      "afterSha256": "ee5f0465cfa742725175877c008b559999d3e31223385c67cf8383925e981e17"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/07-cloud-practice/04-iac.md",
+      "beforeSha256": "750f8cc03020fc06aece7b07ced4d0e864b37a5de2f32d71e0098960e9a475df",
+      "afterSha256": "1b46bbd9ec7aabc11abb559e7f8c310c5984e5d121f8bbdd0454a34867bf82c7"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/07-cloud-practice/README.md",
+      "beforeSha256": "babdee28115237ddba15e83c1dd803d05fa769f8e2513d02d887f11c80c89ebc",
+      "afterSha256": "e9aaa75e39bddfd32eb8c674cf4294223499379bfda904183cb39ff7a7c75d3b"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/08-security-performance-review/04-exam-prep.md",
+      "beforeSha256": "3b01397703abb7355937ddf0133c0c5a0d7612953b9ab2d765cfe8b7fef92140",
+      "afterSha256": "1be9c31dd5174e6660dc4eb3144d0734892a937ea534371558fc843e6fcb51c6"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/08-security-performance-review/README.md",
+      "beforeSha256": "3ae47f809da701da8233176537cc9456e9f24a3640050b7924861be663b3bcf5",
+      "afterSha256": "525e2560fb6aa5c02e1a45c24fc1ab6937caf55fc7c5508c77f4af53271c38f4"
+    },
+    {
+      "path": "learning/BUILD_STATUS.md",
+      "beforeSha256": "8b3d6a227137b09aecf7653a6081cae9f61d97a83933c70c4fa2e2e1f2aa14a4",
+      "afterSha256": "ab998820a32d9fc62a25b439315a5b1b01b300f22d70dfec3e74e1f49ea596f2"
+    },
+    {
+      "path": "learning/extended-curriculum/PLAN.md",
+      "beforeSha256": "9f031da9e34e4857328ba99de4e0c8d214b906e5d25012d91c5f4da5236236a2",
+      "afterSha256": "036e45b5d68c10fb77e8fe184f6b40dae94c78cb2021eebd76e657b602fa8820"
+    },
+    {
+      "path": "learning/lessons/A01/CHECKPOINT.md",
+      "beforeSha256": "252888f6ec496648047f718fee84ff33e76bcc87efb2059f7504ffc96acb4cc3",
+      "afterSha256": "3dd8ee295703641b215489e72d2372416d131f530494d26f5f59b6cdc5404da7"
+    },
+    {
+      "path": "learning/lessons/A01/SESSIONS.md",
+      "beforeSha256": "460d38ae8760eee7d2d2f78b7f53907576da295d419f1e3e4d858399d0988b69",
+      "afterSha256": "fd2ae25a476bbb5940a943306544f443f65b512aaaad7c73dca4a632c567de83"
+    },
+    {
+      "path": "learning/lessons/A02/SESSIONS.md",
+      "beforeSha256": "3b96a9a918525cfa086c172479fe67222e5c46f33d510d0f23a1e3c1a0549cad",
+      "afterSha256": "3f1097c40f269aaa65200c3b98868db683481bcb6c93b8687f546a7f30fde509"
+    },
+    {
+      "path": "learning/lessons/A03/SESSIONS.md",
+      "beforeSha256": "ca9cbcbe8c1f64eacb8242b365d5a60257f1610734122bd21643e41348f5dfe1",
+      "afterSha256": "d0371fb1fb2de23c9628d16b6dfb2132835a38948dfddedd5bbd45a5ca648488"
+    },
+    {
+      "path": "learning/lessons/A04/A04-01.md",
+      "beforeSha256": "80179f653e6288e1f89bdc828167db08a5268579fd2b430193c01478ccee3d06",
+      "afterSha256": "8e203366f2ab3811169c4c21ce7f6ca1704bdee06c30364c12b3047d3f784997"
+    },
+    {
+      "path": "learning/lessons/A04/CHECKPOINT.md",
+      "beforeSha256": "97e2764db2bad35acff472b649cfd25a54c4831c01486a87b00b866bcf867439",
+      "afterSha256": "3d841fa10dc7de174ceeefaa48431f00b6ebdb8249f56cd6d5bd40979a77f3a6"
+    },
+    {
+      "path": "learning/lessons/A04/SESSIONS.md",
+      "beforeSha256": "c12ecd2661d51fe2751629affefc6afa35fbabca084ef9514c741b70dfd660a7",
+      "afterSha256": "56d82accfaa7df9e57822c829d12f8d16a6044fe5bf5b5ed3463d5ef3e592c58"
+    },
+    {
+      "path": "learning/lessons/C00/SESSIONS.md",
+      "beforeSha256": "43170937d09aad54f4c35d5375e1dad8a2ef2a3a111cc41ea3805abd7bb9be14",
+      "afterSha256": "185e466f608e3213810c2b7e146da8f5c7e2c267998711a25adb0e5a5b6ad8f0"
+    },
+    {
+      "path": "learning/lessons/C01/SESSIONS.md",
+      "beforeSha256": "bd7eebb71a935c7b5995005019098baa25bb65ba5ab294b26271f239936272c4",
+      "afterSha256": "19588cc8c29be5531c06634e52b3995383bd090c124dff7cfdec1e6a8c295420"
+    },
+    {
+      "path": "learning/lessons/C02/SESSIONS.md",
+      "beforeSha256": "5d095c9265360aaa37c8f3053604b536f929f35948e22d88fe1d8d13d884e519",
+      "afterSha256": "4eeab38c656e15f96d89f4c0dc1c27df94ce06ca0fba88cfb46cd6530f79e7b7"
+    },
+    {
+      "path": "learning/lessons/C03/SESSIONS.md",
+      "beforeSha256": "f44b79fdae71fa48354b53459814b82ec8a662cc6880b323efbae4dfe04d18f3",
+      "afterSha256": "aa6ee6b2faed7093eefc29cf42d459e02d7abbda43a36fad26313a9bdaa1cb90"
+    },
+    {
+      "path": "learning/lessons/C04/SESSIONS.md",
+      "beforeSha256": "5decff77092f27b7131ac820896119e03bae7abea13e0b6d90e2de4c604e5d31",
+      "afterSha256": "336001e2c2dcb0fb6b5535373a2253a45ae4e0659ac83c15c47dad4412106256"
+    },
+    {
+      "path": "learning/lessons/C05/SESSIONS.md",
+      "beforeSha256": "1df1c1a5c3a6eca999a8d6e1dee263a7623b754c00509461330d711fd3c9ab9f",
+      "afterSha256": "254a4ab115c6b868587d3ae9673d14144c61a8949dd2bc069a2da66389c098de"
+    },
+    {
+      "path": "learning/lessons/C06/CHECKPOINT.md",
+      "beforeSha256": "8ae75d54e341437918c1e9e81ebbd0b88f6a6e50a4c9d7dbf238b71ce645a3dc",
+      "afterSha256": "6d260edcb1d9bea27fa0d40de2b99ee9938970f14bdaa156285320b100c4821c"
+    },
+    {
+      "path": "learning/lessons/C06/SESSIONS.md",
+      "beforeSha256": "3ccabfbac745ac640adec73c8806dac335f01ffe7e5270eca639917e53f87e29",
+      "afterSha256": "ab3f4b869bb8ab31b5ab22cfd7a5efce862189b4a782482e433e18976fdb3e04"
+    },
+    {
+      "path": "learning/lessons/C07/C07-01.md",
+      "beforeSha256": "2f8bb4a756e448c04a2d55e5789920be08ef938fc7150a12df5e2a00f06560db",
+      "afterSha256": "92489ee676ea50c46d0c69c6928e493cafe46abcafd58a39d19fc14e3d5bb933"
+    },
+    {
+      "path": "learning/lessons/C07/CHECKPOINT.md",
+      "beforeSha256": "0991e903fd224a839d81b09c1815cdb9ccc3476fd535e6eaf50a30b5845894c1",
+      "afterSha256": "de92f1d57c09bfe07c46ce8362e7f97c3fbe522fe4a287e03dc4746aa9ae20cd"
+    },
+    {
+      "path": "learning/lessons/C07/SESSIONS.md",
+      "beforeSha256": "7bc09f3799f979875ac4e95653b70793b8962537e9e57723a570d51b9671faba",
+      "afterSha256": "13fc9b9256f508ab522ef78170351965079ba0f0833b473484e288398bcb1bd8"
+    },
+    {
+      "path": "learning/lessons/C08/CHECKPOINT.md",
+      "beforeSha256": "bf7b58820f236e0a6d5f01ec633d93c68c81dfbfd5dbd9d92940d5def02cff76",
+      "afterSha256": "f928a2f6ecc6292f95b3b71677f8852dd963a0f79f73d733aca9d1c9ee5756e9"
+    },
+    {
+      "path": "learning/lessons/C08/SESSIONS.md",
+      "beforeSha256": "336f65e036853ebc89fd48d4ac981a5ac5733f32d8b0e5082c549694c3f7a895",
+      "afterSha256": "ffdcf73e44c0653eb561379b450e349b46d858472ddfa11a605e2177b603ce52"
+    },
+    {
+      "path": "learning/lessons/C09/CHECKPOINT.md",
+      "beforeSha256": "e43b36a81e27c649de92fd379d3fec847dda9dc40070641edf6c5fb611e2a451",
+      "afterSha256": "748484b258d5acec9a2b6b11d2e0385ed689aace6d273964991691635352d7c6"
+    },
+    {
+      "path": "learning/lessons/C09/SESSIONS.md",
+      "beforeSha256": "3e0eeb91780373961bbec4d3c34b7c66a2ebf7d73a08a128403ed0835fd0eb2c",
+      "afterSha256": "b404667a1b517e272aa34c9ff4d42dead139bffc23074d23916dcf4e0bedcec9"
+    },
+    {
+      "path": "learning/lessons/C10/SESSIONS.md",
+      "beforeSha256": "733dc9b44a9adad6592019f07cb57fce30fdb1816a302a98a693e05454079999",
+      "afterSha256": "d6e4414e4f588f7eb86a2f1b3a3ef9efe681531c24cba3fb5c6c597763407c94"
+    },
+    {
+      "path": "learning/lessons/C11/CHECKPOINT.md",
+      "beforeSha256": "9b7922cf6285bd45b11f8290b1afa49232ed474eb650fd9f308d4bae26dd0b6d",
+      "afterSha256": "78a41263d04d1fad54bae99f0176c194baf243bb97dcd9792981d4b38a0c2b73"
+    },
+    {
+      "path": "learning/lessons/C11/SESSIONS.md",
+      "beforeSha256": "625b3b0b79905c2abc1b6fd2af79d23dcd9429446c777af32b074637bce63842",
+      "afterSha256": "4a4f3d5d7a69ce071730c2024dc8b99c3d1bc3c7e86551cac4b77de19f03c9e0"
+    },
+    {
+      "path": "learning/lessons/C12/SESSIONS.md",
+      "beforeSha256": "1537307ce98135e3325aaa803f7118d6d6e0f04cc7e9bf79782ace86895aa52a",
+      "afterSha256": "3674e3630613ebd90ae6cc18a79dc780b59874928fda4b2dc21c52b0f4de7ad5"
+    },
+    {
+      "path": "learning/lessons/C13/C13-01.md",
+      "beforeSha256": "2f19080188c8f8c2317cfa6fda960affacb5722ee718bfafed4dfdbc90cdd384",
+      "afterSha256": "7bc557cfc92018981d35ca391b79cff0f19406db3c7bc2ec5ea39d38717d858a"
+    },
+    {
+      "path": "learning/lessons/C13/CHECKPOINT.md",
+      "beforeSha256": "2ef5328689c7e3bbb4bcce109636779191beee7b4a8a6455db99b3bb8758e6d1",
+      "afterSha256": "819d774c8e7a6144e07038ec2cc4aef98e14f2541313aa3c7b0b290840217149"
+    },
+    {
+      "path": "learning/lessons/C13/SESSIONS.md",
+      "beforeSha256": "5979c93a2d7cdbc7365831e44eb71d19d142bb67ec37dc533ae02b717f5cbb52",
+      "afterSha256": "ae46609180d58f8530946a8589cc33922b94de24e7ef2d9a8539678dc1a55e96"
+    },
+    {
+      "path": "learning/README.md",
+      "beforeSha256": "c484b139b62b2baf4f3c274b9b5dc2bae55e678c96a897d8d7661cdc3f924f50",
+      "afterSha256": "d9a28c4876bdc549dc972042978241ee532d76cc669dd265e6cf192ef04bf0ae"
+    },
+    {
+      "path": "learning/transferable-skills/CP/PLAN.md",
+      "beforeSha256": "3c745ae4babd21f5686557c1cf11c60e4cc3855c63f017c6e63bf01d1d70cc45",
+      "afterSha256": "6f8f091f08bffedae8877bfd4a13cb202d92533b03a0cce81a58c28f8dbc8587"
+    },
+    {
+      "path": "learning/transferable-skills/FL/PLAN.md",
+      "beforeSha256": "302032f5b6e3ff4f7dfcec39c376f1d065a1a6a4f59ff46a986bd3f3fdd5baeb",
+      "afterSha256": "7ae06e72c6412a1f543e897f83dc844d438ae9ce163ed11be412ec5adb404080"
+    },
+    {
+      "path": "learning/transferable-skills/LC/PLAN.md",
+      "beforeSha256": "0dd80caf72177ea8ea8f68a855947f90947c37598ff2e874970547a75644f869",
+      "afterSha256": "be332f2c0d10e1ac8aee4de78d8bfe0337ea81093972fd0a730de3ddc326a9c0"
+    },
+    {
+      "path": "learning/transferable-skills/LS/PLAN.md",
+      "beforeSha256": "3ea9a56845122f5a5212dbcf175527a57b3f0c8410b17f1595c517bb9b69467d",
+      "afterSha256": "07b8736665b18cb2795e83083a7942469f677d6857f55f456753e785a8c46b7c"
+    },
+    {
+      "path": "learning/transferable-skills/PLAN.md",
+      "beforeSha256": "657cdff528dfb27dd6d061ba117fd8c35a1ba413701d895ae2cb6c3da2fc3be6",
+      "afterSha256": "55105bf10b166c868fa2c39425898769489253e5f153f9a15102f7eba028deab"
+    },
+    {
+      "path": "learning/transferable-skills/ST/PLAN.md",
+      "beforeSha256": "1d8e4b45c0d108da40cb365c0ea368359994cdae34287de219a92e48c5efaf3c",
+      "afterSha256": "785ab0123a7739dcf2b82abe323bd418a806bc4554d47bf9dd3b0ecc5050b0a6"
+    },
+    {
+      "path": "learning/transferable-skills/TC/PLAN.md",
+      "beforeSha256": "6a8ea2369fa74b7d2eefb353df015467abfc02ef2092dece7780b23dffe28168",
+      "afterSha256": "734560b2c64bcbe3eee6b8abbe64a8aa5e4c3ed992288c6458589b7e74b821cb"
+    },
+    {
+      "path": "Library/OBSIDIAN_AI_RUNBOOK.md",
+      "beforeSha256": "f76630341c00e70d3e854879647e3536c6f7edb04eeb1b3481c4f75df847a405",
+      "afterSha256": "b4c45c2ebfaa881efcefe0eee42cca6fc8bc7977ffc411cc309306c084a3d8fc"
+    },
+    {
+      "path": "Library/System/catalog.json",
+      "beforeSha256": "6df1aa19db64898126de9401774680f2f72ba7532989585822ad579e05c1209a",
+      "afterSha256": "cda37691282b1a73faa5e7e753332c5564c5bf696026628709c3705b41fc830d"
+    },
+    {
+      "path": "Library/System/course-overviews.json",
+      "beforeSha256": "41e9dff82543bbbdd8d92087a3ef22b976e6ddfb0413cd2140ca6999b3065295",
+      "afterSha256": "13f9f113c4ec2cb5be749a94d99ff04af7105a716444c42f129957dca5421dbc"
+    },
+    {
+      "path": "README.md",
+      "beforeSha256": "44206ee246aaed6c5393f582c7c923bfff38c5d7e61c968dc09783e029bafe0f",
+      "afterSha256": "6052b65865f496f520ba1ae31cda1d860812c82496f64ab4d6592b126a65f025"
+    },
+    {
+      "path": "ROADMAP.md",
+      "beforeSha256": "f406341c55f716c395c8b23cc967bedd7a9650a76077f8bb546298aa978a3b92",
+      "afterSha256": "69c589860e19b7d94e975504f0957f69f8799eef5ff5ce38a5679636dab03c62"
+    }
+  ],
+  "newCatalogEntries": [
+    {
+      "id": "C06-04",
+      "unitId": "C06-04",
+      "path": "learning/lessons/C06/C06-04.md",
+      "shelf": "01",
+      "course": "C06",
+      "courseTitle": "Өгөгдөл шинжлэх, статистик",
+      "topics": [
+        "Өгөгдөл",
+        "Статистик"
+      ],
+      "materialStatus": "material_ready",
+      "sessions": "learning/lessons/C06/SESSIONS.md#c06-04",
+      "checkpoint": "learning/lessons/C06/CHECKPOINT.md",
+      "materialEvidence": "learning/BUILD_STATUS.md",
+      "primaryRoute": true,
+      "title": "C06-04 · Хүснэгтээс тайлбартай хоёр график файл гаргах",
+      "shelfTitle": "Үндсэн ур чадвар",
+      "catalogPath": "Library/Catalog/C06-04.md",
+      "order": 19.1
+    },
+    {
+      "id": "C07-04",
+      "unitId": "C07-04",
+      "path": "learning/lessons/C07/C07-04.md",
+      "shelf": "01",
+      "course": "C07",
+      "courseTitle": "Вебийн нөхөлт, JavaScript/TypeScript",
+      "topics": [
+        "Веб",
+        "JavaScript",
+        "TypeScript"
+      ],
+      "materialStatus": "material_ready",
+      "sessions": "learning/lessons/C07/SESSIONS.md#c07-04",
+      "checkpoint": "learning/lessons/C07/CHECKPOINT.md",
+      "materialEvidence": "learning/BUILD_STATUS.md",
+      "primaryRoute": true,
+      "title": "C07-04 · Батлагдаагүй вебийн суурийг нөхөх: CSS ба JavaScript-ийн холбоо",
+      "shelfTitle": "Үндсэн ур чадвар",
+      "catalogPath": "Library/Catalog/C07-04.md",
+      "order": 19.9
+    },
+    {
+      "id": "C08-04",
+      "unitId": "C08-04",
+      "path": "learning/lessons/C08/C08-04.md",
+      "shelf": "01",
+      "course": "C08",
+      "courseTitle": "Python API ба PostgreSQL",
+      "topics": [
+        "Python",
+        "API",
+        "SQL"
+      ],
+      "materialStatus": "material_ready",
+      "sessions": "learning/lessons/C08/SESSIONS.md#c08-04",
+      "checkpoint": "learning/lessons/C08/CHECKPOINT.md",
+      "materialEvidence": "learning/BUILD_STATUS.md",
+      "primaryRoute": true,
+      "title": "C08-04 · Нууц үгээр нэвтрэхээс PostgreSQL-д үлдэх session хүртэл",
+      "shelfTitle": "Үндсэн ур чадвар",
+      "catalogPath": "Library/Catalog/C08-04.md",
+      "order": 25.1
+    },
+    {
+      "id": "C09-04",
+      "unitId": "C09-04",
+      "path": "learning/lessons/C09/C09-04.md",
+      "shelf": "01",
+      "course": "C09",
+      "courseTitle": "React ба системийн холбоо",
+      "topics": [
+        "Веб",
+        "React"
+      ],
+      "materialStatus": "material_ready",
+      "sessions": "learning/lessons/C09/SESSIONS.md#c09-04",
+      "checkpoint": "learning/lessons/C09/CHECKPOINT.md",
+      "materialEvidence": "learning/BUILD_STATUS.md",
+      "primaryRoute": true,
+      "title": "C09-04 · Хаягийн мөрөөс list/detail, Back, refresh, хэрэглэгч солих хүртэл",
+      "shelfTitle": "Үндсэн ур чадвар",
+      "catalogPath": "Library/Catalog/C09-04.md",
+      "order": 28.1
+    },
+    {
+      "id": "C11-04",
+      "unitId": "C11-04",
+      "path": "learning/lessons/C11/C11-04.md",
+      "shelf": "01",
+      "course": "C11",
+      "courseTitle": "Linux, deploy, CI, арчилгаа",
+      "topics": [
+        "DevOps",
+        "Linux"
+      ],
+      "materialStatus": "material_ready",
+      "sessions": "learning/lessons/C11/SESSIONS.md#c11-04",
+      "checkpoint": "learning/lessons/C11/CHECKPOINT.md",
+      "materialEvidence": "learning/BUILD_STATUS.md",
+      "primaryRoute": true,
+      "title": "C11-04 · Өөрийн Linux service-ийг анх байгуулж, алдаанаас сэргээх",
+      "shelfTitle": "Үндсэн ур чадвар",
+      "catalogPath": "Library/Catalog/C11-04.md",
+      "order": 34.1
+    },
+    {
+      "id": "C11-05",
+      "unitId": "C11-05",
+      "path": "learning/lessons/C11/C11-05.md",
+      "shelf": "01",
+      "course": "C11",
+      "courseTitle": "Linux, deploy, CI, арчилгаа",
+      "topics": [
+        "DevOps",
+        "Linux"
+      ],
+      "materialStatus": "material_ready",
+      "sessions": "learning/lessons/C11/SESSIONS.md#c11-05",
+      "checkpoint": "learning/lessons/C11/CHECKPOINT.md",
+      "materialEvidence": "learning/BUILD_STATUS.md",
+      "primaryRoute": true,
+      "title": "C11-05 · FastAPI, PostgreSQL, Compose ба DB/browser CI-г нэг урсгалд холбох",
+      "shelfTitle": "Үндсэн ур чадвар",
+      "catalogPath": "Library/Catalog/C11-05.md",
+      "order": 34.2
+    },
+    {
+      "id": "A01-04",
+      "unitId": "A01-04",
+      "path": "learning/lessons/A01/A01-04.md",
+      "shelf": "01",
+      "course": "A01",
+      "courseTitle": "Системийн зааг, зэрэг хүсэлт ба гүйцэтгэл",
+      "topics": [
+        "Системийн загвар",
+        "API"
+      ],
+      "materialStatus": "material_ready",
+      "sessions": "learning/lessons/A01/SESSIONS.md#a01-04",
+      "checkpoint": "learning/lessons/A01/CHECKPOINT.md",
+      "materialEvidence": "learning/BUILD_STATUS.md",
+      "primaryRoute": true,
+      "title": "A01-04 · Хоёр бодит connection дээр transaction, receipt, retry-г мөрдөх",
+      "shelfTitle": "Үндсэн ур чадвар",
+      "catalogPath": "Library/Catalog/A01-04.md",
+      "order": 43.1
+    },
+    {
+      "id": "A04-04",
+      "unitId": "A04-04",
+      "path": "learning/lessons/A04/A04-04.md",
+      "shelf": "01",
+      "course": "A04",
+      "courseTitle": "Нэгдсэн бие даасан төсөл",
+      "topics": [
+        "Төсөл"
+      ],
+      "materialStatus": "material_ready",
+      "sessions": "learning/lessons/A04/SESSIONS.md#a04-04",
+      "checkpoint": "learning/lessons/A04/CHECKPOINT.md",
+      "materialEvidence": "learning/BUILD_STATUS.md",
+      "primaryRoute": true,
+      "title": "A04-04 · HTTP хүсэлтийн бодит хугацаа, алдаа, зөв үр дүнг ялгаж хэмжих",
+      "shelfTitle": "Үндсэн ур чадвар",
+      "catalogPath": "Library/Catalog/A04-04.md",
+      "order": 52.1
+    },
+    {
+      "id": "CLOUD-01-05",
+      "unitId": "05-isolated-snapshot-lab",
+      "path": "full-stack/virtual-systems-services/01-virtualization-basics/05-isolated-snapshot-lab.md",
+      "shelf": "04",
+      "course": "CLOUD-01",
+      "courseTitle": "Модуль 01 — Виртуалчлалын үндэс",
+      "topics": [
+        "Виртуалчлал"
+      ],
+      "materialStatus": "reference",
+      "sessions": "full-stack/virtual-systems-services/SESSIONS.md#cloud-01-05",
+      "checkpoint": "full-stack/virtual-systems-services/CHECKPOINT.md#cloud-01-05",
+      "materialEvidence": "full-stack/virtual-systems-services/BUILD_STATUS.md",
+      "primaryRoute": false,
+      "title": "05 — Тусгаар VM-ийн snapshot, restore ба clone-ийг шалгах",
+      "shelfTitle": "Виртуал систем ба cloud",
+      "catalogPath": "Library/Catalog/CLOUD-01-05.md",
+      "order": 248.1
+    },
+    {
+      "id": "CLOUD-02-05",
+      "unitId": "05-page-device-migration-lab",
+      "path": "full-stack/virtual-systems-services/02-cpu-memory-io/05-page-device-migration-lab.md",
+      "shelf": "04",
+      "course": "CLOUD-02",
+      "courseTitle": "Модуль 02 — CPU, санах ой, I/O виртуалчлал",
+      "topics": [
+        "Компьютер ба OS",
+        "Виртуалчлал"
+      ],
+      "materialStatus": "reference",
+      "sessions": "full-stack/virtual-systems-services/SESSIONS.md#cloud-02-05",
+      "checkpoint": "full-stack/virtual-systems-services/CHECKPOINT.md#cloud-02-05",
+      "materialEvidence": "full-stack/virtual-systems-services/BUILD_STATUS.md",
+      "primaryRoute": false,
+      "title": "05 — Хаяг, төхөөрөмжийн хүсэлт, migration-ийн тоон мөр",
+      "shelfTitle": "Виртуал систем ба cloud",
+      "catalogPath": "Library/Catalog/CLOUD-02-05.md",
+      "order": 252.1
+    },
+    {
+      "id": "CLOUD-03-06",
+      "unitId": "06-persistence-recovery-lab",
+      "path": "full-stack/virtual-systems-services/03-containers-docker/06-persistence-recovery-lab.md",
+      "shelf": "04",
+      "course": "CLOUD-03",
+      "courseTitle": "Модуль 03 — Контейнер ба Docker",
+      "topics": [
+        "Docker",
+        "Контейнер"
+      ],
+      "materialStatus": "reference",
+      "sessions": "full-stack/virtual-systems-services/SESSIONS.md#cloud-03-06",
+      "checkpoint": "full-stack/virtual-systems-services/CHECKPOINT.md#cloud-03-06",
+      "materialEvidence": "full-stack/virtual-systems-services/BUILD_STATUS.md",
+      "primaryRoute": false,
+      "title": "06 — Контейнер солигдоход өгөгдөл үлдэх ба нөөцөөс сэргээх",
+      "shelfTitle": "Виртуал систем ба cloud",
+      "catalogPath": "Library/Catalog/CLOUD-03-06.md",
+      "order": 257.1
+    },
+    {
+      "id": "CLOUD-04-05",
+      "unitId": "05-namespace-fault-rollout-lab",
+      "path": "full-stack/virtual-systems-services/04-orchestration-kubernetes/05-namespace-fault-rollout-lab.md",
+      "shelf": "04",
+      "course": "CLOUD-04",
+      "courseTitle": "Модуль 04 — Container orchestration (Kubernetes)",
+      "topics": [
+        "Kubernetes",
+        "Контейнер"
+      ],
+      "materialStatus": "reference",
+      "sessions": "full-stack/virtual-systems-services/SESSIONS.md#cloud-04-05",
+      "checkpoint": "full-stack/virtual-systems-services/CHECKPOINT.md#cloud-04-05",
+      "materialEvidence": "full-stack/virtual-systems-services/BUILD_STATUS.md",
+      "primaryRoute": false,
+      "title": "05 — Нэг namespace-д probe, алдаа, rollout-ийг шалгах",
+      "shelfTitle": "Виртуал систем ба cloud",
+      "catalogPath": "Library/Catalog/CLOUD-04-05.md",
+      "order": 261.1
+    },
+    {
+      "id": "CLOUD-05-05",
+      "unitId": "05-network-storage-contract-lab",
+      "path": "full-stack/virtual-systems-services/05-network-storage-virt/05-network-storage-contract-lab.md",
+      "shelf": "04",
+      "course": "CLOUD-05",
+      "courseTitle": "Модуль 05 — Сүлжээ ба хадгалалтын виртуалчлал",
+      "topics": [
+        "Сүлжээ",
+        "Виртуалчлал"
+      ],
+      "materialStatus": "reference",
+      "sessions": "full-stack/virtual-systems-services/SESSIONS.md#cloud-05-05",
+      "checkpoint": "full-stack/virtual-systems-services/CHECKPOINT.md#cloud-05-05",
+      "materialEvidence": "full-stack/virtual-systems-services/BUILD_STATUS.md",
+      "primaryRoute": false,
+      "title": "05 — Хүсэлтийн зам ба хадгалалтын contract-ийг шалгах",
+      "shelfTitle": "Виртуал систем ба cloud",
+      "catalogPath": "Library/Catalog/CLOUD-05-05.md",
+      "order": 265.1
+    },
+    {
+      "id": "CLOUD-06-05",
+      "unitId": "05-responsibility-cost-lab",
+      "path": "full-stack/virtual-systems-services/06-cloud-models/05-responsibility-cost-lab.md",
+      "shelf": "04",
+      "course": "CLOUD-06",
+      "courseTitle": "Модуль 06 — Үүлэн тооцооллын загвар",
+      "topics": [
+        "Cloud"
+      ],
+      "materialStatus": "reference",
+      "sessions": "full-stack/virtual-systems-services/SESSIONS.md#cloud-06-05",
+      "checkpoint": "full-stack/virtual-systems-services/CHECKPOINT.md#cloud-06-05",
+      "materialEvidence": "full-stack/virtual-systems-services/BUILD_STATUS.md",
+      "primaryRoute": false,
+      "title": "05 — Нэг workload-ийн хариуцлага ба нэгжтэй зардал",
+      "shelfTitle": "Виртуал систем ба cloud",
+      "catalogPath": "Library/Catalog/CLOUD-06-05.md",
+      "order": 269.1
+    },
+    {
+      "id": "CLOUD-07-05",
+      "unitId": "05-durable-event-iac-lab",
+      "path": "full-stack/virtual-systems-services/07-cloud-practice/05-durable-event-iac-lab.md",
+      "shelf": "04",
+      "course": "CLOUD-07",
+      "courseTitle": "Модуль 07 — Cloud практик",
+      "topics": [
+        "Cloud",
+        "DevOps"
+      ],
+      "materialStatus": "reference",
+      "sessions": "full-stack/virtual-systems-services/SESSIONS.md#cloud-07-05",
+      "checkpoint": "full-stack/virtual-systems-services/CHECKPOINT.md#cloud-07-05",
+      "materialEvidence": "full-stack/virtual-systems-services/BUILD_STATUS.md",
+      "primaryRoute": false,
+      "title": "05 — Давхар event, durable effect ба IaC state review",
+      "shelfTitle": "Виртуал систем ба cloud",
+      "catalogPath": "Library/Catalog/CLOUD-07-05.md",
+      "order": 273.1
+    },
+    {
+      "id": "CLOUD-08-05",
+      "unitId": "05-security-load-recovery-dossier",
+      "path": "full-stack/virtual-systems-services/08-security-performance-review/05-security-load-recovery-dossier.md",
+      "shelf": "04",
+      "course": "CLOUD-08",
+      "courseTitle": "Модуль 08 — Аюулгүй байдал, гүйцэтгэл, шалгалт",
+      "topics": [
+        "Аюулгүй байдал",
+        "Гүйцэтгэл"
+      ],
+      "materialStatus": "reference",
+      "sessions": "full-stack/virtual-systems-services/SESSIONS.md#cloud-08-05",
+      "checkpoint": "full-stack/virtual-systems-services/CHECKPOINT.md#cloud-08-05",
+      "materialEvidence": "full-stack/virtual-systems-services/BUILD_STATUS.md",
+      "primaryRoute": false,
+      "title": "05 — Эрх, ачаалал, сэргээх ажиллагааны dossier",
+      "shelfTitle": "Виртуал систем ба cloud",
+      "catalogPath": "Library/Catalog/CLOUD-08-05.md",
+      "order": 277.1
+    }
+  ],
+  "protectedFilesUnchanged": {
+    "PROGRESS.md": true,
+    "Library/Personal/READING.md": true
+  },
+  "originalCatalogIdentityAndOrderPreserved": true,
+  "currentCatalogLessons": 341,
+  "currentCatalogMarkdownEntryPages": 341,
+  "additionalCatalogReadmePages": 1,
+  "currentCourses": 61,
+  "currentCoreUnits": 60,
+  "coreSessionRows": 247,
+  "requiredMaterialRepairsVerified": 20
+}

@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-14T09:45:10+08:00",
+  "scope": "Plan authoring and plain Markdown navigation; no canonical lesson, catalog, UI code or learner state changes",
+  "protected": [
+    {
+      "path": "PROGRESS.md",
+      "sha256": "C59A13E2274947D828561535FD54123C2F26E45E870D80756CFB4B33A6BF7E29"
+    },
+    {
+      "path": "Library/Personal/READING.md",
+      "sha256": "94C6ACE7613658075B132B026C742263584BAEC1241E5CF2E4CF62809D6A8F1E"
+    },
+    {
+      "path": "Library/System/catalog.json",
+      "sha256": "E0936CEDB79B7ED45F171F032BF4B0E6C09F0161E5B2083865983741E8B75DC0"
+    },
+    {
+      "path": "Library/System/course-overviews.json",
+      "sha256": "7333D073297BF2985171DEB1089FA4111CE6A7EC29974EEE083855A15DD2B34E"
+    }
+  ]
+}

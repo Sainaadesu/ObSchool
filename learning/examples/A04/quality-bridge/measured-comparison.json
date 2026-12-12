@@ -1,0 +1,404 @@
+{
+  "date": "2026-11-12",
+  "python": "3.14.3",
+  "environment": "Windows, owned ThreadingHTTPServer fixture; sequential runs, no warm-up, no production claims",
+  "runs": [
+    {
+      "case": "slow_one_worker",
+      "result": {
+        "attempts": 12,
+        "successes": 12,
+        "errors": 0,
+        "elapsed_seconds": 2.5704779000006965,
+        "completed_attempts_per_second": 4.6683925973441545,
+        "successful_requests_per_second": 4.6683925973441545,
+        "all_attempts_ms": {
+          "mean": 214.06825833340312,
+          "p50": 208.5780999987037,
+          "p95": 255.9534000029089,
+          "max": 255.9534000029089,
+          "percentile_method": "nearest_rank"
+        },
+        "success_ms": {
+          "mean": 214.06825833340312,
+          "p50": 208.5780999987037,
+          "p95": 255.9534000029089,
+          "max": 255.9534000029089,
+          "percentile_method": "nearest_rank"
+        },
+        "error_kinds": {},
+        "target": "http://127.0.0.1:53531",
+        "workers": 1,
+        "arrival_model": "closed_loop",
+        "observations": [
+          {
+            "duration_ms": 255.9534000029089,
+            "status": 200,
+            "error": null
+          },
+          {
+            "duration_ms": 214.35649999330053,
+            "status": 200,
+            "error": null
+          },
+          {
+            "duration_ms": 220.15420000388985,
+            "status": 200,
+            "error": null
+          },
+          {
+            "duration_ms": 201.0175999967032,
+            "status": 200,
+            "error": null
+          },
+          {
+            "duration_ms": 233.12659999646712,
+            "status": 200,
+            "error": null
+          },
+          {
+            "duration_ms": 208.5780999987037,
+            "status": 200,
+            "error": null
+          },
+          {
+            "duration_ms": 185.02479999733623,
+            "status": 200,
+            "error": null
+          },
+          {
+            "duration_ms": 196.4233000035165,
+            "status": 200,
+            "error": null
+          },
+          {
+            "duration_ms": 225.92750000330852,
+            "status": 200,
+            "error": null
+          },
+          {
+            "duration_ms": 227.4745000031544,
+            "status": 200,
+            "error": null
+          },
+          {
+            "duration_ms": 204.67420000204584,
+            "status": 200,
+            "error": null
+          },
+          {
+            "duration_ms": 196.10839999950258,
+            "status": 200,
+            "error": null
+          }
+        ],
+        "limits": [
+          "Literal loopback only; no proxy, redirects, userinfo or auth headers.",
+          "Reported target is origin only; paths and query values are omitted.",
+          "Latency excludes client executor queue; throughput includes whole run.",
+          "HTTP error durations stop at status failure detection, not body completion.",
+          "Socket timeout is not an end-to-end wall-clock deadline.",
+          "HTTP GET completion does not establish business correctness."
+        ]
+      }
+    },
+    {
+      "case": "slow_two_workers",
+      "result": {
+        "attempts": 12,
+        "successes": 12,
+        "errors": 0,
+        "elapsed_seconds": 1.742585300002247,
+        "completed_attempts_per_second": 6.886319998214449,
+        "successful_requests_per_second": 6.886319998214449,
+        "all_attempts_ms": {
+          "mean": 290.1164249991173,
+          "p50": 282.7139000000898,
+          "p95": 325.57570000062697,
+          "max": 325.57570000062697,
+          "percentile_method": "nearest_rank"
+        },
+        "success_ms": {
+          "mean": 290.1164249991173,
+          "p50": 282.7139000000898,
+          "p95": 325.57570000062697,
+          "max": 325.57570000062697,
+          "percentile_method": "nearest_rank"
+        },
+        "error_kinds": {},
+        "target": "http://127.0.0.1:53531",
+        "workers": 2,
+        "arrival_model": "closed_loop",
+        "observations": [
+          {
+            "duration_ms": 309.9600999994436,
+            "status": 200,
+            "error": null
+          },
+          {
+            "duration_ms": 310.2513999983785,
+            "status": 200,
+            "error": null
+          },
+          {
+            "duration_ms": 318.4140999946976,
+            "status": 200,
+            "error": null
+          },
+          {
+            "duration_ms": 318.4398999947007,
+            "status": 200,
+            "error": null
+          },
+          {
+            "duration_ms": 297.8283999982523,
+            "status": 200,
+            "error": null
+          },
+          {
+            "duration_ms": 325.57570000062697,
+            "status": 200,
+            "error": null
+          },
+          {
+            "duration_ms": 263.0901000011363,
+            "status": 200,
+            "error": null
+          },
+          {
+            "duration_ms": 258.8157999998657,
+            "status": 200,
+            "error": null
+          },
+          {
+            "duration_ms": 268.53310000296915,
+            "status": 200,
+            "error": null
+          },
+          {
+            "duration_ms": 280.5618999991566,
+            "status": 200,
+            "error": null
+          },
+          {
+            "duration_ms": 282.7139000000898,
+            "status": 200,
+            "error": null
+          },
+          {
+            "duration_ms": 247.212700000091,
+            "status": 200,
+            "error": null
+          }
+        ],
+        "limits": [
+          "Literal loopback only; no proxy, redirects, userinfo or auth headers.",
+          "Reported target is origin only; paths and query values are omitted.",
+          "Latency excludes client executor queue; throughput includes whole run.",
+          "HTTP error durations stop at status failure detection, not body completion.",
+          "Socket timeout is not an end-to-end wall-clock deadline.",
+          "HTTP GET completion does not establish business correctness."
+        ]
+      }
+    },
+    {
+      "case": "http_failure",
+      "result": {
+        "attempts": 12,
+        "successes": 0,
+        "errors": 12,
+        "elapsed_seconds": 1.3568027000001166,
+        "completed_attempts_per_second": 8.844322022648516,
+        "successful_requests_per_second": 0.0,
+        "all_attempts_ms": {
+          "mean": 225.8775583334985,
+          "p50": 235.89429999992717,
+          "p95": 278.4356999982265,
+          "max": 278.4356999982265,
+          "percentile_method": "nearest_rank"
+        },
+        "success_ms": null,
+        "error_kinds": {
+          "http_status": 12
+        },
+        "target": "http://127.0.0.1:53531",
+        "workers": 2,
+        "arrival_model": "closed_loop",
+        "observations": [
+          {
+            "duration_ms": 208.23949999612523,
+            "status": 503,
+            "error": "http_status"
+          },
+          {
+            "duration_ms": 248.38540000200737,
+            "status": 503,
+            "error": "http_status"
+          },
+          {
+            "duration_ms": 248.9285999981803,
+            "status": 503,
+            "error": "http_status"
+          },
+          {
+            "duration_ms": 246.65059999824734,
+            "status": 503,
+            "error": "http_status"
+          },
+          {
+            "duration_ms": 248.90189999860013,
+            "status": 503,
+            "error": "http_status"
+          },
+          {
+            "duration_ms": 278.4356999982265,
+            "status": 503,
+            "error": "http_status"
+          },
+          {
+            "duration_ms": 215.01790000183973,
+            "status": 503,
+            "error": "http_status"
+          },
+          {
+            "duration_ms": 248.46039999829372,
+            "status": 503,
+            "error": "http_status"
+          },
+          {
+            "duration_ms": 235.89429999992717,
+            "status": 503,
+            "error": "http_status"
+          },
+          {
+            "duration_ms": 185.7508000030066,
+            "status": 503,
+            "error": "http_status"
+          },
+          {
+            "duration_ms": 198.38040000468027,
+            "status": 503,
+            "error": "http_status"
+          },
+          {
+            "duration_ms": 147.4852000028477,
+            "status": 503,
+            "error": "http_status"
+          }
+        ],
+        "limits": [
+          "Literal loopback only; no proxy, redirects, userinfo or auth headers.",
+          "Reported target is origin only; paths and query values are omitted.",
+          "Latency excludes client executor queue; throughput includes whole run.",
+          "HTTP error durations stop at status failure detection, not body completion.",
+          "Socket timeout is not an end-to-end wall-clock deadline.",
+          "HTTP GET completion does not establish business correctness."
+        ]
+      }
+    },
+    {
+      "case": "recovery",
+      "result": {
+        "attempts": 12,
+        "successes": 12,
+        "errors": 0,
+        "elapsed_seconds": 1.306157400002121,
+        "completed_attempts_per_second": 9.187254154805933,
+        "successful_requests_per_second": 9.187254154805933,
+        "all_attempts_ms": {
+          "mean": 217.40197499942346,
+          "p50": 214.36150000226917,
+          "p95": 249.1756000017631,
+          "max": 249.1756000017631,
+          "percentile_method": "nearest_rank"
+        },
+        "success_ms": {
+          "mean": 217.40197499942346,
+          "p50": 214.36150000226917,
+          "p95": 249.1756000017631,
+          "max": 249.1756000017631,
+          "percentile_method": "nearest_rank"
+        },
+        "error_kinds": {},
+        "target": "http://127.0.0.1:53531",
+        "workers": 2,
+        "arrival_model": "closed_loop",
+        "observations": [
+          {
+            "duration_ms": 238.5509000014281,
+            "status": 200,
+            "error": null
+          },
+          {
+            "duration_ms": 185.21689999761293,
+            "status": 200,
+            "error": null
+          },
+          {
+            "duration_ms": 199.7756999990088,
+            "status": 200,
+            "error": null
+          },
+          {
+            "duration_ms": 246.3357999949949,
+            "status": 200,
+            "error": null
+          },
+          {
+            "duration_ms": 211.125699999684,
+            "status": 200,
+            "error": null
+          },
+          {
+            "duration_ms": 217.43419999984326,
+            "status": 200,
+            "error": null
+          },
+          {
+            "duration_ms": 249.1756000017631,
+            "status": 200,
+            "error": null
+          },
+          {
+            "duration_ms": 248.19169999682344,
+            "status": 200,
+            "error": null
+          },
+          {
+            "duration_ms": 214.36150000226917,
+            "status": 200,
+            "error": null
+          },
+          {
+            "duration_ms": 202.6345999984187,
+            "status": 200,
+            "error": null
+          },
+          {
+            "duration_ms": 244.1015000003972,
+            "status": 200,
+            "error": null
+          },
+          {
+            "duration_ms": 151.91960000083782,
+            "status": 200,
+            "error": null
+          }
+        ],
+        "limits": [
+          "Literal loopback only; no proxy, redirects, userinfo or auth headers.",
+          "Reported target is origin only; paths and query values are omitted.",
+          "Latency excludes client executor queue; throughput includes whole run.",
+          "HTTP error durations stop at status failure detection, not body completion.",
+          "Socket timeout is not an end-to-end wall-clock deadline.",
+          "HTTP GET completion does not establish business correctness."
+        ]
+      }
+    }
+  ],
+  "limits": [
+    "HTTP503 then healthy requests: no process crash/DB restore tested",
+    "Closed-loop; no fixed-arrival runtime comparison",
+    "Single short samples: no statistically established optimization"
+  ]
+}

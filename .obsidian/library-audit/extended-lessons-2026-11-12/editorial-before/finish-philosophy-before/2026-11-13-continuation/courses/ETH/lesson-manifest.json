@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "course": "ETH",
+  "preparedDate": "2026-11-12",
+  "entries": [
+    {
+      "id": "ETH-01",
+      "title": "Ёс зүйн асуултыг тодорхойлох",
+      "path": "lessons/ETH-01.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "SEP · Deontological Ethics",
+          "url": "https://plato.stanford.edu/entries/ethics-deontological/",
+          "section": "2 Deontological Theories; 3 Advantages and Disadvantages"
+        },
+        {
+          "name": "SEP · Consequentialism",
+          "url": "https://plato.stanford.edu/entries/consequentialism/",
+          "section": "2–6 Actual/expected consequences, act/rule and value distinctions"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Асуудлын зураг ба мэдэхгүй үлдсэн мэдээллийн жагсаалт.",
+      "independentTask": "Зохиомол сургалтын апп хүүхэд/насанд хүрэгчийг ялгалгүй ахиц нийтлэх кейст асуудлын зураг, хоёр сонголт, дутуу мэдээлэл, норматив гол асуулт бич. Бодит хүний өгөгдөл ашиглахгүй."
+    },
+    {
+      "id": "ETH-02",
+      "title": "Үр дагаварт тулгуурлах үндэслэл",
+      "path": "lessons/ETH-02.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "SEP · Consequentialism",
+          "url": "https://plato.stanford.edu/entries/consequentialism/",
+          "section": "2–6 Actual/expected consequences, act/rule and value distinctions"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Зардлыг нуухгүй consequentialist тайлбар ба хязгаар.",
+      "independentTask": "Ном санал болгох автомат үйлдэлд consequentialistаргумент ба нэг хүчтэй эсэргүүцэл бич. Дүгнэлтээ өөрчлөх эмпирик баримт, өөрчлөгдөхгүй үнэт зүйлийн сонголтоо тусгаарла."
+    },
+    {
+      "id": "ETH-03",
+      "title": "Үүрэг, эрх, зөвшөөрөл",
+      "path": "lessons/ETH-03.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "SEP · Deontological Ethics",
+          "url": "https://plato.stanford.edu/entries/ethics-deontological/",
+          "section": "2 Deontological Theories; 3 Advantages and Disadvantages"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Нэг deontological аргумент, эсрэг тохиолдол.",
+      "independentTask": "Хэрэглэгчийн өгөгдлийг шинэ зорилгоор ашиглах зохиомол кейст deontologicalаргумент, хүчтэй эсрэг нөхцөл, эрхийг бага зөрчих хувилбар, үлдсэн асуултыг бич."
+    },
+    {
+      "id": "ETH-04",
+      "title": "Зан чанар ба мэргэжлийн хариуцлага",
+      "path": "lessons/ETH-04.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "SEP · Virtue Ethics",
+          "url": "https://plato.stanford.edu/entries/ethics-virtue/",
+          "section": "1.1 Virtue; 1.2 Practical Wisdom; 3 Objections"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Virtue ethics-ийн тайлбар ба тодорхой шийдвэрт хэрэглэх бэрхшээл.",
+      "independentTask": "Мэргэжлийн алдаа засах кейст нэг virtueтайлбар, нэг хүчтэй эсэргүүцэл, яг хийх3алхам гарга. Бусад онолтой ижил үйлдэлд өөр үндэслэл өгч болохыг хэл."
+    },
+    {
+      "id": "ETH-05",
+      "title": "Халамж, харилцаа, эрх мэдэл",
+      "path": "lessons/ETH-05.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "SEP · Feminist Ethics",
+          "url": "https://plato.stanford.edu/entries/feminism-ethics/",
+          "section": "2.2 Ethic of Care and Relational Ethics, including criticisms and care receivers agency"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Үл тоогдсон хүний байр суурь ба шийдвэрт оруулах үндэслэл.",
+      "independentTask": "Ялгаатай хэрэгцээтэй уншигчдын нэг зохиомол кейст харилцаа/эрх мэдлийн зураг, тусламжийн2хувилбар, тухайн хүний оролцоо, асрагч/ажилтны ачаалал ба шударга байдлын эсэргүүцэл бич."
+    },
+    {
+      "id": "ETH-06",
+      "title": "Шударга байдал ба нөөц хуваарилалт",
+      "path": "lessons/ETH-06.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "SEP · Distributive Justice",
+          "url": "https://plato.stanford.edu/entries/justice-distributive/",
+          "section": "Introduction; strict egalitarianism, equality of opportunity, welfare-based principles"
+        },
+        {
+          "name": "SEP · Consequentialism",
+          "url": "https://plato.stanford.edu/entries/consequentialism/",
+          "section": "2–6 Actual/expected consequences, act/rule and value distinctions"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Хоёр хуваарилалт, шалгуур бүрийн өртөг.",
+      "independentTask": "8цагийнарчилгааны нөөцтэй номынсанд хайлт, өгөгдөлхамгаалах, уншиххүртээмжийн3ажилөгөгдсөнгэжүз. Хоёрхуваарилалтгаргаж эрхийнзайлшгүйшаардлага, шалгуурбүрийнөртөг, дутуунөлөөнийбаримтыгбич."
+    },
+    {
+      "id": "ETH-07",
+      "title": "AI ба техникийн шийдвэрийн ёс зүй",
+      "path": "lessons/ETH-07.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "SEP · Deontological Ethics",
+          "url": "https://plato.stanford.edu/entries/ethics-deontological/",
+          "section": "2 Deontological Theories; 3 Advantages and Disadvantages"
+        },
+        {
+          "name": "SEP · Consequentialism",
+          "url": "https://plato.stanford.edu/entries/consequentialism/",
+          "section": "2–6 Actual/expected consequences, act/rule and value distinctions"
+        },
+        {
+          "name": "SEP · Feminist Ethics",
+          "url": "https://plato.stanford.edu/entries/feminism-ethics/",
+          "section": "2.2 Ethic of Care and Relational Ethics, including criticisms and care receivers agency"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Эрсдэл, эрх, засах боломж, хариуцагчтай шийдвэрийн санал.",
+      "independentTask": "Автомат номынзөвлөмжэсвэлсуралцахсануулгынкейсдхоёронолынүндэслэл, алдааныөртөг, privacy, татгалзах/маргахболомж, хүнийхариуцагч, туршилтынхязгаарыншийдвэрийнсаналбич."
+    },
+    {
+      "id": "ETH-08",
+      "title": "Нэгдсэн бүтээл ба хамгаалалт",
+      "path": "lessons/ETH-08.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "SEP · Deontological Ethics",
+          "url": "https://plato.stanford.edu/entries/ethics-deontological/",
+          "section": "2 Deontological Theories; 3 Advantages and Disadvantages"
+        },
+        {
+          "name": "SEP · Consequentialism",
+          "url": "https://plato.stanford.edu/entries/consequentialism/",
+          "section": "2–6 Actual/expected consequences, act/rule and value distinctions"
+        },
+        {
+          "name": "SEP · Virtue Ethics",
+          "url": "https://plato.stanford.edu/entries/ethics-virtue/",
+          "section": "1.1 Virtue; 1.2 Practical Wisdom; 3 Objections"
+        },
+        {
+          "name": "SEP · Feminist Ethics",
+          "url": "https://plato.stanford.edu/entries/feminism-ethics/",
+          "section": "2.2 Ethic of Care and Relational Ethics, including criticisms and care receivers agency"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "500–800 үгтэй ёс зүйн memo ба өөрчилсөн кейс.",
+      "independentTask": "Зохиомолномынсануншсанминут, асуулт, тэмдэглэлийгбагшидхаруулахсаналтай. Өгөгдөлхэрэглэгчийнтөхөөрөмжөөсирдэг, зорилгоньтусламжсаналболгох, үрөгөөжхарааханхэмжээгүйгэжүз.500–800үгтэйmemoдхоёронол, эрх/ашиг/хохирол, хүчтэйэсэргүүцэл, багаөгөгдөлтэйхувилбар, хариуцагч/буцаахбосгоөг. Үнэлэгчнийтэдхаруулахэсвэлзорилгыгсолиходдахинхамгаал."
+    }
+  ]
+}

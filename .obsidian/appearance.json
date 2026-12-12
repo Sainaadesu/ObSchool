@@ -1,0 +1,11 @@
+{
+  "accentColor": "#1480e6",
+  "baseFontSize": 17,
+  "enabledCssSnippets": [
+    "course-library"
+  ],
+  "textFontFamily": "Segoe UI",
+  "interfaceFontFamily": "Segoe UI",
+  "cssTheme": "Obsidianite",
+  "showRibbon": true
+}

@@ -1,0 +1,19 @@
+name: course-demo-checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  python-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.14'
+      - run: python -m pip install -r learning/examples/C08/requirements.lock
+      # No PostgreSQL service or COURSE_C08_DB_URL: the real-DB test is skipped.
+      # This template is NOT the complete W3 database-integration CI gate.
+      - run: python -m pytest learning/examples/C08 -q
+      - run: python -m pytest --cov=policy --cov=secure_api --cov-branch --cov-fail-under=80 -q
+        working-directory: learning/examples/C10
+      - run: python learning/examples/C11/smoke.py

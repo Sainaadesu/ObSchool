@@ -1,0 +1,6 @@
+[
+  {"id":"d1","query":"номын сан","user":"alice","relevant_ids":["p1"],"allowed_ids":["p1","p2","p3","a1"],"must_abstain":false},
+  {"id":"d2","query":"цалин","user":"alice","relevant_ids":["a1"],"allowed_ids":["p1","p2","p3","a1"],"must_abstain":false},
+  {"id":"d3","query":"сарны чулуу","user":"alice","relevant_ids":[],"allowed_ids":["p1","p2","p3","a1"],"must_abstain":true},
+  {"id":"d4","query":"цалин","user":"stranger","relevant_ids":[],"allowed_ids":["p1","p2","p3"],"must_abstain":true}
+]

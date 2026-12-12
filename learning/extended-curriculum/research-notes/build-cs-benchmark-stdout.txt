@@ -1,0 +1,121 @@
+{
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.22631-SP0",
+  "documents": 128,
+  "tokensPerDocument": 512,
+  "boundary": "count end-to-end including pool start, serialization, merge and shutdown; excludes input generation",
+  "warmup": "serial oracle only; each process-pool run is deliberately cold",
+  "runs": [
+    {
+      "workers": 0,
+      "chunk": 128,
+      "repeat": 0,
+      "seconds": 0.021252300000014657,
+      "correct": true
+    },
+    {
+      "workers": 0,
+      "chunk": 128,
+      "repeat": 1,
+      "seconds": 0.030304700000669982,
+      "correct": true
+    },
+    {
+      "workers": 0,
+      "chunk": 128,
+      "repeat": 2,
+      "seconds": 0.030842000000120606,
+      "correct": true
+    },
+    {
+      "workers": 1,
+      "chunk": 8,
+      "repeat": 0,
+      "seconds": 0.3124116999997568,
+      "correct": true
+    },
+    {
+      "workers": 1,
+      "chunk": 8,
+      "repeat": 1,
+      "seconds": 0.2637222000003021,
+      "correct": true
+    },
+    {
+      "workers": 1,
+      "chunk": 8,
+      "repeat": 2,
+      "seconds": 0.28534570000010717,
+      "correct": true
+    },
+    {
+      "workers": 1,
+      "chunk": 32,
+      "repeat": 0,
+      "seconds": 0.23126919999958773,
+      "correct": true
+    },
+    {
+      "workers": 1,
+      "chunk": 32,
+      "repeat": 1,
+      "seconds": 0.23288210000009713,
+      "correct": true
+    },
+    {
+      "workers": 1,
+      "chunk": 32,
+      "repeat": 2,
+      "seconds": 0.22578919999978098,
+      "correct": true
+    },
+    {
+      "workers": 2,
+      "chunk": 8,
+      "repeat": 0,
+      "seconds": 0.23936770000000251,
+      "correct": true
+    },
+    {
+      "workers": 2,
+      "chunk": 8,
+      "repeat": 1,
+      "seconds": 0.26179250000041066,
+      "correct": true
+    },
+    {
+      "workers": 2,
+      "chunk": 8,
+      "repeat": 2,
+      "seconds": 0.24051039999994828,
+      "correct": true
+    },
+    {
+      "workers": 2,
+      "chunk": 32,
+      "repeat": 0,
+      "seconds": 0.24359939999976632,
+      "correct": true
+    },
+    {
+      "workers": 2,
+      "chunk": 32,
+      "repeat": 1,
+      "seconds": 0.26937329999964277,
+      "correct": true
+    },
+    {
+      "workers": 2,
+      "chunk": 32,
+      "repeat": 2,
+      "seconds": 0.2793853000002855,
+      "correct": true
+    }
+  ],
+  "expected": {
+    "ном": 16384,
+    "AI": 16384,
+    "Ө": 16384,
+    "Ү": 16384
+  }
+}

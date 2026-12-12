@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-09",
+  "scope": "truth_cases_and_teacher_arithmetic_and_input_feasibility",
+  "conditional_cases": 4,
+  "modus_ponens_and_tollens": "passed",
+  "invalid_converse_countermodel": "passed",
+  "LC04_teacher_proportions": "passed",
+  "survey_cards": 24,
+  "independent_answer_key_published": false,
+  "learner_assessed": false
+}

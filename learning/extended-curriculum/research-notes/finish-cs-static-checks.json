@@ -1,0 +1,1015 @@
+{
+  "date": "2026-11-13",
+  "courses": [
+    "COMP",
+    "PLT",
+    "DIST",
+    "INFO",
+    "PAR",
+    "FORM",
+    "ARCH",
+    "REV"
+  ],
+  "lessonCount": 70,
+  "localMarkdownLinksChecked": 1076,
+  "units": [
+    {
+      "id": "COMP-01",
+      "bytes": 8789,
+      "sha256": "827a019db025037891d06051965b68bc75b8b2e7e674c9d30c309fd20b3dfbf0",
+      "sourceRefs": 2,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "COMP-02",
+      "bytes": 8668,
+      "sha256": "75a778a88e080572a526b40b3b8192c07a47703d9885d4411e05624b39913fda",
+      "sourceRefs": 1,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "COMP-03",
+      "bytes": 8011,
+      "sha256": "fc619262ef9f4df1d4108dac48eeeb364f22d0befeee7f4e8569fbdfb9471148",
+      "sourceRefs": 1,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "COMP-04",
+      "bytes": 8545,
+      "sha256": "1987550eec3be053bc4f9d6e07576b8b93c6b0b34fac295ae73125fa626bb7f2",
+      "sourceRefs": 2,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "COMP-05",
+      "bytes": 8132,
+      "sha256": "5737afdfc22d4f648f1b6eff5f72d1f217586286e5d9f4a126b7048c22c39044",
+      "sourceRefs": 1,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "COMP-06",
+      "bytes": 8089,
+      "sha256": "82d8e67d7486c9051e2d681d3049fbb4d915d7cb2d930fec9b9881d53810807a",
+      "sourceRefs": 1,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "COMP-07",
+      "bytes": 8112,
+      "sha256": "884093bafe4a79f121029c67640889f5e850bcbef869014c5fcf3846e61d56cc",
+      "sourceRefs": 1,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "COMP-08",
+      "bytes": 8213,
+      "sha256": "0076fb650552bef8fbd6e509123948685e67778f36f501847feb82d165951c9d",
+      "sourceRefs": 1,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "COMP-09",
+      "bytes": 10429,
+      "sha256": "9b3d691ec1b80cb992f085935eb6ab56658d2b2c2d7f0f734cd349303825f86e",
+      "sourceRefs": 2,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "COMP-10",
+      "bytes": 9331,
+      "sha256": "6c932046cfb1708197799bd1f03d0e195ad502fddac512ba9a96813487ce715a",
+      "sourceRefs": 4,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "PLT-01",
+      "bytes": 7950,
+      "sha256": "2cfd8044ceaf6648dbdc741c468bf0dbe566332311b39bbf3153554e74b9a290",
+      "sourceRefs": 2,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "PLT-02",
+      "bytes": 8034,
+      "sha256": "6cd6406ae9f5f359050fcabba8e0604312b86b2b4fe72b402dd2b0640a3165bd",
+      "sourceRefs": 1,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "PLT-03",
+      "bytes": 7737,
+      "sha256": "40291899ac8a2a54c569925387783ac647c110b5faba44dc06ded228f175ecff",
+      "sourceRefs": 1,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "PLT-04",
+      "bytes": 7915,
+      "sha256": "ed0e7a35e9d0d2b7214ff2e29444638b12a2b15af9dbcd2d0b6beb0e014455af",
+      "sourceRefs": 1,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "PLT-05",
+      "bytes": 8199,
+      "sha256": "be78f07781bda7fed5158df861605d0a8730a16b7243759d5184b0f98437eecf",
+      "sourceRefs": 2,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "PLT-06",
+      "bytes": 8311,
+      "sha256": "4a38359cdb033e483e7246a3c70a478c3058ac259994e1ec985eb17035bde0db",
+      "sourceRefs": 2,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "PLT-07",
+      "bytes": 7905,
+      "sha256": "14295eeba8a8c03229c1157ec03e6da5e2140f8a05854e77aea8b9a77a7798de",
+      "sourceRefs": 1,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "PLT-08",
+      "bytes": 9046,
+      "sha256": "8905889f2470b90c022339f778fa8ae262988a4a433161d28e446bc66213a92a",
+      "sourceRefs": 4,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "DIST-01",
+      "bytes": 8023,
+      "sha256": "264c9d55438e7939d719361d0ebcc04e504db8afe91c776ac191a2fa87d64d7d",
+      "sourceRefs": 2,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "DIST-02",
+      "bytes": 7596,
+      "sha256": "49c7e68569a937e64aa00bb3f0cd8a32bdd09fd1840f1795b9ef8270c7e07d82",
+      "sourceRefs": 1,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "DIST-03",
+      "bytes": 7835,
+      "sha256": "7f5540e2dfa8af268b504c8df02237725b07e1b600525097fc952abf8c3b50fd",
+      "sourceRefs": 2,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "DIST-04",
+      "bytes": 7365,
+      "sha256": "81953a301a2bcf3ac2bb5adfffbe28edf14578058dc41ccda6d6f9c6b707183f",
+      "sourceRefs": 1,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "DIST-05",
+      "bytes": 7961,
+      "sha256": "2881776874862955ecc0d21cacc97df7052f70c0ea5c7ec80b42066de2ba911e",
+      "sourceRefs": 2,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "DIST-06",
+      "bytes": 7854,
+      "sha256": "852e9952ef28e9fa879f19317db9ddea83bed31cbb5ac84fab662f2d897eb872",
+      "sourceRefs": 1,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "DIST-07",
+      "bytes": 8207,
+      "sha256": "12d8bfa58f09d93ca6c509a796ed4ce3c7511a2868a4f2702ad538986766aea0",
+      "sourceRefs": 2,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "DIST-08",
+      "bytes": 7500,
+      "sha256": "83b8b6f2fbaf67a4f04d69907b220563b05c991001255151f5a609aaf9475efd",
+      "sourceRefs": 1,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "DIST-09",
+      "bytes": 7531,
+      "sha256": "0b3cdfb2ebf8974d8f924c27243dd30d306f21c72f336a668b55741ff104b892",
+      "sourceRefs": 1,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "DIST-10",
+      "bytes": 8427,
+      "sha256": "6d8b08238d960f3a02b5f7033268b59ed7dfecd2c111688e6844c61cdb2b487c",
+      "sourceRefs": 3,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "INFO-01",
+      "bytes": 7962,
+      "sha256": "4310c965a692e6de872ad95f16c8f58d561a939cd3a78d2cdbd084643d8e4e95",
+      "sourceRefs": 1,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "INFO-02",
+      "bytes": 7704,
+      "sha256": "da3dc3428247be630f708defc251b9401050a35a0d64801b6d76756996739cfb",
+      "sourceRefs": 1,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "INFO-03",
+      "bytes": 7466,
+      "sha256": "6b70aac08381941a83458a5f393a5e63a9366bf2ecd6af8a9814b0dea2d65090",
+      "sourceRefs": 1,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "INFO-04",
+      "bytes": 7932,
+      "sha256": "98c10c5dd81788f1358319fa48f8f857d8ea327201699191ce5b1381be2d00f5",
+      "sourceRefs": 2,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "INFO-05",
+      "bytes": 7665,
+      "sha256": "68a37c1c98bb524f9a850e79201b92fd53f3c7d3ae3892be775b383b3d585dda",
+      "sourceRefs": 1,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "INFO-06",
+      "bytes": 7745,
+      "sha256": "5e3415cea1d7d54fa0eaf2eb81ec829f43dd761002e28b568615966c3b6aa6e8",
+      "sourceRefs": 2,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "INFO-07",
+      "bytes": 8222,
+      "sha256": "d4df27c88c87d582f7f07b4fd815049f6f08b600965510c53fddd6e90ce3d1c6",
+      "sourceRefs": 2,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "INFO-08",
+      "bytes": 9643,
+      "sha256": "1f0f60e9c3177f7babcf1d69a3c167275e44776a4b79574d1837d9a6e9f69da8",
+      "sourceRefs": 6,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "PAR-01",
+      "bytes": 7574,
+      "sha256": "7b00c68378b1c260e07da8f5613d4c2cbea0a0044b6698dba5c9aab46a70d8b8",
+      "sourceRefs": 1,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "PAR-02",
+      "bytes": 7800,
+      "sha256": "81cafdaa2cf74b249c961b25a60e04fb205f2235d28534cea69ad15f352dc107",
+      "sourceRefs": 2,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "PAR-03",
+      "bytes": 8080,
+      "sha256": "41cc3378b4cbb0a5f61d35c4877e441d5b36c2c1f41e1db4a4dea7720b8d38dc",
+      "sourceRefs": 2,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "PAR-04",
+      "bytes": 7547,
+      "sha256": "0d1a6f3f3839c0751e2089701bdec4f2ae40017764c1fc8ac8469b758df8cd83",
+      "sourceRefs": 1,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "PAR-05",
+      "bytes": 8414,
+      "sha256": "c574d3e624a19d7dd1a2bd48144f4ec15508ee7c180b608958417a9203a1f122",
+      "sourceRefs": 3,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "PAR-06",
+      "bytes": 8156,
+      "sha256": "145338d2eec1422556f2f6444cfa4d5815ab59e10712f401153d51cf469ce5af",
+      "sourceRefs": 3,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "PAR-07",
+      "bytes": 8143,
+      "sha256": "4832151fa38a7e7a609fcf7604cffbfcdd1e1cca46a845041b7c4199dba69377",
+      "sourceRefs": 2,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "PAR-08",
+      "bytes": 8813,
+      "sha256": "5d095e0523ce053dc28717c8f5ce028566187796ea3140621f1597e144939c91",
+      "sourceRefs": 4,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "FORM-01",
+      "bytes": 7640,
+      "sha256": "ca194aedde253b1ccb94d07df327c8f3865954805f9b64393aa94bdeabb88c77",
+      "sourceRefs": 2,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "FORM-02",
+      "bytes": 7133,
+      "sha256": "b6e505d27e29292d5fc7ce74e1a8daee1584a88387db20164113ded2a318a53b",
+      "sourceRefs": 1,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "FORM-03",
+      "bytes": 6930,
+      "sha256": "1153336f556d4040cb79233a41e6a7c1f9e8f3daa7fd9d90737c624db4b003e9",
+      "sourceRefs": 1,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "FORM-04",
+      "bytes": 7268,
+      "sha256": "141e2e5d1c21a4a8b5d0fc06464391aded22ad10e3d327e53183fb0782f5a9ce",
+      "sourceRefs": 2,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "FORM-05",
+      "bytes": 7186,
+      "sha256": "79558761a4071cd474f2f3ea10f10788213265147bf546397d2dc4a52682aae1",
+      "sourceRefs": 1,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "FORM-06",
+      "bytes": 7408,
+      "sha256": "02c877d305515abee3f658bcbecf43f6798de54a78e88c32711c8f106ddb7783",
+      "sourceRefs": 2,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "FORM-07",
+      "bytes": 7314,
+      "sha256": "4b9844af7c7e4455adcdfa724a2e9d068dd8b6f0d2cd4367615cce048d86f43e",
+      "sourceRefs": 2,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "FORM-08",
+      "bytes": 8297,
+      "sha256": "8e8b09d0062ca5a354536213cab8f0c6003de9de9432d8048d675b24db4f9053",
+      "sourceRefs": 5,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "ARCH-01",
+      "bytes": 8046,
+      "sha256": "26b8fc46f1e710bb06960ee12dcb1ea77acf03e352a639fe10015299db1a9915",
+      "sourceRefs": 3,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "ARCH-02",
+      "bytes": 7254,
+      "sha256": "bcf5262107bd9e4d69557b174e446b42109e8f43df9da11206d808fae47581ea",
+      "sourceRefs": 2,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "ARCH-03",
+      "bytes": 7132,
+      "sha256": "2a4a2d986e032e95ee2d04aca03cd5776845ad87a1d91d2c7556bf5721a21dad",
+      "sourceRefs": 1,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "ARCH-04",
+      "bytes": 7711,
+      "sha256": "92460bd149369245e449892cf139cb6d62b234e04da32cee4d3df02906bd2c20",
+      "sourceRefs": 3,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "ARCH-05",
+      "bytes": 7293,
+      "sha256": "c268a35879220acb7b642492a5dd5203d22af6d14c9f5f8f7d9e6206b1caa2d6",
+      "sourceRefs": 2,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "ARCH-06",
+      "bytes": 7662,
+      "sha256": "857e39195c9fc9ea0c09285a891770215547aa9271db6c9e08900ad08a8b38b5",
+      "sourceRefs": 3,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "ARCH-07",
+      "bytes": 7957,
+      "sha256": "f1156ebcb9f244b888c8deab816655bb7cc76ba829140319edfd901f8fe4c856",
+      "sourceRefs": 3,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "ARCH-08",
+      "bytes": 7430,
+      "sha256": "65ccf90a33ce9462fb3fe1b7f8fecc9d971a43ce02da17405dc69868f8561284",
+      "sourceRefs": 2,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "ARCH-09",
+      "bytes": 7711,
+      "sha256": "e507291626e8f74fc3c267169f3f26fd2ee7bda3c914994d7f2bceaeba06ed3d",
+      "sourceRefs": 3,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "ARCH-10",
+      "bytes": 9241,
+      "sha256": "dc58413c8e0a0223bed2136b470d035302b42322da7404b1728c7e627dcd4e3b",
+      "sourceRefs": 7,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "REV-01",
+      "bytes": 7502,
+      "sha256": "3592631be82f05a173747ba8f4e2b1828ee3f7257460705c6656114ba5d06008",
+      "sourceRefs": 2,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "REV-02",
+      "bytes": 7334,
+      "sha256": "3e8fe4884e9d15c1efe7a639745a50fd65b31bbb8df5887fb81a9cd5780c6d2f",
+      "sourceRefs": 2,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "REV-03",
+      "bytes": 7062,
+      "sha256": "394de356697b0287f482d7e8f611ec8652a6fb746085fece16459f9efdbbda7e",
+      "sourceRefs": 1,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "REV-04",
+      "bytes": 7505,
+      "sha256": "af5e9f7cb53a56add74b874c5c59b332d5bc38fb65f31c2ae8d1899287a6d8df",
+      "sourceRefs": 2,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "REV-05",
+      "bytes": 7878,
+      "sha256": "68a5e149b8b89a2917bee1c3fc2ea4839ad27f3b772c4fd12dfdbbdda80dcf25",
+      "sourceRefs": 3,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "REV-06",
+      "bytes": 7686,
+      "sha256": "7f07f32116d9c27c84f44dc669c37fee9141307d741448029f8aca3792231c06",
+      "sourceRefs": 2,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "REV-07",
+      "bytes": 7073,
+      "sha256": "4304fb67e60634cb49eb5bcb55458f283ed287487a4efbd271a0f857e96a3076",
+      "sourceRefs": 1,
+      "qualityStage": "verified_with_limits"
+    },
+    {
+      "id": "REV-08",
+      "bytes": 8695,
+      "sha256": "99b57fae711d4616409f4ba9ae2634723c447abca7789afbf9ef3ff176c52a80",
+      "sourceRefs": 5,
+      "qualityStage": "verified_with_limits"
+    }
+  ],
+  "markdownFiles": [
+    {
+      "path": "learning/extended-curriculum/courses/COMP/BUILD_STATUS.md",
+      "sha256": "f500c1aff9c00ef4b7eb89c3d44e1b24fb9b1cc430874f239f948cf680612de9"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/COMP/CHECKPOINT.md",
+      "sha256": "702f333f591c7209f18fb645d5e6bbe7c4ebfc4b55b75fb68f4f41c66d7bd20e"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/COMP/PLAN.md",
+      "sha256": "0723d87e6170735b408ace237f63f632b2e458b5698cb8f396ebdc7949b241ab"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/COMP/README.md",
+      "sha256": "8b09965540896bf464e7a71e62c7aadc59d108e1b06075f88ea0acdcf041e6d8"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/COMP/SESSIONS.md",
+      "sha256": "fadc456572ef9f38265ba700f3733d7f677e78fbf90ecfccdcda98eb1a603a5e"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/COMP/SOURCES.md",
+      "sha256": "7cfbdc65d0975a9e8ce79898fbd26046e886c198a20c331bb6510c77b6f5ec30"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/COMP/examples/README.md",
+      "sha256": "e2e97ef31c396b0bd1c05bbea8d4f0f61694bbf5a1ecb727c9a957d9c6d13c5a"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/COMP/lessons/COMP-01.md",
+      "sha256": "827a019db025037891d06051965b68bc75b8b2e7e674c9d30c309fd20b3dfbf0"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/COMP/lessons/COMP-02.md",
+      "sha256": "75a778a88e080572a526b40b3b8192c07a47703d9885d4411e05624b39913fda"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/COMP/lessons/COMP-03.md",
+      "sha256": "fc619262ef9f4df1d4108dac48eeeb364f22d0befeee7f4e8569fbdfb9471148"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/COMP/lessons/COMP-04.md",
+      "sha256": "1987550eec3be053bc4f9d6e07576b8b93c6b0b34fac295ae73125fa626bb7f2"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/COMP/lessons/COMP-05.md",
+      "sha256": "5737afdfc22d4f648f1b6eff5f72d1f217586286e5d9f4a126b7048c22c39044"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/COMP/lessons/COMP-06.md",
+      "sha256": "82d8e67d7486c9051e2d681d3049fbb4d915d7cb2d930fec9b9881d53810807a"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/COMP/lessons/COMP-07.md",
+      "sha256": "884093bafe4a79f121029c67640889f5e850bcbef869014c5fcf3846e61d56cc"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/COMP/lessons/COMP-08.md",
+      "sha256": "0076fb650552bef8fbd6e509123948685e67778f36f501847feb82d165951c9d"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/COMP/lessons/COMP-09.md",
+      "sha256": "9b3d691ec1b80cb992f085935eb6ab56658d2b2c2d7f0f734cd349303825f86e"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/COMP/lessons/COMP-10.md",
+      "sha256": "6c932046cfb1708197799bd1f03d0e195ad502fddac512ba9a96813487ce715a"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/PLT/BUILD_STATUS.md",
+      "sha256": "ebbcee94bb8908721ec66f156408001681087e2de92fa48b800a43720570b855"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/PLT/CHECKPOINT.md",
+      "sha256": "65efd1becb56c911048f725141a16ba8240624600d36904cf28dabf927f9b8b3"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/PLT/PLAN.md",
+      "sha256": "3b488b2b9ca241e1e8de4607cbcff6ae94ea0496dab3d40d18e4cf336a1d5917"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/PLT/README.md",
+      "sha256": "9f667a3bb39eb73b479774b11d4657be242456a33590803dc9730932377a271f"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/PLT/SESSIONS.md",
+      "sha256": "f76c0241646f699643bb52b0493b39cc73eb907d47c0ec8d8d97cbd4013ae26b"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/PLT/SOURCES.md",
+      "sha256": "1de0f7286013a4057a375ccaa799df0e4dad90ba2b7c23e208c47a3bf2d0c25a"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/PLT/examples/README.md",
+      "sha256": "23594874c2e055b74e74ad33aeb9819e1761a990d630124cb5823eab3b9998ea"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/PLT/lessons/PLT-01.md",
+      "sha256": "2cfd8044ceaf6648dbdc741c468bf0dbe566332311b39bbf3153554e74b9a290"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/PLT/lessons/PLT-02.md",
+      "sha256": "6cd6406ae9f5f359050fcabba8e0604312b86b2b4fe72b402dd2b0640a3165bd"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/PLT/lessons/PLT-03.md",
+      "sha256": "40291899ac8a2a54c569925387783ac647c110b5faba44dc06ded228f175ecff"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/PLT/lessons/PLT-04.md",
+      "sha256": "ed0e7a35e9d0d2b7214ff2e29444638b12a2b15af9dbcd2d0b6beb0e014455af"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/PLT/lessons/PLT-05.md",
+      "sha256": "be78f07781bda7fed5158df861605d0a8730a16b7243759d5184b0f98437eecf"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/PLT/lessons/PLT-06.md",
+      "sha256": "4a38359cdb033e483e7246a3c70a478c3058ac259994e1ec985eb17035bde0db"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/PLT/lessons/PLT-07.md",
+      "sha256": "14295eeba8a8c03229c1157ec03e6da5e2140f8a05854e77aea8b9a77a7798de"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/PLT/lessons/PLT-08.md",
+      "sha256": "8905889f2470b90c022339f778fa8ae262988a4a433161d28e446bc66213a92a"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/DIST/BUILD_STATUS.md",
+      "sha256": "fdc9f03891859344a4471b4a8cddb5b7c76a73941a5159742c03fc4a95f8a63a"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/DIST/CHECKPOINT.md",
+      "sha256": "6c7945bfa8e5fd8c21e88c140fe496cb5bed39637721efd92937bb374f1f230f"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/DIST/PLAN.md",
+      "sha256": "f98e3ba0f5331c78a933ce8e89d152112cdd2997bc4845144bfde8ba1b9ef013"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/DIST/README.md",
+      "sha256": "057bd2bb0881df7138f109850e084ce9e04c75a33f8760cf3d21f912af06c618"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/DIST/SESSIONS.md",
+      "sha256": "7cd1c5b55f8c2d63647fff1189e077c42afde42683b59b434c100f42336e6d6d"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/DIST/SOURCES.md",
+      "sha256": "9c11b3f85b37bda91c775a5c1231fd53f59881435a185bc82f70946d55d8a308"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/DIST/examples/README.md",
+      "sha256": "103fe3365e600a29eb276e4715845621130865cce4c11ba86f313ae73c845d9b"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/DIST/lessons/DIST-01.md",
+      "sha256": "264c9d55438e7939d719361d0ebcc04e504db8afe91c776ac191a2fa87d64d7d"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/DIST/lessons/DIST-02.md",
+      "sha256": "49c7e68569a937e64aa00bb3f0cd8a32bdd09fd1840f1795b9ef8270c7e07d82"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/DIST/lessons/DIST-03.md",
+      "sha256": "7f5540e2dfa8af268b504c8df02237725b07e1b600525097fc952abf8c3b50fd"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/DIST/lessons/DIST-04.md",
+      "sha256": "81953a301a2bcf3ac2bb5adfffbe28edf14578058dc41ccda6d6f9c6b707183f"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/DIST/lessons/DIST-05.md",
+      "sha256": "2881776874862955ecc0d21cacc97df7052f70c0ea5c7ec80b42066de2ba911e"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/DIST/lessons/DIST-06.md",
+      "sha256": "852e9952ef28e9fa879f19317db9ddea83bed31cbb5ac84fab662f2d897eb872"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/DIST/lessons/DIST-07.md",
+      "sha256": "12d8bfa58f09d93ca6c509a796ed4ce3c7511a2868a4f2702ad538986766aea0"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/DIST/lessons/DIST-08.md",
+      "sha256": "83b8b6f2fbaf67a4f04d69907b220563b05c991001255151f5a609aaf9475efd"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/DIST/lessons/DIST-09.md",
+      "sha256": "0b3cdfb2ebf8974d8f924c27243dd30d306f21c72f336a668b55741ff104b892"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/DIST/lessons/DIST-10.md",
+      "sha256": "6d8b08238d960f3a02b5f7033268b59ed7dfecd2c111688e6844c61cdb2b487c"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/INFO/BUILD_STATUS.md",
+      "sha256": "6edcda0b2fe590d1e0d719ce933411e6e7c8e4dd554d597726ca99d1166a07c2"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/INFO/CHECKPOINT.md",
+      "sha256": "1706ba7fce7c0ae00c5e9a43db81a7a11eb1b7870d3674572fdbcc4099b0555f"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/INFO/PLAN.md",
+      "sha256": "2a9e7ceeb73628634453c1ed466c559899a9d6a8e3261ff82edb9194e644a2ca"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/INFO/README.md",
+      "sha256": "34fe92db6776111481d6a7ac5651c1815d64b8cd2500d9490dea6af44402bd05"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/INFO/SESSIONS.md",
+      "sha256": "1a81e257da876d51d3fa72d1361dd993cf478648b35825ce149b59f0de46054e"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/INFO/SOURCES.md",
+      "sha256": "e7e276a59ce1937b57e9d5fbc60e644cacb9b74204a1ac3ee19fa458faeb627d"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/INFO/examples/README.md",
+      "sha256": "9bf06d9068d1bfd5f21d0c5a16931058e1089e5f700f695f793bddc95d087c40"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/INFO/lessons/INFO-01.md",
+      "sha256": "4310c965a692e6de872ad95f16c8f58d561a939cd3a78d2cdbd084643d8e4e95"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/INFO/lessons/INFO-02.md",
+      "sha256": "da3dc3428247be630f708defc251b9401050a35a0d64801b6d76756996739cfb"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/INFO/lessons/INFO-03.md",
+      "sha256": "6b70aac08381941a83458a5f393a5e63a9366bf2ecd6af8a9814b0dea2d65090"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/INFO/lessons/INFO-04.md",
+      "sha256": "98c10c5dd81788f1358319fa48f8f857d8ea327201699191ce5b1381be2d00f5"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/INFO/lessons/INFO-05.md",
+      "sha256": "68a37c1c98bb524f9a850e79201b92fd53f3c7d3ae3892be775b383b3d585dda"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/INFO/lessons/INFO-06.md",
+      "sha256": "5e3415cea1d7d54fa0eaf2eb81ec829f43dd761002e28b568615966c3b6aa6e8"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/INFO/lessons/INFO-07.md",
+      "sha256": "d4df27c88c87d582f7f07b4fd815049f6f08b600965510c53fddd6e90ce3d1c6"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/INFO/lessons/INFO-08.md",
+      "sha256": "1f0f60e9c3177f7babcf1d69a3c167275e44776a4b79574d1837d9a6e9f69da8"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/PAR/BUILD_STATUS.md",
+      "sha256": "91a77005ef79278a438ec31b5daaa0795f54cd03a8dd2e9b073103e5f0fc92c4"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/PAR/CHECKPOINT.md",
+      "sha256": "07ec80ba133d35184585ff0b1f733043cb997be71d2bb37a8832b1218c3a5496"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/PAR/PLAN.md",
+      "sha256": "a07fb0eda01d2052563944d0cdb8e0f69dae9f658c327cc6b302fc8d79db60f8"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/PAR/README.md",
+      "sha256": "1303977735760f27f141d235a311b75d5f069d7f0613e8e9566583a1b82c884d"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/PAR/SESSIONS.md",
+      "sha256": "9d8a758bd3472f0842ae98e0bc2b42feacfcb71f7b7b84595a8d4d46e6329fa6"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/PAR/SOURCES.md",
+      "sha256": "1c8a3c7e433b1980fddcc656ee540be7b9e506ffe36f3e11641e999d5b48ff44"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/PAR/examples/README.md",
+      "sha256": "c3ffbe4d7f98a65337bc3fbea1d1978a2df1f4b6653914136113a05da670f889"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/PAR/lessons/PAR-01.md",
+      "sha256": "7b00c68378b1c260e07da8f5613d4c2cbea0a0044b6698dba5c9aab46a70d8b8"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/PAR/lessons/PAR-02.md",
+      "sha256": "81cafdaa2cf74b249c961b25a60e04fb205f2235d28534cea69ad15f352dc107"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/PAR/lessons/PAR-03.md",
+      "sha256": "41cc3378b4cbb0a5f61d35c4877e441d5b36c2c1f41e1db4a4dea7720b8d38dc"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/PAR/lessons/PAR-04.md",
+      "sha256": "0d1a6f3f3839c0751e2089701bdec4f2ae40017764c1fc8ac8469b758df8cd83"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/PAR/lessons/PAR-05.md",
+      "sha256": "c574d3e624a19d7dd1a2bd48144f4ec15508ee7c180b608958417a9203a1f122"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/PAR/lessons/PAR-06.md",
+      "sha256": "145338d2eec1422556f2f6444cfa4d5815ab59e10712f401153d51cf469ce5af"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/PAR/lessons/PAR-07.md",
+      "sha256": "4832151fa38a7e7a609fcf7604cffbfcdd1e1cca46a845041b7c4199dba69377"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/PAR/lessons/PAR-08.md",
+      "sha256": "5d095e0523ce053dc28717c8f5ce028566187796ea3140621f1597e144939c91"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/FORM/BUILD_STATUS.md",
+      "sha256": "fe72b413c32db205c73e2328c15c1aebbbb0f31f8464c5815c83c9684f09fed9"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/FORM/CHECKPOINT.md",
+      "sha256": "fd5a0b1dc84dc772f1d8e032e4ae3346ca265fec43c4cb3648920639b1052384"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/FORM/PLAN.md",
+      "sha256": "764f7232263daf2e565d2a63ae477c8e01994fb5d3a21930e4a4cdb64a034ed1"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/FORM/README.md",
+      "sha256": "46683c23e0f1e51037a5be9fe785e4f7be5f638825f713b47ca4c80ad769f884"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/FORM/SESSIONS.md",
+      "sha256": "43031775851ecd2a615fa16213a60a02f42fc75d5f0e9e794c19f7ed1837a1b1"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/FORM/SOURCES.md",
+      "sha256": "1848f07279339bdd0324d6c2f39f537ad341ca7153ed08e649abe3275973a660"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/FORM/examples/README.md",
+      "sha256": "a4cce5c88833df1b7bf4d3ce64fa2892a0c82c076da360ff420e37f295ebf4d2"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/FORM/lessons/FORM-01.md",
+      "sha256": "ca194aedde253b1ccb94d07df327c8f3865954805f9b64393aa94bdeabb88c77"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/FORM/lessons/FORM-02.md",
+      "sha256": "b6e505d27e29292d5fc7ce74e1a8daee1584a88387db20164113ded2a318a53b"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/FORM/lessons/FORM-03.md",
+      "sha256": "1153336f556d4040cb79233a41e6a7c1f9e8f3daa7fd9d90737c624db4b003e9"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/FORM/lessons/FORM-04.md",
+      "sha256": "141e2e5d1c21a4a8b5d0fc06464391aded22ad10e3d327e53183fb0782f5a9ce"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/FORM/lessons/FORM-05.md",
+      "sha256": "79558761a4071cd474f2f3ea10f10788213265147bf546397d2dc4a52682aae1"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/FORM/lessons/FORM-06.md",
+      "sha256": "02c877d305515abee3f658bcbecf43f6798de54a78e88c32711c8f106ddb7783"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/FORM/lessons/FORM-07.md",
+      "sha256": "4b9844af7c7e4455adcdfa724a2e9d068dd8b6f0d2cd4367615cce048d86f43e"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/FORM/lessons/FORM-08.md",
+      "sha256": "8e8b09d0062ca5a354536213cab8f0c6003de9de9432d8048d675b24db4f9053"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/ARCH/BUILD_STATUS.md",
+      "sha256": "56ade20b2b8d711b39fde38f46bc01516c69e0e3c7394ea84d47a2ac41948283"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/ARCH/CHECKPOINT.md",
+      "sha256": "7635998f0cc21d6de50a8a27065689a5fd3a00cd34bd2fa246810da51c5fb808"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/ARCH/PLAN.md",
+      "sha256": "5b1f599f0918393d3ce269cbe1181a43437cb747e2a08f5096ec24b78737b5fc"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/ARCH/README.md",
+      "sha256": "56bba7852ec950801dc0b9d11ac6f0b574876aab840c5a5fe879acd0178d3dae"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/ARCH/SESSIONS.md",
+      "sha256": "e314fe828c8a37f6dd5ff7ba2d2c1ce7bfae61e018ffdf2a1aabff0bce5ef520"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/ARCH/SOURCES.md",
+      "sha256": "140f9d6f1fe676777c796e2f34ad71d90f647f5680782eb21b259c70638479f8"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/ARCH/examples/README.md",
+      "sha256": "6c120e42ba84892e57477252b7525e7bc34d0e1d493bd52785d4f10ed8b5c5ce"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/ARCH/lessons/ARCH-01.md",
+      "sha256": "26b8fc46f1e710bb06960ee12dcb1ea77acf03e352a639fe10015299db1a9915"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/ARCH/lessons/ARCH-02.md",
+      "sha256": "bcf5262107bd9e4d69557b174e446b42109e8f43df9da11206d808fae47581ea"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/ARCH/lessons/ARCH-03.md",
+      "sha256": "2a4a2d986e032e95ee2d04aca03cd5776845ad87a1d91d2c7556bf5721a21dad"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/ARCH/lessons/ARCH-04.md",
+      "sha256": "92460bd149369245e449892cf139cb6d62b234e04da32cee4d3df02906bd2c20"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/ARCH/lessons/ARCH-05.md",
+      "sha256": "c268a35879220acb7b642492a5dd5203d22af6d14c9f5f8f7d9e6206b1caa2d6"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/ARCH/lessons/ARCH-06.md",
+      "sha256": "857e39195c9fc9ea0c09285a891770215547aa9271db6c9e08900ad08a8b38b5"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/ARCH/lessons/ARCH-07.md",
+      "sha256": "f1156ebcb9f244b888c8deab816655bb7cc76ba829140319edfd901f8fe4c856"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/ARCH/lessons/ARCH-08.md",
+      "sha256": "65ccf90a33ce9462fb3fe1b7f8fecc9d971a43ce02da17405dc69868f8561284"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/ARCH/lessons/ARCH-09.md",
+      "sha256": "e507291626e8f74fc3c267169f3f26fd2ee7bda3c914994d7f2bceaeba06ed3d"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/ARCH/lessons/ARCH-10.md",
+      "sha256": "dc58413c8e0a0223bed2136b470d035302b42322da7404b1728c7e627dcd4e3b"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/REV/BUILD_STATUS.md",
+      "sha256": "fa514b14f0dcaa2dd4b16de65fb62c4dee48b2b1301d13f3d39d803a07c22d77"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/REV/CHECKPOINT.md",
+      "sha256": "956c54617468f7281644e156fc140bcb67cc6c46ed6e8846ad99199cfab33920"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/REV/PLAN.md",
+      "sha256": "57206fc9c7e2c76d653e39c2918356162706bc2828c0581a33ee62cf8654bb83"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/REV/README.md",
+      "sha256": "75b11cf15c60e435da53d44b8b5141e653fa6d96e3bd4c3dd60f797daa7cc48b"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/REV/SESSIONS.md",
+      "sha256": "2627fc04778eb4dccc07e62982fd425d79498ff8da19272aaa9e90f25e26f71e"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/REV/SOURCES.md",
+      "sha256": "58e5c60da0a09da1a27bcec7318bca6e183d0b575386ec3b843c00242f37106b"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/REV/examples/README.md",
+      "sha256": "0fc94ee42d6d3004df1a83b5cb5a5cb11d251edbca814a7b48831e9cbdc6e005"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/REV/lessons/REV-01.md",
+      "sha256": "3592631be82f05a173747ba8f4e2b1828ee3f7257460705c6656114ba5d06008"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/REV/lessons/REV-02.md",
+      "sha256": "3e8fe4884e9d15c1efe7a639745a50fd65b31bbb8df5887fb81a9cd5780c6d2f"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/REV/lessons/REV-03.md",
+      "sha256": "394de356697b0287f482d7e8f611ec8652a6fb746085fece16459f9efdbbda7e"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/REV/lessons/REV-04.md",
+      "sha256": "af5e9f7cb53a56add74b874c5c59b332d5bc38fb65f31c2ae8d1899287a6d8df"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/REV/lessons/REV-05.md",
+      "sha256": "68a5e149b8b89a2917bee1c3fc2ea4839ad27f3b772c4fd12dfdbbdda80dcf25"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/REV/lessons/REV-06.md",
+      "sha256": "7f07f32116d9c27c84f44dc669c37fee9141307d741448029f8aca3792231c06"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/REV/lessons/REV-07.md",
+      "sha256": "4304fb67e60634cb49eb5bcb55458f283ed287487a4efbd271a0f857e96a3076"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/REV/lessons/REV-08.md",
+      "sha256": "99b57fae711d4616409f4ba9ae2634723c447abca7789afbf9ef3ff176c52a80"
+    }
+  ],
+  "errors": [],
+  "scope": "Source/navigation/manifest static checks only; not learner mastery, native runtime or exhaustive factual proof."
+}

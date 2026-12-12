@@ -1,0 +1,212 @@
+{
+  "browser": "chromium",
+  "headless": true,
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "steps": [
+    {
+      "action": "goto",
+      "url": "http://127.0.0.1:8897"
+    },
+    {
+      "action": "waitForSelector",
+      "selector": "[data-testid=welcome-course-05-LC]"
+    },
+    {
+      "action": "waitForSelector",
+      "selector": "#qa-state[data-records='0'][data-sessions='0'][data-mastered='0'][data-overflow='false']",
+      "state": "attached"
+    },
+    {
+      "action": "waitForTimeout",
+      "ms": 300
+    },
+    {
+      "action": "screenshot",
+      "path": "output/playwright/reader-upgrade-home.png",
+      "fullPage": false
+    },
+    {
+      "action": "click",
+      "selector": "[data-testid=welcome-course-05-LC]"
+    },
+    {
+      "action": "waitForSelector",
+      "selector": "[data-testid=course-detail]:has-text('Логик, шүүмжлэлт сэтгэлгээ')"
+    },
+    {
+      "action": "waitForTimeout",
+      "ms": 300
+    },
+    {
+      "action": "screenshot",
+      "path": "output/playwright/reader-upgrade-course.png",
+      "fullPage": false
+    },
+    {
+      "action": "click",
+      "selector": "[data-testid=course-read-LC-01]"
+    },
+    {
+      "action": "waitForSelector",
+      "selector": "#preview-reader:not([hidden]) [data-testid=reader-heading-2]"
+    },
+    {
+      "action": "waitForSelector",
+      "selector": "#qa-state[data-pane='reader'][data-active-id='LC-01'][data-overflow='false']",
+      "state": "attached"
+    },
+    {
+      "action": "waitForTimeout",
+      "ms": 300
+    },
+    {
+      "action": "screenshot",
+      "path": "output/playwright/reader-upgrade-desktop.png",
+      "fullPage": false
+    },
+    {
+      "action": "click",
+      "selector": "[data-testid=reader-preferences] > summary"
+    },
+    {
+      "action": "press",
+      "selector": "[data-testid=reader-font-size]",
+      "key": "ArrowDown"
+    },
+    {
+      "action": "press",
+      "selector": "[data-testid=reader-font-size]",
+      "key": "Enter"
+    },
+    {
+      "action": "waitForSelector",
+      "selector": "#reader[data-font-size='20']"
+    },
+    {
+      "action": "click",
+      "selector": "[data-testid=reader-preferences] > summary"
+    },
+    {
+      "action": "click",
+      "selector": "[data-testid=reader-heading-2]"
+    },
+    {
+      "action": "waitForSelector",
+      "selector": "[data-testid=reader-position]:has-text('2. Учрыг алхмаар ойлгох')",
+      "state": "attached"
+    },
+    {
+      "action": "click",
+      "selector": "[data-testid=reader-bookmark] > summary"
+    },
+    {
+      "action": "click",
+      "selector": "[data-testid=reader-save-position]"
+    },
+    {
+      "action": "waitForSelector",
+      "selector": "#qa-state[data-heading='2. Учрыг алхмаар ойлгох']",
+      "state": "attached"
+    },
+    {
+      "action": "click",
+      "selector": "[data-testid=reader-bookmark] > summary"
+    },
+    {
+      "action": "click",
+      "selector": "[data-testid=reader-open-notes]"
+    },
+    {
+      "action": "fill",
+      "selector": "[data-testid=reader-note]",
+      "value": "Үндэслэл нь дүгнэлтээ дэмждэг шалтгаан болохыг ялгав."
+    },
+    {
+      "action": "fill",
+      "selector": "[data-testid=reader-question]",
+      "value": "Үндэслэл үнэн боловч дүгнэлт буруу байх жишээг дахин шалгана."
+    },
+    {
+      "action": "fill",
+      "selector": "[data-testid=reader-next-step]",
+      "value": "Гурван өгүүлбэрээс үндэслэл, дүгнэлтийг салгах."
+    },
+    {
+      "action": "click",
+      "selector": "[data-testid=reader-notes-form] button[type=submit]"
+    },
+    {
+      "action": "waitForSelector",
+      "selector": "[data-testid=reader-notice]:has-text('Тэмдэглэл хадгалагдлаа')"
+    },
+    {
+      "action": "click",
+      "selector": "[data-testid=reader-saved-toggle]"
+    },
+    {
+      "action": "waitForSelector",
+      "selector": "#qa-state[data-saved='true'][data-has-note='true'][data-records='0'][data-sessions='0'][data-mastered='0']",
+      "state": "attached"
+    },
+    {
+      "action": "click",
+      "selector": "[data-testid=reader-home]"
+    },
+    {
+      "action": "waitForSelector",
+      "selector": "#preview-home:not([hidden]) [data-testid=welcome-resume]",
+      "state": "attached"
+    },
+    {
+      "action": "click",
+      "selector": "[data-testid=tab-desk]"
+    },
+    {
+      "action": "waitForSelector",
+      "selector": "[data-note-entry='LC-01']:has-text('Гурван өгүүлбэрээс')"
+    },
+    {
+      "action": "waitForSelector",
+      "selector": "[data-saved-entry='LC-01']"
+    },
+    {
+      "action": "waitForTimeout",
+      "ms": 300
+    },
+    {
+      "action": "screenshot",
+      "path": "output/playwright/reader-upgrade-desk.png",
+      "fullPage": false
+    },
+    {
+      "action": "click",
+      "selector": "[data-testid=desk-saved-LC-01]"
+    },
+    {
+      "action": "waitForSelector",
+      "selector": "#preview-reader:not([hidden]) [data-testid=reader-saved-position]:has-text('2. Учрыг алхмаар ойлгох')",
+      "state": "attached"
+    },
+    {
+      "action": "waitForSelector",
+      "selector": "#reader[data-font-size='20']"
+    },
+    {
+      "action": "waitForSelector",
+      "selector": "#qa-state[data-pane='reader'][data-records='0'][data-sessions='0'][data-mastered='0'][data-overflow='false']",
+      "state": "attached"
+    },
+    {
+      "action": "waitForTimeout",
+      "ms": 300
+    },
+    {
+      "action": "screenshot",
+      "path": "output/playwright/reader-upgrade-resume.png",
+      "fullPage": false
+    }
+  ]
+}

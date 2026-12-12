@@ -1,0 +1,62 @@
+const { chromium } = require('../node_modules/playwright');
+const assert = require('node:assert/strict');
+const fs = require('node:fs/promises');
+const path = require('node:path');
+
+(async () => {
+  const browser = await chromium.launch({ headless: true });
+  const output = path.join(__dirname, 'output', 'playwright');
+  const pageErrors = [];
+  await fs.mkdir(output, { recursive: true });
+  try {
+    const css = await browser.newPage({ viewport: { width: 320, height: 700 } });
+    await css.goto('http://127.0.0.1:8322');
+    assert.equal(await css.locator('.note').evaluate(el => getComputedStyle(el).color), 'rgb(22, 78, 99)');
+    assert.equal(await css.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+    await css.getByLabel('Өрөөний нэр').focus();
+    assert.notEqual(await css.getByLabel('Өрөөний нэр').evaluate(el => getComputedStyle(el).outlineStyle), 'none');
+    await css.keyboard.press('Tab');
+    assert.equal(await css.evaluate(() => document.activeElement.id), 'slot');
+    await css.keyboard.press('Shift+Tab');
+    assert.equal(await css.evaluate(() => document.activeElement.id), 'room-name');
+    await css.screenshot({ path: path.join(output, 'css-320.png'), fullPage: true });
+    await css.setViewportSize({ width: 1000, height: 700 });
+    const fields = await css.locator('.field').evaluateAll(els => els.map(el => el.getBoundingClientRect().top));
+    assert.equal(fields[0], fields[1]);
+    await css.screenshot({ path: path.join(output, 'css-1000.png'), fullPage: true });
+    if (process.argv.includes('--css-only')) { console.log('PASS CSS cascade,320px,focus,wide layout'); return; }
+    const page = await browser.newPage();
+    page.on('pageerror', error => pageErrors.push(error.message));
+    await page.coverage.startJSCoverage({ resetOnNavigation: false });
+    await page.goto('http://127.0.0.1:8321/?item=1');
+    await page.getByRole('heading', { name: 'Өрмийн заавар' }).waitFor();
+    await page.reload();
+    await page.getByRole('heading', { name: 'Өрмийн заавар' }).waitFor();
+    await page.getByRole('link', { name: 'Жагсаалт' }).click();
+    await page.getByRole('heading', { name: 'Зөвшөөрсөн жагсаалт' }).waitFor();
+    await page.goBack();
+    await page.getByRole('heading', { name: 'Өрмийн заавар' }).waitFor();
+    await page.goForward();
+    await page.getByRole('heading', { name: 'Зөвшөөрсөн жагсаалт' }).waitFor();
+    await page.getByLabel('Нэрээр шүүх').fill('Өр');
+    await page.getByRole('button', { name: 'Шүүх' }).click();
+    assert.equal(new URL(page.url()).searchParams.get('q'), 'Өр');
+    await page.getByRole('link', { name: 'Өрмийн заавар' }).click();
+    await page.getByLabel('Зохиомол хэрэглэгч').selectOption('bob');
+    await page.getByRole('heading', { name: 'Олдсонгүй (404)' }).waitFor();
+    assert.equal(await page.getByText('Alice-ийн зохиомол агуулга', { exact: true }).count(), 0);
+    await page.getByRole('link', { name: 'Жагсаалт' }).click();
+    await page.getByRole('link', { name: 'Үдээсний заавар' }).click();
+    await page.getByRole('heading', { name: 'Үдээсний заавар' }).waitFor();
+    await page.getByLabel('Зохиомол хэрэглэгч').selectOption('guest');
+    await page.getByRole('heading', { name: 'Нэвтрэх шаардлагатай (401)' }).waitFor();
+    await page.goto('http://127.0.0.1:8321/?item=invalid');
+    await page.getByRole('heading', { name: 'URL буруу' }).waitFor();
+    await page.screenshot({ path: path.join(output, 'router-invalid.png'), fullPage: true });
+    assert.deepEqual(pageErrors, []);
+    const coverage = await page.coverage.stopJSCoverage();
+    await fs.writeFile(path.join(output, 'browser-coverage.json'), JSON.stringify(coverage.filter(entry => /app\.tsx|routes\.mjs/.test(entry.url)), null, 2));
+    console.log('browser=' + browser.version());
+    console.log('PASS CSS + direct URL,refresh,list/detail,back/forward,filter,user-change401/404,invalid URL');
+  } finally { await browser.close(); }
+})().catch(error => { console.error(error); process.exitCode = 1; });

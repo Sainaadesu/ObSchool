@@ -1,0 +1,284 @@
+{
+  "date": "2026-11-14",
+  "status": "completed_with_limits",
+  "plannedScope": 24,
+  "fullReadIds": [
+    "SYS-01",
+    "SYS-02",
+    "SYS-03",
+    "SYS-04",
+    "SYS-05",
+    "SYS-06",
+    "SYS-07",
+    "SYS-08",
+    "PROB-01",
+    "PROB-02",
+    "PROB-03",
+    "PROB-04",
+    "PROB-05",
+    "PROB-06",
+    "PROB-07",
+    "PROB-08",
+    "MENT-01",
+    "MENT-02",
+    "MENT-03",
+    "MENT-04",
+    "MENT-05",
+    "MENT-06",
+    "MENT-07",
+    "MENT-08"
+  ],
+  "fullReadComplete": true,
+  "completionProven": true,
+  "coursePlanChecks": [
+    {
+      "course": "SYS",
+      "plannedRows": 8,
+      "planSha256": "e7ff45ff115959edfeeda69852017d8a08514200b6e86ecce243ca5032432593"
+    },
+    {
+      "course": "PROB",
+      "plannedRows": 8,
+      "planSha256": "1f1f5c3bed194f281e12ce1744c5c0befa39512aa6067f49c302de418c1523e1"
+    },
+    {
+      "course": "MENT",
+      "plannedRows": 8,
+      "planSha256": "4b06fd92a4c9da7dd5ce0a4b2dbad23717ec558ca80cc32c135f347acb71e2d4"
+    }
+  ],
+  "findings": [
+    {
+      "id": "TH-SYS04",
+      "severity": "MEDIUM",
+      "unit": "SYS-04",
+      "section": "Багшийн ажилласан жишээ",
+      "finding": "Time-graph teaching target and guided old/new graph comparison have only prose values13/14/12, without labeled time table or coordinate/axis output",
+      "suggestedFix": "Add day/opening/in/out/end table or graph points with day-end measurement and delay rule; keep changed1day task unsolved",
+      "status": "closed",
+      "path": "learning/extended-curriculum/courses/SYS/lessons/SYS-04.md",
+      "sectionLine": 22,
+      "closureDate": "2026-11-14",
+      "resolution": "Actual day/opening/in/out/end table, labeled day-end coordinates13/14/12, timing and interpolation limits read from disk"
+    },
+    {
+      "id": "TH-SYS07",
+      "severity": "MEDIUM",
+      "unit": "SYS-07",
+      "section": "Кейсээс ойлголт байгуулах",
+      "finding": "5in/4out and3in/2out have identical entire daily stock trajectory11/12/13; the current time-path comparison wording can imply that these two are distinguished by stock trajectory",
+      "suggestedFix": "State same trajectory for these exact constant-rate rows and measure inflow/outflow separately",
+      "status": "closed",
+      "path": "learning/extended-curriculum/courses/SYS/lessons/SYS-07.md",
+      "sectionLine": 16,
+      "closureDate": "2026-11-14",
+      "resolution": "Whole11/12/13 stock path now explicitly identical; separate inflow/outflow measurement required"
+    },
+    {
+      "id": "TH-SYS08",
+      "severity": "MEDIUM",
+      "unit": "SYS-08",
+      "section": "Багшийн ажилласан жишээ",
+      "finding": "Integrated food teacher case lists stock/flows/hypothesis/measurement proposal but no inspectable diagram/numeric trace/loop-delay connection",
+      "suggestedFix": "Add a compact actually worked food chain, balance trace and loop/delay/intervention measure connection; learner repairflow remains unsolved",
+      "status": "closed",
+      "path": "learning/extended-curriculum/courses/SYS/lessons/SYS-08.md",
+      "sectionLine": 22,
+      "closureDate": "2026-11-14",
+      "resolution": "Actual food stock-flow diagram,3day8/10/12 trace, hypothesizedB/Rloops,1daydelay and conditional10 variant linked to measures and limits"
+    },
+    {
+      "id": "TH-PROB08",
+      "severity": "MEDIUM",
+      "unit": "PROB-08",
+      "section": "Багшийн ажилласан жишээ; Бие даасан өөрчилсөн ажил",
+      "finding": "Six-work teacher case ends at future conditional rather than actual distinguishing observation/change/check chain; student20row/8job case lacks dataset or explicit self-construction instruction",
+      "suggestedFix": "Provide a small fictional worked chain with actual outputs and bounded learner inputpack or explicit labeled synthetic construction constraints",
+      "status": "closed",
+      "path": "learning/extended-curriculum/courses/PROB/lessons/PROB-08.md",
+      "sectionLine": 22,
+      "closureDate": "2026-11-14",
+      "resolution": "ActualJ1..J6 fictionalinput table,3-1=2 vs1-1=0 papertrace, boundedchange/regression/rollback and explicit learner20row/8job construction constraints present"
+    },
+    {
+      "id": "TH-MENT02",
+      "severity": "LOW",
+      "unit": "MENT-02",
+      "section": "Чиглүүлэгтэй дадлага",
+      "finding": "Three dashboard requirements referenced without specifying which three from opening list",
+      "suggestedFix": "Supply three concrete statements or explicitly instruct selecting three from opening",
+      "status": "closed",
+      "path": "learning/extended-curriculum/courses/MENT/lessons/MENT-02.md",
+      "sectionLine": 32,
+      "closureDate": "2026-11-14",
+      "resolution": "Three actual dashboard statements supplied, mixed statement allowed, categorization remains unsolved"
+    },
+    {
+      "id": "TH-MENT08",
+      "severity": "MEDIUM",
+      "unit": "MENT-08",
+      "section": "Багшийн ажилласан жишээ",
+      "finding": "Two-tool meeting case is qualitative outline only, without actual opportunity-cost comparison or new-fact revision despite unit revised-version target",
+      "suggestedFix": "Add small explicit assumptions/time comparison and a changed fact leading to a revised conditional choice, distinct from learner6person12person-hour case",
+      "status": "closed",
+      "path": "learning/extended-curriculum/courses/MENT/lessons/MENT-08.md",
+      "sectionLine": 22,
+      "closureDate": "2026-11-14",
+      "resolution": "4person meeting8person-hours vs2; new all4attend30min yields3 and saving5; memo revised,3cost wording clarified; no measuredproductivityclaim"
+    },
+    {
+      "id": "TH-SPACING",
+      "severity": "LOW",
+      "unit": "PROB-02/03/06/08; MENT-01/04/06",
+      "section": "Selected substantive paragraphs/tasks",
+      "finding": "Joined words remain: зөвхөн«идэвхтэй»шүүлт,0ID,нийтдүн,А/В/Схувилбар,өрсөлдөхтайлбар,зохиомолбүртгэл,Багзалхуу,худалзураг,Бодитөгөгдөлгүй",
+      "suggestedFix": "Local spacing and plain Mongolian formatting pass preserving formulas and source URLs",
+      "status": "closed",
+      "closureDate": "2026-11-14",
+      "resolution": "Namedjoinedwords absent; actualspaced replacement paragraphs/variablelabels read and meaningpreserved"
+    }
+  ],
+  "findingCounts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 5,
+    "low": 2
+  },
+  "localLinksChecked": 120,
+  "localMetadataErrors": [],
+  "teacherArithmetic": {
+    "SYS02_teacher": [
+      13,
+      16,
+      13
+    ],
+    "SYS04_teacher": [
+      13,
+      14,
+      12
+    ],
+    "SYS05_wait_mean": 22.5,
+    "SYS07_teacher": [
+      19,
+      13,
+      13
+    ],
+    "SYS07_alternative_daily_stock_paths_identical": true,
+    "MENT05_teacher_bundles": {
+      "A_plus_C": 9,
+      "B": 8
+    },
+    "MENT06_warning_group": {
+      "positive": 17,
+      "truly_faulty": 8,
+      "percent": 47.05882352941177
+    }
+  },
+  "sourceAccess": "No new external source opening in this audit; original Nov12 source receipts retained, not promoted to Nov14. This is full pedagogical reading plus selected arithmetic and local metadata, not all-source factual audit.",
+  "scopeLimits": "All24 substantivebodies and3PLANtables read; repeatedstandardfooter auditedasrepeatedtemplate. Closureonlynamedrootchanges and owned3course sessionA/B/C/Dlayout. No new externalopening/datepromotion, empiricalexperiment/runtime/nativeUI/masteryclaim. Hashes separateinitialsnapshot frompostrepaircurrentfiles. Onlythese2reportfiles written byreviewer.",
+  "writtenFiles": [
+    "research-notes/finish-thinking-review.md",
+    "research-notes/finish-thinking-review.json"
+  ],
+  "initialSnapshotLessonSha256": {
+    "learning/extended-curriculum/courses/SYS/lessons/SYS-01.md": "46645839e173a28a0aeb4bfd21ddb88f7e86ffeba14da239d68550f443a49f47",
+    "learning/extended-curriculum/courses/SYS/lessons/SYS-02.md": "10e34fb10ffc36834ffcf7663a505be5e40df678647e02cfaaf5e70b2e7d9941",
+    "learning/extended-curriculum/courses/SYS/lessons/SYS-03.md": "98ad3b0ac32b10c258655a5b83f4d0f63e4cf0754f3dc2a5fffd762d1e0241c1",
+    "learning/extended-curriculum/courses/SYS/lessons/SYS-04.md": "e549f1e31c5685d935066585b1beb7496a4fac43b32aaee1678ca6932bb51520",
+    "learning/extended-curriculum/courses/SYS/lessons/SYS-05.md": "c1f2eb0681b05be6324aaa089cdbbbf38bd74dcb247666f4842a369d95f0f902",
+    "learning/extended-curriculum/courses/SYS/lessons/SYS-06.md": "06cdd32104fb3bc43ada1128b33a0ad49419b561c30883ddd50ee3a33827b391",
+    "learning/extended-curriculum/courses/SYS/lessons/SYS-07.md": "52736701dae0faeb04ada15d91f7707275be67ecfe960d66300fb23fd056684d",
+    "learning/extended-curriculum/courses/SYS/lessons/SYS-08.md": "500e83678818cb094025191fff3d890e4bf9b1b28d408198c07a3966d37285a5",
+    "learning/extended-curriculum/courses/PROB/lessons/PROB-01.md": "b332d38cd89cb66a64ab21c2162dd3ed1fbec27fb1fd36f551ac22019934b0d9",
+    "learning/extended-curriculum/courses/PROB/lessons/PROB-02.md": "212ca3bd020452a003ea29400dca033c6b3c482ef3ef87cdfeb1ba9b3d6767be",
+    "learning/extended-curriculum/courses/PROB/lessons/PROB-03.md": "97df2a16ffc70cbf7edff1ff9d6de736a44e97e15673be9e0bae74e121d119e2",
+    "learning/extended-curriculum/courses/PROB/lessons/PROB-04.md": "f040b25ab4f1e069a0156d158c49928fde4ccc980bedca0d3b95986977b2c43b",
+    "learning/extended-curriculum/courses/PROB/lessons/PROB-05.md": "50dc360a894091537b728741d0126088e73221e57ce2766c1e66dabb84c6f819",
+    "learning/extended-curriculum/courses/PROB/lessons/PROB-06.md": "575931bd6963a3a575df648753025d00a3d6b5b6dde3a7b07a4afec9590ad13c",
+    "learning/extended-curriculum/courses/PROB/lessons/PROB-07.md": "ba983600183e143e4fb1543de90af35421d788533e401d184323a9f7f75516fd",
+    "learning/extended-curriculum/courses/PROB/lessons/PROB-08.md": "24c6eabab1a247810aa298cccd88d0e45a12ad64eae8e732f0b30c9bbe527ede",
+    "learning/extended-curriculum/courses/MENT/lessons/MENT-01.md": "df096c473d162d0b56eae0e2214da9166a838492e491c2a10e2f929638c40adb",
+    "learning/extended-curriculum/courses/MENT/lessons/MENT-02.md": "72c7abbbfa3f356f082c7efc49e3059accbef20cc6987b3be18c21546dd5e7c0",
+    "learning/extended-curriculum/courses/MENT/lessons/MENT-03.md": "8c494f584e6b75a9536467256cf27005ad08c633557224bbe0832509829bdbd2",
+    "learning/extended-curriculum/courses/MENT/lessons/MENT-04.md": "a46c5ffe0656010c28361ce933cbd0a15e223875f30b4be84097f0fe9097a61d",
+    "learning/extended-curriculum/courses/MENT/lessons/MENT-05.md": "ee07efc21e3b8439a32c2736e82de266915775a1d1e1d2169be5436a53b4ba8d",
+    "learning/extended-curriculum/courses/MENT/lessons/MENT-06.md": "8124da7d0c16316c05ba1d953fe6db317e34ba360d9411c48d6e038e3e40f2f1",
+    "learning/extended-curriculum/courses/MENT/lessons/MENT-07.md": "f176e0119892a7e9673acfbbca7ee1f4b428ef9590e1003b6755c5f512af8864",
+    "learning/extended-curriculum/courses/MENT/lessons/MENT-08.md": "ca13e3e1b431912747815a9c13c4958c952c23a8e75b2eb7885d6f4b7ad841fc"
+  },
+  "postRepairLessonSha256": {
+    "learning/extended-curriculum/courses/SYS/lessons/SYS-01.md": "46645839e173a28a0aeb4bfd21ddb88f7e86ffeba14da239d68550f443a49f47",
+    "learning/extended-curriculum/courses/SYS/lessons/SYS-02.md": "10e34fb10ffc36834ffcf7663a505be5e40df678647e02cfaaf5e70b2e7d9941",
+    "learning/extended-curriculum/courses/SYS/lessons/SYS-03.md": "98ad3b0ac32b10c258655a5b83f4d0f63e4cf0754f3dc2a5fffd762d1e0241c1",
+    "learning/extended-curriculum/courses/SYS/lessons/SYS-04.md": "6edea8cf495eecdcece60569ddcec2961c05e05adcd272057a102a6369bbaaab",
+    "learning/extended-curriculum/courses/SYS/lessons/SYS-05.md": "c1f2eb0681b05be6324aaa089cdbbbf38bd74dcb247666f4842a369d95f0f902",
+    "learning/extended-curriculum/courses/SYS/lessons/SYS-06.md": "06cdd32104fb3bc43ada1128b33a0ad49419b561c30883ddd50ee3a33827b391",
+    "learning/extended-curriculum/courses/SYS/lessons/SYS-07.md": "e302a9896a94abf6b6d91a764ae8ebf1b8b69d81cd2a0ae7c1bd285596dd1267",
+    "learning/extended-curriculum/courses/SYS/lessons/SYS-08.md": "b5a2851b9e7f1376b036f0666487f8057b1aab3bfd9fe6cc18cd1a6faa3d5cef",
+    "learning/extended-curriculum/courses/PROB/lessons/PROB-01.md": "b332d38cd89cb66a64ab21c2162dd3ed1fbec27fb1fd36f551ac22019934b0d9",
+    "learning/extended-curriculum/courses/PROB/lessons/PROB-02.md": "184e78a0319195ca1d72d87db149d0826831a2c2316136c600a54daf7bee25d0",
+    "learning/extended-curriculum/courses/PROB/lessons/PROB-03.md": "a021226a30158e57689ae209257a9ecafede6eb7caa23f96d75214deb1a56130",
+    "learning/extended-curriculum/courses/PROB/lessons/PROB-04.md": "f040b25ab4f1e069a0156d158c49928fde4ccc980bedca0d3b95986977b2c43b",
+    "learning/extended-curriculum/courses/PROB/lessons/PROB-05.md": "50dc360a894091537b728741d0126088e73221e57ce2766c1e66dabb84c6f819",
+    "learning/extended-curriculum/courses/PROB/lessons/PROB-06.md": "164b27e68bdb8c88b4cc0c7dd449582eb0cf82b13d4df3a51b1eba82f43bf901",
+    "learning/extended-curriculum/courses/PROB/lessons/PROB-07.md": "ba983600183e143e4fb1543de90af35421d788533e401d184323a9f7f75516fd",
+    "learning/extended-curriculum/courses/PROB/lessons/PROB-08.md": "359468bb0743aa718ef367883b2f79edd0202d2b7b97e4fcd5429a97a574ac2d",
+    "learning/extended-curriculum/courses/MENT/lessons/MENT-01.md": "d1dfa50391326aa2d38667e28d93c06a093482c5c550685d2232b87fa8322a09",
+    "learning/extended-curriculum/courses/MENT/lessons/MENT-02.md": "b093d28cd6bbb2354a01c5d0825f0b650621a9a8e8375dbdc96b2e3500490fcb",
+    "learning/extended-curriculum/courses/MENT/lessons/MENT-03.md": "8c494f584e6b75a9536467256cf27005ad08c633557224bbe0832509829bdbd2",
+    "learning/extended-curriculum/courses/MENT/lessons/MENT-04.md": "4ab683edf182d757779d097713ca0e383e59c67403ca38b6b3bc71fa0a5431e8",
+    "learning/extended-curriculum/courses/MENT/lessons/MENT-05.md": "ee07efc21e3b8439a32c2736e82de266915775a1d1e1d2169be5436a53b4ba8d",
+    "learning/extended-curriculum/courses/MENT/lessons/MENT-06.md": "e54676a0688125b03329bfd73e098414d5f78ad9a82199989dcfd207c8eac017",
+    "learning/extended-curriculum/courses/MENT/lessons/MENT-07.md": "f176e0119892a7e9673acfbbca7ee1f4b428ef9590e1003b6755c5f512af8864",
+    "learning/extended-curriculum/courses/MENT/lessons/MENT-08.md": "dad5ed473fdc7fc1d182202de0c61f387acf1af43f635ea9059c1e4fd71e6ff5"
+  },
+  "completionScope": "This24unit pedagogical reading and closure of7namedfindings only, not globalcurriculumcompletion or learner mastery",
+  "openFindingCount": 0,
+  "closureReadIds": [
+    "SYS-04",
+    "SYS-07",
+    "SYS-08",
+    "PROB-08",
+    "MENT-02",
+    "MENT-08",
+    "PROB-02",
+    "PROB-03",
+    "PROB-06",
+    "MENT-01",
+    "MENT-04",
+    "MENT-06"
+  ],
+  "closureTeacherArithmetic": {
+    "SYS08baseline": [
+      8,
+      10,
+      12
+    ],
+    "SYS08conditionalDay3": 10,
+    "PROB08paperWaitBefore": 2,
+    "PROB08paperWaitAfter": 0,
+    "MENT08initial": 2.0,
+    "MENT08revised": 3.0,
+    "MENT08revisedSaving": 5.0
+  },
+  "sessionClosureChecks": [
+    {
+      "course": "SYS",
+      "rows": 32,
+      "eachUnitHasABCDOnce": true,
+      "guidedIndependentSeparated": true
+    },
+    {
+      "course": "PROB",
+      "rows": 32,
+      "eachUnitHasABCDOnce": true,
+      "guidedIndependentSeparated": true
+    },
+    {
+      "course": "MENT",
+      "rows": 32,
+      "eachUnitHasABCDOnce": true,
+      "guidedIndependentSeparated": true
+    }
+  ]
+}

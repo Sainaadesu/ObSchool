@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "course": "MIND",
+  "preparedDate": "2026-11-12",
+  "lessonCount": 8,
+  "lessons": [
+    {
+      "id": "MIND-01",
+      "title": "Үйлдэл, туршлага, тайлбар",
+      "path": "lessons/MIND-01.md",
+      "sources": [
+        {
+          "name": "SEP — Consciousness",
+          "url": "https://plato.stanford.edu/entries/consciousness/",
+          "section": "2 Concepts; 4 descriptive question; 5 explanatory question",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending_parent_review",
+      "runtimeLimits": "document_only_no_human_experiment"
+    },
+    {
+      "id": "MIND-02",
+      "title": "Оюун санаа ба бие",
+      "path": "lessons/MIND-02.md",
+      "sources": [
+        {
+          "name": "SEP — Dualism",
+          "url": "https://plato.stanford.edu/entries/dualism/",
+          "section": "Introduction, mind/body distinction; substance/property dualism",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending_parent_review",
+      "runtimeLimits": "document_only_no_human_experiment"
+    },
+    {
+      "id": "MIND-03",
+      "title": "Үйл ажиллагаа ба олон хэрэгжилт",
+      "path": "lessons/MIND-03.md",
+      "sources": [
+        {
+          "name": "SEP — Functionalism",
+          "url": "https://plato.stanford.edu/entries/functionalism/",
+          "section": "1 What is Functionalism; multiple realization ба objections",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending_parent_review",
+      "runtimeLimits": "document_only_no_human_experiment"
+    },
+    {
+      "id": "MIND-04",
+      "title": "Туршлагын чанар ба тайлбарын завсар",
+      "path": "lessons/MIND-04.md",
+      "sources": [
+        {
+          "name": "SEP — Qualia",
+          "url": "https://plato.stanford.edu/entries/qualia/",
+          "section": "Introduction, phenomenal character; knowledge/absent qualia arguments",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending_parent_review",
+      "runtimeLimits": "document_only_no_human_experiment"
+    },
+    {
+      "id": "MIND-05",
+      "title": "Зориулалт, төлөөлөл, өөрийн тухай ойлголт",
+      "path": "lessons/MIND-05.md",
+      "sources": [
+        {
+          "name": "SEP — Intentionality",
+          "url": "https://plato.stanford.edu/entries/intentionality/",
+          "section": "Introduction, aboutness ба representation",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending_parent_review",
+      "runtimeLimits": "document_only_no_human_experiment"
+    },
+    {
+      "id": "MIND-06",
+      "title": "Ухамсрын онол ба нотолгоо",
+      "path": "lessons/MIND-06.md",
+      "sources": [
+        {
+          "name": "SEP — The Neuroscience of Consciousness",
+          "url": "https://plato.stanford.edu/entries/consciousness-neuroscience/",
+          "section": "Introduction; generic/specific consciousness; theoretical explanation",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending_parent_review",
+      "runtimeLimits": "document_only_no_human_experiment"
+    },
+    {
+      "id": "MIND-07",
+      "title": "AI ба бусдын оюун санаа",
+      "path": "lessons/MIND-07.md",
+      "sources": [
+        {
+          "name": "SEP — The Chinese Room Argument",
+          "url": "https://plato.stanford.edu/entries/chinese-room/",
+          "section": "Introduction, argument; systems reply ба objections",
+          "scope": "2024-10-23 revision-ийн сонгосон тайлбар нээгдсэн; орчин үеийн тодорхой model-ийн ухамсар/чадварыг энэ эхээр батлаагүй.",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending_parent_review",
+      "runtimeLimits": "document_only_no_human_experiment"
+    },
+    {
+      "id": "MIND-08",
+      "title": "Нэгдсэн бүтээл ба хамгаалалт",
+      "path": "lessons/MIND-08.md",
+      "sources": [
+        {
+          "name": "SEP — Physicalism",
+          "url": "https://plato.stanford.edu/entries/physicalism/",
+          "section": "1 Preliminaries; physical nature ба relation",
+          "scope": "2026-09-16 substantive revision гэсэн HTML эхийн оршил, гол ялгалтыг нээсэн; бүх философийн маргааныг шийдээгүй.",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending_parent_review",
+      "runtimeLimits": "document_only_no_human_experiment"
+    }
+  ]
+}

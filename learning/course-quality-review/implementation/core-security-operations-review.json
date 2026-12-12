@@ -1,0 +1,43 @@
+{
+  "date": "2026-11-12",
+  "reviewer": "root independent from C08/C11 author",
+  "scope": [
+    "Full C08-04/C11-04/C11-05 lessons and auth_domain/auth_service/auth_app/auth_store/runtime_ops application source",
+    "Compose/Dockerfile/CI config and final rehearsal archive/browser/routing boundary code"
+  ],
+  "findingsClosed": [
+    {
+      "finding": "Direct fixture trusted proxy headers by default",
+      "closure": "Explicit --no-proxy-headers; actual browser spoofed X-Forwarded-For test keeps one IP bucket."
+    },
+    {
+      "finding": "Application role could mutate accounts/cards unnecessarily",
+      "closure": "Revoke prior broad grants; SELECT only accounts/cards; needed DML only sessions/attempts. Actual negative permission test RED then 24-test required PG suite GREEN."
+    },
+    {
+      "finding": "CI host archive client could be older than PostgreSQL18 server",
+      "closure": "Trusted64hex job service CID, exact image/running and client major checks; service-own pg_dump/pg_restore, fixed exec \"$@\" shell without credential argv. Windows explicit installed18 tools version-probed."
+    },
+    {
+      "finding": "QA inherited hidden libpq routing/browser administrative env",
+      "closure": "Explicit hostaddr127.0.0.1 for admin; archive PG defaults discarded/pinned; immutable browser allow/deny filter strips admin/DB/secret metadata. Focused RED→GREEN regression."
+    }
+  ],
+  "independentCommand": "C08 venv pytest C11/quality-bridge/test_rehearsal.py: 12 passed, root rerun",
+  "runtimeEvidenceReviewed": "Author actual24 passed/0skipped incl5 realDB, realChromium auth/owner/logout/IP and DB dependency503/live200/recovery200 plus separate fresh DB restore; six application source coverage96.24% combined, line/branch perfile>=80. Application source unchanged by later harness-only fixes.",
+  "primarySourcesOpened": [
+    "https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html",
+    "https://www.postgresql.org/docs/18/sql-insert.html",
+    "https://www.postgresql.org/docs/18/libpq-envars.html",
+    "https://docs.docker.com/reference/cli/docker/container/exec/",
+    "https://github.com/actions/runner-images/blob/main/images/ubuntu/Ubuntu2404-Readme.md",
+    "https://docs.github.com/en/actions/tutorials/use-containerized-services/create-postgresql-service-containers"
+  ],
+  "openFindings": [],
+  "limits": [
+    "Root did not rerun full fresh DB suite; current author report/actual run artifacts inspected",
+    "Linux/systemd and Docker build/up/volume and hosted CI remain unexecuted",
+    "Actual browser directly exercises password API; not completed W3 React UI",
+    "Learner progress unchanged; no production-ready claim"
+  ]
+}

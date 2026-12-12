@@ -1,0 +1,11 @@
+**/.venv/
+**/node_modules/
+**/__pycache__/
+**/.pytest_cache/
+**/pgdata/
+**/*.secret
+**/*pgpass*
+**/*.log
+**/.env
+**/.env.*
+!**/.env.example

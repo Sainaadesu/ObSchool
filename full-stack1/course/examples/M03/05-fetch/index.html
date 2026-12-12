@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="mn">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>M03-05 Fetch</title><link rel="stylesheet" href="/base.css">
+<h1>Local fixture-аас унших</h1>
+<form id="search">
+  <label for="query">Хайлт</label><input id="query" name="query">
+  <label for="mode">Fixture нөхцөл</label>
+  <select id="mode" name="mode">
+    <option value="success">Амжилттай</option><option value="empty">Хоосон</option>
+    <option value="404">HTTP 404</option><option value="500">HTTP 500</option>
+    <option value="invalid-json">Эвдэрсэн JSON</option>
+    <option value="invalid-shape">Буруу өгөгдлийн хэлбэр</option>
+    <option value="offline">Холболт тасрах</option>
+  </select>
+  <button type="submit">Хайх</button><button id="cancel" type="button">Цуцлах</button>
+</form>
+<p id="status" role="status">Эхлээгүй</p><ul id="results" aria-busy="false"></ul>
+<script type="module" src="app.js"></script>
+</html>

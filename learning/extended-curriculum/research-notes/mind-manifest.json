@@ -1,0 +1,134 @@
+[
+  {
+    "code": "NEURO",
+    "title": "Мэдрэл судлал — Neuroscience",
+    "group": "mind-society",
+    "units": 8,
+    "minHours": 16,
+    "maxHours": 24,
+    "prerequisites": [
+      "Эс, мембран, ион, энгийн цахилгаан потенциалын тухай урьдчилан мэдсэн гэж үзэхгүй: эхний хоёр нэгжийн зураг, тоон шугамаар нөхнө. Биологи, хими, calculus-ийн бүтэн курс шаардахгүй; босоо/хэвтээ тэнхлэгтэй график уншихыг шалгана."
+    ],
+    "path": "courses/NEURO/PLAN.md"
+  },
+  {
+    "code": "SOCPSY",
+    "title": "Нийгмийн сэтгэл судлал — Social Psychology",
+    "group": "mind-society",
+    "units": 8,
+    "minHours": 16,
+    "maxHours": 24,
+    "prerequisites": [
+      "Богино кейс уншиж, ажигласан үйлдэл ба таамагласан шалтгааныг ялгаж эхэлнэ. Хувь/бүлгийн харьцуулалтыг хэрэгтэй үед нөхнө; статистикийн бүтэн курс эхний босго биш."
+    ],
+    "path": "courses/SOCPSY/PLAN.md"
+  },
+  {
+    "code": "BEHAV",
+    "title": "Зан үйлийн эдийн засаг — Behavioral Economics",
+    "group": "mind-society",
+    "units": 8,
+    "minHours": 16,
+    "maxHours": 24,
+    "prerequisites": [
+      "Хувь, нийт өртөг, хугацааны нэгжийг жижиг жишээгээр шалгаж нөхнө. Expected value/utility-г хүснэгтээр шинээр байгуулж болно; calculus эсвэл economics-ийн бүтэн курс эхэнд шаардахгүй."
+    ],
+    "path": "courses/BEHAV/PLAN.md"
+  },
+  {
+    "code": "MIND",
+    "title": "Оюун санааны философи — Philosophy of Mind",
+    "group": "mind-society",
+    "units": 8,
+    "minHours": 16,
+    "maxHours": 24,
+    "prerequisites": [
+      "Богино аргументын үндэслэл ба дүгнэлтийг ялгах хэрэгтэй; [LC](../../../transferable-skills/LC/PLAN.md)-ийн холбогдох жижиг ажлаар нөхөж болно. Neuroscience-ийн бүтэн курс заавал биш; хэрэгтэй биологийн нэрийг жишээн дээр тайлбарлана."
+    ],
+    "path": "courses/MIND/PLAN.md"
+  },
+  {
+    "code": "LING",
+    "title": "Хэл шинжлэл — Linguistics",
+    "group": "mind-society",
+    "units": 8,
+    "minHours": 16,
+    "maxHours": 24,
+    "prerequisites": [
+      "Монгол богино өгүүлбэр уншиж, жишээг харьцуулах чадвар хангалттай. Олон хэл мэдэх, IPA эсвэл formal grammar өмнө үзсэн байхыг шаардахгүй; хэрэгтэй тэмдэглэгээг авиа/үгтэй нь холбож байгуулна."
+    ],
+    "path": "courses/LING/PLAN.md"
+  },
+  {
+    "code": "EPI",
+    "title": "Танин мэдэхүйн философи — Epistemology",
+    "group": "mind-society",
+    "units": 8,
+    "minHours": 16,
+    "maxHours": 24,
+    "prerequisites": [
+      "Үндэслэл–дүгнэлтийг ялгах хэрэгтэй. [LC](../../../transferable-skills/LC/PLAN.md)-ийн аргумент ба мэдлэгийн холбогдох жишээгээр нөхөж болно; философийн урьдчилсан курс заавал биш."
+    ],
+    "path": "courses/EPI/PLAN.md"
+  },
+  {
+    "code": "ETH",
+    "title": "Ёс зүй — Ethics",
+    "group": "mind-society",
+    "units": 8,
+    "minHours": 16,
+    "maxHours": 24,
+    "prerequisites": [
+      "Үндэслэл–дүгнэлт, эсрэг жишээг ялгах хэрэгтэй; [LC](../../../transferable-skills/LC/PLAN.md)-ийн жижиг ажлаар нөхөж болно. Хууль эсвэл шашны өмнөх курс шаардахгүй."
+    ],
+    "path": "courses/ETH/PLAN.md"
+  },
+  {
+    "code": "EXIST",
+    "title": "Экзистенциализм — Existentialism",
+    "group": "mind-society",
+    "units": 8,
+    "minHours": 16,
+    "maxHours": 24,
+    "prerequisites": [
+      "Богино эх уншиж гол санаа, үндэслэлийг ялгах боломжтой байхад эхэлнэ. [LC](../../../transferable-skills/LC/PLAN.md) тусална; шашны итгэл үнэмшил эсвэл нэг философийн сургуульд зөвшөөрөх шаардлагагүй."
+    ],
+    "path": "courses/EXIST/PLAN.md"
+  },
+  {
+    "code": "PHSCI",
+    "title": "Шинжлэх ухааны философи — Philosophy of Science",
+    "group": "mind-society",
+    "units": 8,
+    "minHours": 16,
+    "maxHours": 24,
+    "prerequisites": [
+      "Ажиглалт, таамаг, шалгах үр дүнг ялгах суурь хэрэгтэй; [ST](../../../transferable-skills/ST/PLAN.md)-ийн холбогдох хэсгийг сонгож нөхнө. Байгалийн шинжлэх ухааны бүх курс, formal logic өмнө үзсэн гэж тооцохгүй."
+    ],
+    "path": "courses/PHSCI/PLAN.md"
+  },
+  {
+    "code": "HSCI",
+    "title": "Шинжлэх ухааны түүх — History of Science",
+    "group": "mind-society",
+    "units": 8,
+    "minHours": 16,
+    "maxHours": 24,
+    "prerequisites": [
+      "Богино түүхэн эх, огноо, зураг/хүснэгт унших чадвар хангалттай. Нэгж бүрд тухайн шинжлэх ухааны ойлголтыг жижиг жишээгээр нөхнө; бүх физик, биологийн курс шаардахгүй."
+    ],
+    "path": "courses/HSCI/PLAN.md"
+  },
+  {
+    "code": "SOC",
+    "title": "Социологи — Sociology",
+    "group": "mind-society",
+    "units": 8,
+    "minHours": 16,
+    "maxHours": 24,
+    "prerequisites": [
+      "Богино кейс уншиж харьцуулалт хийх чадвар хангалттай. Хувь, бүлгийн/хувь хүний түвшний ялгаа, түүврийн ойлголтыг хэрэгтэй нэгжид нөхнө; social psychology эсвэл economics бүтэн курс prerequisite биш."
+    ],
+    "path": "courses/SOC/PLAN.md"
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "steps": [
+    {
+      "action": "goto",
+      "url": "http://127.0.0.1:8897"
+    },
+    {
+      "action": "waitForSelector",
+      "selector": "[data-testid=\"current-source\"]"
+    },
+    {
+      "action": "waitForTimeout",
+      "ms": 400
+    },
+    {
+      "action": "screenshot",
+      "path": "output/playwright/ui-redesign-desktop.png",
+      "fullPage": true
+    }
+  ],
+  "browser": "chromium",
+  "headless": true,
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  }
+}

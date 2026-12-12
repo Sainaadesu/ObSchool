@@ -1,0 +1,2449 @@
+{
+  "scope": {
+    "stage": "audit_before_implementation",
+    "auditDate": "2026-11-12",
+    "initialReadDate": "2026-11-11",
+    "courses": 43,
+    "extendedPlanCourses": 34,
+    "extendedPlannedUnits": 288,
+    "extendedWrittenLessons": 0,
+    "cloudModules": 9,
+    "cloudLessons": 36,
+    "causality": "No direct evidence that 10 h/week caused content deletion or quality loss",
+    "uniformEstimateCourses": 23,
+    "requiredRepairs": [
+      "04:CLOUD-01",
+      "04:CLOUD-02",
+      "04:CLOUD-03",
+      "04:CLOUD-04",
+      "04:CLOUD-05",
+      "04:CLOUD-06",
+      "04:CLOUD-07",
+      "04:CLOUD-08"
+    ],
+    "optionalDevelopmentCourses": 25,
+    "policy": "CONTENT_FIRST_POLICY: outcomes first, estimates then schedule; no hard hour/unit ceiling"
+  },
+  "courseReviews": [
+    {
+      "key": "06:SYS",
+      "title": "Системийн сэтгэлгээ",
+      "evidence": [
+        {
+          "path": "learning/extended-curriculum/courses/SYS/PLAN.md",
+          "line": 37,
+          "claim": "Курсийн scope, capstone ба гүнзгийрэлийн хил."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/SYS/PLAN.md",
+          "line": 1,
+          "claim": "Stock-flow balance, feedback/delay, sensitivity ба шинэ системийн intervention санал."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/SYS/SOURCES.md",
+          "line": 3,
+          "claim": "SOURCES бүртгэлийг бүтнээр уншсан; index/overview ба бүтэн эх/runtime-ийн нээлтийн хязгаарыг хадгалсан."
+        }
+      ],
+      "finding": "no_time_cap_evidence",
+      "weeklyHoursCause": "not_supported",
+      "gaps": [],
+      "existingOutcome": "Stock-flow balance, feedback/delay, sensitivity ба шинэ системийн intervention санал.",
+      "proposedAdditions": [
+        "Нэг discrete stock-flow model-ийг data calibration→held-out validation→гурван policy simulation→uncertainty/сөрөг нөлөөтэй dossier болгон гүнзгийрүүлэх; ODE бүхэлд нь шаардахгүй."
+      ],
+      "proposedAdditionStatus": "optional_development",
+      "notes": "Одоогийн хязгаарласан суурь/хэрэглээний outcome-ийг advanced degree-тэй андуурахгүй. Бүтэн lesson бичигдээгүй тул тайлбар/дадлагыг 2–3 цагт багтаахын тулд хассан гэж батлахгүй. Доорх finite 2 дахь шат нь optional development. Ахисан үр дүнг тусад нь сонгож шаардсан үед түүнийг бодит prerequisite/нэгж/арга/шалгууртай төлөвлөнө; одоогийн intro-ийн required repair гэж тооцохгүй.",
+      "plannedUnits": 8,
+      "estimatedHours": {
+        "min": 16,
+        "max": 24,
+        "hardCap": false
+      },
+      "timeAssessment": "23 курс 8×2–3 цагтай нэг хэвийн estimate хэрэглэсэн. Энэ курсийн declared outcome-д чанар буурсныг дангаараа батлахгүй; prerequisite, worked example, практик, feedback/transfer-ийг гүйцээхэд хугацаа сунгана."
+    },
+    {
+      "key": "06:DEC",
+      "title": "Шийдвэр гаргалтын онол",
+      "evidence": [
+        {
+          "path": "learning/extended-curriculum/courses/DEC/PLAN.md",
+          "line": 34,
+          "claim": "Курсийн scope, capstone ба гүнзгийрэлийн хил."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/DEC/PLAN.md",
+          "line": 1,
+          "claim": "Utility/conditional probability/мэдээллийн үнэ цэнэ/threshold бүхий decision memo."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/DEC/SOURCES.md",
+          "line": 3,
+          "claim": "SOURCES бүртгэлийг бүтнээр уншсан; index/overview ба бүтэн эх/runtime-ийн нээлтийн хязгаарыг хадгалсан."
+        }
+      ],
+      "finding": "no_time_cap_evidence",
+      "weeklyHoursCause": "not_supported",
+      "gaps": [],
+      "existingOutcome": "Utility/conditional probability/мэдээллийн үнэ цэнэ/threshold бүхий decision memo.",
+      "proposedAdditions": [
+        "Хоёр шатны decision tree, robust/minimax-regret scenario comparison, шинэ evidence-д шинэчилсэн journal ба post-decision review бүхий нэг compound case."
+      ],
+      "proposedAdditionStatus": "optional_development",
+      "notes": "Одоогийн хязгаарласан суурь/хэрэглээний outcome-ийг advanced degree-тэй андуурахгүй. Бүтэн lesson бичигдээгүй тул тайлбар/дадлагыг 2–3 цагт багтаахын тулд хассан гэж батлахгүй. Доорх finite 2 дахь шат нь optional development. Ахисан үр дүнг тусад нь сонгож шаардсан үед түүнийг бодит prerequisite/нэгж/арга/шалгууртай төлөвлөнө; одоогийн intro-ийн required repair гэж тооцохгүй.",
+      "plannedUnits": 8,
+      "estimatedHours": {
+        "min": 16,
+        "max": 24,
+        "hardCap": false
+      },
+      "timeAssessment": "23 курс 8×2–3 цагтай нэг хэвийн estimate хэрэглэсэн. Энэ курсийн declared outcome-д чанар буурсныг дангаараа батлахгүй; prerequisite, worked example, практик, feedback/transfer-ийг гүйцээхэд хугацаа сунгана."
+    },
+    {
+      "key": "06:GAME",
+      "title": "Тоглоомын онол",
+      "evidence": [
+        {
+          "path": "learning/extended-curriculum/courses/GAME/PLAN.md",
+          "line": 34,
+          "claim": "Курсийн scope, capstone ба гүнзгийрэлийн хил."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/GAME/PLAN.md",
+          "line": 1,
+          "claim": "Best response/Nash, backward induction, mixed/repeated game ба шинэ payoff case."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/GAME/SOURCES.md",
+          "line": 3,
+          "claim": "SOURCES бүртгэлийг бүтнээр уншсан; index/overview ба бүтэн эх/runtime-ийн нээлтийн хязгаарыг хадгалсан."
+        }
+      ],
+      "finding": "no_time_cap_evidence",
+      "weeklyHoursCause": "not_supported",
+      "gaps": [],
+      "existingOutcome": "Best response/Nash, backward induction, mixed/repeated game ба шинэ payoff case.",
+      "proposedAdditions": [
+        "Хоёр type-тай Bayesian game-ийн expected payoff/best response; нэг auction/resource-rule-ийн deviation/incentive; prior солигдоход шинэчилсэн strategic dossier."
+      ],
+      "proposedAdditionStatus": "optional_development",
+      "notes": "Одоогийн хязгаарласан суурь/хэрэглээний outcome-ийг advanced degree-тэй андуурахгүй. Бүтэн lesson бичигдээгүй тул тайлбар/дадлагыг 2–3 цагт багтаахын тулд хассан гэж батлахгүй. Доорх finite 2 дахь шат нь optional development. Ахисан үр дүнг тусад нь сонгож шаардсан үед түүнийг бодит prerequisite/нэгж/арга/шалгууртай төлөвлөнө; одоогийн intro-ийн required repair гэж тооцохгүй.",
+      "plannedUnits": 8,
+      "estimatedHours": {
+        "min": 24,
+        "max": 40,
+        "hardCap": false
+      },
+      "timeAssessment": "23 курс 8×2–3 цагтай нэг хэвийн estimate хэрэглэсэн. Энэ курсийн declared outcome-д чанар буурсныг дангаараа батлахгүй; prerequisite, worked example, практик, feedback/transfer-ийг гүйцээхэд хугацаа сунгана."
+    },
+    {
+      "key": "06:CAUS",
+      "title": "Шалтгаант холбооны шинжилгээ",
+      "evidence": [
+        {
+          "path": "learning/extended-curriculum/courses/CAUS/PLAN.md",
+          "line": 24,
+          "claim": "Курсийн scope, capstone ба гүнзгийрэлийн хил."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/CAUS/PLAN.md",
+          "line": 1,
+          "claim": "Causal question/DAG/identification, standardization, нэг quasi-design-ийн нөхцөл, sensitivity protocol."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/CAUS/SOURCES.md",
+          "line": 3,
+          "claim": "SOURCES бүртгэлийг бүтнээр уншсан; index/overview ба бүтэн эх/runtime-ийн нээлтийн хязгаарыг хадгалсан."
+        }
+      ],
+      "finding": "no_time_cap_evidence",
+      "weeklyHoursCause": "not_supported",
+      "gaps": [],
+      "existingOutcome": "Causal question/DAG/identification, standardization, нэг quasi-design-ийн нөхцөл, sensitivity protocol.",
+      "proposedAdditions": [
+        "Яг хэрэгтэй statistics bridge→нэг observational estimator-ийн overlap/uncertainty diagnostics→DiD/RD/IV-ээс нэг бүрэн analysis→violation/sensitivity ба reproducible dossier; longitudinal бүх арга биш."
+      ],
+      "proposedAdditionStatus": "optional_development",
+      "notes": "Одоогийн хязгаарласан суурь/хэрэглээний outcome-ийг advanced degree-тэй андуурахгүй. Бүтэн lesson бичигдээгүй тул тайлбар/дадлагыг 2–3 цагт багтаахын тулд хассан гэж батлахгүй. Доорх finite 2 дахь шат нь optional development. Ахисан үр дүнг тусад нь сонгож шаардсан үед түүнийг бодит prerequisite/нэгж/арга/шалгууртай төлөвлөнө; одоогийн intro-ийн required repair гэж тооцохгүй.",
+      "plannedUnits": 10,
+      "estimatedHours": {
+        "min": 30,
+        "max": 50,
+        "hardCap": false
+      },
+      "timeAssessment": "23 курс 8×2–3 цагтай нэг хэвийн estimate хэрэглэсэн. Энэ курсийн declared outcome-д чанар буурсныг дангаараа батлахгүй; prerequisite, worked example, практик, feedback/transfer-ийг гүйцээхэд хугацаа сунгана."
+    },
+    {
+      "key": "06:PROB",
+      "title": "Асуудал шийдвэрлэх арга зүй",
+      "evidence": [
+        {
+          "path": "learning/extended-curriculum/courses/PROB/PLAN.md",
+          "line": 30,
+          "claim": "Курсийн scope, capstone ба гүнзгийрэлийн хил."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/PROB/PLAN.md",
+          "line": 1,
+          "claim": "Баримт/таамаглалаас ялгах туршилт, буцаах засвар, regression ба шинэ case."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/PROB/SOURCES.md",
+          "line": 3,
+          "claim": "SOURCES бүртгэлийг бүтнээр уншсан; index/overview ба бүтэн эх/runtime-ийн нээлтийн хязгаарыг хадгалсан."
+        }
+      ],
+      "finding": "deliberate_scope",
+      "weeklyHoursCause": "not_supported",
+      "gaps": [],
+      "existingOutcome": "Баримт/таамаглалаас ялгах туршилт, буцаах засвар, regression ба шинэ case.",
+      "proposedAdditions": [],
+      "proposedAdditionStatus": "no_scope_expansion_required",
+      "notes": "Одоогийн хязгаарласан суурь/хэрэглээний outcome-ийг advanced degree-тэй андуурахгүй. Бүтэн lesson бичигдээгүй тул тайлбар/дадлагыг 2–3 цагт багтаахын тулд хассан гэж батлахгүй. Нэмэлт scope шаардахгүй; шинэ case-д хэрэглэх нь энэ хүрээний finite төгсгөл.",
+      "plannedUnits": 8,
+      "estimatedHours": {
+        "min": 16,
+        "max": 24,
+        "hardCap": false
+      },
+      "timeAssessment": "23 курс 8×2–3 цагтай нэг хэвийн estimate хэрэглэсэн. Энэ курсийн declared outcome-д чанар буурсныг дангаараа батлахгүй; prerequisite, worked example, практик, feedback/transfer-ийг гүйцээхэд хугацаа сунгана."
+    },
+    {
+      "key": "06:MENT",
+      "title": "Сэтгэлгээний загваруудыг нөхцөлтэй хэрэглэх",
+      "evidence": [
+        {
+          "path": "learning/extended-curriculum/courses/MENT/PLAN.md",
+          "line": 30,
+          "claim": "Курсийн scope, capstone ба гүнзгийрэлийн хил."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/MENT/PLAN.md",
+          "line": 1,
+          "claim": "Model/reality хил, first principles/inversion/second-order хэрэглэх, хоёр model зөрөхөд нотолгоогоор сонгох."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/MENT/SOURCES.md",
+          "line": 3,
+          "claim": "SOURCES бүртгэлийг бүтнээр уншсан; index/overview ба бүтэн эх/runtime-ийн нээлтийн хязгаарыг хадгалсан."
+        }
+      ],
+      "finding": "deliberate_scope",
+      "weeklyHoursCause": "not_supported",
+      "gaps": [],
+      "existingOutcome": "Model/reality хил, first principles/inversion/second-order хэрэглэх, хоёр model зөрөхөд нотолгоогоор сонгох.",
+      "proposedAdditions": [],
+      "proposedAdditionStatus": "no_scope_expansion_required",
+      "notes": "Одоогийн хязгаарласан суурь/хэрэглээний outcome-ийг advanced degree-тэй андуурахгүй. Бүтэн lesson бичигдээгүй тул тайлбар/дадлагыг 2–3 цагт багтаахын тулд хассан гэж батлахгүй. Нэмэлт scope шаардахгүй; шинэ case-д хэрэглэх нь энэ хүрээний finite төгсгөл.",
+      "plannedUnits": 8,
+      "estimatedHours": {
+        "min": 16,
+        "max": 24,
+        "hardCap": false
+      },
+      "timeAssessment": "23 курс 8×2–3 цагтай нэг хэвийн estimate хэрэглэсэн. Энэ курсийн declared outcome-д чанар буурсныг дангаараа батлахгүй; prerequisite, worked example, практик, feedback/transfer-ийг гүйцээхэд хугацаа сунгана."
+    },
+    {
+      "key": "06:COMP",
+      "title": "Хөрвүүлэгч бүтээх",
+      "evidence": [
+        {
+          "path": "learning/extended-curriculum/courses/COMP/PLAN.md",
+          "line": 68,
+          "claim": "Курсийн scope, capstone ба гүнзгийрэлийн хил."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/COMP/PLAN.md",
+          "line": 1,
+          "claim": "Toy spec→tokens→AST→semantics→IR→нэг target executable, invalid-input ба шинэ feature-ийн тест."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/COMP/SOURCES.md",
+          "line": 3,
+          "claim": "SOURCES бүртгэлийг бүтнээр уншсан; index/overview ба бүтэн эх/runtime-ийн нээлтийн хязгаарыг хадгалсан."
+        }
+      ],
+      "finding": "no_time_cap_evidence",
+      "weeklyHoursCause": "not_supported",
+      "gaps": [],
+      "existingOutcome": "Toy spec→tokens→AST→semantics→IR→нэг target executable, invalid-input ба шинэ feature-ийн тест.",
+      "proposedAdditions": [
+        "CFG/typed IR invariant→нэг data-flow analysis/optimization pass→side effect/overflow counterexample→debug/native trace ба release dossier; GC/бүх backend биш."
+      ],
+      "proposedAdditionStatus": "optional_development",
+      "notes": "Одоогийн хязгаарласан суурь/хэрэглээний outcome-ийг advanced degree-тэй андуурахгүй. Бүтэн lesson бичигдээгүй тул тайлбар/дадлагыг 2–3 цагт багтаахын тулд хассан гэж батлахгүй. Доорх finite 2 дахь шат нь optional development. Ахисан үр дүнг тусад нь сонгож шаардсан үед түүнийг бодит prerequisite/нэгж/арга/шалгууртай төлөвлөнө; одоогийн intro-ийн required repair гэж тооцохгүй.",
+      "plannedUnits": 10,
+      "estimatedHours": {
+        "min": 40,
+        "max": 60,
+        "hardCap": false
+      },
+      "timeAssessment": "23 курс 8×2–3 цагтай нэг хэвийн estimate хэрэглэсэн. Энэ курсийн declared outcome-д чанар буурсныг дангаараа батлахгүй; prerequisite, worked example, практик, feedback/transfer-ийг гүйцээхэд хугацаа сунгана."
+    },
+    {
+      "key": "06:PLT",
+      "title": "Програмчлалын хэлний онол",
+      "evidence": [
+        {
+          "path": "learning/extended-curriculum/courses/PLT/PLAN.md",
+          "line": 64,
+          "claim": "Курсийн scope, capstone ба гүнзгийрэлийн хил."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/PLT/PLAN.md",
+          "line": 1,
+          "claim": "Interpreter/type checker, scope/closure/evaluation/type rule-ийн өөрчлөлтийг trace ба test-ээр хамгаалах."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/PLT/SOURCES.md",
+          "line": 3,
+          "claim": "SOURCES бүртгэлийг бүтнээр уншсан; index/overview ба бүтэн эх/runtime-ийн нээлтийн хязгаарыг хадгалсан."
+        }
+      ],
+      "finding": "no_time_cap_evidence",
+      "weeklyHoursCause": "not_supported",
+      "gaps": [],
+      "existingOutcome": "Interpreter/type checker, scope/closure/evaluation/type rule-ийн өөрчлөлтийг trace ба test-ээр хамгаалах.",
+      "proposedAdditions": [
+        "Capture-avoiding substitution бүхий жижиг lambda calculus→typed arithmetic-ийн progress/preservation induction proof→нэг extension-ийн semantics/type/implementation dossier; dependent types бүхэлд нь биш."
+      ],
+      "proposedAdditionStatus": "optional_development",
+      "notes": "Одоогийн хязгаарласан суурь/хэрэглээний outcome-ийг advanced degree-тэй андуурахгүй. Бүтэн lesson бичигдээгүй тул тайлбар/дадлагыг 2–3 цагт багтаахын тулд хассан гэж батлахгүй. Доорх finite 2 дахь шат нь optional development. Ахисан үр дүнг тусад нь сонгож шаардсан үед түүнийг бодит prerequisite/нэгж/арга/шалгууртай төлөвлөнө; одоогийн intro-ийн required repair гэж тооцохгүй.",
+      "plannedUnits": 8,
+      "estimatedHours": {
+        "min": 32,
+        "max": 48,
+        "hardCap": false
+      },
+      "timeAssessment": "23 курс 8×2–3 цагтай нэг хэвийн estimate хэрэглэсэн. Энэ курсийн declared outcome-д чанар буурсныг дангаараа батлахгүй; prerequisite, worked example, практик, feedback/transfer-ийг гүйцээхэд хугацаа сунгана."
+    },
+    {
+      "key": "06:DIST",
+      "title": "Тархмал систем",
+      "evidence": [
+        {
+          "path": "learning/extended-curriculum/courses/DIST/PLAN.md",
+          "line": 67,
+          "claim": "Курсийн scope, capstone ба гүнзгийрэлийн хил."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/DIST/PLAN.md",
+          "line": 1,
+          "claim": "Timeout/retry/duplicate/commit crash/restart/partition, consistency history ба bounded lab."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/DIST/SOURCES.md",
+          "line": 3,
+          "claim": "SOURCES бүртгэлийг бүтнээр уншсан; index/overview ба бүтэн эх/runtime-ийн нээлтийн хязгаарыг хадгалсан."
+        }
+      ],
+      "finding": "no_time_cap_evidence",
+      "weeklyHoursCause": "not_supported",
+      "gaps": [],
+      "existingOutcome": "Timeout/retry/duplicate/commit crash/restart/partition, consistency history ба bounded lab.",
+      "proposedAdditions": [
+        "Гурван node durable replicated KV→leader/log/commit/restart/snapshot→client history-г sequential spec/linearizability checker-ээр тулгах→шинэ fault schedule-ийн dossier; Byzantine/multi-region degree биш."
+      ],
+      "proposedAdditionStatus": "optional_development",
+      "notes": "Одоогийн хязгаарласан суурь/хэрэглээний outcome-ийг advanced degree-тэй андуурахгүй. Бүтэн lesson бичигдээгүй тул тайлбар/дадлагыг 2–3 цагт багтаахын тулд хассан гэж батлахгүй. Доорх finite 2 дахь шат нь optional development. Ахисан үр дүнг тусад нь сонгож шаардсан үед түүнийг бодит prerequisite/нэгж/арга/шалгууртай төлөвлөнө; одоогийн intro-ийн required repair гэж тооцохгүй.",
+      "plannedUnits": 10,
+      "estimatedHours": {
+        "min": 40,
+        "max": 60,
+        "hardCap": false
+      },
+      "timeAssessment": "23 курс 8×2–3 цагтай нэг хэвийн estimate хэрэглэсэн. Энэ курсийн declared outcome-д чанар буурсныг дангаараа батлахгүй; prerequisite, worked example, практик, feedback/transfer-ийг гүйцээхэд хугацаа сунгана."
+    },
+    {
+      "key": "06:INFO",
+      "title": "Мэдээллийн онол",
+      "evidence": [
+        {
+          "path": "learning/extended-curriculum/courses/INFO/PLAN.md",
+          "line": 64,
+          "claim": "Курсийн scope, capstone ба гүнзгийрэлийн хил."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/INFO/PLAN.md",
+          "line": 1,
+          "claim": "Discrete entropy/MI, prefix/Huffman round-trip, noise/error/overhead, шинэ distribution-ийн шинжилгээ."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/INFO/SOURCES.md",
+          "line": 3,
+          "claim": "SOURCES бүртгэлийг бүтнээр уншсан; index/overview ба бүтэн эх/runtime-ийн нээлтийн хязгаарыг хадгалсан."
+        }
+      ],
+      "finding": "no_time_cap_evidence",
+      "weeklyHoursCause": "not_supported",
+      "gaps": [],
+      "existingOutcome": "Discrete entropy/MI, prefix/Huffman round-trip, noise/error/overhead, шинэ distribution-ийн шинжилгээ.",
+      "proposedAdditions": [
+        "Нэг coding bound derivation→binary channel capacity→нэг error-correcting code-ийн rate/error/overhead experiment→distortion/model mismatch dossier; continuous theory бүгд биш."
+      ],
+      "proposedAdditionStatus": "optional_development",
+      "notes": "Одоогийн хязгаарласан суурь/хэрэглээний outcome-ийг advanced degree-тэй андуурахгүй. Бүтэн lesson бичигдээгүй тул тайлбар/дадлагыг 2–3 цагт багтаахын тулд хассан гэж батлахгүй. Доорх finite 2 дахь шат нь optional development. Ахисан үр дүнг тусад нь сонгож шаардсан үед түүнийг бодит prerequisite/нэгж/арга/шалгууртай төлөвлөнө; одоогийн intro-ийн required repair гэж тооцохгүй.",
+      "plannedUnits": 8,
+      "estimatedHours": {
+        "min": 24,
+        "max": 40,
+        "hardCap": false
+      },
+      "timeAssessment": "23 курс 8×2–3 цагтай нэг хэвийн estimate хэрэглэсэн. Энэ курсийн declared outcome-д чанар буурсныг дангаараа батлахгүй; prerequisite, worked example, практик, feedback/transfer-ийг гүйцээхэд хугацаа сунгана."
+    },
+    {
+      "key": "06:PAR",
+      "title": "Зэрэгцээ тооцоолол",
+      "evidence": [
+        {
+          "path": "learning/extended-curriculum/courses/PAR/PLAN.md",
+          "line": 65,
+          "claim": "Курсийн scope, capstone ба гүнзгийрэлийн хил."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/PAR/PLAN.md",
+          "line": 1,
+          "claim": "Serial baseline, partition/merge, process/thread/race/resource failure, давтагдах CPU benchmark."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/PAR/SOURCES.md",
+          "line": 3,
+          "claim": "SOURCES бүртгэлийг бүтнээр уншсан; index/overview ба бүтэн эх/runtime-ийн нээлтийн хязгаарыг хадгалсан."
+        }
+      ],
+      "finding": "no_time_cap_evidence",
+      "weeklyHoursCause": "not_supported",
+      "gaps": [],
+      "existingOutcome": "Serial baseline, partition/merge, process/thread/race/resource failure, давтагдах CPU benchmark.",
+      "proposedAdditions": [
+        "CPU layout/chunk/vectorization-ийн хоёр хувилбарын profile→shared-memory correctness/failure→end-to-end dossier. GPU сонгосон үед kernel/transfer бодит run шаардана; CPU advanced path өөрөө finite төгсгөлтэй."
+      ],
+      "proposedAdditionStatus": "optional_development",
+      "notes": "Одоогийн хязгаарласан суурь/хэрэглээний outcome-ийг advanced degree-тэй андуурахгүй. Бүтэн lesson бичигдээгүй тул тайлбар/дадлагыг 2–3 цагт багтаахын тулд хассан гэж батлахгүй. Доорх finite 2 дахь шат нь optional development. Ахисан үр дүнг тусад нь сонгож шаардсан үед түүнийг бодит prerequisite/нэгж/арга/шалгууртай төлөвлөнө; одоогийн intro-ийн required repair гэж тооцохгүй.",
+      "plannedUnits": 8,
+      "estimatedHours": {
+        "min": 32,
+        "max": 48,
+        "hardCap": false
+      },
+      "timeAssessment": "23 курс 8×2–3 цагтай нэг хэвийн estimate хэрэглэсэн. Энэ курсийн declared outcome-д чанар буурсныг дангаараа батлахгүй; prerequisite, worked example, практик, feedback/transfer-ийг гүйцээхэд хугацаа сунгана."
+    },
+    {
+      "key": "06:FORM",
+      "title": "Формал арга ба зөв байдлын баталгаажуулалт",
+      "evidence": [
+        {
+          "path": "learning/extended-curriculum/courses/FORM/PLAN.md",
+          "line": 65,
+          "claim": "Курсийн scope, capstone ба гүнзгийрэлийн хил."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/FORM/PLAN.md",
+          "line": 1,
+          "claim": "Finite model/spec/invariant, safety/liveness/fairness, counterexample/fix, proof outline ба model/code gap."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/FORM/SOURCES.md",
+          "line": 3,
+          "claim": "SOURCES бүртгэлийг бүтнээр уншсан; index/overview ба бүтэн эх/runtime-ийн нээлтийн хязгаарыг хадгалсан."
+        }
+      ],
+      "finding": "no_time_cap_evidence",
+      "weeklyHoursCause": "not_supported",
+      "gaps": [],
+      "existingOutcome": "Finite model/spec/invariant, safety/liveness/fairness, counterexample/fix, proof outline ба model/code gap.",
+      "proposedAdditions": [
+        "Нэг parameterized invariant-ийн бүрэн induction proof→нэг implementation abstraction/refinement obligation→checker/proof scope ба code boundary dossier; бүх proof assistant/separation logic биш."
+      ],
+      "proposedAdditionStatus": "optional_development",
+      "notes": "Одоогийн хязгаарласан суурь/хэрэглээний outcome-ийг advanced degree-тэй андуурахгүй. Бүтэн lesson бичигдээгүй тул тайлбар/дадлагыг 2–3 цагт багтаахын тулд хассан гэж батлахгүй. Доорх finite 2 дахь шат нь optional development. Ахисан үр дүнг тусад нь сонгож шаардсан үед түүнийг бодит prerequisite/нэгж/арга/шалгууртай төлөвлөнө; одоогийн intro-ийн required repair гэж тооцохгүй.",
+      "plannedUnits": 8,
+      "estimatedHours": {
+        "min": 32,
+        "max": 48,
+        "hardCap": false
+      },
+      "timeAssessment": "23 курс 8×2–3 цагтай нэг хэвийн estimate хэрэглэсэн. Энэ курсийн declared outcome-д чанар буурсныг дангаараа батлахгүй; prerequisite, worked example, практик, feedback/transfer-ийг гүйцээхэд хугацаа сунгана."
+    },
+    {
+      "key": "06:ARCH",
+      "title": "Системийн архитектур ба дизайн",
+      "evidence": [
+        {
+          "path": "learning/extended-curriculum/courses/ARCH/PLAN.md",
+          "line": 68,
+          "claim": "Курсийн scope, capstone ба гүнзгийрэлийн хил."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/ARCH/PLAN.md",
+          "line": 1,
+          "claim": "Workload/data/permission/failure-тай ADR/dossier, нэг runtime таамаг шалгасан prototype."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/ARCH/SOURCES.md",
+          "line": 3,
+          "claim": "SOURCES бүртгэлийг бүтнээр уншсан; index/overview ба бүтэн эх/runtime-ийн нээлтийн хязгаарыг хадгалсан."
+        }
+      ],
+      "finding": "no_time_cap_evidence",
+      "weeklyHoursCause": "not_supported",
+      "gaps": [],
+      "existingOutcome": "Workload/data/permission/failure-тай ADR/dossier, нэг runtime таамаг шалгасан prototype.",
+      "proposedAdditions": [
+        "Нэг schema evolution/release rollback→load/SLI/SLO measurement→dependency failure/backup restore→шинэ workload-д ADR revision бүхий lifecycle dossier; multi-region заавал биш."
+      ],
+      "proposedAdditionStatus": "optional_development",
+      "notes": "Одоогийн хязгаарласан суурь/хэрэглээний outcome-ийг advanced degree-тэй андуурахгүй. Бүтэн lesson бичигдээгүй тул тайлбар/дадлагыг 2–3 цагт багтаахын тулд хассан гэж батлахгүй. Доорх finite 2 дахь шат нь optional development. Ахисан үр дүнг тусад нь сонгож шаардсан үед түүнийг бодит prerequisite/нэгж/арга/шалгууртай төлөвлөнө; одоогийн intro-ийн required repair гэж тооцохгүй.",
+      "plannedUnits": 10,
+      "estimatedHours": {
+        "min": 30,
+        "max": 50,
+        "hardCap": false
+      },
+      "timeAssessment": "23 курс 8×2–3 цагтай нэг хэвийн estimate хэрэглэсэн. Энэ курсийн declared outcome-д чанар буурсныг дангаараа батлахгүй; prerequisite, worked example, практик, feedback/transfer-ийг гүйцээхэд хугацаа сунгана."
+    },
+    {
+      "key": "06:REV",
+      "title": "Програм, файл, протоколын дотоод ажиллагааг шинжлэх",
+      "evidence": [
+        {
+          "path": "learning/extended-curriculum/courses/REV/PLAN.md",
+          "line": 67,
+          "claim": "Курсийн scope, capstone ба гүнзгийрэлийн хил."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/REV/PLAN.md",
+          "line": 1,
+          "claim": "Authorized fixture read-only parser, own binary static/dynamic function trace, malformed input ба шинэ revision."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/REV/SOURCES.md",
+          "line": 3,
+          "claim": "SOURCES бүртгэлийг бүтнээр уншсан; index/overview ба бүтэн эх/runtime-ийн нээлтийн хязгаарыг хадгалсан."
+        }
+      ],
+      "finding": "no_time_cap_evidence",
+      "weeklyHoursCause": "not_supported",
+      "gaps": [],
+      "existingOutcome": "Authorized fixture read-only parser, own binary static/dynamic function trace, malformed input ба шинэ revision.",
+      "proposedAdditions": [
+        "Нэг versioned parser-ийн fuzz/property boundary→нэг ABI-ийн debug/release/stripped build comparison→шинэ source-гүй authorized fixture-ийн inspector/report; malware/бүх ISA биш."
+      ],
+      "proposedAdditionStatus": "optional_development",
+      "notes": "Одоогийн хязгаарласан суурь/хэрэглээний outcome-ийг advanced degree-тэй андуурахгүй. Бүтэн lesson бичигдээгүй тул тайлбар/дадлагыг 2–3 цагт багтаахын тулд хассан гэж батлахгүй. Доорх finite 2 дахь шат нь optional development. Ахисан үр дүнг тусад нь сонгож шаардсан үед түүнийг бодит prerequisite/нэгж/арга/шалгууртай төлөвлөнө; одоогийн intro-ийн required repair гэж тооцохгүй.",
+      "plannedUnits": 8,
+      "estimatedHours": {
+        "min": 32,
+        "max": 48,
+        "hardCap": false
+      },
+      "timeAssessment": "23 курс 8×2–3 цагтай нэг хэвийн estimate хэрэглэсэн. Энэ курсийн declared outcome-д чанар буурсныг дангаараа батлахгүй; prerequisite, worked example, практик, feedback/transfer-ийг гүйцээхэд хугацаа сунгана."
+    },
+    {
+      "key": "06:NEURO",
+      "title": "Мэдрэл судлал — Neuroscience",
+      "evidence": [
+        {
+          "path": "learning/extended-curriculum/courses/NEURO/PLAN.md",
+          "line": 87,
+          "claim": "Курсийн scope, capstone ба гүнзгийрэлийн хил."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/NEURO/PLAN.md",
+          "line": 1,
+          "claim": "Эс→хэлхээ→зан үйлийн механизм, spike graph, method/measurement/causal limit бүхий sensory case."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/NEURO/SOURCES.md",
+          "line": 3,
+          "claim": "SOURCES бүртгэлийг бүтнээр уншсан; index/overview ба бүтэн эх/runtime-ийн нээлтийн хязгаарыг хадгалсан."
+        }
+      ],
+      "finding": "no_time_cap_evidence",
+      "weeklyHoursCause": "not_supported",
+      "gaps": [],
+      "existingOutcome": "Эс→хэлхээ→зан үйлийн механизм, spike graph, method/measurement/causal limit бүхий sensory case.",
+      "proposedAdditions": [
+        "Ион/цахилгааны targeted bridge→нэг membrane/spike model input/threshold/refractory analysis→нэг open primary figure-ийн competing mechanism→model/measurement dossier. Онош/эмчилгээ/хувийн туршилтгүй."
+      ],
+      "proposedAdditionStatus": "optional_development",
+      "notes": "Одоогийн хязгаарласан суурь/хэрэглээний outcome-ийг advanced degree-тэй андуурахгүй. Бүтэн lesson бичигдээгүй тул тайлбар/дадлагыг 2–3 цагт багтаахын тулд хассан гэж батлахгүй. Доорх finite 2 дахь шат нь optional development. Ахисан үр дүнг тусад нь сонгож шаардсан үед түүнийг бодит prerequisite/нэгж/арга/шалгууртай төлөвлөнө; одоогийн intro-ийн required repair гэж тооцохгүй. Механизмын сургалтыг онош/эмчилгээ/эмийн тун, нойр хасах эсвэл хүний эрсдэлтэй туршилт болгохгүй.",
+      "plannedUnits": 8,
+      "estimatedHours": {
+        "min": 16,
+        "max": 24,
+        "hardCap": false
+      },
+      "timeAssessment": "23 курс 8×2–3 цагтай нэг хэвийн estimate хэрэглэсэн. Энэ курсийн declared outcome-д чанар буурсныг дангаараа батлахгүй; prerequisite, worked example, практик, feedback/transfer-ийг гүйцээхэд хугацаа сунгана."
+    },
+    {
+      "key": "06:SOCPSY",
+      "title": "Нийгмийн сэтгэл судлал — Social Psychology",
+      "evidence": [
+        {
+          "path": "learning/extended-curriculum/courses/SOCPSY/PLAN.md",
+          "line": 87,
+          "claim": "Курсийн scope, capstone ба гүнзгийрэлийн хил."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/SOCPSY/PLAN.md",
+          "line": 1,
+          "claim": "Хоёр social mechanism, ялгах дизайн, replication/culture/consent хязгаартай case."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/SOCPSY/SOURCES.md",
+          "line": 3,
+          "claim": "SOURCES бүртгэлийг бүтнээр уншсан; index/overview ба бүтэн эх/runtime-ийн нээлтийн хязгаарыг хадгалсан."
+        }
+      ],
+      "finding": "no_time_cap_evidence",
+      "weeklyHoursCause": "not_supported",
+      "gaps": [],
+      "existingOutcome": "Хоёр social mechanism, ялгах дизайн, replication/culture/consent хязгаартай case.",
+      "proposedAdditions": [
+        "Нэг construct-ийн хоёр operational measure→open/synthetic original/replication effect/uncertainty→preregistered plan/deviation log→reproducible evidence synthesis; нууц туршилтгүй."
+      ],
+      "proposedAdditionStatus": "optional_development",
+      "notes": "Одоогийн хязгаарласан суурь/хэрэглээний outcome-ийг advanced degree-тэй андуурахгүй. Бүтэн lesson бичигдээгүй тул тайлбар/дадлагыг 2–3 цагт багтаахын тулд хассан гэж батлахгүй. Доорх finite 2 дахь шат нь optional development. Ахисан үр дүнг тусад нь сонгож шаардсан үед түүнийг бодит prerequisite/нэгж/арга/шалгууртай төлөвлөнө; одоогийн intro-ийн required repair гэж тооцохгүй.",
+      "plannedUnits": 8,
+      "estimatedHours": {
+        "min": 16,
+        "max": 24,
+        "hardCap": false
+      },
+      "timeAssessment": "23 курс 8×2–3 цагтай нэг хэвийн estimate хэрэглэсэн. Энэ курсийн declared outcome-д чанар буурсныг дангаараа батлахгүй; prerequisite, worked example, практик, feedback/transfer-ийг гүйцээхэд хугацаа сунгана."
+    },
+    {
+      "key": "06:BEHAV",
+      "title": "Зан үйлийн эдийн засаг — Behavioral Economics",
+      "evidence": [
+        {
+          "path": "learning/extended-curriculum/courses/BEHAV/PLAN.md",
+          "line": 87,
+          "claim": "Курсийн scope, capstone ба гүнзгийрэлийн хил."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/BEHAV/PLAN.md",
+          "line": 1,
+          "claim": "Economic benchmark, хоёр behavioral hypothesis, information/cost/context, transparent intervention proposal."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/BEHAV/SOURCES.md",
+          "line": 3,
+          "claim": "SOURCES бүртгэлийг бүтнээр уншсан; index/overview ба бүтэн эх/runtime-ийн нээлтийн хязгаарыг хадгалсан."
+        }
+      ],
+      "finding": "no_time_cap_evidence",
+      "weeklyHoursCause": "not_supported",
+      "gaps": [],
+      "existingOutcome": "Economic benchmark, хоёр behavioral hypothesis, information/cost/context, transparent intervention proposal.",
+      "proposedAdditions": [
+        "Нэг reference-dependent/time-discount model-ийн quantitative prediction→өрсөлдөх information/search-cost тайлбар→нэг intervention-ийн causal design/effect/autonomy-welfare memo."
+      ],
+      "proposedAdditionStatus": "optional_development",
+      "notes": "Одоогийн хязгаарласан суурь/хэрэглээний outcome-ийг advanced degree-тэй андуурахгүй. Бүтэн lesson бичигдээгүй тул тайлбар/дадлагыг 2–3 цагт багтаахын тулд хассан гэж батлахгүй. Доорх finite 2 дахь шат нь optional development. Ахисан үр дүнг тусад нь сонгож шаардсан үед түүнийг бодит prerequisite/нэгж/арга/шалгууртай төлөвлөнө; одоогийн intro-ийн required repair гэж тооцохгүй.",
+      "plannedUnits": 8,
+      "estimatedHours": {
+        "min": 16,
+        "max": 24,
+        "hardCap": false
+      },
+      "timeAssessment": "23 курс 8×2–3 цагтай нэг хэвийн estimate хэрэглэсэн. Энэ курсийн declared outcome-д чанар буурсныг дангаараа батлахгүй; prerequisite, worked example, практик, feedback/transfer-ийг гүйцээхэд хугацаа сунгана."
+    },
+    {
+      "key": "06:MIND",
+      "title": "Оюун санааны философи — Philosophy of Mind",
+      "evidence": [
+        {
+          "path": "learning/extended-curriculum/courses/MIND/PLAN.md",
+          "line": 87,
+          "claim": "Курсийн scope, capstone ба гүнзгийрэлийн хил."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/MIND/PLAN.md",
+          "line": 1,
+          "claim": "Mind/body/consciousness-ийн хоёр байр суурь, strongest objection/reply ба шинэ case-ийн essay."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/MIND/SOURCES.md",
+          "line": 3,
+          "claim": "SOURCES бүртгэлийг бүтнээр уншсан; index/overview ба бүтэн эх/runtime-ийн нээлтийн хязгаарыг хадгалсан."
+        }
+      ],
+      "finding": "no_time_cap_evidence",
+      "weeklyHoursCause": "not_supported",
+      "gaps": [],
+      "existingOutcome": "Mind/body/consciousness-ийн хоёр байр суурь, strongest objection/reply ба шинэ case-ийн essay.",
+      "proposedAdditions": [
+        "Нэг маргааны хоёр primary text-ийн premise/inference/objection/reply→эмпирик hypothesis/metaphysical commitment evidence map→шинэ case-д revision. Ухамсрыг шийдсэн амлалтгүй."
+      ],
+      "proposedAdditionStatus": "optional_development",
+      "notes": "Одоогийн хязгаарласан суурь/хэрэглээний outcome-ийг advanced degree-тэй андуурахгүй. Бүтэн lesson бичигдээгүй тул тайлбар/дадлагыг 2–3 цагт багтаахын тулд хассан гэж батлахгүй. Доорх finite 2 дахь шат нь optional development. Ахисан үр дүнг тусад нь сонгож шаардсан үед түүнийг бодит prerequisite/нэгж/арга/шалгууртай төлөвлөнө; одоогийн intro-ийн required repair гэж тооцохгүй.",
+      "plannedUnits": 8,
+      "estimatedHours": {
+        "min": 16,
+        "max": 24,
+        "hardCap": false
+      },
+      "timeAssessment": "23 курс 8×2–3 цагтай нэг хэвийн estimate хэрэглэсэн. Энэ курсийн declared outcome-д чанар буурсныг дангаараа батлахгүй; prerequisite, worked example, практик, feedback/transfer-ийг гүйцээхэд хугацаа сунгана."
+    },
+    {
+      "key": "06:LING",
+      "title": "Хэл шинжлэл — Linguistics",
+      "evidence": [
+        {
+          "path": "learning/extended-curriculum/courses/LING/PLAN.md",
+          "line": 87,
+          "claim": "Курсийн scope, capstone ба гүнзгийрэлийн хил."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/LING/PLAN.md",
+          "line": 1,
+          "claim": "Авиа/морфем/бүтэц/утга/хэрэглээ, 10–15 жишээний дүрэм ба held-out counterexample."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/LING/SOURCES.md",
+          "line": 3,
+          "claim": "SOURCES бүртгэлийг бүтнээр уншсан; index/overview ба бүтэн эх/runtime-ийн нээлтийн хязгаарыг хадгалсан."
+        }
+      ],
+      "finding": "no_time_cap_evidence",
+      "weeklyHoursCause": "not_supported",
+      "gaps": [],
+      "existingOutcome": "Авиа/морфем/бүтэц/утга/хэрэглээ, 10–15 жишээний дүрэм ба held-out counterexample.",
+      "proposedAdditions": [
+        "Нэг үзэгдлийн хоёр түвшний өгөгдөл/gloss/competing grammar→licensed corpus эсвэл synthetic elicitation→held-out evidence→хязгаарласан grammatical sketch; бүх field linguistics биш."
+      ],
+      "proposedAdditionStatus": "optional_development",
+      "notes": "Одоогийн хязгаарласан суурь/хэрэглээний outcome-ийг advanced degree-тэй андуурахгүй. Бүтэн lesson бичигдээгүй тул тайлбар/дадлагыг 2–3 цагт багтаахын тулд хассан гэж батлахгүй. Доорх finite 2 дахь шат нь optional development. Ахисан үр дүнг тусад нь сонгож шаардсан үед түүнийг бодит prerequisite/нэгж/арга/шалгууртай төлөвлөнө; одоогийн intro-ийн required repair гэж тооцохгүй.",
+      "plannedUnits": 8,
+      "estimatedHours": {
+        "min": 16,
+        "max": 24,
+        "hardCap": false
+      },
+      "timeAssessment": "23 курс 8×2–3 цагтай нэг хэвийн estimate хэрэглэсэн. Энэ курсийн declared outcome-д чанар буурсныг дангаараа батлахгүй; prerequisite, worked example, практик, feedback/transfer-ийг гүйцээхэд хугацаа сунгана."
+    },
+    {
+      "key": "06:EPI",
+      "title": "Танин мэдэхүйн философи — Epistemology",
+      "evidence": [
+        {
+          "path": "learning/extended-curriculum/courses/EPI/PLAN.md",
+          "line": 87,
+          "claim": "Курсийн scope, capstone ба гүнзгийрэлийн хил."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/EPI/PLAN.md",
+          "line": 1,
+          "claim": "Knowledge/belief/truth/justification, source/luck/skepticism ба мэдлэгийн аудит."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/EPI/SOURCES.md",
+          "line": 3,
+          "claim": "SOURCES бүртгэлийг бүтнээр уншсан; index/overview ба бүтэн эх/runtime-ийн нээлтийн хязгаарыг хадгалсан."
+        }
+      ],
+      "finding": "no_time_cap_evidence",
+      "weeklyHoursCause": "not_supported",
+      "gaps": [],
+      "existingOutcome": "Knowledge/belief/truth/justification, source/luck/skepticism ба мэдлэгийн аудит.",
+      "proposedAdditions": [
+        "Нэг epistemic luck/skepticism асуудлын хоёр primary argument→peer disagreement/testimony case→strong objection ба evidence-д шинэчилсэн essay; formal epistemology бүгд биш."
+      ],
+      "proposedAdditionStatus": "optional_development",
+      "notes": "Одоогийн хязгаарласан суурь/хэрэглээний outcome-ийг advanced degree-тэй андуурахгүй. Бүтэн lesson бичигдээгүй тул тайлбар/дадлагыг 2–3 цагт багтаахын тулд хассан гэж батлахгүй. Доорх finite 2 дахь шат нь optional development. Ахисан үр дүнг тусад нь сонгож шаардсан үед түүнийг бодит prerequisite/нэгж/арга/шалгууртай төлөвлөнө; одоогийн intro-ийн required repair гэж тооцохгүй.",
+      "plannedUnits": 8,
+      "estimatedHours": {
+        "min": 16,
+        "max": 24,
+        "hardCap": false
+      },
+      "timeAssessment": "23 курс 8×2–3 цагтай нэг хэвийн estimate хэрэглэсэн. Энэ курсийн declared outcome-д чанар буурсныг дангаараа батлахгүй; prerequisite, worked example, практик, feedback/transfer-ийг гүйцээхэд хугацаа сунгана."
+    },
+    {
+      "key": "06:ETH",
+      "title": "Ёс зүй — Ethics",
+      "evidence": [
+        {
+          "path": "learning/extended-curriculum/courses/ETH/PLAN.md",
+          "line": 87,
+          "claim": "Курсийн scope, capstone ба гүнзгийрэлийн хил."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/ETH/PLAN.md",
+          "line": 1,
+          "claim": "Facts/values/stakeholders, хоёр normative lens, rights/cost/objection ба review нөхцөлтэй memo."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/ETH/SOURCES.md",
+          "line": 3,
+          "claim": "SOURCES бүртгэлийг бүтнээр уншсан; index/overview ба бүтэн эх/runtime-ийн нээлтийн хязгаарыг хадгалсан."
+        }
+      ],
+      "finding": "no_time_cap_evidence",
+      "weeklyHoursCause": "not_supported",
+      "gaps": [],
+      "existingOutcome": "Facts/values/stakeholders, хоёр normative lens, rights/cost/objection ба review нөхцөлтэй memo.",
+      "proposedAdditions": [
+        "Хоёр normative primary argument→нэг uncertainty/rights/distribution conflict→objection/reply/consistency revision бүхий ethics dossier; бүх metaethics биш."
+      ],
+      "proposedAdditionStatus": "optional_development",
+      "notes": "Одоогийн хязгаарласан суурь/хэрэглээний outcome-ийг advanced degree-тэй андуурахгүй. Бүтэн lesson бичигдээгүй тул тайлбар/дадлагыг 2–3 цагт багтаахын тулд хассан гэж батлахгүй. Доорх finite 2 дахь шат нь optional development. Ахисан үр дүнг тусад нь сонгож шаардсан үед түүнийг бодит prerequisite/нэгж/арга/шалгууртай төлөвлөнө; одоогийн intro-ийн required repair гэж тооцохгүй.",
+      "plannedUnits": 8,
+      "estimatedHours": {
+        "min": 16,
+        "max": 24,
+        "hardCap": false
+      },
+      "timeAssessment": "23 курс 8×2–3 цагтай нэг хэвийн estimate хэрэглэсэн. Энэ курсийн declared outcome-д чанар буурсныг дангаараа батлахгүй; prerequisite, worked example, практик, feedback/transfer-ийг гүйцээхэд хугацаа сунгана."
+    },
+    {
+      "key": "06:EXIST",
+      "title": "Экзистенциализм — Existentialism",
+      "evidence": [
+        {
+          "path": "learning/extended-curriculum/courses/EXIST/PLAN.md",
+          "line": 87,
+          "claim": "Курсийн scope, capstone ба гүнзгийрэлийн хил."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/EXIST/PLAN.md",
+          "line": 1,
+          "claim": "Freedom/facticity/responsibility/meaning, primary excerpt, хоёр philosopher ба constraint солигдсон essay."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/EXIST/SOURCES.md",
+          "line": 3,
+          "claim": "SOURCES бүртгэлийг бүтнээр уншсан; index/overview ба бүтэн эх/runtime-ийн нээлтийн хязгаарыг хадгалсан."
+        }
+      ],
+      "finding": "no_time_cap_evidence",
+      "weeklyHoursCause": "not_supported",
+      "gaps": [],
+      "existingOutcome": "Freedom/facticity/responsibility/meaning, primary excerpt, хоёр philosopher ба constraint солигдсон essay.",
+      "proposedAdditions": [
+        "Sartre ба нэг өөр philosopher-ийн selected primary text→context/translation/argument map→social constraint өөрчлөгдөх case-ийн comparative essay; complete works/эмчилгээ биш."
+      ],
+      "proposedAdditionStatus": "optional_development",
+      "notes": "Одоогийн хязгаарласан суурь/хэрэглээний outcome-ийг advanced degree-тэй андуурахгүй. Бүтэн lesson бичигдээгүй тул тайлбар/дадлагыг 2–3 цагт багтаахын тулд хассан гэж батлахгүй. Доорх finite 2 дахь шат нь optional development. Ахисан үр дүнг тусад нь сонгож шаардсан үед түүнийг бодит prerequisite/нэгж/арга/шалгууртай төлөвлөнө; одоогийн intro-ийн required repair гэж тооцохгүй.",
+      "plannedUnits": 8,
+      "estimatedHours": {
+        "min": 16,
+        "max": 24,
+        "hardCap": false
+      },
+      "timeAssessment": "23 курс 8×2–3 цагтай нэг хэвийн estimate хэрэглэсэн. Энэ курсийн declared outcome-д чанар буурсныг дангаараа батлахгүй; prerequisite, worked example, практик, feedback/transfer-ийг гүйцээхэд хугацаа сунгана."
+    },
+    {
+      "key": "06:PHSCI",
+      "title": "Шинжлэх ухааны философи — Philosophy of Science",
+      "evidence": [
+        {
+          "path": "learning/extended-curriculum/courses/PHSCI/PLAN.md",
+          "line": 87,
+          "claim": "Курсийн scope, capstone ба гүнзгийрэлийн хил."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/PHSCI/PLAN.md",
+          "line": 1,
+          "claim": "Theory/measurement/auxiliary assumptions/model/value, хоёр философийн байр суурьтай claim audit."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/PHSCI/SOURCES.md",
+          "line": 3,
+          "claim": "SOURCES бүртгэлийг бүтнээр уншсан; index/overview ба бүтэн эх/runtime-ийн нээлтийн хязгаарыг хадгалсан."
+        }
+      ],
+      "finding": "no_time_cap_evidence",
+      "weeklyHoursCause": "not_supported",
+      "gaps": [],
+      "existingOutcome": "Theory/measurement/auxiliary assumptions/model/value, хоёр философийн байр суурьтай claim audit.",
+      "proposedAdditions": [
+        "Нэг scientific question-ийн хоёр primary argument→нэг empirical episode-ийн instrument/assumption map→шинэ anomaly-д revision/objection бүхий dossier; бүх philosophy/statistics биш."
+      ],
+      "proposedAdditionStatus": "optional_development",
+      "notes": "Одоогийн хязгаарласан суурь/хэрэглээний outcome-ийг advanced degree-тэй андуурахгүй. Бүтэн lesson бичигдээгүй тул тайлбар/дадлагыг 2–3 цагт багтаахын тулд хассан гэж батлахгүй. Доорх finite 2 дахь шат нь optional development. Ахисан үр дүнг тусад нь сонгож шаардсан үед түүнийг бодит prerequisite/нэгж/арга/шалгууртай төлөвлөнө; одоогийн intro-ийн required repair гэж тооцохгүй.",
+      "plannedUnits": 8,
+      "estimatedHours": {
+        "min": 16,
+        "max": 24,
+        "hardCap": false
+      },
+      "timeAssessment": "23 курс 8×2–3 цагтай нэг хэвийн estimate хэрэглэсэн. Энэ курсийн declared outcome-д чанар буурсныг дангаараа батлахгүй; prerequisite, worked example, практик, feedback/transfer-ийг гүйцээхэд хугацаа сунгана."
+    },
+    {
+      "key": "06:HSCI",
+      "title": "Шинжлэх ухааны түүх — History of Science",
+      "evidence": [
+        {
+          "path": "learning/extended-curriculum/courses/HSCI/PLAN.md",
+          "line": 87,
+          "claim": "Курсийн scope, capstone ба гүнзгийрэлийн хил."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/HSCI/PLAN.md",
+          "line": 1,
+          "claim": "Нэг scientific change-ийн primary excerpt/academic interpretation, timeline ба presentism/provenance."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/HSCI/SOURCES.md",
+          "line": 3,
+          "claim": "SOURCES бүртгэлийг бүтнээр уншсан; index/overview ба бүтэн эх/runtime-ийн нээлтийн хязгаарыг хадгалсан."
+        }
+      ],
+      "finding": "no_time_cap_evidence",
+      "weeklyHoursCause": "not_supported",
+      "gaps": [],
+      "existingOutcome": "Нэг scientific change-ийн primary excerpt/academic interpretation, timeline ба presentism/provenance.",
+      "proposedAdditions": [
+        "Нэг өөрчлөлтийн хоёр нарийн historical case→primary document/instrument/institution/translation evidence→өрсөлдөх narrative→comparative history dossier; дэлхийн бүх science түүх биш."
+      ],
+      "proposedAdditionStatus": "optional_development",
+      "notes": "Одоогийн хязгаарласан суурь/хэрэглээний outcome-ийг advanced degree-тэй андуурахгүй. Бүтэн lesson бичигдээгүй тул тайлбар/дадлагыг 2–3 цагт багтаахын тулд хассан гэж батлахгүй. Доорх finite 2 дахь шат нь optional development. Ахисан үр дүнг тусад нь сонгож шаардсан үед түүнийг бодит prerequisite/нэгж/арга/шалгууртай төлөвлөнө; одоогийн intro-ийн required repair гэж тооцохгүй.",
+      "plannedUnits": 8,
+      "estimatedHours": {
+        "min": 16,
+        "max": 24,
+        "hardCap": false
+      },
+      "timeAssessment": "23 курс 8×2–3 цагтай нэг хэвийн estimate хэрэглэсэн. Энэ курсийн declared outcome-д чанар буурсныг дангаараа батлахгүй; prerequisite, worked example, практик, feedback/transfer-ийг гүйцээхэд хугацаа сунгана."
+    },
+    {
+      "key": "06:SOC",
+      "title": "Социологи — Sociology",
+      "evidence": [
+        {
+          "path": "learning/extended-curriculum/courses/SOC/PLAN.md",
+          "line": 87,
+          "claim": "Курсийн scope, capstone ба гүнзгийрэлийн хил."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/SOC/PLAN.md",
+          "line": 1,
+          "claim": "Микро/институт/бүтцийн түвшин, хоёр social theory, data/culture inference хязгаартай case."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/SOC/SOURCES.md",
+          "line": 3,
+          "claim": "SOURCES бүртгэлийг бүтнээр уншсан; index/overview ба бүтэн эх/runtime-ийн нээлтийн хязгаарыг хадгалсан."
+        }
+      ],
+      "finding": "no_time_cap_evidence",
+      "weeklyHoursCause": "not_supported",
+      "gaps": [],
+      "existingOutcome": "Микро/институт/бүтцийн түвшин, хоёр social theory, data/culture inference хязгаартай case.",
+      "proposedAdditions": [
+        "Нэг inequality/organization question-ийн хоёр primary theoretical argument→open aggregate table/нэргүй excerpt→түвшин/measurement/alternative explanation→comparative dossier; эмзэг data цуглуулахгүй."
+      ],
+      "proposedAdditionStatus": "optional_development",
+      "notes": "Одоогийн хязгаарласан суурь/хэрэглээний outcome-ийг advanced degree-тэй андуурахгүй. Бүтэн lesson бичигдээгүй тул тайлбар/дадлагыг 2–3 цагт багтаахын тулд хассан гэж батлахгүй. Доорх finite 2 дахь шат нь optional development. Ахисан үр дүнг тусад нь сонгож шаардсан үед түүнийг бодит prerequisite/нэгж/арга/шалгууртай төлөвлөнө; одоогийн intro-ийн required repair гэж тооцохгүй.",
+      "plannedUnits": 8,
+      "estimatedHours": {
+        "min": 16,
+        "max": 24,
+        "hardCap": false
+      },
+      "timeAssessment": "23 курс 8×2–3 цагтай нэг хэвийн estimate хэрэглэсэн. Энэ курсийн declared outcome-д чанар буурсныг дангаараа батлахгүй; prerequisite, worked example, практик, feedback/transfer-ийг гүйцээхэд хугацаа сунгана."
+    },
+    {
+      "key": "06:RES",
+      "title": "Судалгааны арга зүй",
+      "evidence": [
+        {
+          "path": "learning/extended-curriculum/courses/RES/PLAN.md",
+          "line": 65,
+          "claim": "Курсийн scope, capstone ба гүнзгийрэлийн хил."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/RES/PLAN.md",
+          "line": 1,
+          "claim": "Нэг research question, search/design/measurement/ethics/protocol, synthetic analysis trail."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/RES/SOURCES.md",
+          "line": 3,
+          "claim": "SOURCES бүртгэлийг бүтнээр уншсан; index/overview ба бүтэн эх/runtime-ийн нээлтийн хязгаарыг хадгалсан."
+        }
+      ],
+      "finding": "no_time_cap_evidence",
+      "weeklyHoursCause": "not_supported",
+      "gaps": [],
+      "existingOutcome": "Нэг research question, search/design/measurement/ethics/protocol, synthetic analysis trail.",
+      "proposedAdditions": [
+        "Structured search/inclusion log→measurement pilot→урьдчилсан analysis plan→нэг гол quantitative/qualitative analysis→dictionary/deviation/peer critique/revision-тэй reproducible study; IRB/real recruitment үүрэггүй."
+      ],
+      "proposedAdditionStatus": "optional_development",
+      "notes": "Одоогийн хязгаарласан суурь/хэрэглээний outcome-ийг advanced degree-тэй андуурахгүй. Бүтэн lesson бичигдээгүй тул тайлбар/дадлагыг 2–3 цагт багтаахын тулд хассан гэж батлахгүй. Доорх finite 2 дахь шат нь optional development. Ахисан үр дүнг тусад нь сонгож шаардсан үед түүнийг бодит prerequisite/нэгж/арга/шалгууртай төлөвлөнө; одоогийн intro-ийн required repair гэж тооцохгүй.",
+      "plannedUnits": 8,
+      "estimatedHours": {
+        "min": 16,
+        "max": 24,
+        "hardCap": false
+      },
+      "timeAssessment": "23 курс 8×2–3 цагтай нэг хэвийн estimate хэрэглэсэн. Энэ курсийн declared outcome-д чанар буурсныг дангаараа батлахгүй; prerequisite, worked example, практик, feedback/transfer-ийг гүйцээхэд хугацаа сунгана."
+    },
+    {
+      "key": "06:NEG",
+      "title": "Харилцаа ба хэлэлцээр",
+      "evidence": [
+        {
+          "path": "learning/extended-curriculum/courses/NEG/PLAN.md",
+          "line": 65,
+          "claim": "Курсийн scope, capstone ба гүнзгийрэлийн хил."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/NEG/PLAN.md",
+          "line": 1,
+          "claim": "Сонсох/interests/BATNA/багц санал/хил, role-play ба implementation criteria-тай тохиролцоо/татгалзал."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/NEG/SOURCES.md",
+          "line": 3,
+          "claim": "SOURCES бүртгэлийг бүтнээр уншсан; index/overview ба бүтэн эх/runtime-ийн нээлтийн хязгаарыг хадгалсан."
+        }
+      ],
+      "finding": "no_time_cap_evidence",
+      "weeklyHoursCause": "not_supported",
+      "gaps": [],
+      "existingOutcome": "Сонсох/interests/BATNA/багц санал/хил, role-play ба implementation criteria-тай тохиролцоо/татгалзал.",
+      "proposedAdditions": [
+        "Нэг multi-issue negotiation-ийн reservation/BATNA/bargaining-zone preparation→third-party эсвэл asymmetric-information twist→contingent package/debrief/replay; mediation licence/албадсан win биш."
+      ],
+      "proposedAdditionStatus": "optional_development",
+      "notes": "Одоогийн хязгаарласан суурь/хэрэглээний outcome-ийг advanced degree-тэй андуурахгүй. Бүтэн lesson бичигдээгүй тул тайлбар/дадлагыг 2–3 цагт багтаахын тулд хассан гэж батлахгүй. Доорх finite 2 дахь шат нь optional development. Ахисан үр дүнг тусад нь сонгож шаардсан үед түүнийг бодит prerequisite/нэгж/арга/шалгууртай төлөвлөнө; одоогийн intro-ийн required repair гэж тооцохгүй.",
+      "plannedUnits": 8,
+      "estimatedHours": {
+        "min": 16,
+        "max": 24,
+        "hardCap": false
+      },
+      "timeAssessment": "23 курс 8×2–3 цагтай нэг хэвийн estimate хэрэглэсэн. Энэ курсийн declared outcome-д чанар буурсныг дангаараа батлахгүй; prerequisite, worked example, практик, feedback/transfer-ийг гүйцээхэд хугацаа сунгана."
+    },
+    {
+      "key": "06:LAW",
+      "title": "Монгол Улсын эрх зүйн суурь мэдлэг",
+      "evidence": [
+        {
+          "path": "learning/extended-curriculum/courses/LAW/PLAN.md",
+          "line": 30,
+          "claim": "Курсийн scope, capstone ба гүнзгийрэлийн хил."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/LAW/PLAN.md",
+          "line": 1,
+          "claim": "Монгол хүчинтэй эх/огноо/харьяалал, гэрээний баримт/эрх/үүргийг ялгаж мэргэжилтэнд асуулт бэлтгэх."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/LAW/SOURCES.md",
+          "line": 3,
+          "claim": "SOURCES бүртгэлийг бүтнээр уншсан; index/overview ба бүтэн эх/runtime-ийн нээлтийн хязгаарыг хадгалсан."
+        }
+      ],
+      "finding": "deliberate_scope",
+      "weeklyHoursCause": "not_supported",
+      "gaps": [],
+      "existingOutcome": "Монгол хүчинтэй эх/огноо/харьяалал, гэрээний баримт/эрх/үүргийг ялгаж мэргэжилтэнд асуулт бэлтгэх.",
+      "proposedAdditions": [],
+      "proposedAdditionStatus": "no_scope_expansion_required",
+      "notes": "Одоогийн хязгаарласан суурь/хэрэглээний outcome-ийг advanced degree-тэй андуурахгүй. Бүтэн lesson бичигдээгүй тул тайлбар/дадлагыг 2–3 цагт багтаахын тулд хассан гэж батлахгүй. Нэмэлт scope шаардахгүй; шинэ case-д хэрэглэх нь энэ хүрээний finite төгсгөл. Бүтэн хүчинтэй эх/amendment/үйлчлэх өдөр нээгдээгүй source gate хэвээр; Legalinfo index-ийг заалтын баталгаа болгохгүй.",
+      "plannedUnits": 8,
+      "estimatedHours": {
+        "min": 16,
+        "max": 24,
+        "hardCap": false
+      },
+      "timeAssessment": "23 курс 8×2–3 цагтай нэг хэвийн estimate хэрэглэсэн. Энэ курсийн declared outcome-д чанар буурсныг дангаараа батлахгүй; prerequisite, worked example, практик, feedback/transfer-ийг гүйцээхэд хугацаа сунгана."
+    },
+    {
+      "key": "06:ECON",
+      "title": "Эдийн засгийн суурь ойлголт",
+      "evidence": [
+        {
+          "path": "learning/extended-curriculum/courses/ECON/PLAN.md",
+          "line": 35,
+          "claim": "Курсийн scope, capstone ба гүнзгийрэлийн хил."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/ECON/PLAN.md",
+          "line": 1,
+          "claim": "Scarcity/supply-demand/cost/measurement/money/policy, nominal-real/distribution ба shock-той микро/макро тайлан."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/ECON/SOURCES.md",
+          "line": 3,
+          "claim": "SOURCES бүртгэлийг бүтнээр уншсан; index/overview ба бүтэн эх/runtime-ийн нээлтийн хязгаарыг хадгалсан."
+        }
+      ],
+      "finding": "deliberate_scope",
+      "weeklyHoursCause": "not_supported",
+      "gaps": [],
+      "existingOutcome": "Scarcity/supply-demand/cost/measurement/money/policy, nominal-real/distribution ба shock-той микро/макро тайлан.",
+      "proposedAdditions": [],
+      "proposedAdditionStatus": "no_scope_expansion_required",
+      "notes": "Одоогийн хязгаарласан суурь/хэрэглээний outcome-ийг advanced degree-тэй андуурахгүй. Бүтэн lesson бичигдээгүй тул тайлбар/дадлагыг 2–3 цагт багтаахын тулд хассан гэж батлахгүй. Нэмэлт scope шаардахгүй; шинэ case-д хэрэглэх нь энэ хүрээний finite төгсгөл.",
+      "plannedUnits": 8,
+      "estimatedHours": {
+        "min": 16,
+        "max": 24,
+        "hardCap": false
+      },
+      "timeAssessment": "23 курс 8×2–3 цагтай нэг хэвийн estimate хэрэглэсэн. Энэ курсийн declared outcome-д чанар буурсныг дангаараа батлахгүй; prerequisite, worked example, практик, feedback/transfer-ийг гүйцээхэд хугацаа сунгана."
+    },
+    {
+      "key": "06:MEDIA",
+      "title": "Хэвлэл мэдээлэл ба мэдээллийн суурь боловсрол",
+      "evidence": [
+        {
+          "path": "learning/extended-curriculum/courses/MEDIA/PLAN.md",
+          "line": 36,
+          "claim": "Курсийн scope, capstone ба гүнзгийрэлийн хил."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/MEDIA/PLAN.md",
+          "line": 1,
+          "claim": "Claim/source/original context/image/chart/AI citation шалгалт, uncertainty ба шинэ evidence-д revision."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/MEDIA/SOURCES.md",
+          "line": 3,
+          "claim": "SOURCES бүртгэлийг бүтнээр уншсан; index/overview ба бүтэн эх/runtime-ийн нээлтийн хязгаарыг хадгалсан."
+        }
+      ],
+      "finding": "deliberate_scope",
+      "weeklyHoursCause": "not_supported",
+      "gaps": [],
+      "existingOutcome": "Claim/source/original context/image/chart/AI citation шалгалт, uncertainty ба шинэ evidence-д revision.",
+      "proposedAdditions": [],
+      "proposedAdditionStatus": "no_scope_expansion_required",
+      "notes": "Одоогийн хязгаарласан суурь/хэрэглээний outcome-ийг advanced degree-тэй андуурахгүй. Бүтэн lesson бичигдээгүй тул тайлбар/дадлагыг 2–3 цагт багтаахын тулд хассан гэж батлахгүй. Нэмэлт scope шаардахгүй; шинэ case-д хэрэглэх нь энэ хүрээний finite төгсгөл.",
+      "plannedUnits": 8,
+      "estimatedHours": {
+        "min": 16,
+        "max": 24,
+        "hardCap": false
+      },
+      "timeAssessment": "23 курс 8×2–3 цагтай нэг хэвийн estimate хэрэглэсэн. Энэ курсийн declared outcome-д чанар буурсныг дангаараа батлахгүй; prerequisite, worked example, практик, feedback/transfer-ийг гүйцээхэд хугацаа сунгана."
+    },
+    {
+      "key": "06:PRIV",
+      "title": "Дижитал нууцлал ба хувийн мэдээллийн хамгаалалт",
+      "evidence": [
+        {
+          "path": "learning/extended-curriculum/courses/PRIV/PLAN.md",
+          "line": 51,
+          "claim": "Курсийн scope, capstone ба гүнзгийрэлийн хил."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/PRIV/PLAN.md",
+          "line": 1,
+          "claim": "Personal data/threat/account/device/sharing, mock backup/recovery ба шинэ loss/disclosure condition."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/PRIV/SOURCES.md",
+          "line": 3,
+          "claim": "SOURCES бүртгэлийг бүтнээр уншсан; index/overview ба бүтэн эх/runtime-ийн нээлтийн хязгаарыг хадгалсан."
+        }
+      ],
+      "finding": "deliberate_scope",
+      "weeklyHoursCause": "not_supported",
+      "gaps": [],
+      "existingOutcome": "Personal data/threat/account/device/sharing, mock backup/recovery ба шинэ loss/disclosure condition.",
+      "proposedAdditions": [],
+      "proposedAdditionStatus": "no_scope_expansion_required",
+      "notes": "Одоогийн хязгаарласан суурь/хэрэглээний outcome-ийг advanced degree-тэй андуурахгүй. Бүтэн lesson бичигдээгүй тул тайлбар/дадлагыг 2–3 цагт багтаахын тулд хассан гэж батлахгүй. Нэмэлт scope шаардахгүй; шинэ case-д хэрэглэх нь энэ хүрээний finite төгсгөл.",
+      "plannedUnits": 8,
+      "estimatedHours": {
+        "min": 16,
+        "max": 24,
+        "hardCap": false
+      },
+      "timeAssessment": "23 курс 8×2–3 цагтай нэг хэвийн estimate хэрэглэсэн. Энэ курсийн declared outcome-д чанар буурсныг дангаараа батлахгүй; prerequisite, worked example, практик, feedback/transfer-ийг гүйцээхэд хугацаа сунгана."
+    },
+    {
+      "key": "06:PHYS",
+      "title": "Хүний физиологийн суурь",
+      "evidence": [
+        {
+          "path": "learning/extended-curriculum/courses/PHYS/PLAN.md",
+          "line": 34,
+          "claim": "Курсийн scope, capstone ба гүнзгийрэлийн хил."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/PHYS/PLAN.md",
+          "line": 1,
+          "claim": "Эс–эд–эрхтэн, бодис/энерги/дохио/feedback, шинэ condition-д хоёр ба түүнээс олон системийн механизм."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/PHYS/SOURCES.md",
+          "line": 3,
+          "claim": "SOURCES бүртгэлийг бүтнээр уншсан; index/overview ба бүтэн эх/runtime-ийн нээлтийн хязгаарыг хадгалсан."
+        }
+      ],
+      "finding": "deliberate_scope",
+      "weeklyHoursCause": "not_supported",
+      "gaps": [],
+      "existingOutcome": "Эс–эд–эрхтэн, бодис/энерги/дохио/feedback, шинэ condition-д хоёр ба түүнээс олон системийн механизм.",
+      "proposedAdditions": [],
+      "proposedAdditionStatus": "no_scope_expansion_required",
+      "notes": "Одоогийн хязгаарласан суурь/хэрэглээний outcome-ийг advanced degree-тэй андуурахгүй. Бүтэн lesson бичигдээгүй тул тайлбар/дадлагыг 2–3 цагт багтаахын тулд хассан гэж батлахгүй. Нэмэлт scope шаардахгүй; шинэ case-д хэрэглэх нь энэ хүрээний finite төгсгөл. Механизмын сургалтыг онош/эмчилгээ/эмийн тун, нойр хасах эсвэл хүний эрсдэлтэй туршилт болгохгүй.",
+      "plannedUnits": 8,
+      "estimatedHours": {
+        "min": 16,
+        "max": 24,
+        "hardCap": false
+      },
+      "timeAssessment": "23 курс 8×2–3 цагтай нэг хэвийн estimate хэрэглэсэн. Энэ курсийн declared outcome-д чанар буурсныг дангаараа батлахгүй; prerequisite, worked example, практик, feedback/transfer-ийг гүйцээхэд хугацаа сунгана."
+    },
+    {
+      "key": "06:SLEEP",
+      "title": "Нойрны шинжлэх ухааны суурь",
+      "evidence": [
+        {
+          "path": "learning/extended-curriculum/courses/SLEEP/PLAN.md",
+          "line": 36,
+          "claim": "Курсийн scope, capstone ба гүнзгийрэлийн хил."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/SLEEP/PLAN.md",
+          "line": 1,
+          "claim": "Sleep pressure/circadian/stages, diary/wearable/lab хязгаар, шинэ graph/shift-work case."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/SLEEP/SOURCES.md",
+          "line": 3,
+          "claim": "SOURCES бүртгэлийг бүтнээр уншсан; index/overview ба бүтэн эх/runtime-ийн нээлтийн хязгаарыг хадгалсан."
+        }
+      ],
+      "finding": "deliberate_scope",
+      "weeklyHoursCause": "not_supported",
+      "gaps": [],
+      "existingOutcome": "Sleep pressure/circadian/stages, diary/wearable/lab хязгаар, шинэ graph/shift-work case.",
+      "proposedAdditions": [],
+      "proposedAdditionStatus": "no_scope_expansion_required",
+      "notes": "Одоогийн хязгаарласан суурь/хэрэглээний outcome-ийг advanced degree-тэй андуурахгүй. Бүтэн lesson бичигдээгүй тул тайлбар/дадлагыг 2–3 цагт багтаахын тулд хассан гэж батлахгүй. Нэмэлт scope шаардахгүй; шинэ case-д хэрэглэх нь энэ хүрээний finite төгсгөл. Механизмын сургалтыг онош/эмчилгээ/эмийн тун, нойр хасах эсвэл хүний эрсдэлтэй туршилт болгохгүй.",
+      "plannedUnits": 8,
+      "estimatedHours": {
+        "min": 16,
+        "max": 24,
+        "hardCap": false
+      },
+      "timeAssessment": "23 курс 8×2–3 цагтай нэг хэвийн estimate хэрэглэсэн. Энэ курсийн declared outcome-д чанар буурсныг дангаараа батлахгүй; prerequisite, worked example, практик, feedback/transfer-ийг гүйцээхэд хугацаа сунгана."
+    },
+    {
+      "key": "06:AIWEB",
+      "title": "AI-тай хамт чанартай веб программ бүтээх",
+      "evidence": [
+        {
+          "path": "learning/extended-curriculum/courses/AIWEB/PLAN.md",
+          "line": 55,
+          "claim": "Курсийн scope, capstone ба гүнзгийрэлийн хил."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/AIWEB/PLAN.md",
+          "line": 1,
+          "claim": "Requirement→AI task/diff→full flow/tests→security/a11y→release→measured restore→changed requirement."
+        },
+        {
+          "path": "learning/extended-curriculum/courses/AIWEB/SOURCES.md",
+          "line": 3,
+          "claim": "SOURCES бүртгэлийг бүтнээр уншсан; index/overview ба бүтэн эх/runtime-ийн нээлтийн хязгаарыг хадгалсан."
+        }
+      ],
+      "finding": "deliberate_scope",
+      "weeklyHoursCause": "not_supported",
+      "gaps": [],
+      "existingOutcome": "Requirement→AI task/diff→full flow/tests→security/a11y→release→measured restore→changed requirement.",
+      "proposedAdditions": [],
+      "proposedAdditionStatus": "no_scope_expansion_required",
+      "notes": "Одоогийн хязгаарласан суурь/хэрэглээний outcome-ийг advanced degree-тэй андуурахгүй. Бүтэн lesson бичигдээгүй тул тайлбар/дадлагыг 2–3 цагт багтаахын тулд хассан гэж батлахгүй. Нэмэлт scope шаардахгүй; шинэ case-д хэрэглэх нь энэ хүрээний finite төгсгөл. Permission/integrity/a11y/restore-ийн зайлшгүй шалгуурыг цаг дууссан эсвэл coverage өндөр гэдгээр тэнцүүлэхгүй; AI coding/review-ийн тусламжийг ялгана.",
+      "plannedUnits": 16,
+      "estimatedHours": {
+        "min": 64,
+        "max": 96,
+        "hardCap": false
+      },
+      "timeAssessment": "23 курс 8×2–3 цагтай нэг хэвийн estimate хэрэглэсэн. Энэ курсийн declared outcome-д чанар буурсныг дангаараа батлахгүй; prerequisite, worked example, практик, feedback/transfer-ийг гүйцээхэд хугацаа сунгана."
+    },
+    {
+      "key": "04:CLOUD-00",
+      "title": "Танилцуулга ба нөөц",
+      "evidence": [
+        {
+          "path": "full-stack/virtual-systems-services/00-introduction/02-computing-resources.md",
+          "line": 37,
+          "claim": "Resource allocation/vCPU caveat, 115–126 over-provisioning жишээ бий."
+        },
+        {
+          "path": "full-stack/virtual-systems-services/00-introduction/03-why-cloud.md",
+          "line": 79,
+          "claim": "On-prem/cloud cost/control/security харьцуулалт."
+        }
+      ],
+      "finding": "deliberate_scope",
+      "weeklyHoursCause": "not_supported",
+      "gaps": [],
+      "proposedAdditions": [],
+      "proposedAdditionStatus": "no_scope_expansion_required",
+      "notes": "Нэмэлт advanced scope шаардахгүй: ресурс/VM/cloud суурь→workload сонголт→өөр workload/эрсдэлд сонголтоо засах finite intro outcome.",
+      "timeAssessment": "Cloud цуглуулгад 10 цаг/7 хоног, 2–3 цаг/нэгж эсвэл нийт цагийн cap олдсонгүй. Олдворыг цагийн cap үүсгэсэн гэж тайлбарлахгүй."
+    },
+    {
+      "key": "04:CLOUD-01",
+      "title": "Виртуалчлалын үндэс ба lifecycle",
+      "evidence": [
+        {
+          "path": "full-stack/virtual-systems-services/01-virtualization-basics/01-vm-and-hypervisor.md",
+          "line": 73,
+          "claim": "Isolation жагсаалт абсолют; 102-т аюултай sandbox host-д нөлөөлөхгүй гэж хэлсэн."
+        },
+        {
+          "path": "full-stack/virtual-systems-services/01-virtualization-basics/03-virtualization-types.md",
+          "line": 118,
+          "claim": "Summary full virtualization=binary translation/удаан; body26,89-т хосолж болдгийг хэлсэн."
+        },
+        {
+          "path": "full-stack/virtual-systems-services/01-virtualization-basics/04-vm-lifecycle.md",
+          "line": 123,
+          "claim": "Assessment нь нэр/зүйрлэл; reproducible lifecycle/restore task байхгүй."
+        }
+      ],
+      "finding": "instructional_gap",
+      "weeklyHoursCause": "not_supported",
+      "gaps": [
+        "Body–summary зөрөө core mental model-ийг эвдэнэ.",
+        "Гүн lifecycle амлалтад snapshot/disk/memory/clone dependency-ийн ажиглах ажил дутуу."
+      ],
+      "proposedAdditions": [
+        "Абсолют isolation/full-para hierarchy-г summary/self-check хүртэл нэг утгатай засах.",
+        "Өөрийн VM эсвэл ил шошготой fixture-д create→snapshot→өөрчлөлт→restore/clone dependency lab.",
+        "Шинэ failure нөхцөлд snapshot юуг сэргээх/сэргээхгүй lifecycle report."
+      ],
+      "proposedAdditionStatus": "required_to_close_observed_gap",
+      "notes": "Hypervisor/malware/production cluster бүтээх шаардлагагүй.",
+      "timeAssessment": "Cloud цуглуулгад 10 цаг/7 хоног, 2–3 цаг/нэгж эсвэл нийт цагийн cap олдсонгүй. Олдворыг цагийн cap үүсгэсэн гэж тайлбарлахгүй."
+    },
+    {
+      "key": "04:CLOUD-02",
+      "title": "CPU, санах ой, I/O, migration",
+      "evidence": [
+        {
+          "path": "full-stack/virtual-systems-services/02-cpu-memory-io/02-memory-virtualization.md",
+          "line": 33,
+          "claim": "GVA→GPA→HPA схем; address/offset-ийн тоон worked trace алга."
+        },
+        {
+          "path": "full-stack/virtual-systems-services/02-cpu-memory-io/04-live-migration.md",
+          "line": 42,
+          "claim": "Dirty/copy rate convergence дурдсан; тооцох өгөгдөл/transfer task байхгүй."
+        },
+        {
+          "path": "full-stack/virtual-systems-services/02-cpu-memory-io/README.md",
+          "line": 7,
+          "claim": "Жинхэнэ гүн mechanism ойлгуулах амлалт."
+        }
+      ],
+      "finding": "instructional_gap",
+      "weeklyHoursCause": "not_supported",
+      "gaps": [
+        "Qualitative схем/нэрийн self-check-ээс mechanism-ийг шинэ input/state/output-той шалгах ажилд хүрээгүй."
+      ],
+      "proposedAdditions": [
+        "Хоёр page mapping/offset/permission бүхий normal/error translation worked trace ба өөр бодлого.",
+        "Instruction/device request-ийн normal/VM-exit/PV замын trace.",
+        "RAM/dirty rate/network rate-ийн хүснэгтээр convergence/pause/abort шийдвэр ба шинэ case-ийн dossier."
+      ],
+      "proposedAdditionStatus": "required_to_close_observed_gap",
+      "notes": "Kernel implementation/тусгай hardware шаардахгүй; нэрийн жагсаалтын оронд нэг бодож шалгах механизм.",
+      "timeAssessment": "Cloud цуглуулгад 10 цаг/7 хоног, 2–3 цаг/нэгж эсвэл нийт цагийн cap олдсонгүй. Олдворыг цагийн cap үүсгэсэн гэж тайлбарлахгүй."
+    },
+    {
+      "key": "04:CLOUD-03",
+      "title": "Docker ба Compose",
+      "evidence": [
+        {
+          "path": "full-stack/virtual-systems-services/03-containers-docker/03-docker-basics.md",
+          "line": 130,
+          "claim": "Одоогийн команд: docker run -d --name mydb --publish 127.0.0.1:5432:5432 --env-file .env.docker --mount type=volume,source=mydb-data,target=/var/lib/postgresql/data postgres:18"
+        },
+        {
+          "path": "full-stack/virtual-systems-services/03-containers-docker/03-docker-basics.md",
+          "line": 149,
+          "claim": "mydb2 мөн postgres:18 ба target=/var/lib/postgresql/data."
+        },
+        {
+          "path": "full-stack/virtual-systems-services/03-containers-docker/05-docker-compose.md",
+          "line": 68,
+          "claim": "image: postgres:18; 76-д dbdata:/var/lib/postgresql/data."
+        },
+        {
+          "path": "https://hub.docker.com/_/postgres",
+          "line": 220,
+          "claim": "Nov11 ба Nov12 нээсэн PGDATA хэсэг: 18+ PGDATA=/var/lib/postgresql/18/docker, mount=/var/lib/postgresql."
+        }
+      ],
+      "finding": "instructional_gap",
+      "weeklyHoursCause": "not_supported",
+      "gaps": [
+        "HIGH: image version ба volume target зөрсөн; intended persistence тайлбарыг команд нотлохгүй.",
+        "Record→recreate→fresh backup restore-ийн зайлшгүй lab/шалгуур алга; command харах нь data-integrity skill биш."
+      ],
+      "proposedAdditions": [
+        "18+ mount/PGDATA contract засаж хуучин volume-ийг устгах/чимээгүй migrate хийхгүй тайлбарлах.",
+        "Нэг тусгаар local project-д synthetic record, recreate persistence, custom-format backup, өөр volume дахь fresh restore лаб.",
+        "Өгөгдлийн агуулга/constraint/шинэ бичилт, mount inspection ба rollback boundary-тай acceptance."
+      ],
+      "proposedAdditionStatus": "required_to_close_observed_gap",
+      "notes": "Version drift ба practical verification-ийн олдвор; 10 цаг үүсгэсэн нотолгоо байхгүй.",
+      "timeAssessment": "Cloud цуглуулгад 10 цаг/7 хоног, 2–3 цаг/нэгж эсвэл нийт цагийн cap олдсонгүй. Олдворыг цагийн cap үүсгэсэн гэж тайлбарлахгүй."
+    },
+    {
+      "key": "04:CLOUD-04",
+      "title": "Kubernetes",
+      "evidence": [
+        {
+          "path": "full-stack/virtual-systems-services/README.md",
+          "line": 25,
+          "claim": "Нийт outcome: Docker/Kubernetes ойлгож ашиглах."
+        },
+        {
+          "path": "full-stack/virtual-systems-services/04-orchestration-kubernetes/README.md",
+          "line": 25,
+          "claim": "Модуль concepts/architecture; deep use-ийг хожим practice гэж үлдээсэн."
+        },
+        {
+          "path": "full-stack/virtual-systems-services/04-orchestration-kubernetes/03-pods-services-deployments.md",
+          "line": 72,
+          "claim": "Placeholder registry.example.com image; runnable local lab нийлүүлээгүй."
+        }
+      ],
+      "finding": "scope_gap",
+      "weeklyHoursCause": "not_supported",
+      "gaps": [
+        "Architecture intro legitimate боловч нийт ашиглах outcome-д хүрэх bounded runnable/troubleshooting assessment дутуу."
+      ],
+      "proposedAdditions": [
+        "Нэг local namespace/image, Deployment/Service/config/resources/probes бүхий lab.",
+        "Bad image/selector/readiness/OOM/Pending-ийг events/log/endpoints-аар ялгаж засах.",
+        "Failed rollout→undo, least-privilege deny/secret/PVC boundary ба шинэ fault-ийн operational dossier."
+      ],
+      "proposedAdditionStatus": "required_to_close_observed_gap",
+      "notes": "CKA/admin degree эсвэл paid cluster шаардахгүй; нэг local workload lifecycle хангалттай.",
+      "timeAssessment": "Cloud цуглуулгад 10 цаг/7 хоног, 2–3 цаг/нэгж эсвэл нийт цагийн cap олдсонгүй. Олдворыг цагийн cap үүсгэсэн гэж тайлбарлахгүй."
+    },
+    {
+      "key": "04:CLOUD-05",
+      "title": "Сүлжээ ба хадгалалт",
+      "evidence": [
+        {
+          "path": "full-stack/virtual-systems-services/05-network-storage-virt/01-network-virtualization.md",
+          "line": 65,
+          "claim": "NAT/bridged/host-only тодорхойлолт; packet/DNS/route/filter trace үгүй."
+        },
+        {
+          "path": "full-stack/virtual-systems-services/05-network-storage-virt/04-san-nas.md",
+          "line": 62,
+          "claim": "NAS нь SAN-аас удаан гэсэн universal claim."
+        },
+        {
+          "path": "full-stack/virtual-systems-services/GLOSSARY.md",
+          "line": 72,
+          "claim": "Glossary speed-ийг workload/implementation-dependent гэж ялгасан."
+        }
+      ],
+      "finding": "instructional_gap",
+      "weeklyHoursCause": "not_supported",
+      "gaps": [
+        "Interface semantics-ийг performance/үнэний fixed ranking-тай хутгасан.",
+        "Operation/failure diagnosis шинэ case-д хэрэглэх worked trace дутуу."
+      ],
+      "proposedAdditions": [
+        "Local request→DNS→route/NAT→filter→listener trace, нэг DNS ба нэг deny case.",
+        "Block/file/object update/delete/persistence/backup contract-ийг fixture-ээр харьцуулах.",
+        "Workload/permission/recovery-based сонголт, шинэ failure report; universal ranking-ийг засах."
+      ],
+      "proposedAdditionStatus": "required_to_close_observed_gap",
+      "notes": "SAN hardware/full SDN controller төсөл шаардлагагүй.",
+      "timeAssessment": "Cloud цуглуулгад 10 цаг/7 хоног, 2–3 цаг/нэгж эсвэл нийт цагийн cap олдсонгүй. Олдворыг цагийн cap үүсгэсэн гэж тайлбарлахгүй."
+    },
+    {
+      "key": "04:CLOUD-06",
+      "title": "Cloud models ба economics",
+      "evidence": [
+        {
+          "path": "full-stack/virtual-systems-services/06-cloud-models/01-what-is-cloud.md",
+          "line": 31,
+          "claim": "Broad network access=internet/аль ч төхөөрөмж гэж хэтрүүлсэн."
+        },
+        {
+          "path": "full-stack/virtual-systems-services/06-cloud-models/03-deployment-models.md",
+          "line": 63,
+          "claim": "Private=бүрэн security/control; 72-т автомат биш гэсэн caveat."
+        },
+        {
+          "path": "full-stack/virtual-systems-services/06-cloud-models/04-cloud-economics.md",
+          "line": 104,
+          "claim": "Cost variable жагсаалт; unit×rate×duration worked calculation/task үгүй."
+        }
+      ],
+      "finding": "instructional_gap",
+      "weeklyHoursCause": "not_supported",
+      "gaps": [
+        "Body/summary shorthand нь NIST ба responsibility contract-тай нийцэхгүй.",
+        "TCO/FinOps хэрэглээнд нэгжтэй тооцоо/sensitivity artifact дутуу."
+      ],
+      "proposedAdditions": [
+        "NIST characteristics/service-specific responsibility-г counterexample-тай нэг утгатай болгох.",
+        "Synthetic workload-ийн compute/storage/request/network/log/support cost calculation ба rate/date assumptions.",
+        "Хоёр deployment/service хувилбарын control/security/recovery/TCO report, workload өөрчлөх threshold."
+      ],
+      "proposedAdditionStatus": "required_to_close_observed_gap",
+      "notes": "Certification/төлбөр үүсгэхгүй, нэг workload-ийн бодож хамгаалах тооцоо хангалттай.",
+      "timeAssessment": "Cloud цуглуулгад 10 цаг/7 хоног, 2–3 цаг/нэгж эсвэл нийт цагийн cap олдсонгүй. Олдворыг цагийн cap үүсгэсэн гэж тайлбарлахгүй."
+    },
+    {
+      "key": "04:CLOUD-07",
+      "title": "Cloud practice/serverless/IaC",
+      "evidence": [
+        {
+          "path": "full-stack/virtual-systems-services/07-cloud-practice/README.md",
+          "line": 3,
+          "claim": "Онолоос practice гэж нэрлэсэн."
+        },
+        {
+          "path": "full-stack/virtual-systems-services/07-cloud-practice/03-serverless.md",
+          "line": 49,
+          "claim": "Hello handler; retry/partial failure/idempotent effect fixture/task үгүй."
+        },
+        {
+          "path": "full-stack/virtual-systems-services/07-cloud-practice/04-iac.md",
+          "line": 89,
+          "claim": "Snippet conceptual гэж зөв шошголсон, runnable lifecycle хараахан биш."
+        }
+      ],
+      "finding": "scope_gap",
+      "weeklyHoursCause": "not_supported",
+      "gaps": [
+        "Service survey нь intro-д зөв; practice амлалтад нэг workload/IAM/retry/state lifecycle-ийн нотолгоо дутуу."
+      ],
+      "proposedAdditions": [
+        "Нэг event workload-д duplicate/timeout/partial-failure ба durable idempotent effect lab.",
+        "IaC validate→reviewed plan→state/drift/replacement analysis→backup/restore/cleanup dossier.",
+        "Local/mock ба тусдаа зөвшөөрөх live sandbox gate, identity/quota/budget/verified cleanup-ийг ялгах."
+      ],
+      "proposedAdditionStatus": "required_to_close_observed_gap",
+      "notes": "Бүх provider/service биш; нэг workload ба нэг lifecycle. Live run-гүйг completed гэж тооцохгүй.",
+      "timeAssessment": "Cloud цуглуулгад 10 цаг/7 хоног, 2–3 цаг/нэгж эсвэл нийт цагийн cap олдсонгүй. Олдворыг цагийн cap үүсгэсэн гэж тайлбарлахгүй."
+    },
+    {
+      "key": "04:CLOUD-08",
+      "title": "Security/performance/review",
+      "evidence": [
+        {
+          "path": "full-stack/virtual-systems-services/08-security-performance-review/03-performance-scalability.md",
+          "line": 27,
+          "claim": "Benchmark зөв санал болгосон ч input/command/acceptance task үгүй."
+        },
+        {
+          "path": "full-stack/virtual-systems-services/08-security-performance-review/04-exam-prep.md",
+          "line": 125,
+          "claim": "Эзэмшсэн narrative; 152-т бүх курс дууссан claim."
+        },
+        {
+          "path": "full-stack/virtual-systems-services/08-security-performance-review/04-exam-prep.md",
+          "line": 137,
+          "claim": "Assessment найман нэр/diagram тайлбар; failure/recovery/performance capstone үгүй."
+        }
+      ],
+      "finding": "instructional_gap",
+      "weeklyHoursCause": "not_supported",
+      "gaps": [
+        "Theoretical recall-ийг operational security/performance mastery-тэй андуурах narrative.",
+        "Нэг шинэ нөхцөлд diagnose→restore→measure-г нэгтгэсэн capstone дутуу."
+      ],
+      "proposedAdditions": [
+        "Local service-д least-privilege deny/secret-log audit/image review/incident tabletop.",
+        "Representative baseline ба өөр load/resource profile-ийн latency percentiles/throughput/error/saturation measurement.",
+        "Шинэ fault+workload-ийн recovery/RPO-RTO/SLO/cost dossier; уншсаныг mastery гэж хэлэхгүй wording."
+      ],
+      "proposedAdditionStatus": "required_to_close_observed_gap",
+      "notes": "Нэг local system-ийн finite capstone; 100% availability/бүх SRE professional competency амлахгүй.",
+      "timeAssessment": "Cloud цуглуулгад 10 цаг/7 хоног, 2–3 цаг/нэгж эсвэл нийт цагийн cap олдсонгүй. Олдворыг цагийн cap үүсгэсэн гэж тайлбарлахгүй."
+    }
+  ],
+  "sourceComparisons": [
+    {
+      "title": "PostgreSQL official image",
+      "url": "https://hub.docker.com/_/postgres",
+      "scope": "PGDATA/_FILE/init scripts, Nov12 дахин нээсэн; image runtime ажиллуулаагүй."
+    },
+    {
+      "title": "PostgreSQL18 pg_restore",
+      "url": "https://www.postgresql.org/docs/18/app-pgrestore.html",
+      "scope": "Архив→fresh DB restore, exit-on-error, ownership/privilege boundary; Nov12 HTML."
+    },
+    {
+      "title": "Docker volumes",
+      "url": "https://docs.docker.com/engine/storage/volumes/",
+      "scope": "Named volume lifecycle, backup/restore; Nov12 HTML/Context7 Docker docs."
+    },
+    {
+      "title": "NIST SP800-145",
+      "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-145.pdf",
+      "scope": "Definition/5 characteristics/3 models/4 deployment models; Nov11 PDF текст, pp5–6."
+    },
+    {
+      "title": "Kubernetes Secrets",
+      "url": "https://kubernetes.io/docs/concepts/configuration/secret/",
+      "scope": "etcd default encryption/RBAC/Pod indirect access warning; Nov11 HTML."
+    },
+    {
+      "title": "Kubernetes troubleshooting",
+      "url": "https://kubernetes.io/docs/tasks/debug/debug-application/",
+      "scope": "Pod/Service/StatefulSet failure resources; Nov11 index/body, бүх child task биш."
+    },
+    {
+      "title": "Terraform sensitive state",
+      "url": "https://developer.hashicorp.com/terraform/language/manage-sensitive-data",
+      "scope": "State/plan sensitivity, sensitive vs ephemeral; Nov11 HTML."
+    },
+    {
+      "title": "AWS Lambda retries",
+      "url": "https://docs.aws.amazon.com/lambda/latest/dg/invocation-retries.html",
+      "scope": "Invoker-specific retry/duplicate effect; Nov11 HTML."
+    },
+    {
+      "title": "MIT6.5840 schedule",
+      "url": "https://pdos.csail.mit.edu/6.5840/schedule.html",
+      "scope": "Raft/KV/sharded-KV lab progression; Nov11 schedule, labs ажиллуулаагүй."
+    },
+    {
+      "title": "Software Foundations PLF",
+      "url": "https://softwarefoundations.cis.upenn.edu/plf-current/toc.html",
+      "scope": "Semantics/Hoare/type-safety progression; Nov11 index, theorem proof хийгээгүй."
+    },
+    {
+      "title": "LLVM tutorial",
+      "url": "https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/index.html",
+      "scope": "Lexer→AST→IR→control/mutation→object/debug progression; Nov11 index."
+    },
+    {
+      "title": "MIT Linguistics assignments",
+      "url": "https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-fall-2012/pages/assignments/",
+      "scope": "Critical summary/argumentative essay/grammatical sketch/revision; Nov11 index, PDFs биш."
+    },
+    {
+      "title": "COS preregistration",
+      "url": "https://www.cos.io/initiatives/prereg",
+      "scope": "Planned vs unplanned/deviation report; Nov11 HTML."
+    },
+    {
+      "title": "W3C accessibility evaluation",
+      "url": "https://www.w3.org/WAI/test-evaluate/",
+      "scope": "Automated tools alone cannot prove conformance; Nov11 HTML."
+    },
+    {
+      "title": "Google SRE SLOs",
+      "url": "https://sre.google/workbook/implementing-slos/",
+      "scope": "User-facing SLO/error-budget/revision process; Nov11 HTML."
+    },
+    {
+      "title": "UTHealth neuroscience",
+      "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter01.html",
+      "scope": "Action potential/resting potential mechanisms, Nov11 selected textbook text; personal diagnosis биш."
+    },
+    {
+      "title": "NHLBI sleep cycle",
+      "url": "https://www.nhlbi.nih.gov/health/sleep/sleep-wake-cycle",
+      "scope": "Sleep need vs clock/cues ялгааны selected text, Nov11; treatment биш."
+    },
+    {
+      "title": "OpenStax homeostasis",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-5-homeostasis",
+      "scope": "Feedback mechanism selected text, Nov11; клиник thresholds/хувийн зөвлөгөө биш."
+    }
+  ],
+  "verificationScope": {
+    "filesRead": [
+      "full-stack/virtual-systems-services/00-introduction/01-what-is-virtualization.md",
+      "full-stack/virtual-systems-services/00-introduction/02-computing-resources.md",
+      "full-stack/virtual-systems-services/00-introduction/03-why-cloud.md",
+      "full-stack/virtual-systems-services/00-introduction/README.md",
+      "full-stack/virtual-systems-services/01-virtualization-basics/01-vm-and-hypervisor.md",
+      "full-stack/virtual-systems-services/01-virtualization-basics/02-hypervisor-types.md",
+      "full-stack/virtual-systems-services/01-virtualization-basics/03-virtualization-types.md",
+      "full-stack/virtual-systems-services/01-virtualization-basics/04-vm-lifecycle.md",
+      "full-stack/virtual-systems-services/01-virtualization-basics/README.md",
+      "full-stack/virtual-systems-services/02-cpu-memory-io/01-cpu-virtualization.md",
+      "full-stack/virtual-systems-services/02-cpu-memory-io/02-memory-virtualization.md",
+      "full-stack/virtual-systems-services/02-cpu-memory-io/03-io-virtualization.md",
+      "full-stack/virtual-systems-services/02-cpu-memory-io/04-live-migration.md",
+      "full-stack/virtual-systems-services/02-cpu-memory-io/README.md",
+      "full-stack/virtual-systems-services/03-containers-docker/01-containers-vs-vm.md",
+      "full-stack/virtual-systems-services/03-containers-docker/02-namespaces-cgroups.md",
+      "full-stack/virtual-systems-services/03-containers-docker/03-docker-basics.md",
+      "full-stack/virtual-systems-services/03-containers-docker/04-dockerfile-images.md",
+      "full-stack/virtual-systems-services/03-containers-docker/05-docker-compose.md",
+      "full-stack/virtual-systems-services/03-containers-docker/README.md",
+      "full-stack/virtual-systems-services/04-orchestration-kubernetes/01-why-orchestration.md",
+      "full-stack/virtual-systems-services/04-orchestration-kubernetes/02-kubernetes-architecture.md",
+      "full-stack/virtual-systems-services/04-orchestration-kubernetes/03-pods-services-deployments.md",
+      "full-stack/virtual-systems-services/04-orchestration-kubernetes/04-scaling-config.md",
+      "full-stack/virtual-systems-services/04-orchestration-kubernetes/README.md",
+      "full-stack/virtual-systems-services/05-network-storage-virt/01-network-virtualization.md",
+      "full-stack/virtual-systems-services/05-network-storage-virt/02-sdn.md",
+      "full-stack/virtual-systems-services/05-network-storage-virt/03-storage-virtualization.md",
+      "full-stack/virtual-systems-services/05-network-storage-virt/04-san-nas.md",
+      "full-stack/virtual-systems-services/05-network-storage-virt/README.md",
+      "full-stack/virtual-systems-services/06-cloud-models/01-what-is-cloud.md",
+      "full-stack/virtual-systems-services/06-cloud-models/02-service-models.md",
+      "full-stack/virtual-systems-services/06-cloud-models/03-deployment-models.md",
+      "full-stack/virtual-systems-services/06-cloud-models/04-cloud-economics.md",
+      "full-stack/virtual-systems-services/06-cloud-models/README.md",
+      "full-stack/virtual-systems-services/07-cloud-practice/01-cloud-providers.md",
+      "full-stack/virtual-systems-services/07-cloud-practice/02-compute-storage-services.md",
+      "full-stack/virtual-systems-services/07-cloud-practice/03-serverless.md",
+      "full-stack/virtual-systems-services/07-cloud-practice/04-iac.md",
+      "full-stack/virtual-systems-services/07-cloud-practice/README.md",
+      "full-stack/virtual-systems-services/08-security-performance-review/01-virtualization-security.md",
+      "full-stack/virtual-systems-services/08-security-performance-review/02-cloud-security.md",
+      "full-stack/virtual-systems-services/08-security-performance-review/03-performance-scalability.md",
+      "full-stack/virtual-systems-services/08-security-performance-review/04-exam-prep.md",
+      "full-stack/virtual-systems-services/08-security-performance-review/README.md",
+      "full-stack/virtual-systems-services/GLOSSARY.md",
+      "full-stack/virtual-systems-services/README.md",
+      "full-stack/virtual-systems-services/ROADMAP.md",
+      "learning/extended-curriculum/courses/AIWEB/PLAN.md",
+      "learning/extended-curriculum/courses/AIWEB/SOURCES.md",
+      "learning/extended-curriculum/courses/ARCH/PLAN.md",
+      "learning/extended-curriculum/courses/ARCH/SOURCES.md",
+      "learning/extended-curriculum/courses/BEHAV/PLAN.md",
+      "learning/extended-curriculum/courses/BEHAV/SOURCES.md",
+      "learning/extended-curriculum/courses/CAUS/PLAN.md",
+      "learning/extended-curriculum/courses/CAUS/SOURCES.md",
+      "learning/extended-curriculum/courses/COMP/PLAN.md",
+      "learning/extended-curriculum/courses/COMP/SOURCES.md",
+      "learning/extended-curriculum/courses/DEC/PLAN.md",
+      "learning/extended-curriculum/courses/DEC/SOURCES.md",
+      "learning/extended-curriculum/courses/DIST/PLAN.md",
+      "learning/extended-curriculum/courses/DIST/SOURCES.md",
+      "learning/extended-curriculum/courses/ECON/PLAN.md",
+      "learning/extended-curriculum/courses/ECON/SOURCES.md",
+      "learning/extended-curriculum/courses/EPI/PLAN.md",
+      "learning/extended-curriculum/courses/EPI/SOURCES.md",
+      "learning/extended-curriculum/courses/ETH/PLAN.md",
+      "learning/extended-curriculum/courses/ETH/SOURCES.md",
+      "learning/extended-curriculum/courses/EXIST/PLAN.md",
+      "learning/extended-curriculum/courses/EXIST/SOURCES.md",
+      "learning/extended-curriculum/courses/FORM/PLAN.md",
+      "learning/extended-curriculum/courses/FORM/SOURCES.md",
+      "learning/extended-curriculum/courses/GAME/PLAN.md",
+      "learning/extended-curriculum/courses/GAME/SOURCES.md",
+      "learning/extended-curriculum/courses/HSCI/PLAN.md",
+      "learning/extended-curriculum/courses/HSCI/SOURCES.md",
+      "learning/extended-curriculum/courses/INFO/PLAN.md",
+      "learning/extended-curriculum/courses/INFO/SOURCES.md",
+      "learning/extended-curriculum/courses/LAW/PLAN.md",
+      "learning/extended-curriculum/courses/LAW/SOURCES.md",
+      "learning/extended-curriculum/courses/LING/PLAN.md",
+      "learning/extended-curriculum/courses/LING/SOURCES.md",
+      "learning/extended-curriculum/courses/MEDIA/PLAN.md",
+      "learning/extended-curriculum/courses/MEDIA/SOURCES.md",
+      "learning/extended-curriculum/courses/MENT/PLAN.md",
+      "learning/extended-curriculum/courses/MENT/SOURCES.md",
+      "learning/extended-curriculum/courses/MIND/PLAN.md",
+      "learning/extended-curriculum/courses/MIND/SOURCES.md",
+      "learning/extended-curriculum/courses/NEG/PLAN.md",
+      "learning/extended-curriculum/courses/NEG/SOURCES.md",
+      "learning/extended-curriculum/courses/NEURO/PLAN.md",
+      "learning/extended-curriculum/courses/NEURO/SOURCES.md",
+      "learning/extended-curriculum/courses/PAR/PLAN.md",
+      "learning/extended-curriculum/courses/PAR/SOURCES.md",
+      "learning/extended-curriculum/courses/PHSCI/PLAN.md",
+      "learning/extended-curriculum/courses/PHSCI/SOURCES.md",
+      "learning/extended-curriculum/courses/PHYS/PLAN.md",
+      "learning/extended-curriculum/courses/PHYS/SOURCES.md",
+      "learning/extended-curriculum/courses/PLT/PLAN.md",
+      "learning/extended-curriculum/courses/PLT/SOURCES.md",
+      "learning/extended-curriculum/courses/PRIV/PLAN.md",
+      "learning/extended-curriculum/courses/PRIV/SOURCES.md",
+      "learning/extended-curriculum/courses/PROB/PLAN.md",
+      "learning/extended-curriculum/courses/PROB/SOURCES.md",
+      "learning/extended-curriculum/courses/RES/PLAN.md",
+      "learning/extended-curriculum/courses/RES/SOURCES.md",
+      "learning/extended-curriculum/courses/REV/PLAN.md",
+      "learning/extended-curriculum/courses/REV/SOURCES.md",
+      "learning/extended-curriculum/courses/SLEEP/PLAN.md",
+      "learning/extended-curriculum/courses/SLEEP/SOURCES.md",
+      "learning/extended-curriculum/courses/SOC/PLAN.md",
+      "learning/extended-curriculum/courses/SOC/SOURCES.md",
+      "learning/extended-curriculum/courses/SOCPSY/PLAN.md",
+      "learning/extended-curriculum/courses/SOCPSY/SOURCES.md",
+      "learning/extended-curriculum/courses/SYS/PLAN.md",
+      "learning/extended-curriculum/courses/SYS/SOURCES.md",
+      "AGENTS.md",
+      "Library/AI_WORKSPACE_GUIDE.md",
+      "learning/extended-curriculum/README.md",
+      "learning/extended-curriculum/PLAN.md",
+      "learning/extended-curriculum/AI_AUTHORING_GUIDE.md",
+      "learning/extended-curriculum/ASSESSMENT.md",
+      "learning/extended-curriculum/BUILD_STATUS.md",
+      "learning/course-quality-review/CONTENT_FIRST_POLICY.md"
+    ],
+    "preImplementationFiles": [
+      {
+        "path": "full-stack/virtual-systems-services/00-introduction/01-what-is-virtualization.md",
+        "sha256": "e483cd1b37800fa6a331352fe98c45d51180f3f89d5afc2415fc8a9fcdecb453",
+        "bytes": 9829
+      },
+      {
+        "path": "full-stack/virtual-systems-services/00-introduction/02-computing-resources.md",
+        "sha256": "977b83b9ad8ae55bb1569e9cd78dc2b312473ffcb98de86d2307855b21734179",
+        "bytes": 9840
+      },
+      {
+        "path": "full-stack/virtual-systems-services/00-introduction/03-why-cloud.md",
+        "sha256": "6a8c090a8bdc19734e53e873787726207169fb2d5bda4ebdb87442e0d8839703",
+        "bytes": 9379
+      },
+      {
+        "path": "full-stack/virtual-systems-services/00-introduction/README.md",
+        "sha256": "c5a411be47e89fe9053d21871f1e25de117087c01fd6c3ab94ef1fb5b77c2e9d",
+        "bytes": 1755
+      },
+      {
+        "path": "full-stack/virtual-systems-services/01-virtualization-basics/01-vm-and-hypervisor.md",
+        "sha256": "b7587be7efb93055b8d3b62aa56e723dec2c359501dddfddb893cad25d2507c3",
+        "bytes": 7159
+      },
+      {
+        "path": "full-stack/virtual-systems-services/01-virtualization-basics/02-hypervisor-types.md",
+        "sha256": "28a0730cae932de91954d668eabf72c3d27bcf70156f6db3ceac019b6924ce14",
+        "bytes": 7569
+      },
+      {
+        "path": "full-stack/virtual-systems-services/01-virtualization-basics/03-virtualization-types.md",
+        "sha256": "78c455c9b246430b0834493dbfb73f72fb1d0e47b424b75168f472452e96ca22",
+        "bytes": 7126
+      },
+      {
+        "path": "full-stack/virtual-systems-services/01-virtualization-basics/04-vm-lifecycle.md",
+        "sha256": "83add935567ba672f4d38c1ac7f39e1a3333ce392c1da298050627145e3eeb0d",
+        "bytes": 7290
+      },
+      {
+        "path": "full-stack/virtual-systems-services/01-virtualization-basics/README.md",
+        "sha256": "9a1d655cff8eda143a450b3e75125cadb1f397cbe60a8e124a2b3878b10def9c",
+        "bytes": 1719
+      },
+      {
+        "path": "full-stack/virtual-systems-services/02-cpu-memory-io/01-cpu-virtualization.md",
+        "sha256": "4d66b469240f45316a4ccfe81b441a412a8da4ca3d5090c3595ecc1e35368fcd",
+        "bytes": 8716
+      },
+      {
+        "path": "full-stack/virtual-systems-services/02-cpu-memory-io/02-memory-virtualization.md",
+        "sha256": "849e28ddd09a11dbec37681a567bef166f9bdc012d324b69ffe1052e062cede0",
+        "bytes": 7624
+      },
+      {
+        "path": "full-stack/virtual-systems-services/02-cpu-memory-io/03-io-virtualization.md",
+        "sha256": "72227c55669b356ea34986f91ee7cbf7dc4ca4a7a8ac3d94788415b7b08fddf5",
+        "bytes": 7877
+      },
+      {
+        "path": "full-stack/virtual-systems-services/02-cpu-memory-io/04-live-migration.md",
+        "sha256": "50c920b7d530c100955762eb9044616a5994f9d667c7f640687d976be5c57471",
+        "bytes": 8681
+      },
+      {
+        "path": "full-stack/virtual-systems-services/02-cpu-memory-io/README.md",
+        "sha256": "deffc922f4dbef0032ccb631dae2ed4dcc10aa047e25fa2afb406b2800866394",
+        "bytes": 2094
+      },
+      {
+        "path": "full-stack/virtual-systems-services/03-containers-docker/01-containers-vs-vm.md",
+        "sha256": "f4c278956f12b914029402f9dda9df5f39227eafad98f8629e9a23d155d8101e",
+        "bytes": 9146
+      },
+      {
+        "path": "full-stack/virtual-systems-services/03-containers-docker/02-namespaces-cgroups.md",
+        "sha256": "0b759c5c1e51a6959bf464f0958187bd200f3306728e15248200c0e1b6e9fd6c",
+        "bytes": 8952
+      },
+      {
+        "path": "full-stack/virtual-systems-services/03-containers-docker/03-docker-basics.md",
+        "sha256": "aae861cdf41e42ff31be4c8c83b7cbe94111e3ad9082ef48c3cad80367de3a47",
+        "bytes": 8970
+      },
+      {
+        "path": "full-stack/virtual-systems-services/03-containers-docker/04-dockerfile-images.md",
+        "sha256": "1834d997911845f062f00354ae53dd944ba9da625812e169dd75b681f4dc3b85",
+        "bytes": 8892
+      },
+      {
+        "path": "full-stack/virtual-systems-services/03-containers-docker/05-docker-compose.md",
+        "sha256": "aa06498983da1f79d9ca403438b0e7b2fb004ccb8982fda27a47e13599bd4ece",
+        "bytes": 10098
+      },
+      {
+        "path": "full-stack/virtual-systems-services/03-containers-docker/README.md",
+        "sha256": "9ddf88279142047c1fa59e284b77b368211936fcc8a3b92a406e57a7f3f97462",
+        "bytes": 2088
+      },
+      {
+        "path": "full-stack/virtual-systems-services/04-orchestration-kubernetes/01-why-orchestration.md",
+        "sha256": "fec6b1217bdb85a25ebaa2a47c4af76a316e72a1fb0a25b897cfe02a5ff2aaaa",
+        "bytes": 9718
+      },
+      {
+        "path": "full-stack/virtual-systems-services/04-orchestration-kubernetes/02-kubernetes-architecture.md",
+        "sha256": "966937aff832c603563fe12a7625f9c651fc62fb88f74df88b4e54a7f390fbeb",
+        "bytes": 9376
+      },
+      {
+        "path": "full-stack/virtual-systems-services/04-orchestration-kubernetes/03-pods-services-deployments.md",
+        "sha256": "764223b85ca8e50bb183997a8d8d19b95fa96bd9e5767be2f5eae7b2ebded16f",
+        "bytes": 10983
+      },
+      {
+        "path": "full-stack/virtual-systems-services/04-orchestration-kubernetes/04-scaling-config.md",
+        "sha256": "5d51466a7f72edb2865c1f9f0da3f26caf293a307c9206d94a17ae098bd7868e",
+        "bytes": 9834
+      },
+      {
+        "path": "full-stack/virtual-systems-services/04-orchestration-kubernetes/README.md",
+        "sha256": "700e5c00190925f5ad0cd6d1f93fe3b0d22e3a17d663e3b2bbe85ee727bfae3d",
+        "bytes": 2044
+      },
+      {
+        "path": "full-stack/virtual-systems-services/05-network-storage-virt/01-network-virtualization.md",
+        "sha256": "ab103a060ed761d5bf1e54a4d5f71fd2af65ab3a173754cbf6b1e1df168b12ca",
+        "bytes": 8073
+      },
+      {
+        "path": "full-stack/virtual-systems-services/05-network-storage-virt/02-sdn.md",
+        "sha256": "38a7895a708564d5854b01f39a8965f6d1363b3d52e6e804e996586af489ef7e",
+        "bytes": 7120
+      },
+      {
+        "path": "full-stack/virtual-systems-services/05-network-storage-virt/03-storage-virtualization.md",
+        "sha256": "d2b09e7d6bfbe9d44dd452da5a72720cc7c1c5763f0e750349b37e0a5408079a",
+        "bytes": 7752
+      },
+      {
+        "path": "full-stack/virtual-systems-services/05-network-storage-virt/04-san-nas.md",
+        "sha256": "3928b4c46d9530ad9cb7be3946b498b588c21a30df8d7a0d27b9af0fe74878de",
+        "bytes": 8242
+      },
+      {
+        "path": "full-stack/virtual-systems-services/05-network-storage-virt/README.md",
+        "sha256": "4b39698644fb2c1b916e611554a3b993d59f18e5f314aeadcc6b194c071328cd",
+        "bytes": 1882
+      },
+      {
+        "path": "full-stack/virtual-systems-services/06-cloud-models/01-what-is-cloud.md",
+        "sha256": "90bea56263b09ec1a31be9b4ba627e0c55d4b5f0a9a2cf584f11ee5b2257dcd0",
+        "bytes": 7269
+      },
+      {
+        "path": "full-stack/virtual-systems-services/06-cloud-models/02-service-models.md",
+        "sha256": "59d0f3735acf9c6a533e4adac7b260f653465f8418904ac75cce8f4e0fe9219f",
+        "bytes": 8426
+      },
+      {
+        "path": "full-stack/virtual-systems-services/06-cloud-models/03-deployment-models.md",
+        "sha256": "4c178276bde20d6e6d3d33423d88d91b97abcc79fc519e7397e9ed17cb06f516",
+        "bytes": 8551
+      },
+      {
+        "path": "full-stack/virtual-systems-services/06-cloud-models/04-cloud-economics.md",
+        "sha256": "3252ec091e04d2b096a8010169f911fc3591f0230377dd38a9555656e6bdb040",
+        "bytes": 9570
+      },
+      {
+        "path": "full-stack/virtual-systems-services/06-cloud-models/README.md",
+        "sha256": "f285565358c89cdfe5df4455b0e5dbf9450b49bdfc076c5102253c07d381f0e7",
+        "bytes": 1677
+      },
+      {
+        "path": "full-stack/virtual-systems-services/07-cloud-practice/01-cloud-providers.md",
+        "sha256": "a7288bbfa6739e428f9b5e49a78b7341d0bee1a722a86a5f54bae8b0777e77da",
+        "bytes": 7379
+      },
+      {
+        "path": "full-stack/virtual-systems-services/07-cloud-practice/02-compute-storage-services.md",
+        "sha256": "4bc66f351892ca1448fba941d2c5be01b5784e747b28f8c253902bcb0d8b00ee",
+        "bytes": 7179
+      },
+      {
+        "path": "full-stack/virtual-systems-services/07-cloud-practice/03-serverless.md",
+        "sha256": "0da73bc4c2fbda616f5652a9e85c6902ee5a24996ff8b0b0a1b05e2800903513",
+        "bytes": 8198
+      },
+      {
+        "path": "full-stack/virtual-systems-services/07-cloud-practice/04-iac.md",
+        "sha256": "750f8cc03020fc06aece7b07ced4d0e864b37a5de2f32d71e0098960e9a475df",
+        "bytes": 9824
+      },
+      {
+        "path": "full-stack/virtual-systems-services/07-cloud-practice/README.md",
+        "sha256": "babdee28115237ddba15e83c1dd803d05fa769f8e2513d02d887f11c80c89ebc",
+        "bytes": 1666
+      },
+      {
+        "path": "full-stack/virtual-systems-services/08-security-performance-review/01-virtualization-security.md",
+        "sha256": "354af69e4239cd3d556d9e406193c9564c19f539f2cc740d0a4e8f2e795bff75",
+        "bytes": 7695
+      },
+      {
+        "path": "full-stack/virtual-systems-services/08-security-performance-review/02-cloud-security.md",
+        "sha256": "d5e4734f2b7f67b898137890d6fb92a54778195a56c6c45ca98f65fd3c6137c3",
+        "bytes": 9168
+      },
+      {
+        "path": "full-stack/virtual-systems-services/08-security-performance-review/03-performance-scalability.md",
+        "sha256": "702379cfac33430caf377dc0d365b091fb1f8babd1d85b36d7a04f0c358c4893",
+        "bytes": 7404
+      },
+      {
+        "path": "full-stack/virtual-systems-services/08-security-performance-review/04-exam-prep.md",
+        "sha256": "3b01397703abb7355937ddf0133c0c5a0d7612953b9ab2d765cfe8b7fef92140",
+        "bytes": 9285
+      },
+      {
+        "path": "full-stack/virtual-systems-services/08-security-performance-review/README.md",
+        "sha256": "3ae47f809da701da8233176537cc9456e9f24a3640050b7924861be663b3bcf5",
+        "bytes": 1884
+      },
+      {
+        "path": "full-stack/virtual-systems-services/GLOSSARY.md",
+        "sha256": "63b50ea0373edda570a93b985062d2bb4e7a28711cda50752c128f0eb9d89509",
+        "bytes": 6074
+      },
+      {
+        "path": "full-stack/virtual-systems-services/README.md",
+        "sha256": "ccf3932f1fedaa332bdfd075285daef778356f5a03fd4ce0c8f5cee04f322aae",
+        "bytes": 5777
+      },
+      {
+        "path": "full-stack/virtual-systems-services/ROADMAP.md",
+        "sha256": "53b502e08009eb314cc86c466224248ee334596a3c91aeef83969682ba840411",
+        "bytes": 9214
+      },
+      {
+        "path": "learning/extended-curriculum/courses/AIWEB/PLAN.md",
+        "sha256": "f5ae694cfc703bc1e16268d8eaa6a3cd0f4c8e0f83dcba3f8618b5780c031aba",
+        "bytes": 14882
+      },
+      {
+        "path": "learning/extended-curriculum/courses/AIWEB/SOURCES.md",
+        "sha256": "c06286d36034e5e289dc9e470a03dedd9ea210124a27382c6978e4d7ee1db8b3",
+        "bytes": 4492
+      },
+      {
+        "path": "learning/extended-curriculum/courses/ARCH/PLAN.md",
+        "sha256": "5b1f599f0918393d3ce269cbe1181a43437cb747e2a08f5096ec24b78737b5fc",
+        "bytes": 9819
+      },
+      {
+        "path": "learning/extended-curriculum/courses/ARCH/SOURCES.md",
+        "sha256": "140f9d6f1fe676777c796e2f34ad71d90f647f5680782eb21b259c70638479f8",
+        "bytes": 2508
+      },
+      {
+        "path": "learning/extended-curriculum/courses/BEHAV/PLAN.md",
+        "sha256": "45f17706d9dddba9c1e3d49a686702e566c58e8e59f91fcfc019b3e53b8f73c8",
+        "bytes": 11533
+      },
+      {
+        "path": "learning/extended-curriculum/courses/BEHAV/SOURCES.md",
+        "sha256": "d320c4db6861267aa6aed05784cdb75176ab2dcb199acce029595ff0132ee1a2",
+        "bytes": 2821
+      },
+      {
+        "path": "learning/extended-curriculum/courses/CAUS/PLAN.md",
+        "sha256": "32e7b4c1aa512571652e9f14b3cdedb516d8f9f242507c9ab7f55a0b15877abe",
+        "bytes": 6297
+      },
+      {
+        "path": "learning/extended-curriculum/courses/CAUS/SOURCES.md",
+        "sha256": "ea1fafbaab97d63ae8df523d5f9728e4cc712aaab9eaf2a5cce0e8e2a6b6ce10",
+        "bytes": 2392
+      },
+      {
+        "path": "learning/extended-curriculum/courses/COMP/PLAN.md",
+        "sha256": "0723d87e6170735b408ace237f63f632b2e458b5698cb8f396ebdc7949b241ab",
+        "bytes": 10247
+      },
+      {
+        "path": "learning/extended-curriculum/courses/COMP/SOURCES.md",
+        "sha256": "7cfbdc65d0975a9e8ce79898fbd26046e886c198a20c331bb6510c77b6f5ec30",
+        "bytes": 2634
+      },
+      {
+        "path": "learning/extended-curriculum/courses/DEC/PLAN.md",
+        "sha256": "8110388e86fcdb70a979c13e59e9df26588544d43c7247a1cb4b20950fff2718",
+        "bytes": 5892
+      },
+      {
+        "path": "learning/extended-curriculum/courses/DEC/SOURCES.md",
+        "sha256": "fb3fac0dc132ae928da55956f2ac7eafe15325cf8cfaf833463fd6edee25d4f2",
+        "bytes": 1403
+      },
+      {
+        "path": "learning/extended-curriculum/courses/DIST/PLAN.md",
+        "sha256": "f98e3ba0f5331c78a933ce8e89d152112cdd2997bc4845144bfde8ba1b9ef013",
+        "bytes": 9480
+      },
+      {
+        "path": "learning/extended-curriculum/courses/DIST/SOURCES.md",
+        "sha256": "9c11b3f85b37bda91c775a5c1231fd53f59881435a185bc82f70946d55d8a308",
+        "bytes": 2139
+      },
+      {
+        "path": "learning/extended-curriculum/courses/ECON/PLAN.md",
+        "sha256": "d1b91d2483d6718ec241c1007de4119e5349e8d3d7c20509316ed635f5f88877",
+        "bytes": 9039
+      },
+      {
+        "path": "learning/extended-curriculum/courses/ECON/SOURCES.md",
+        "sha256": "c3867be28d7415cd403e381a2fee86c03e7c5945c840f6e39673ad68919b1e5f",
+        "bytes": 1807
+      },
+      {
+        "path": "learning/extended-curriculum/courses/EPI/PLAN.md",
+        "sha256": "6ff1aaea5c07908f8ce1dd0aef4c5b3cd2ea21da973c68d714a7f77da95b9ea5",
+        "bytes": 11158
+      },
+      {
+        "path": "learning/extended-curriculum/courses/EPI/SOURCES.md",
+        "sha256": "f37ea35344a167694adfd35e44bdace254ef94f76ce25e6734eae9be115610a4",
+        "bytes": 2580
+      },
+      {
+        "path": "learning/extended-curriculum/courses/ETH/PLAN.md",
+        "sha256": "cff45a72d5fa47301368e8220cf3178b4aa9fdcea22f90ceaf857ef6b0344cf5",
+        "bytes": 11144
+      },
+      {
+        "path": "learning/extended-curriculum/courses/ETH/SOURCES.md",
+        "sha256": "271a4038ae8cfa3bd715aad9376b6e3e402f83a6247fd96a1582b57a5a9a9ece",
+        "bytes": 3200
+      },
+      {
+        "path": "learning/extended-curriculum/courses/EXIST/PLAN.md",
+        "sha256": "8fbd8346a17c84e1ca650baa1b81e2908f7454bc964aa3226b88cff063e3d87b",
+        "bytes": 11291
+      },
+      {
+        "path": "learning/extended-curriculum/courses/EXIST/SOURCES.md",
+        "sha256": "371905558f7c8a17bf0dd628133c2a0c31e57f40bd94afec9553418ddff349bd",
+        "bytes": 2505
+      },
+      {
+        "path": "learning/extended-curriculum/courses/FORM/PLAN.md",
+        "sha256": "764f7232263daf2e565d2a63ae477c8e01994fb5d3a21930e4a4cdb64a034ed1",
+        "bytes": 8798
+      },
+      {
+        "path": "learning/extended-curriculum/courses/FORM/SOURCES.md",
+        "sha256": "1848f07279339bdd0324d6c2f39f537ad341ca7153ed08e649abe3275973a660",
+        "bytes": 2131
+      },
+      {
+        "path": "learning/extended-curriculum/courses/GAME/PLAN.md",
+        "sha256": "0cd807f8adfe3df32ad7f0477edc07b54ece1643e63e06a728c85b191e1f478b",
+        "bytes": 5543
+      },
+      {
+        "path": "learning/extended-curriculum/courses/GAME/SOURCES.md",
+        "sha256": "5d5371a06cd31d72e39b8d08549353714e26e0c95969e72880326a89e4ee08aa",
+        "bytes": 1562
+      },
+      {
+        "path": "learning/extended-curriculum/courses/HSCI/PLAN.md",
+        "sha256": "41157054bf717e600ea405a7543f2b610c36671a26b769d03eaaafea6ad3623c",
+        "bytes": 11615
+      },
+      {
+        "path": "learning/extended-curriculum/courses/HSCI/SOURCES.md",
+        "sha256": "7294b957f5a66aa7ed32a4bd3d84952f28da4d4fd6d31bc650018c5c7c8c62bf",
+        "bytes": 3318
+      },
+      {
+        "path": "learning/extended-curriculum/courses/INFO/PLAN.md",
+        "sha256": "2a9e7ceeb73628634453c1ed466c559899a9d6a8e3261ff82edb9194e644a2ca",
+        "bytes": 8848
+      },
+      {
+        "path": "learning/extended-curriculum/courses/INFO/SOURCES.md",
+        "sha256": "e7e276a59ce1937b57e9d5fbc60e644cacb9b74204a1ac3ee19fa458faeb627d",
+        "bytes": 2134
+      },
+      {
+        "path": "learning/extended-curriculum/courses/LAW/PLAN.md",
+        "sha256": "a4685ea3c00478fbd12011af3a46f67a5709049b664775457286f39a290bc548",
+        "bytes": 10646
+      },
+      {
+        "path": "learning/extended-curriculum/courses/LAW/SOURCES.md",
+        "sha256": "97586543c746f7518d738a5e86e5c19bf897450ec286c915819c0f419686addd",
+        "bytes": 3731
+      },
+      {
+        "path": "learning/extended-curriculum/courses/LING/PLAN.md",
+        "sha256": "8175bff93144c17511e79e3259b4728e99db5e5577b03b7651b0a4a26ee3d0af",
+        "bytes": 11355
+      },
+      {
+        "path": "learning/extended-curriculum/courses/LING/SOURCES.md",
+        "sha256": "35f6574970a8ab57b5c8b9dc516811c329ce157336462a65a6e78d820716887c",
+        "bytes": 3083
+      },
+      {
+        "path": "learning/extended-curriculum/courses/MEDIA/PLAN.md",
+        "sha256": "b6ce51b8d054ceffa360085b0a02704b2125c0df706475bdcb6cad0eb2bcfcc3",
+        "bytes": 9601
+      },
+      {
+        "path": "learning/extended-curriculum/courses/MEDIA/SOURCES.md",
+        "sha256": "3b31b91971463ea238ea313e024bb002a2a5e7ea042175f2c195d35ee4d5505b",
+        "bytes": 2196
+      },
+      {
+        "path": "learning/extended-curriculum/courses/MENT/PLAN.md",
+        "sha256": "4b06fd92a4c9da7dd5ce0a4b2dbad23717ec558ca80cc32c135f347acb71e2d4",
+        "bytes": 5716
+      },
+      {
+        "path": "learning/extended-curriculum/courses/MENT/SOURCES.md",
+        "sha256": "017405078929e34c545d657d7d6817a170685746c4fcaf2306630defec156d61",
+        "bytes": 1972
+      },
+      {
+        "path": "learning/extended-curriculum/courses/MIND/PLAN.md",
+        "sha256": "9cea3b45918feb77d20cd011e9ef6ecbd4fc48745b4a2343f92b40482dcdb6c0",
+        "bytes": 11833
+      },
+      {
+        "path": "learning/extended-curriculum/courses/MIND/SOURCES.md",
+        "sha256": "fafa52a558467cdd0e5fb63fdf099e7ad48afc1a7774cb296d3a3cb4c541a56a",
+        "bytes": 2929
+      },
+      {
+        "path": "learning/extended-curriculum/courses/NEG/PLAN.md",
+        "sha256": "5eba6ea1ca42e15fec1c7d8f326ec407244ac3a1284122e2ede882f691586e68",
+        "bytes": 9450
+      },
+      {
+        "path": "learning/extended-curriculum/courses/NEG/SOURCES.md",
+        "sha256": "a017f3b2b5e9b8ec93634df8ed21501c6a6e23dc650330cf9f3cedd0aea085f3",
+        "bytes": 1836
+      },
+      {
+        "path": "learning/extended-curriculum/courses/NEURO/PLAN.md",
+        "sha256": "dedb1e1e067f5d7a4eee01284003bcdc2893f412796b5d2bec5aa1a740db0417",
+        "bytes": 12577
+      },
+      {
+        "path": "learning/extended-curriculum/courses/NEURO/SOURCES.md",
+        "sha256": "144b0f9bda18f8ed35834a1a7828a568180b36e01f506c2ec364055f00c63af8",
+        "bytes": 3345
+      },
+      {
+        "path": "learning/extended-curriculum/courses/PAR/PLAN.md",
+        "sha256": "a07fb0eda01d2052563944d0cdb8e0f69dae9f658c327cc6b302fc8d79db60f8",
+        "bytes": 8489
+      },
+      {
+        "path": "learning/extended-curriculum/courses/PAR/SOURCES.md",
+        "sha256": "1c8a3c7e433b1980fddcc656ee540be7b9e506ffe36f3e11641e999d5b48ff44",
+        "bytes": 2544
+      },
+      {
+        "path": "learning/extended-curriculum/courses/PHSCI/PLAN.md",
+        "sha256": "8213ba50ef63c31ec78efe99949c2039c492479fa90b9ad714e007a803948e78",
+        "bytes": 11361
+      },
+      {
+        "path": "learning/extended-curriculum/courses/PHSCI/SOURCES.md",
+        "sha256": "fb4b258df1e548c70262c09004e1abebbea94d3fdf72d58558df23f256eccaaa",
+        "bytes": 2941
+      },
+      {
+        "path": "learning/extended-curriculum/courses/PHYS/PLAN.md",
+        "sha256": "2fec4ac2674718a41f5673738b0a32580c284a788e03236cf31676ef5d9648ff",
+        "bytes": 9374
+      },
+      {
+        "path": "learning/extended-curriculum/courses/PHYS/SOURCES.md",
+        "sha256": "b204f547e890e8d0133505d3ebf19fbcd2663cca8a66945a70c85e091c94510f",
+        "bytes": 1673
+      },
+      {
+        "path": "learning/extended-curriculum/courses/PLT/PLAN.md",
+        "sha256": "3b488b2b9ca241e1e8de4607cbcff6ae94ea0496dab3d40d18e4cf336a1d5917",
+        "bytes": 8809
+      },
+      {
+        "path": "learning/extended-curriculum/courses/PLT/SOURCES.md",
+        "sha256": "1de0f7286013a4057a375ccaa799df0e4dad90ba2b7c23e208c47a3bf2d0c25a",
+        "bytes": 2311
+      },
+      {
+        "path": "learning/extended-curriculum/courses/PRIV/PLAN.md",
+        "sha256": "ac8ea0a53de710d45e6cbabccde041e9094870e9e93d7b72f1438962fb58c01f",
+        "bytes": 9804
+      },
+      {
+        "path": "learning/extended-curriculum/courses/PRIV/SOURCES.md",
+        "sha256": "42159e03b4868d8532eae904976ac91606d8813658dd5a4dd7a2662578b5d243",
+        "bytes": 2262
+      },
+      {
+        "path": "learning/extended-curriculum/courses/PROB/PLAN.md",
+        "sha256": "1f1f5c3bed194f281e12ce1744c5c0befa39512aa6067f49c302de418c1523e1",
+        "bytes": 5379
+      },
+      {
+        "path": "learning/extended-curriculum/courses/PROB/SOURCES.md",
+        "sha256": "f79e510ef3f640f6c0e4df2913d3d74512893381d3ade5a7e7ccfb9b4697ac6f",
+        "bytes": 1645
+      },
+      {
+        "path": "learning/extended-curriculum/courses/RES/PLAN.md",
+        "sha256": "6c702230b6a8a03214fcc4a9a2236de3c3ba005f901ebcf56bcd2449b11c5ec1",
+        "bytes": 10808
+      },
+      {
+        "path": "learning/extended-curriculum/courses/RES/SOURCES.md",
+        "sha256": "46d7547f90739b225103cbf9706cac3aa1c686a709b899e7f7e0dffa79396443",
+        "bytes": 2205
+      },
+      {
+        "path": "learning/extended-curriculum/courses/REV/PLAN.md",
+        "sha256": "57206fc9c7e2c76d653e39c2918356162706bc2828c0581a33ee62cf8654bb83",
+        "bytes": 9312
+      },
+      {
+        "path": "learning/extended-curriculum/courses/REV/SOURCES.md",
+        "sha256": "58e5c60da0a09da1a27bcec7318bca6e183d0b575386ec3b843c00242f37106b",
+        "bytes": 2079
+      },
+      {
+        "path": "learning/extended-curriculum/courses/SLEEP/PLAN.md",
+        "sha256": "5ba782df84f038b19bf1d4f028aa29c4a0519b24bcec8a99cb2bee97bf2753a2",
+        "bytes": 9507
+      },
+      {
+        "path": "learning/extended-curriculum/courses/SLEEP/SOURCES.md",
+        "sha256": "da5d7913dc3d01b142b95ef76e5c0d6805700d72ef2ba516309d16ba49bfa5af",
+        "bytes": 2581
+      },
+      {
+        "path": "learning/extended-curriculum/courses/SOC/PLAN.md",
+        "sha256": "33afc5455261b509af83337ffe7cd6addb2f320e35bc630407908ea5bbbc9edd",
+        "bytes": 11357
+      },
+      {
+        "path": "learning/extended-curriculum/courses/SOC/SOURCES.md",
+        "sha256": "478ef9f5ad87bef1807153c7a0841c4b466902867ab55bb9ca8020de9a263b41",
+        "bytes": 2630
+      },
+      {
+        "path": "learning/extended-curriculum/courses/SOCPSY/PLAN.md",
+        "sha256": "67f75999a22d2702319e9f4bb2a654912d8207880ff098f48a01718ebd8b2ed3",
+        "bytes": 11678
+      },
+      {
+        "path": "learning/extended-curriculum/courses/SOCPSY/SOURCES.md",
+        "sha256": "5a46c6549d94e60291d6248aced92d7213946b06b36d09a8ffe738b2cf1b9deb",
+        "bytes": 2966
+      },
+      {
+        "path": "learning/extended-curriculum/courses/SYS/PLAN.md",
+        "sha256": "e7ff45ff115959edfeeda69852017d8a08514200b6e86ecce243ca5032432593",
+        "bytes": 6413
+      },
+      {
+        "path": "learning/extended-curriculum/courses/SYS/SOURCES.md",
+        "sha256": "74ceb2e65954f16cdbea5d8390e5c07cb536cfa9af7c8dad148d4cf093af514a",
+        "bytes": 1726
+      }
+    ],
+    "limitations": [
+      "34 PLAN+34 SOURCES-ийг агуулгаар уншсан; 288 бүтэн lesson хараахан байхгүй тул тэдний prose/runtime/mastery аудит хийсэн гэж хэлэхгүй.",
+      "36 cloud lesson, 9 module README, cloud README/ROADMAP/GLOSSARY-ийн text/code/examples/self-check-ийг уншсан. Том output-ийн тасарсан хэсгийг Nov11 дахин нээсэн; blank/border-only lines-ийг зарим output-д хассан.",
+      "Nov12 course files-ийн SHA256/одоогийн snippet-ийг дахин бүртгэсэн; extended master PLAN-д content-first policy paragraph нэмэгдсэн.",
+      "External comparisons нь дээрх яг нээсэн хүрээ; бүх linked textbook/paper/course-г мөр бүрээр шалгасан биш. LAW хүчинтэй бүтэн эхийн source gate хэвээр.",
+      "MIT behavioral calendar, NetApp SAN/NAS URL, AWS security whitepaper болон зарим хуучин URL fetch/access алдаатай; тэднийг verified source гэж ашиглаагүй. Nov12 pg_dump URL хоёр оролдлого timeout; fresh pg_restore/image/volume sources нээгдсэн.",
+      "Энэ audit-ийн үед VM/container/cluster/Terraform/DB runtime эсвэл learner performance хийгээгүй. Docker daemon unavailable нь proof-ийн хил; WSL/global setting/reset/install хийгээгүй.",
+      "Нэг хэвийн 8×2–3h нь planning pattern; түүнийг бүх intro defective, бүх салбарт degree хэрэгтэй, эсвэл 10h/week шууд шалтгаан гэж дүгнээгүй."
+    ]
+  },
+  "implementationUpdate": {
+    "date": "2026-11-12",
+    "courseKey": "04:CLOUD-03",
+    "status": "authored_static_verified_independently_reviewed_runtime_pending",
+    "changes": [
+      "PostgreSQL18 volume targets corrected in three snippets",
+      "Conceptual backend and superuser scope clarified",
+      "New bounded recreate/backup/fresh-volume-restore lesson, independent FK/backup-point case, rubric/sessions/sources",
+      "Module navigation linked to new lesson"
+    ],
+    "files": [
+      {
+        "path": "full-stack/virtual-systems-services/03-containers-docker/03-docker-basics.md",
+        "sha256": "51e10a95c59a56de38cef4f1b71532bcb3114ac3cb7c7bcbfe79017fc53922f8"
+      },
+      {
+        "path": "full-stack/virtual-systems-services/03-containers-docker/05-docker-compose.md",
+        "sha256": "76ff8bc6e369e6ec174a4976da638873fbf3eca1a8a81c08fccf8d81c90a462c"
+      },
+      {
+        "path": "full-stack/virtual-systems-services/03-containers-docker/06-persistence-recovery-lab.md",
+        "sha256": "baaa3a611cf50927877c54a0520df623392326ecbee384779fa3d1abce205307"
+      },
+      {
+        "path": "full-stack/virtual-systems-services/03-containers-docker/README.md",
+        "sha256": "ecc694332649006fdfe6fcb7be24e219d614eb87b1f7d68377f4ef0afca31a43"
+      }
+    ],
+    "checks": {
+      "powershellBlocksParsed": 10,
+      "powershellParserErrors": 0,
+      "composeConfigQuietExit": 0,
+      "localLessonLinksMissing": 0,
+      "auditUniqueCourseRecords": 43,
+      "auditEvidencePathAndLineBoundErrors": 0,
+      "lessonHeadingCompatibility": "Зорилго/Дүгнэлт/Дадлага present"
+    },
+    "notVerified": [
+      "Docker Server named pipe missing; PostgreSQL/container/dump/restore not run",
+      "Live/network authentication/production recovery/host-loss backup not proved",
+      "Obsidian catalog/overview/master count and build-state integration owned by root; not edited here",
+      "Shared curriculum validator code-fence link false positives reported to root; PowerShell code preserved."
+    ],
+    "remainingRequiredCloudCourses": [
+      "04:CLOUD-01",
+      "04:CLOUD-02",
+      "04:CLOUD-04",
+      "04:CLOUD-05",
+      "04:CLOUD-06",
+      "04:CLOUD-07",
+      "04:CLOUD-08"
+    ],
+    "independentReview": {
+      "date": "2026-11-12",
+      "reviewer": "audit_web_time",
+      "scope": "Full new 06 lab; 03/05 mount and scope changes; module navigation",
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "result": "No required changes",
+      "checks": "GUID/no published port, separate volumes, random file secret, scoped helper, binary-safe dump/cp, fresh target, transactional restore, content/constraint/identity, down without volumes",
+      "limits": "Read-only/source comparison; Docker/SQL/restore not run and AST/config not repeated by reviewer"
+    }
+  }
+}

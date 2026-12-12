@@ -1,0 +1,206 @@
+{
+  "schemaVersion": 1,
+  "course": "DEC",
+  "preparedDate": "2026-11-12",
+  "entries": [
+    {
+      "id": "DEC-01",
+      "title": "Шийдвэрийн объект",
+      "path": "lessons/DEC-01.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "SEP · Decision Theory",
+          "url": "https://plato.stanford.edu/entries/decision-theory/",
+          "section": "1 Preferences over prospects; 2 Utility measures; 3 Making real decisions; 5 Challenges"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Сонголт–нөхцөл–үр дүнгийн хүснэгт",
+      "independentTask": "Гадаа арга хэмжээ хийх эсвэл танхим захиалах зохиомол кейст хоёр өөр зорилго, гурван үйлдэл, давхардалгүй нөхцөлийн хүснэгт байгуул. Шийдвэрээс өмнө мэдэх хэрэгтэй мэдээллийг нэрлэ.",
+      "editorialReview": "parent_full_text_and_selected_independent_review",
+      "editorialReviewEvidence": [
+        "../../research-notes/finish-parent-review.md",
+        "../../research-notes/finish-cs-thinking-review.md"
+      ],
+      "reviewFinalizedDate": "2026-11-14"
+    },
+    {
+      "id": "DEC-02",
+      "title": "Эрсдэл ба тодорхойгүй байдал",
+      "path": "lessons/DEC-02.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "SEP · Decision Theory",
+          "url": "https://plato.stanford.edu/entries/decision-theory/",
+          "section": "1 Preferences over prospects; 2 Utility measures; 3 Making real decisions; 5 Challenges"
+        },
+        {
+          "name": "SEP · Bounded Rationality",
+          "url": "https://plato.stanford.edu/entries/bounded-rationality/",
+          "section": "1.5 Descriptions, Prescriptions, and Normative Standards; 2.1 Accuracy and Effort; 2.2 Satisficing"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Магадлалын эх ба uncertainty тэмдэглэл",
+      "independentTask": "Хоёр backup үйлчилгээний нэг нь 30 өдрийн өгөгдөлтэй, нөгөө нь шинээр нээгдсэн зохиомол кейст магадлалын эхийн бүртгэл ба гурван сценарийн шалгалтын санал гарга. Хэнийг найдвартай гэж шууд дүгнэхгүй.",
+      "editorialReview": "parent_full_text_and_selected_independent_review",
+      "editorialReviewEvidence": [
+        "../../research-notes/finish-parent-review.md",
+        "../../research-notes/finish-cs-thinking-review.md"
+      ],
+      "reviewFinalizedDate": "2026-11-14"
+    },
+    {
+      "id": "DEC-03",
+      "title": "Хүлээгдэж буй үр дүн, ашигт чанар",
+      "path": "lessons/DEC-03.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "SEP · Decision Theory",
+          "url": "https://plato.stanford.edu/entries/decision-theory/",
+          "section": "1 Preferences over prospects; 2 Utility measures; 3 Making real decisions; 5 Challenges"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Тооцоо, нэгж, эрсдэлийн хандлагын тайлбар",
+      "independentTask": "Ижил мөнгөн дундажтай ч эрсдэлийн тархалт өөр хоёр сонголт зохио. Дундаж, хамгийн муу тохиолдол, хүний үнэлэмжийн нэг боломжит загварыг харьцуул; бүх хүнд нэг сонголт зөв гэж дүгнэхгүй.",
+      "editorialReview": "parent_full_text_and_selected_independent_review",
+      "editorialReviewEvidence": [
+        "../../research-notes/finish-parent-review.md",
+        "../../research-notes/finish-cs-thinking-review.md"
+      ],
+      "reviewFinalizedDate": "2026-11-14"
+    },
+    {
+      "id": "DEC-04",
+      "title": "Мэдээллээр шинэчлэх",
+      "path": "lessons/DEC-04.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "SEP · Bayes Theorem",
+          "url": "https://plato.stanford.edu/entries/bayes-theorem/",
+          "section": "1 Conditional Probabilities and Bayes Theorem; 2 Special Forms"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Шинэчилсэн итгэл ба суурь давтамж",
+      "independentTask": "Тасралтын суурь давтамж 10/100 болсон ч анхааруулгын мэдрэг ба худал эерэг хувь ижил байх шинэ зохиомол 1000 тохиолдлын хүснэгт байгуул. Шинэчлэгдсэн итгэл яагаад өөрчлөгдсөнийг тайлбарла.",
+      "editorialReview": "parent_full_text_and_selected_independent_review",
+      "editorialReviewEvidence": [
+        "../../research-notes/finish-parent-review.md",
+        "../../research-notes/finish-cs-thinking-review.md"
+      ],
+      "reviewFinalizedDate": "2026-11-14"
+    },
+    {
+      "id": "DEC-05",
+      "title": "Мэдээллийн үнэ цэнэ",
+      "path": "lessons/DEC-05.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "SEP · Decision Theory",
+          "url": "https://plato.stanford.edu/entries/decision-theory/",
+          "section": "1 Preferences over prospects; 2 Utility measures; 3 Making real decisions; 5 Challenges"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Мэдээлэл цуглуулах эсэхийн үндэслэл",
+      "independentTask": "Алдаатай нөөц-хуулбарын шалгалтын 2×2 мэдээллийн хүснэгт ба шалгах төлбөр зохио. Мэдээгүй/мэдээтэй сонголтын хүлээгдсэн өртөг, худал дохио, хугацааны хязгаарыг нэг модонд харуул.",
+      "editorialReview": "parent_full_text_and_selected_independent_review",
+      "editorialReviewEvidence": [
+        "../../research-notes/finish-parent-review.md",
+        "../../research-notes/finish-cs-thinking-review.md"
+      ],
+      "reviewFinalizedDate": "2026-11-14"
+    },
+    {
+      "id": "DEC-06",
+      "title": "Мэдрэмж ба олон зорилго",
+      "path": "lessons/DEC-06.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "SEP · Decision Theory",
+          "url": "https://plato.stanford.edu/entries/decision-theory/",
+          "section": "1 Preferences over prospects; 2 Utility measures; 3 Making real decisions; 5 Challenges"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Threshold, trade-off, хязгаар",
+      "independentTask": "Хоёр нөөц-хуулбарын хувилбарт гурван зорилго, нэг зайлшгүй нөхцөл сонго. Нэг магадлалын хүрээ, нэг жингийн хүрээнд шийдвэр солигдох эсэхийг үзүүлж, аль баримт хамгийн хэрэгтэйг нэрлэ.",
+      "editorialReview": "parent_full_text_and_selected_independent_review",
+      "editorialReviewEvidence": [
+        "../../research-notes/finish-parent-review.md",
+        "../../research-notes/finish-cs-thinking-review.md"
+      ],
+      "reviewFinalizedDate": "2026-11-14"
+    },
+    {
+      "id": "DEC-07",
+      "title": "Хязгаартай бодох, шийдвэрийн бүртгэл",
+      "path": "lessons/DEC-07.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "SEP · Bounded Rationality",
+          "url": "https://plato.stanford.edu/entries/bounded-rationality/",
+          "section": "1.5 Descriptions, Prescriptions, and Normative Standards; 2.1 Accuracy and Effort; 2.2 Satisficing"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Огноотой боловч зохиомол шийдвэрийн тэмдэглэл",
+      "independentTask": "Цаг хязгаартай зохиомол төсөлд хангалттай сонголтын гурван зайлшгүй босго, хайлтаа зогсоох дүрэм, дахин үнэлэх нөхцөлтэй memo бич. Дараа нь азгүй боловч боломжит үр дүн өгвөл процесс ба үр дүнг тусад нь аудитла.",
+      "editorialReview": "parent_full_text_and_selected_independent_review",
+      "editorialReviewEvidence": [
+        "../../research-notes/finish-parent-review.md",
+        "../../research-notes/finish-cs-thinking-review.md"
+      ],
+      "reviewFinalizedDate": "2026-11-14"
+    },
+    {
+      "id": "DEC-08",
+      "title": "Бие даасан шийдвэр",
+      "path": "lessons/DEC-08.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "SEP · Decision Theory",
+          "url": "https://plato.stanford.edu/entries/decision-theory/",
+          "section": "1 Preferences over prospects; 2 Utility measures; 3 Making real decisions; 5 Challenges"
+        },
+        {
+          "name": "SEP · Bounded Rationality",
+          "url": "https://plato.stanford.edu/entries/bounded-rationality/",
+          "section": "1.5 Descriptions, Prescriptions, and Normative Standards; 2.1 Accuracy and Effort; 2.2 Satisficing"
+        },
+        {
+          "name": "SEP · Bayes Theorem",
+          "url": "https://plato.stanford.edu/entries/bayes-theorem/",
+          "section": "1 Conditional Probabilities and Bayes Theorem; 2 Special Forms"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Тооцоо, сонголт, өөрчлөгдөх нөхцөл, тайлбар",
+      "independentTask": "Зохиомол жижиг төслийн хоёр backup аргыг зорилго, нөхцөл, магадлалын эх, үр дүн/алдагдал, мэдрэмжийн босго, мэдээллийн өртөг, дахин харах дүрэмтэй memo болгон хамгаал. Үнэлэгч өгөгдөл сэргээх хугацаа эсвэл алдагдал тэсвэрлэх нөхцөлийг өөрчилнө; дүгнэлтээ дахин гарга.",
+      "editorialReview": "parent_full_text_and_selected_independent_review",
+      "editorialReviewEvidence": [
+        "../../research-notes/finish-parent-review.md",
+        "../../research-notes/finish-cs-thinking-review.md"
+      ],
+      "reviewFinalizedDate": "2026-11-14"
+    }
+  ]
+}

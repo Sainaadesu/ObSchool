@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-09",
+  "scope": "curriculum_plan_and_static_navigation_only",
+  "courses": 6,
+  "unique_unit_ids": 48,
+  "unit_specification_field_checks": 432,
+  "unit_source_references_checked": 92,
+  "local_file_and_heading_links_checked": 209,
+  "protected_existing_documents_compared": 360,
+  "changed_or_missing_protected_documents": [],
+  "coverage_original_requested_concepts": 37,
+  "coverage_id_targets_valid": true,
+  "time_budget_arithmetic": "passed",
+  "plan_status": "plan_ready",
+  "full_lessons_authored": 0,
+  "learner_mastery_assessed": false,
+  "runtime_or_full_example_calculations_performed": false,
+  "new_shelf_obsidian_live_visual_check": "not_performed",
+  "independent_reviews": {
+    "LC_ST_and_shared": "reviewed_by_cognition_learning_plans; issues fixed and rechecked",
+    "CP_LS": "reviewed_by_finance_english_plans; threshold wording fixed",
+    "FL_TC": "reviewed_by_logic_science_plans; passed"
+  },
+  "errors": []
+}

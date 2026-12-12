@@ -1,0 +1,207 @@
+{
+  "main": {
+    "id": "main-library",
+    "type": "split",
+    "children": [
+      {
+        "id": "a3b122328fab8f26",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "24dff88f0a2d5f6d",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "left-library",
+    "type": "split",
+    "children": [
+      {
+        "id": "left-tabs",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bookmarks-leaf",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          },
+          {
+            "id": "files-leaf",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "search-leaf",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "horizontal",
+    "width": 260
+  },
+  "right": {
+    "id": "10561cffc87b9830",
+    "type": "split",
+    "children": [
+      {
+        "id": "d171adf7e902e1a7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e694a7bb4854489f",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "b2ccc6689d77b7e2",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "e0f2d77b251447e7",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "b476bef1db82589e",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "files-leaf",
+  "lastOpenFiles": [
+    "Untitled.canvas",
+    "Library/01 Үндсэн ур чадвар.md",
+    "AI Course Library.md",
+    "learning/transferable-skills/LC/lessons/LC-04.md",
+    "learning/transferable-skills/LC/lessons/LC-03.md",
+    "learning/transferable-skills/shared-example-checks.json",
+    "learning/transferable-skills/CP/lessons/CP-04.md",
+    "learning/transferable-skills/CP/lessons/CP-03.md",
+    "learning/transferable-skills/CP/lessons/CP-02.md",
+    "learning/transferable-skills/CP/lessons/CP-01.md",
+    "learning/transferable-skills/CP/lessons",
+    "learning/transferable-skills/FL/lessons/FL-04.md",
+    "learning/transferable-skills/FL/lessons/FL-03.md",
+    "learning/transferable-skills/FL/lessons/FL-02.md",
+    "learning/transferable-skills/FL/lessons/FL-01.md",
+    "learning/transferable-skills/FL/lessons",
+    "learning/transferable-skills/CAPSTONE.md",
+    "learning/transferable-skills/examples/README.md",
+    "learning/transferable-skills/examples/capstone-data.csv",
+    "learning/transferable-skills/examples",
+    "learning/transferable-skills/ORIENTATION.md",
+    "learning/transferable-skills/LC/lessons/LC-02.md",
+    "learning/transferable-skills/LC/lessons/LC-01.md",
+    "learning/transferable-skills/LC/lessons",
+    "learning/transferable-skills/verification.json",
+    "learning/transferable-skills/BUILD_STATUS.md",
+    "learning/transferable-skills/manifest.json",
+    "learning/transferable-skills/README.md",
+    "learning/transferable-skills/COVERAGE.md",
+    "learning/transferable-skills/TC/SOURCES.md",
+    "learning/transferable-skills/TC/PLAN.md",
+    "learning/transferable-skills/TC",
+    "Library/05 Сэтгэлгээ ба амьдралын ур чадвар.md",
+    "learning/transferable-skills/LS/SOURCES.md",
+    "learning/transferable-skills/LS/PLAN.md",
+    "learning/transferable-skills/LS"
+  ]
+}

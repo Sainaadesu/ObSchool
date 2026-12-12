@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "course": "GAME",
+  "preparedDate": "2026-11-12",
+  "entries": [
+    {
+      "id": "GAME-01",
+      "title": "Харилцан хамаарал",
+      "path": "lessons/GAME-01.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "Yale ECON159 · Lecture1",
+          "url": "https://oyc.yale.edu/economics/econ-159/lecture-1",
+          "section": "Chapter4 Elements of a Game; Chapter5 Strictly Dominant versus Strictly Dominated Strategies; Chapter7 Prisoner's Dilemma"
+        },
+        {
+          "name": "Yale ECON159 · Lecture2",
+          "url": "https://oyc.yale.edu/economics/econ-159/lecture-2",
+          "section": "Chapters2–5 Formal Ingredients, Weakly Dominant Strategies, Rationality and Common Knowledge"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Үгээр тайлбарласан 2×2 хүснэгт",
+      "independentTask": "Хоёр баг серверийн хуваалцсан нөөцийг бага/их ашиглах дөрвөн үр дүнг зохио. Payoff-ийн утга, мэдээлэл, зэрэг эсвэл дараалсан сонголтын нөхцөлийг тайлбарла.",
+      "editorialReview": "parent_full_text_and_selected_independent_review",
+      "editorialReviewEvidence": [
+        "../../research-notes/finish-parent-review.md",
+        "../../research-notes/finish-cs-thinking-review.md"
+      ],
+      "reviewFinalizedDate": "2026-11-14"
+    },
+    {
+      "id": "GAME-02",
+      "title": "Давамгай үйлдэл, хамгийн сайн хариу",
+      "path": "lessons/GAME-02.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "Yale ECON159 · Lecture2",
+          "url": "https://oyc.yale.edu/economics/econ-159/lecture-2",
+          "section": "Chapters2–5 Formal Ingredients, Weakly Dominant Strategies, Rationality and Common Knowledge"
+        },
+        {
+          "name": "Yale ECON159 · Lecture3",
+          "url": "https://oyc.yale.edu/economics/econ-159/lecture-3",
+          "section": "Chapter4 Best Response"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Best response-ийн тэмдэглэгээ ба учир",
+      "independentTask": "Нэг тоглогч давамгай үйлдэлтэй, нөгөө нь нөхцөлөөс хамаарсан хамгийн сайн хариутай 2×2 тоглоом зохио. Дөрвөн харьцуулалт ба payoff-ийн утгыг бич.",
+      "editorialReview": "parent_full_text_and_selected_independent_review",
+      "editorialReviewEvidence": [
+        "../../research-notes/finish-parent-review.md",
+        "../../research-notes/finish-cs-thinking-review.md"
+      ],
+      "reviewFinalizedDate": "2026-11-14"
+    },
+    {
+      "id": "GAME-03",
+      "title": "Nash тэнцвэр",
+      "path": "lessons/GAME-03.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "Yale ECON159 · Lecture5",
+          "url": "https://oyc.yale.edu/economics/econ-159/lecture-5",
+          "section": "Chapters1–3 Nash Equilibrium definition, examples, relation to dominance"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Тэнцвэрийн шалгалт; хамтын сайн үр дүнгээс ялгаа",
+      "independentTask": "Хуваалцсан өрөөний цэвэрлэгээний тоглоом байгуул. Payoff-ийн нэгутгыг өөрчлөхөөс өмнө/дараах бүх Nash тэнцвэрийг олж, хамтын ашиг ба шударга байдлынасуултаас ялга.",
+      "editorialReview": "parent_full_text_and_selected_independent_review",
+      "editorialReviewEvidence": [
+        "../../research-notes/finish-parent-review.md",
+        "../../research-notes/finish-cs-thinking-review.md"
+      ],
+      "reviewFinalizedDate": "2026-11-14"
+    },
+    {
+      "id": "GAME-04",
+      "title": "Дараалсан сонголт",
+      "path": "lessons/GAME-04.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "Yale ECON159 · Lecture15",
+          "url": "https://oyc.yale.edu/economics/econ-159/lecture-15",
+          "section": "Chapters5–6 Games of Perfect Information and credible threats discussion"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Мод, мэдээлэл, итгэмжтэй амлалт",
+      "independentTask": "Хоёр шаттай багийн төсөлд 3 төгсгөлтэй мод зохио. Нэг үл итгэмжтэй сүрдүүлэг, түүнийг үнэмшилтэй болгох бодит payoff/үүргийн өөрчлөлтийг ялга; хуурч туршихгүй.",
+      "editorialReview": "parent_full_text_and_selected_independent_review",
+      "editorialReviewEvidence": [
+        "../../research-notes/finish-parent-review.md",
+        "../../research-notes/finish-cs-thinking-review.md"
+      ],
+      "reviewFinalizedDate": "2026-11-14"
+    },
+    {
+      "id": "GAME-05",
+      "title": "Холимог стратегийн эхлэл",
+      "path": "lessons/GAME-05.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "Yale ECON159 · Lecture9",
+          "url": "https://oyc.yale.edu/economics/econ-159/lecture-9",
+          "section": "Chapters1–4 Mixed Strategies: Definition, Examples and Nash equilibrium"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Магадлалын нийлбэр, expected payoff, indifference тайлбар",
+      "independentTask": "Тэнцвэрийн магадлал нь 0.5 биш 2×2 zero-sum тоглоом зохио. Хоёр тоглогчийн холимгийг бодож, магадлал 0–1 дотор, нийлбэр 1, цэвэр шилжилтээр давуугүй эсэхийг шалга. Нэгний өгөөж нөгөөгийн алдагдалтай тэнцүүг zero-sum гэв.",
+      "editorialReview": "parent_full_text_and_selected_independent_review",
+      "editorialReviewEvidence": [
+        "../../research-notes/finish-parent-review.md",
+        "../../research-notes/finish-cs-thinking-review.md"
+      ],
+      "reviewFinalizedDate": "2026-11-14"
+    },
+    {
+      "id": "GAME-06",
+      "title": "Давтагдах харилцаа",
+      "path": "lessons/GAME-06.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "Yale ECON159 · Lecture22",
+          "url": "https://oyc.yale.edu/economics/econ-159/lecture-22",
+          "section": "Chapters1–3 Grim trigger, repeated interaction and one-period punishment"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Хамтын ажиллагаа тогтох/алдагдах нөхцөл",
+      "independentTask": "Өөр өгөөжтэй давтагдах хамтын ажлын загвар зохио. Хамтрах/нэг удаа зөрчих нийт үнэ, үргэлжлэх ба ажиглах нөхцөл, алдаатай дохионы эсрэг нэг засварыг харьцуул.",
+      "editorialReview": "parent_full_text_and_selected_independent_review",
+      "editorialReviewEvidence": [
+        "../../research-notes/finish-parent-review.md",
+        "../../research-notes/finish-cs-thinking-review.md"
+      ],
+      "reviewFinalizedDate": "2026-11-14"
+    },
+    {
+      "id": "GAME-07",
+      "title": "Мэдээлэл, дохио, ажиглагдах үйлдэл",
+      "path": "lessons/GAME-07.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "Yale ECON159 · Lecture23",
+          "url": "https://oyc.yale.edu/economics/econ-159/lecture-23",
+          "section": "Asymmetric Information: Silence, Signaling and Suffering Education; signaling model transcript"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Таамаглалтай загвар, шалгах өгөгдлийн санал",
+      "independentTask": "Зохиомол ажил горилогч эсвэл програмын үйлчилгээний чанарын дохионы загвар байгуул. Хэн юу мэддэг, дохио өгөхөд аль төрөл ямар зардалтай, юуг бодитоор хэмжиж шалгахыг бич; хүний чадварыг ганц шинжээр шууд оноохгүй.",
+      "editorialReview": "parent_full_text_and_selected_independent_review",
+      "editorialReviewEvidence": [
+        "../../research-notes/finish-parent-review.md",
+        "../../research-notes/finish-cs-thinking-review.md"
+      ],
+      "reviewFinalizedDate": "2026-11-14"
+    },
+    {
+      "id": "GAME-08",
+      "title": "Өөр тоглоомын бүтээл",
+      "path": "lessons/GAME-08.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "Yale ECON159 · Lecture1",
+          "url": "https://oyc.yale.edu/economics/econ-159/lecture-1",
+          "section": "Chapter4 Elements of a Game; Chapter5 Strictly Dominant versus Strictly Dominated Strategies; Chapter7 Prisoner's Dilemma"
+        },
+        {
+          "name": "Yale ECON159 · Lecture3",
+          "url": "https://oyc.yale.edu/economics/econ-159/lecture-3",
+          "section": "Chapter4 Best Response"
+        },
+        {
+          "name": "Yale ECON159 · Lecture5",
+          "url": "https://oyc.yale.edu/economics/econ-159/lecture-5",
+          "section": "Chapters1–3 Nash Equilibrium definition, examples, relation to dominance"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Загвар, шийдэл, өөрчилсөн өгөөжийн шинэ хариу, хязгаар",
+      "independentTask": "Хуваалцсан нөөц эсвэл багийн ажлын шинэ кейст хоёр дүрмийн хувилбар бүтээ. Суурь хүснэгтэд хоёул бага ашиглавал (3,3), нэг нь их ашиглавал тэр 4, нөгөө нь 0; хоёул их ашиглавал (1,1) гэе. Нэг хувилбарт хэт хэрэглээний өртөг, нөгөөд нь хамтын урамшуулал нэм. Суурь/шинэ хүснэгт, хамгийн сайн хариу, тэнцвэр, зардал/гуравдагч талын нөлөө, хэрэгжүүлэх баримтын хязгаарыг хамгаал. Үнэлэгч нэг өгөөж эсвэл мэдээллийн нөхцөлийг солиход шинэчил.",
+      "editorialReview": "parent_full_text_and_selected_independent_review",
+      "editorialReviewEvidence": [
+        "../../research-notes/finish-parent-review.md",
+        "../../research-notes/finish-cs-thinking-review.md"
+      ],
+      "reviewFinalizedDate": "2026-11-14"
+    }
+  ]
+}

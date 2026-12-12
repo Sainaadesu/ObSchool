@@ -1,0 +1,9 @@
+* { box-sizing: border-box; }
+body { margin: 0; font: 1.1rem/1.6 system-ui; background: #f7f4eb; color: #172524; }
+main { width: min(42rem, 100%); margin-inline: auto; padding: 1.5rem; }
+form { display: grid; gap: .6rem; }
+input, button { min-height: 2.8rem; padding: .5rem; font: inherit; max-width: 100%; }
+button { cursor: pointer; }
+:focus-visible { outline: 3px solid #005a98; outline-offset: 3px; }
+li { overflow-wrap: anywhere; }
+@media (min-width: 40rem) { main { padding-block: 3rem; } }

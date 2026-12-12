@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-11",
+  "scope": "AI instructions and documentation links only",
+  "documents": [
+    "AGENTS.md",
+    "Library/AI_WORKSPACE_GUIDE.md",
+    "Library/OBSIDIAN_AI_RUNBOOK.md",
+    "Library/System/README.md",
+    "Library/Ашиглах заавар.md",
+    "AI Course Library.md"
+  ],
+  "localLinksChecked": 51,
+  "linkErrors": [],
+  "protectedFilesChecked": 343,
+  "protectedFilesChanged": [],
+  "documentedReadOnlyCommand": {
+    "exitCode": 0,
+    "output": "{ lessons: 325, activeId: 'C00-01', records: 0, sessions: 0 }"
+  },
+  "runtimeTests": "Not rerun: executable modules and configuration unchanged.",
+  "nativeApp": "Not operated: documentation-only change.",
+  "review": {
+    "status": "approved",
+    "scope": "Independent read-only review against actual code, configuration and catalog",
+    "mustFixIssues": 0
+  }
+}

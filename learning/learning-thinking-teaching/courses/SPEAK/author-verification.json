@@ -1,0 +1,23 @@
+{
+  "lessons": 10,
+  "support_files": 5,
+  "local_links_checked": 64,
+  "identity_and_source_sections": true,
+  "native_runtime_or_learner_mastery": false,
+  "files_sha256": {
+    "CHECKPOINT.md": "4b66b6351151f51d22c9af82ee5a639db3d44269d01aa3bfd4bff68f8f29dd8e",
+    "README.md": "7b6cdf065cdf289d89716183a1c0bc620a9d03d5708aecabc23618b1ae270620",
+    "SESSIONS.md": "ea01745526c0811944be4b29e222735eb7b3beebc673c0e864e72c8b65b40616",
+    "SOURCES.md": "d029091f230b9cf4af1f2fe936daf857acb2a169c5349ea216a508852e5b0630",
+    "lessons/SPEAK-01.md": "2a641a36e047545959430e2e4a18137a2b6d3566467001c6cee9e99b65ac0688",
+    "lessons/SPEAK-02.md": "1495b055bce855c54861c1076a0b42627c6d95b3eb6c5c448c7d17c8b94ad015",
+    "lessons/SPEAK-03.md": "12ce1ef1f9275dcfa1eb37ee60cb8726a999a7e7fd4402660bb6e756d9e5671d",
+    "lessons/SPEAK-04.md": "627283bded28a6c698fdf49ec66636d010e63b90a54c50be27cd664db209b48e",
+    "lessons/SPEAK-05.md": "d60d018221bca4c654bb6086c6e5744b26cd54187963ec24165cb2e862f89338",
+    "lessons/SPEAK-06.md": "88f6aa8e12f1d9438d34a37f019687f542be2935cc8609c8356f6b5c693b287f",
+    "lessons/SPEAK-07.md": "a37405de0125465f854db47d4af5e26c15d3471ad590c76938553edb9383edb0",
+    "lessons/SPEAK-08.md": "3de7236d288b62c31a2d2f9390e74fd605037de190cbfb5d427f8bbfd228c6a3",
+    "lessons/SPEAK-09.md": "beca18be8128d566bd0787e57829a3d5b0173807160876928365a1a5703c1536",
+    "lessons/SPEAK-10.md": "7266e73fe3223c2de567b0d6b561eeb7b295ce00dd6c1ca7b1d1bc57d5013917"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "lessons": 8,
+  "support_files": 5,
+  "local_links_checked": 54,
+  "identity_and_source_sections": true,
+  "native_runtime_or_learner_mastery": false,
+  "files_sha256": {
+    "CHECKPOINT.md": "c85d72899041c0d1d2da47d0dae8a15b215c2c08e8801aac1734e779b4fe1039",
+    "README.md": "8fe51ea602ae689572dca4768d1a610d13939321e3fae3780a5a4a55fdf2b9ad",
+    "SESSIONS.md": "10bd9d56b090dc8a0d6bee51ff1d5d18dbed96e80766fc67b898e2495ae9c910",
+    "SOURCES.md": "870b0a8846eb09b60b1c8ac3fc05225e6c08ea39d979d995a5cbc4454249a22d",
+    "lessons/EXPL-01.md": "ee6deaa37891a5e0714b730cebcc40d8637188d00c443ae3faa1a76f6bc21c9a",
+    "lessons/EXPL-02.md": "4da21c16ac420dd41e1dd3368901641691ef66f890731d22c3d2ab78f67751ff",
+    "lessons/EXPL-03.md": "0d4dbdd256aa877c08cc693a17cee8f19d2c1aba198fee3a43bee129fbf26020",
+    "lessons/EXPL-04.md": "8e8f28f3f0356b00128edfdae56a8bb604f72ce60c442b1a43080d54fc10c083",
+    "lessons/EXPL-05.md": "d4cf0db582e90c74c43ddd667b8076fb64d4cc0ad1ad071f8b72cb4ace90ec3f",
+    "lessons/EXPL-06.md": "7d1660f0581c6cb3e2bb4d3f55b1efdfa1bab7822596e5b4e0f5442e5091cf21",
+    "lessons/EXPL-07.md": "6e17492118144d064dfea7a82f7d5fdc0bc9b0b6a5784a47190a0bf4e756653d",
+    "lessons/EXPL-08.md": "d97e7de50d0365546dce1162dc564853695f659fbf59e00c0a26e2e34adc544c"
+  }
+}

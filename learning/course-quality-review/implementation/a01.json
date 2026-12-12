@@ -1,0 +1,161 @@
+{
+  "date": "2026-11-12",
+  "courseKey": "01:A01",
+  "status": "authored_and_runtime_verified_pending_independent_review_and_root_integration",
+  "repair": "Deterministic schedule to real two-connection PostgreSQL transaction/receipt/whole-transaction retry bridge",
+  "newLesson": "learning/lessons/A01/A01-04.md",
+  "newLessonTitle": "Хоёр бодит connection дээр transaction, receipt, retry-г мөрдөх",
+  "prerequisite": [
+    "A01-02",
+    "C05 transaction/parameter/constraint",
+    "C08 request/failure"
+  ],
+  "contentFirstPlan": [
+    "Start with one remaining seat and two operators; distinguish invariant from nonnegative remaining.",
+    "Introduce actual connections/PIDs vs shared cursors and a bounded barrier after concrete schedule.",
+    "Force wrong read/read/write/write on real PG, then atomic conditional update and same-transaction durable scoped receipt.",
+    "Test same-key replay/payload conflict/user-tenant scope/rollback after seat update/old sold-out receipt.",
+    "Force real serializable40001 and deadlock40P01; retry complete callback on fresh connection with bounded attempts.",
+    "Guided prediction, unsolved own-domain variant and two-resource transfer; no time/unit ceiling."
+  ],
+  "tdd": [
+    {
+      "stage": "RED",
+      "command": "C08 .venv python -m unittest discover -s learning/examples/A01/quality-bridge -p test_booking_db.py",
+      "result": "ModuleNotFoundError booking_db before implementation"
+    },
+    {
+      "stage": "GREEN",
+      "result": "5 original unit tests passed after minimal implementation"
+    },
+    {
+      "stage": "RED",
+      "result": "Expanded deterministic two-open-connection good_race tests failed missing good_race import before implementation"
+    },
+    {
+      "stage": "GREEN",
+      "result": "Latest full own-cluster run14 tests passed;6 unit +8 real PostgreSQL tests"
+    }
+  ],
+  "runtime": {
+    "python": "3.14.3",
+    "psycopg": "3.3.8",
+    "postgres": "18.6",
+    "coverage": "7.17.2",
+    "command": "learning/examples/C08/.venv/Scripts/python.exe -X utf8 learning/examples/A01/quality-bridge/qa_cluster.py",
+    "testExit": 0,
+    "testsPassed": 14,
+    "mainServiceUsed": false,
+    "ownFreshScramCluster": true,
+    "limitedRole": true,
+    "port": 55457,
+    "portFreeAfterRun": true,
+    "postmasterPidFilesAfterRun": 0,
+    "bootstrapPasswordFilesAfterRun": 0,
+    "serverStopped": true,
+    "rawReport": "learning/examples/A01/quality-bridge/qa-result.json"
+  },
+  "coverage": {
+    "source": [
+      "booking_db.py",
+      "lab_scenarios.py"
+    ],
+    "totals": {
+      "covered_lines": 137,
+      "num_statements": 137,
+      "percent_covered": 99.40119760479043,
+      "percent_covered_display": "99",
+      "missing_lines": 0,
+      "excluded_lines": 0,
+      "percent_statements_covered": 100.0,
+      "percent_statements_covered_display": "100",
+      "num_branches": 30,
+      "num_partial_branches": 1,
+      "covered_branches": 29,
+      "missing_branches": 1,
+      "percent_branches_covered": 96.66666666666667,
+      "percent_branches_covered_display": "97"
+    },
+    "scopeExclusions": [
+      "test modules",
+      "administrative qa_cluster.py bootstrap",
+      "SQL text",
+      "third-party and standard-library code"
+    ],
+    "note": "All teaching app and forced-schedule executable source included; SQL behavior covered by real integration. coverage.py statement lines and branches measured; separate function-call metric not claimed."
+  },
+  "actualCases": [
+    "Bad: two backend PIDs, both read1; remaining0 confirmations2",
+    "Good: two begun connections before claim; exactly one confirmed and one sold_out",
+    "Same key: equal receipt and one row/effect; later fresh-connection replay",
+    "Different event/quantity with same scoped key conflicts",
+    "User/tenant scopes independent",
+    "Quantity0/4/bool rejected; exact2 succeeds; too many3 sold_out receipt stable after stock changes",
+    "Injected trigger error after seat update rolls seat and receipt back",
+    "Real40001 retries read/write on fresh PID, counter final2",
+    "Real40P01 victim retries complete transaction, counters final[2,2]"
+  ],
+  "freshSources": [
+    {
+      "url": "https://www.postgresql.org/docs/18/transaction-iso.html",
+      "checked": "2026-11-12"
+    },
+    {
+      "url": "https://www.postgresql.org/docs/18/mvcc-serialization-failure-handling.html",
+      "checked": "2026-11-12"
+    },
+    {
+      "url": "https://www.postgresql.org/docs/18/explicit-locking.html#LOCKING-DEADLOCKS",
+      "checked": "2026-11-12"
+    },
+    {
+      "url": "https://www.postgresql.org/docs/18/sql-insert.html#SQL-ON-CONFLICT",
+      "checked": "2026-11-12"
+    },
+    {
+      "url": "https://www.psycopg.org/psycopg3/docs/basic/transactions.html#transaction-contexts",
+      "checked": "2026-11-12"
+    },
+    {
+      "url": "https://www.psycopg.org/psycopg3/docs/advanced/async.html#concurrent-operations",
+      "checked": "2026-11-12"
+    },
+    {
+      "url": "https://www.postgresql.org/docs/18/app-initdb.html",
+      "checked": "2026-11-12"
+    }
+  ],
+  "sourceVersionsNote": "Pinned PG18 docs; installed18.6 separately measured. Psycopg rolling docs labeled3.3.9/dev, installed3.3.8 separately measured.",
+  "linkCheck": {
+    "markdownFiles": 2,
+    "missingFiles": [],
+    "expectedPendingHeading": "SESSIONS.md#a01-04 needs root integration"
+  },
+  "hashes": {
+    "learning/lessons/A01/A01-04.md": "d8f22692f36da2b204e8eb60ce75cb0ffdf467335bbbb80d02f01a953fb58be3",
+    "learning/examples/A01/quality-bridge/001_fixture.sql": "ee22922f270f572829d0e4912b2c98e4e581d355c2ff4fbb2d675db5ccc6b1c7",
+    "learning/examples/A01/quality-bridge/booking_db.py": "558402269721da3cbdadbdcc99bab2c4c6c6b6c0c1a1f402d653788d299d1621",
+    "learning/examples/A01/quality-bridge/lab_scenarios.py": "630ec94a3ae13880dc08c2d83e05b6c2a81abbee03f0f5b2ba704b0861759c76",
+    "learning/examples/A01/quality-bridge/qa_cluster.py": "ec234ad852dc81c85714cf9cf1dfe9adc8113d9ef2ad84288f862e06e072f0da",
+    "learning/examples/A01/quality-bridge/README.md": "85615d2c4320cd931acac3409ff415035dd57d3017b58257bca30f736d78566b",
+    "learning/examples/A01/quality-bridge/test_booking_db.py": "bf1d7dcc9ffa271558f06218b2f41a82d26448e7e8cdfa7e67fabf1da8385a76",
+    "learning/examples/A01/quality-bridge/test_postgres.py": "73b4791e33303a9991eaf084c8c4f75809118b0e04f832302dfff7e9688fd071"
+  },
+  "independentReview": {
+    "status": "pending_root"
+  },
+  "rootIntegrationPending": [
+    "manifest supplemental_units/entry",
+    "INDEX/SESSIONS/CHECKPOINT/ROADMAP/SOURCES/BUILD_STATUS",
+    "catalog two representations/course overview/shelf"
+  ],
+  "protectedFiles": "No edits to master docs/catalog/sessions/checkpoint/PROGRESS/personal READING/practice/main PG service.",
+  "limits": [
+    "Synthetic teacher fixture, no student attempt or mastery",
+    "No HTTP authentication/authorization; tenant/user are preauthenticated synthetic values",
+    "No real network packet drop; successful response discard then new-connection replay models recovery",
+    "No process kill/restart, replica/failover, high-load fairness, offsite restore or public deployment",
+    "Receipt retention automatic expiry not implemented; sold-out receipt remains prior decision; production key lifecycle must be specified",
+    "DB user owns only new training DB; manual arbitrary SQL can violate pending-row application rule"
+  ]
+}

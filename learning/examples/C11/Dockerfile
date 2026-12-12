@@ -1,0 +1,7 @@
+FROM python:3.14.3-slim
+WORKDIR /app
+COPY health.py /app/health.py
+USER 10001:10001
+ENV COURSE_HOST=0.0.0.0 COURSE_PORT=8181 PYTHONUNBUFFERED=1
+EXPOSE 8181
+CMD ["python", "health.py"]

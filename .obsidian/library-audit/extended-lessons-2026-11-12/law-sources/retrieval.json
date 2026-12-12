@@ -1,0 +1,32 @@
+[
+  {
+    "id": "299",
+    "url": "https://legalinfo.mn/mn/detail?lawId=299",
+    "status": 200,
+    "title": "ИРГЭНИЙ ХУУЛЬ",
+    "characters": 464403,
+    "sha256": "1bd55673c36dbeefcc14c1f2d5beacb1a937fdbfa5880e8762f63802341829ed",
+    "retrieved": "2026-11-12",
+    "plainPath": ".obsidian/library-audit/extended-lessons-2026-11-12/law-sources/299.txt"
+  },
+  {
+    "id": "551",
+    "url": "https://legalinfo.mn/mn/detail?lawId=551",
+    "status": 200,
+    "title": "ХЭРЭГЛЭГЧИЙН ЭРХИЙГ ХАМГААЛАХ ТУХАЙ ХУУЛЬ",
+    "characters": 22237,
+    "sha256": "a37ac5b7b5e69c63a046da7fd6e3b0809fddcab9327f43f5740829279d48c64e",
+    "retrieved": "2026-11-12",
+    "plainPath": ".obsidian/library-audit/extended-lessons-2026-11-12/law-sources/551.txt"
+  },
+  {
+    "id": "16390288615991",
+    "url": "https://legalinfo.mn/mn/detail?lawId=16390288615991",
+    "status": 200,
+    "title": "ХҮНИЙ ХУВИЙН МЭДЭЭЛЭЛ ХАМГААЛАХ ТУХАЙ",
+    "characters": 36442,
+    "sha256": "b665750d52637802cf817e0e48a35c799a9ba2e091577e77d51509476d0e2635",
+    "retrieved": "2026-11-12",
+    "plainPath": ".obsidian/library-audit/extended-lessons-2026-11-12/law-sources/16390288615991.txt"
+  }
+]

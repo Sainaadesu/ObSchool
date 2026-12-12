@@ -1,0 +1,72 @@
+{
+  "levels": {
+    "name": "OpenStax · Introduction to Sociology 3e",
+    "url": "https://openstax.org/books/introduction-sociology-3e/pages/1-1-what-is-sociology",
+    "section": "1.1 What Are Society and Culture?; Studying Patterns: How Sociologists View Society"
+  },
+  "methods": {
+    "name": "OpenStax · Introduction to Sociology 3e",
+    "url": "https://openstax.org/books/introduction-sociology-3e/pages/2-2-research-methods",
+    "section": "2.2 Surveys; Field Research; Secondary Data Analysis; population and sample"
+  },
+  "ethics": {
+    "name": "OpenStax · Introduction to Sociology 3e",
+    "url": "https://openstax.org/books/introduction-sociology-3e/pages/2-3-ethical-concerns",
+    "section": "2.3 Ethical Concerns: privacy, dignity, confidentiality, informed consent, integrity"
+  },
+  "culture": {
+    "name": "OpenStax · Introduction to Sociology 3e",
+    "url": "https://openstax.org/books/introduction-sociology-3e/pages/3-2-elements-of-culture",
+    "section": "3.2 Values and Beliefs; Norms; sanctions and formal/informal norms"
+  },
+  "self": {
+    "name": "OpenStax · Introduction to Sociology 3e",
+    "url": "https://openstax.org/books/introduction-sociology-3e/pages/5-1-theories-of-self-development",
+    "section": "5.1 Sociological Theories of Self-Development: Cooley and Mead; social interaction"
+  },
+  "roles": {
+    "name": "OpenStax · Introduction to Sociology 3e",
+    "url": "https://openstax.org/books/introduction-sociology-3e/pages/4-3-social-constructions-of-reality",
+    "section": "4.3 Roles and Status; habitualization and institutionalization"
+  },
+  "institutions": {
+    "name": "SEP · Social Institutions",
+    "url": "https://plato.stanford.edu/entries/social-institutions/",
+    "section": "Introduction; 1 Social Institutions: an Overview; roles, norms, social practices; substantive revision 2025-10-22"
+  },
+  "organizations": {
+    "name": "OpenStax · Introduction to Sociology 3e",
+    "url": "https://openstax.org/books/introduction-sociology-3e/pages/6-3-formal-organizations",
+    "section": "6.3 The Structure of Bureaucracies: hierarchy, division of labor, explicit rules, impersonality"
+  },
+  "strata": {
+    "name": "OpenStax · Introduction to Sociology 3e",
+    "url": "https://openstax.org/books/introduction-sociology-3e/pages/9-1-what-is-social-stratification",
+    "section": "9.1 social stratification, socioeconomic status, societal patterns, open/closed systems"
+  },
+  "marx": {
+    "name": "Open Yale Courses · SOCY151 lecture9",
+    "url": "https://oyc.yale.edu/sociology/socy-151/lecture-9",
+    "section": "Overview; Chapter5 The Paris Manuscripts and the Theory of Alienation; material conditions distinguished from ideas alone"
+  },
+  "weber": {
+    "name": "Open Yale Courses · SOCY151 lecture18",
+    "url": "https://oyc.yale.edu/sociology/socy-151/lecture-18",
+    "section": "Chapters1–3: power/domination, three types of authority, basis of legitimacy"
+  },
+  "durkheim": {
+    "name": "Open Yale Courses · SOCY151 lecture22",
+    "url": "https://oyc.yale.edu/sociology/socy-151/lecture-22",
+    "section": "Overview; Chapters2/4 The Division of Labor; mechanical/organic solidarity"
+  },
+  "technology": {
+    "name": "OpenStax · Introduction to Sociology 3e",
+    "url": "https://openstax.org/books/introduction-sociology-3e/pages/8-2-media-and-technology-in-society",
+    "section": "8.2 introduction; Types of Media and Technology; New Media and Online Environments"
+  },
+  "movements": {
+    "name": "OpenStax · Introduction to Sociology 3e",
+    "url": "https://openstax.org/books/introduction-sociology-3e/pages/21-2-social-movements",
+    "section": "21.2 Theoretical Perspectives on Social Movements: resource mobilization and framing"
+  }
+}

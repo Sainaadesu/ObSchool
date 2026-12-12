@@ -1,0 +1,742 @@
+{
+  "date": "2026-11-14",
+  "status": "passed",
+  "planned": {
+    "SDL": 8,
+    "READ": 8,
+    "THINK": 8,
+    "WORK": 8,
+    "TEACH": 12,
+    "EXPL": 8,
+    "SPEAK": 10,
+    "AIP": 18
+  },
+  "plannedTotal": 80,
+  "actualLessons": 80,
+  "catalogCount": 709,
+  "overviewCount": 103,
+  "oldEntriesPreserved": true,
+  "oldOverviewsPreserved": true,
+  "protectedUnchanged": {
+    "PROGRESS.md": true,
+    "Library/Personal/READING.md": true
+  },
+  "markdownFilesChecked": 224,
+  "localMarkdownLinks": 815,
+  "anchorLinks": 33,
+  "wikiLinks": 924,
+  "lessons": [
+    {
+      "id": "SDL-01",
+      "path": "learning/learning-thinking-teaching/courses/SDL/lessons/SDL-01.md",
+      "bytes": 8890,
+      "sha256": "eea98c3d25c7e30ee38f885e09f03a2d94bb92dd5069e136aa5f3b412c120d91"
+    },
+    {
+      "id": "SDL-02",
+      "path": "learning/learning-thinking-teaching/courses/SDL/lessons/SDL-02.md",
+      "bytes": 8562,
+      "sha256": "3ae97450946fd410f9364653c400d3536b3377add3b0a25e7f386f66acae88bb"
+    },
+    {
+      "id": "SDL-03",
+      "path": "learning/learning-thinking-teaching/courses/SDL/lessons/SDL-03.md",
+      "bytes": 8500,
+      "sha256": "16638b9bcc473656ae91814207df2bb9466105e03a0f0ad0cbb322df1566e824"
+    },
+    {
+      "id": "SDL-04",
+      "path": "learning/learning-thinking-teaching/courses/SDL/lessons/SDL-04.md",
+      "bytes": 8370,
+      "sha256": "79c14eeef86c5291be29e2619176af69d8136021375aa6c133964b03317ffbca"
+    },
+    {
+      "id": "SDL-05",
+      "path": "learning/learning-thinking-teaching/courses/SDL/lessons/SDL-05.md",
+      "bytes": 7765,
+      "sha256": "767081b2fde5271719aaa6ad6fb8ec005ead951d395e970fe9042a36796f6a4d"
+    },
+    {
+      "id": "SDL-06",
+      "path": "learning/learning-thinking-teaching/courses/SDL/lessons/SDL-06.md",
+      "bytes": 7472,
+      "sha256": "e49ab6eec37bb568fe616d8dc8418cc32aae661e62a302b38c1406a41f8ee1db"
+    },
+    {
+      "id": "SDL-07",
+      "path": "learning/learning-thinking-teaching/courses/SDL/lessons/SDL-07.md",
+      "bytes": 8146,
+      "sha256": "c413d90dd1361bdf812176670629d27f75a607439063f399146c9821de5c2974"
+    },
+    {
+      "id": "SDL-08",
+      "path": "learning/learning-thinking-teaching/courses/SDL/lessons/SDL-08.md",
+      "bytes": 8656,
+      "sha256": "c54dbae58d4af6506ce98d0b0ec9219ff82c5310747f8e6ad38d3295dabefee0"
+    },
+    {
+      "id": "READ-01",
+      "path": "learning/learning-thinking-teaching/courses/READ/lessons/READ-01.md",
+      "bytes": 7906,
+      "sha256": "f94829b4dfeaabdea3500299aa70841b672597a892e56ca3cdf3042e8c46b84e"
+    },
+    {
+      "id": "READ-02",
+      "path": "learning/learning-thinking-teaching/courses/READ/lessons/READ-02.md",
+      "bytes": 8307,
+      "sha256": "0c667aa765cd025353e07491ef5f67292f27093df955281e4095083fd4164412"
+    },
+    {
+      "id": "READ-03",
+      "path": "learning/learning-thinking-teaching/courses/READ/lessons/READ-03.md",
+      "bytes": 8234,
+      "sha256": "a791eb7e04c1a12f36965e347a1df49b0c3c5fcbad73f352155e8a3bf24abe5f"
+    },
+    {
+      "id": "READ-04",
+      "path": "learning/learning-thinking-teaching/courses/READ/lessons/READ-04.md",
+      "bytes": 8447,
+      "sha256": "5c6490e2a5d5262ed359e86d5486a0104209bd5572f8ab646e6dcdd5fff10e37"
+    },
+    {
+      "id": "READ-05",
+      "path": "learning/learning-thinking-teaching/courses/READ/lessons/READ-05.md",
+      "bytes": 7676,
+      "sha256": "5d0454fad8738773ee13852c38f1020f3cbce73e88a780df5ad2fdf752f2de53"
+    },
+    {
+      "id": "READ-06",
+      "path": "learning/learning-thinking-teaching/courses/READ/lessons/READ-06.md",
+      "bytes": 7399,
+      "sha256": "df0c73c65d2a3e85557ff7b92f8bc00dd577cfb49583bc0e1e86e3314a0b6032"
+    },
+    {
+      "id": "READ-07",
+      "path": "learning/learning-thinking-teaching/courses/READ/lessons/READ-07.md",
+      "bytes": 7647,
+      "sha256": "575ad0992992c5cbcf0d034eaee4f6c2e68c6e505a8e74a30120ba3bfff826d6"
+    },
+    {
+      "id": "READ-08",
+      "path": "learning/learning-thinking-teaching/courses/READ/lessons/READ-08.md",
+      "bytes": 8554,
+      "sha256": "6282c2efcf6ee053d807b9697645e26238aa8d59a485c5a46e7484836426959b"
+    },
+    {
+      "id": "THINK-01",
+      "path": "learning/learning-thinking-teaching/courses/THINK/lessons/THINK-01.md",
+      "bytes": 9575,
+      "sha256": "8de86cd104600c337118bcb016b60dd1d0c2c297135a4c0d1a237f1f16073ea1"
+    },
+    {
+      "id": "THINK-02",
+      "path": "learning/learning-thinking-teaching/courses/THINK/lessons/THINK-02.md",
+      "bytes": 9486,
+      "sha256": "c1a3f9a981a1c4132d47eb42aeffcc9a42630b6031b6cabe82cd811f1daac97d"
+    },
+    {
+      "id": "THINK-03",
+      "path": "learning/learning-thinking-teaching/courses/THINK/lessons/THINK-03.md",
+      "bytes": 8904,
+      "sha256": "d7f526166107f32684cd13073e12e466018cfc59554d7ce995ba553ff2a94a5b"
+    },
+    {
+      "id": "THINK-04",
+      "path": "learning/learning-thinking-teaching/courses/THINK/lessons/THINK-04.md",
+      "bytes": 8769,
+      "sha256": "4965776b9e89870e510d9d98cde57d7cc9f9d11daf1584876d2b4ca94658d600"
+    },
+    {
+      "id": "THINK-05",
+      "path": "learning/learning-thinking-teaching/courses/THINK/lessons/THINK-05.md",
+      "bytes": 9373,
+      "sha256": "d5d965f2c2c66d5f940b9c170797912e168335c612106b02e357a49612950d85"
+    },
+    {
+      "id": "THINK-06",
+      "path": "learning/learning-thinking-teaching/courses/THINK/lessons/THINK-06.md",
+      "bytes": 11633,
+      "sha256": "cf04d0b57f9361edcdd3778331df9e41bbea81f648279e1c9e3e90fa12c34a77"
+    },
+    {
+      "id": "THINK-07",
+      "path": "learning/learning-thinking-teaching/courses/THINK/lessons/THINK-07.md",
+      "bytes": 9510,
+      "sha256": "9ea18eab52974be0301e9c0d6b0e1bffdca97504d2daaaf5556c5b2cc8f7ebdc"
+    },
+    {
+      "id": "THINK-08",
+      "path": "learning/learning-thinking-teaching/courses/THINK/lessons/THINK-08.md",
+      "bytes": 10926,
+      "sha256": "1c6d7c5dc6829f56ef77dcda27fde72dace4f103686a0cd11184729da71802c6"
+    },
+    {
+      "id": "WORK-01",
+      "path": "learning/learning-thinking-teaching/courses/WORK/lessons/WORK-01.md",
+      "bytes": 9349,
+      "sha256": "324cee86b4cbef21a8f8a90a3d7643f59a6f2635ca4a32ee10f8810fcb9baaf1"
+    },
+    {
+      "id": "WORK-02",
+      "path": "learning/learning-thinking-teaching/courses/WORK/lessons/WORK-02.md",
+      "bytes": 9253,
+      "sha256": "a86db6d6be56f8c3fb0e17ff84e5e3cb5d7d61ab7d5a2b56e2c2dfef0a5d23da"
+    },
+    {
+      "id": "WORK-03",
+      "path": "learning/learning-thinking-teaching/courses/WORK/lessons/WORK-03.md",
+      "bytes": 8894,
+      "sha256": "c3aa2095bbcbbb8cdff6e6e2144c11b2677285e8b60dc7d5890fe3c52e109c5f"
+    },
+    {
+      "id": "WORK-04",
+      "path": "learning/learning-thinking-teaching/courses/WORK/lessons/WORK-04.md",
+      "bytes": 9229,
+      "sha256": "d97d97236418aef869e22eff63fa2b1af1802eae6396ae493957f7e1c3826b1d"
+    },
+    {
+      "id": "WORK-05",
+      "path": "learning/learning-thinking-teaching/courses/WORK/lessons/WORK-05.md",
+      "bytes": 9316,
+      "sha256": "dd7d9603a8d172d2aca83b78112d274fb114fa97e4f8c2d1006e01e79880b6a3"
+    },
+    {
+      "id": "WORK-06",
+      "path": "learning/learning-thinking-teaching/courses/WORK/lessons/WORK-06.md",
+      "bytes": 9587,
+      "sha256": "56d990262b7da54656d664607c504a264ec28be97cac33515e3bdaf073db618e"
+    },
+    {
+      "id": "WORK-07",
+      "path": "learning/learning-thinking-teaching/courses/WORK/lessons/WORK-07.md",
+      "bytes": 9350,
+      "sha256": "6337e270741ca81661d74110605bf6b45227a4e17521eddc9bdadb0305735e88"
+    },
+    {
+      "id": "WORK-08",
+      "path": "learning/learning-thinking-teaching/courses/WORK/lessons/WORK-08.md",
+      "bytes": 10717,
+      "sha256": "b003b3811affffc5db0263eed56d96ffc0680a418b12e87534793846bff1010f"
+    },
+    {
+      "id": "TEACH-01",
+      "path": "learning/learning-thinking-teaching/courses/TEACH/lessons/TEACH-01.md",
+      "bytes": 6955,
+      "sha256": "6003315cf8c840c4830a47fccb56363684aa21adb53888febb57c196a2e65279"
+    },
+    {
+      "id": "TEACH-02",
+      "path": "learning/learning-thinking-teaching/courses/TEACH/lessons/TEACH-02.md",
+      "bytes": 6365,
+      "sha256": "ece32350bd0d3f3c53e1895132535e8bad15b2774092c9f0bd52ddc899bfcdfb"
+    },
+    {
+      "id": "TEACH-03",
+      "path": "learning/learning-thinking-teaching/courses/TEACH/lessons/TEACH-03.md",
+      "bytes": 6090,
+      "sha256": "36106b3b010eec5b1fc8da64aa6b91202ded9548ffdd8b29a56bdb96a5730b7b"
+    },
+    {
+      "id": "TEACH-04",
+      "path": "learning/learning-thinking-teaching/courses/TEACH/lessons/TEACH-04.md",
+      "bytes": 6374,
+      "sha256": "9fa83bade720e4eabdcd74e89e9cfa1f291f62055c4d1890b9ec21367e084819"
+    },
+    {
+      "id": "TEACH-05",
+      "path": "learning/learning-thinking-teaching/courses/TEACH/lessons/TEACH-05.md",
+      "bytes": 5753,
+      "sha256": "11033a29e81eb672b82e2f439e63e0fab6da84ea08c516f5e89e037bae2e8896"
+    },
+    {
+      "id": "TEACH-06",
+      "path": "learning/learning-thinking-teaching/courses/TEACH/lessons/TEACH-06.md",
+      "bytes": 5781,
+      "sha256": "832ea9ac3300ea0bf9da552b59d6fc155fce84e435bca3a48bcaa2184234fb02"
+    },
+    {
+      "id": "TEACH-07",
+      "path": "learning/learning-thinking-teaching/courses/TEACH/lessons/TEACH-07.md",
+      "bytes": 6088,
+      "sha256": "7727eeed4941c4a0980e0212567bc216df3dbe96bde9e92d6d0a4010f093587e"
+    },
+    {
+      "id": "TEACH-08",
+      "path": "learning/learning-thinking-teaching/courses/TEACH/lessons/TEACH-08.md",
+      "bytes": 6159,
+      "sha256": "6c0d13f6d9f09ff6408870d8c616f38c57aeb44af635c076b67f62fd5a361514"
+    },
+    {
+      "id": "TEACH-09",
+      "path": "learning/learning-thinking-teaching/courses/TEACH/lessons/TEACH-09.md",
+      "bytes": 6042,
+      "sha256": "c6a466320cd3344a7b37c7f745f8e1b8b457f917409776a971aaf34f25aa1232"
+    },
+    {
+      "id": "TEACH-10",
+      "path": "learning/learning-thinking-teaching/courses/TEACH/lessons/TEACH-10.md",
+      "bytes": 5969,
+      "sha256": "08b41ba61eadb761d3c83039fdac8205025d0359c2db1a8e80c46b5e891bb4a3"
+    },
+    {
+      "id": "TEACH-11",
+      "path": "learning/learning-thinking-teaching/courses/TEACH/lessons/TEACH-11.md",
+      "bytes": 5787,
+      "sha256": "b982b80969274cb791b7f2729b236f8d5b9c9bc93dd167be3d2ada3cdd1a6b6a"
+    },
+    {
+      "id": "TEACH-12",
+      "path": "learning/learning-thinking-teaching/courses/TEACH/lessons/TEACH-12.md",
+      "bytes": 6123,
+      "sha256": "c0fdcda49ea5f32bf0ef8a0e11d3de630a77adb9c064e7409501b4cd566f662c"
+    },
+    {
+      "id": "EXPL-01",
+      "path": "learning/learning-thinking-teaching/courses/EXPL/lessons/EXPL-01.md",
+      "bytes": 5692,
+      "sha256": "ee6deaa37891a5e0714b730cebcc40d8637188d00c443ae3faa1a76f6bc21c9a"
+    },
+    {
+      "id": "EXPL-02",
+      "path": "learning/learning-thinking-teaching/courses/EXPL/lessons/EXPL-02.md",
+      "bytes": 5613,
+      "sha256": "4da21c16ac420dd41e1dd3368901641691ef66f890731d22c3d2ab78f67751ff"
+    },
+    {
+      "id": "EXPL-03",
+      "path": "learning/learning-thinking-teaching/courses/EXPL/lessons/EXPL-03.md",
+      "bytes": 5671,
+      "sha256": "0d4dbdd256aa877c08cc693a17cee8f19d2c1aba198fee3a43bee129fbf26020"
+    },
+    {
+      "id": "EXPL-04",
+      "path": "learning/learning-thinking-teaching/courses/EXPL/lessons/EXPL-04.md",
+      "bytes": 5505,
+      "sha256": "8e8f28f3f0356b00128edfdae56a8bb604f72ce60c442b1a43080d54fc10c083"
+    },
+    {
+      "id": "EXPL-05",
+      "path": "learning/learning-thinking-teaching/courses/EXPL/lessons/EXPL-05.md",
+      "bytes": 5840,
+      "sha256": "d4cf0db582e90c74c43ddd667b8076fb64d4cc0ad1ad071f8b72cb4ace90ec3f"
+    },
+    {
+      "id": "EXPL-06",
+      "path": "learning/learning-thinking-teaching/courses/EXPL/lessons/EXPL-06.md",
+      "bytes": 5615,
+      "sha256": "7d1660f0581c6cb3e2bb4d3f55b1efdfa1bab7822596e5b4e0f5442e5091cf21"
+    },
+    {
+      "id": "EXPL-07",
+      "path": "learning/learning-thinking-teaching/courses/EXPL/lessons/EXPL-07.md",
+      "bytes": 5565,
+      "sha256": "6e17492118144d064dfea7a82f7d5fdc0bc9b0b6a5784a47190a0bf4e756653d"
+    },
+    {
+      "id": "EXPL-08",
+      "path": "learning/learning-thinking-teaching/courses/EXPL/lessons/EXPL-08.md",
+      "bytes": 5850,
+      "sha256": "d97e7de50d0365546dce1162dc564853695f659fbf59e00c0a26e2e34adc544c"
+    },
+    {
+      "id": "SPEAK-01",
+      "path": "learning/learning-thinking-teaching/courses/SPEAK/lessons/SPEAK-01.md",
+      "bytes": 5330,
+      "sha256": "2a641a36e047545959430e2e4a18137a2b6d3566467001c6cee9e99b65ac0688"
+    },
+    {
+      "id": "SPEAK-02",
+      "path": "learning/learning-thinking-teaching/courses/SPEAK/lessons/SPEAK-02.md",
+      "bytes": 5622,
+      "sha256": "1495b055bce855c54861c1076a0b42627c6d95b3eb6c5c448c7d17c8b94ad015"
+    },
+    {
+      "id": "SPEAK-03",
+      "path": "learning/learning-thinking-teaching/courses/SPEAK/lessons/SPEAK-03.md",
+      "bytes": 5319,
+      "sha256": "12ce1ef1f9275dcfa1eb37ee60cb8726a999a7e7fd4402660bb6e756d9e5671d"
+    },
+    {
+      "id": "SPEAK-04",
+      "path": "learning/learning-thinking-teaching/courses/SPEAK/lessons/SPEAK-04.md",
+      "bytes": 5558,
+      "sha256": "627283bded28a6c698fdf49ec66636d010e63b90a54c50be27cd664db209b48e"
+    },
+    {
+      "id": "SPEAK-05",
+      "path": "learning/learning-thinking-teaching/courses/SPEAK/lessons/SPEAK-05.md",
+      "bytes": 5217,
+      "sha256": "d60d018221bca4c654bb6086c6e5744b26cd54187963ec24165cb2e862f89338"
+    },
+    {
+      "id": "SPEAK-06",
+      "path": "learning/learning-thinking-teaching/courses/SPEAK/lessons/SPEAK-06.md",
+      "bytes": 5709,
+      "sha256": "88f6aa8e12f1d9438d34a37f019687f542be2935cc8609c8356f6b5c693b287f"
+    },
+    {
+      "id": "SPEAK-07",
+      "path": "learning/learning-thinking-teaching/courses/SPEAK/lessons/SPEAK-07.md",
+      "bytes": 5596,
+      "sha256": "a37405de0125465f854db47d4af5e26c15d3471ad590c76938553edb9383edb0"
+    },
+    {
+      "id": "SPEAK-08",
+      "path": "learning/learning-thinking-teaching/courses/SPEAK/lessons/SPEAK-08.md",
+      "bytes": 5815,
+      "sha256": "3de7236d288b62c31a2d2f9390e74fd605037de190cbfb5d427f8bbfd228c6a3"
+    },
+    {
+      "id": "SPEAK-09",
+      "path": "learning/learning-thinking-teaching/courses/SPEAK/lessons/SPEAK-09.md",
+      "bytes": 5498,
+      "sha256": "beca18be8128d566bd0787e57829a3d5b0173807160876928365a1a5703c1536"
+    },
+    {
+      "id": "SPEAK-10",
+      "path": "learning/learning-thinking-teaching/courses/SPEAK/lessons/SPEAK-10.md",
+      "bytes": 6062,
+      "sha256": "7266e73fe3223c2de567b0d6b561eeb7b295ce00dd6c1ca7b1d1bc57d5013917"
+    },
+    {
+      "id": "AIP-01",
+      "path": "learning/learning-thinking-teaching/courses/AIP/lessons/AIP-01.md",
+      "bytes": 11382,
+      "sha256": "0765efa97cc2c030d0289eb21a70387a03aa4ee42f7984b610decd67c5673a80"
+    },
+    {
+      "id": "AIP-02",
+      "path": "learning/learning-thinking-teaching/courses/AIP/lessons/AIP-02.md",
+      "bytes": 8400,
+      "sha256": "87616d3fe5bd03a3f9cb4da38c492c9ea4a2b246e8d6e97e53a3d8f3344b12fd"
+    },
+    {
+      "id": "AIP-03",
+      "path": "learning/learning-thinking-teaching/courses/AIP/lessons/AIP-03.md",
+      "bytes": 9004,
+      "sha256": "a2c63098df659eac457dd538b9992db0f146a5e7f11b3a27679c8faf86924160"
+    },
+    {
+      "id": "AIP-04",
+      "path": "learning/learning-thinking-teaching/courses/AIP/lessons/AIP-04.md",
+      "bytes": 8030,
+      "sha256": "1ff5982d7887f57e052846a3cb7995621e495efbee2fdc3ab872ae378aae9019"
+    },
+    {
+      "id": "AIP-05",
+      "path": "learning/learning-thinking-teaching/courses/AIP/lessons/AIP-05.md",
+      "bytes": 7301,
+      "sha256": "318ef65fc78f6ab4585aa9f678c9d0e4229844f9a328b2b1d151d9b4a805281b"
+    },
+    {
+      "id": "AIP-06",
+      "path": "learning/learning-thinking-teaching/courses/AIP/lessons/AIP-06.md",
+      "bytes": 6971,
+      "sha256": "197e0bd5b098a31e477ff344593bfa6963ee3ac5d8de81e29478ec8d8d702be3"
+    },
+    {
+      "id": "AIP-07",
+      "path": "learning/learning-thinking-teaching/courses/AIP/lessons/AIP-07.md",
+      "bytes": 6879,
+      "sha256": "e5d93d334523102532b4f0e0e589ae0630f8e07389cbc47666c31688e30bab52"
+    },
+    {
+      "id": "AIP-08",
+      "path": "learning/learning-thinking-teaching/courses/AIP/lessons/AIP-08.md",
+      "bytes": 7684,
+      "sha256": "3a695be6eb224c02be5b0722ed0dd2a8ef258c3fba95b7cbd3b12afd21dc87bb"
+    },
+    {
+      "id": "AIP-09",
+      "path": "learning/learning-thinking-teaching/courses/AIP/lessons/AIP-09.md",
+      "bytes": 6846,
+      "sha256": "794cd9a1db7831f980232e5b28b5fb3df12b2047552733bb460e47f68a9bcabf"
+    },
+    {
+      "id": "AIP-10",
+      "path": "learning/learning-thinking-teaching/courses/AIP/lessons/AIP-10.md",
+      "bytes": 6867,
+      "sha256": "0543fab2036a54e5f8fd7254bef881f697311c9951ca1b4a3fff7d8b373ece17"
+    },
+    {
+      "id": "AIP-11",
+      "path": "learning/learning-thinking-teaching/courses/AIP/lessons/AIP-11.md",
+      "bytes": 6592,
+      "sha256": "0b43eb21a1d583eab24533b68f121b0d84a76f1b80870667718ff0bfa3abcea1"
+    },
+    {
+      "id": "AIP-12",
+      "path": "learning/learning-thinking-teaching/courses/AIP/lessons/AIP-12.md",
+      "bytes": 6849,
+      "sha256": "512a639a6bad5317d85281a9d531ac240fe0df1ae297862d281e2a8c63cbc72b"
+    },
+    {
+      "id": "AIP-13",
+      "path": "learning/learning-thinking-teaching/courses/AIP/lessons/AIP-13.md",
+      "bytes": 7001,
+      "sha256": "4c7f7692932a438dae7f5b716fbfe2df77a409d958a6c807c6d23a623b20adcf"
+    },
+    {
+      "id": "AIP-14",
+      "path": "learning/learning-thinking-teaching/courses/AIP/lessons/AIP-14.md",
+      "bytes": 6697,
+      "sha256": "9288b1e10fee4a9083013622ab0de4bc3f21c96bcd55e462a88958ae7d4437ae"
+    },
+    {
+      "id": "AIP-15",
+      "path": "learning/learning-thinking-teaching/courses/AIP/lessons/AIP-15.md",
+      "bytes": 6749,
+      "sha256": "31ddc8b35be383185d5bba9879eb263eb5a8eb3df6cc717f4c9d7f08a35c400f"
+    },
+    {
+      "id": "AIP-16",
+      "path": "learning/learning-thinking-teaching/courses/AIP/lessons/AIP-16.md",
+      "bytes": 6717,
+      "sha256": "d36299afb007a948d6bc16ac884ebec01b32e31d875a473b5f2eda07d3cbfb6a"
+    },
+    {
+      "id": "AIP-17",
+      "path": "learning/learning-thinking-teaching/courses/AIP/lessons/AIP-17.md",
+      "bytes": 7341,
+      "sha256": "b58fe4df47eb0c7571fe583ef807906036f68b9dca36618a8dd00dfea24c2781"
+    },
+    {
+      "id": "AIP-18",
+      "path": "learning/learning-thinking-teaching/courses/AIP/lessons/AIP-18.md",
+      "bytes": 8175,
+      "sha256": "75d93b04234ec2b63506ae1864270a58176e117c2eb6377384f9dc9609953edc"
+    }
+  ],
+  "changedDocumentHashes": {
+    "learning/learning-thinking-teaching/AI_WORK_PLAN.md": "eda4a56fc0b3c2a8b3e52f1dd2dd719dc4829ac3fd80dc08395c96f034c18e9a",
+    "learning/learning-thinking-teaching/BUILD_STATUS.md": "a7696015ee2901ddd672aa939fa552128ce5db851f5a22bddfc299ecf2b83714",
+    "learning/learning-thinking-teaching/PLAN.md": "e2ea94564c547d3f3f5b67990b3ccf048e351a77c638fa4733c348170fa38cf1",
+    "learning/learning-thinking-teaching/README.md": "855b7a2abdd9a6c629e9b74e1327045b05b3f159d23495aeb35a1ca7db8fc4c3",
+    "learning/learning-thinking-teaching/SOURCES.md": "f9b2698dd6caa2b77beab66c0ad4148aaae52b537d366f13bb5f187b8778a05a",
+    "learning/learning-thinking-teaching/courses/AIP/BUILD_STATUS.md": "3fbfbc139875b7a652d0b7e619cbb66942df2e4fab41199fb78f611c2e3c20da",
+    "learning/learning-thinking-teaching/courses/AIP/CHECKPOINT.md": "a73c8c9e7271552b77d496bd47a2f9ba9c10027ffc07c2977405dd4d2d820f0a",
+    "learning/learning-thinking-teaching/courses/AIP/PLAN.md": "646ee7d1bf55a2dfd1e9addf41fa3596b13fadb1c00988b6f3de7c5a5e0633e3",
+    "learning/learning-thinking-teaching/courses/AIP/README.md": "193fc498edc25d4bca621248b23498a31d7ce4877ceade6edff54d94586e1bbe",
+    "learning/learning-thinking-teaching/courses/AIP/SESSIONS.md": "9bf1f898757aeae1a01e466dcc1c39b43dad20c20fda2ac7797a8e30cfaf9c94",
+    "learning/learning-thinking-teaching/courses/AIP/SOURCES.md": "6c60d57e8a7bcd6615a8060b5b7729ee09667137067d1112d9f3c2253b23f74f",
+    "learning/learning-thinking-teaching/courses/EXPL/BUILD_STATUS.md": "e7971b859747c0020b628c893e8aa3035173ff5e055a54f23358fe86137d526a",
+    "learning/learning-thinking-teaching/courses/EXPL/CHECKPOINT.md": "c85d72899041c0d1d2da47d0dae8a15b215c2c08e8801aac1734e779b4fe1039",
+    "learning/learning-thinking-teaching/courses/EXPL/README.md": "8fe51ea602ae689572dca4768d1a610d13939321e3fae3780a5a4a55fdf2b9ad",
+    "learning/learning-thinking-teaching/courses/EXPL/SESSIONS.md": "10bd9d56b090dc8a0d6bee51ff1d5d18dbed96e80766fc67b898e2495ae9c910",
+    "learning/learning-thinking-teaching/courses/EXPL/SOURCES.md": "870b0a8846eb09b60b1c8ac3fc05225e6c08ea39d979d995a5cbc4454249a22d",
+    "learning/learning-thinking-teaching/courses/READ/BUILD_STATUS.md": "bae2bec78eecc636305c5bebc97353c1f588b4e1ff4827c4eccb1558adb0973e",
+    "learning/learning-thinking-teaching/courses/READ/CHECKPOINT.md": "f5b35afbd735211324bf91049333e025bc98c8a46efb075421a6106d93515f7f",
+    "learning/learning-thinking-teaching/courses/READ/PLAN.md": "5e9d7a1eeea0f41652cea24bfeb7b45f56e16d518e6aa4c33f5b58a7c57512fa",
+    "learning/learning-thinking-teaching/courses/READ/README.md": "037e381ffb15f25b52cefcc56e8996cd4b05f1b3f3c2d581c79e9d4963321e2d",
+    "learning/learning-thinking-teaching/courses/READ/SESSIONS.md": "4dd7287fa4a827b78eea969438f044ad73076e1cc5baf3e3eb0b5987b7d3ecb9",
+    "learning/learning-thinking-teaching/courses/READ/SOURCES.md": "af76541d4ea6688f5d2fd947bde4afd5a6429dc3c9dfbfcc28a746a42bc3df1d",
+    "learning/learning-thinking-teaching/courses/SDL/BUILD_STATUS.md": "94380a12556b0c4fe88ce11410399b8087aa63424cb6e2d909c39d64369cdcff",
+    "learning/learning-thinking-teaching/courses/SDL/CHECKPOINT.md": "3f998a46a6ddf270f3839e519c8a5cdaea579814df0d00a85d0718e749bd072f",
+    "learning/learning-thinking-teaching/courses/SDL/PLAN.md": "f8198bdc53801e124c26bde9d5b83c785b3e3c281c4d1645784c6f32fe697171",
+    "learning/learning-thinking-teaching/courses/SDL/README.md": "da69f4db178867abf0d76c6d2dbf43809acb75a1cef1ad110a9476a0f8c68b5c",
+    "learning/learning-thinking-teaching/courses/SDL/SESSIONS.md": "4fe10ba5e529aa3face286ea53f998a93b04ef4d69d1a974cf08c94d017812a1",
+    "learning/learning-thinking-teaching/courses/SDL/SOURCES.md": "f0b1540c15c7180cc50c1ebaf8818835f60eb63c5cb88f2b6403894db9e40a80",
+    "learning/learning-thinking-teaching/courses/SPEAK/BUILD_STATUS.md": "8dc5d19561d4b55c1b5ed22b2ff490552bb77be11468c6ca0add9783a81f73bc",
+    "learning/learning-thinking-teaching/courses/SPEAK/CHECKPOINT.md": "4b66b6351151f51d22c9af82ee5a639db3d44269d01aa3bfd4bff68f8f29dd8e",
+    "learning/learning-thinking-teaching/courses/SPEAK/README.md": "7b6cdf065cdf289d89716183a1c0bc620a9d03d5708aecabc23618b1ae270620",
+    "learning/learning-thinking-teaching/courses/SPEAK/SESSIONS.md": "ea01745526c0811944be4b29e222735eb7b3beebc673c0e864e72c8b65b40616",
+    "learning/learning-thinking-teaching/courses/SPEAK/SOURCES.md": "d029091f230b9cf4af1f2fe936daf857acb2a169c5349ea216a508852e5b0630",
+    "learning/learning-thinking-teaching/courses/TEACH/BUILD_STATUS.md": "ae9f4d5dfcc56c7d65290e14adc6ea8e49b865b036ac7cda4d98618e5cb91884",
+    "learning/learning-thinking-teaching/courses/TEACH/CHECKPOINT.md": "6d6f1d69227eba68af55f46fc87342b1080f3db4c572c96f53925d233dcd1813",
+    "learning/learning-thinking-teaching/courses/TEACH/README.md": "d3a61541720bc1aef428aa7cc799c993c9d3b96b9e5a97b2b30c11583b6dcebf",
+    "learning/learning-thinking-teaching/courses/TEACH/SESSIONS.md": "9bd34379a91b2ce58d746f054aba51b298e3988bce5f9b3dae5afc0d40774473",
+    "learning/learning-thinking-teaching/courses/TEACH/SOURCES.md": "47f0120ef6012bf6a2fb7b6522bb2339de11b93bdc8f0bd2ad55f777950a483c",
+    "learning/learning-thinking-teaching/courses/THINK/BUILD_STATUS.md": "d0dd548cca32938285d187934a1ea91f1f17496df27abd338e3a86fe85f66c36",
+    "learning/learning-thinking-teaching/courses/THINK/CHECKPOINT.md": "166126e9f40c015447de441cd380ea6fea7a1749b3bbce789ed0523641a77d5d",
+    "learning/learning-thinking-teaching/courses/THINK/PLAN.md": "2257200f57f1f01d30ad75c8c20828af5718a10e248b373e86bd4eaea2182794",
+    "learning/learning-thinking-teaching/courses/THINK/README.md": "f167d1df1b68acf72a47c313e10fac40bbe01d34f0a6f479ddf2c7b3053b091d",
+    "learning/learning-thinking-teaching/courses/THINK/SESSIONS.md": "03b075ad5152863f2df8b7a8d3ad44abfc011912eb31f6c17b895cb12e6109b5",
+    "learning/learning-thinking-teaching/courses/THINK/SOURCES.md": "0a05cc9fb0430e4f140e5fa94020a6765343634a3e2e0367dbff60dc49f9c2e2",
+    "learning/learning-thinking-teaching/courses/WORK/BUILD_STATUS.md": "7eb2943f59c83fe39778ef90d17ca052e6404d0e69f456b59f6b6a1e4c943e2a",
+    "learning/learning-thinking-teaching/courses/WORK/CHECKPOINT.md": "53f24d01c301bcbacdcb133f9b8d8e64f16c40c4253ea017fb6a308fbcb01a6a",
+    "learning/learning-thinking-teaching/courses/WORK/PLAN.md": "83a4a0d4ea8c6a55cf12a211e19a274bba1b415189b8ccd3ab31f4eed7b53412",
+    "learning/learning-thinking-teaching/courses/WORK/README.md": "34ae29fe322770508bd420ba081ac84ac6ab33d5fc5d55afc911cbcfc9fa82e7",
+    "learning/learning-thinking-teaching/courses/WORK/SESSIONS.md": "40892d2a7f54a37ae7446a66424623a71e8fef3c0a64597dced5c5a85c753cbb",
+    "learning/learning-thinking-teaching/courses/WORK/SOURCES.md": "e17a3cd7c7587da2eea2bca3ac1fcb6254a2ef8713439191b15481b6cb7ac3d4",
+    "learning/learning-thinking-teaching/courses/WORK/lessons/WORK-01.md": "324cee86b4cbef21a8f8a90a3d7643f59a6f2635ca4a32ee10f8810fcb9baaf1",
+    "learning/learning-thinking-teaching/courses/WORK/lessons/WORK-02.md": "a86db6d6be56f8c3fb0e17ff84e5e3cb5d7d61ab7d5a2b56e2c2dfef0a5d23da",
+    "learning/learning-thinking-teaching/courses/WORK/lessons/WORK-03.md": "c3aa2095bbcbbb8cdff6e6e2144c11b2677285e8b60dc7d5890fe3c52e109c5f",
+    "learning/learning-thinking-teaching/courses/WORK/lessons/WORK-04.md": "d97d97236418aef869e22eff63fa2b1af1802eae6396ae493957f7e1c3826b1d",
+    "learning/learning-thinking-teaching/courses/WORK/lessons/WORK-05.md": "dd7d9603a8d172d2aca83b78112d274fb114fa97e4f8c2d1006e01e79880b6a3",
+    "learning/learning-thinking-teaching/courses/WORK/lessons/WORK-06.md": "56d990262b7da54656d664607c504a264ec28be97cac33515e3bdaf073db618e",
+    "learning/learning-thinking-teaching/courses/WORK/lessons/WORK-07.md": "6337e270741ca81661d74110605bf6b45227a4e17521eddc9bdadb0305735e88",
+    "learning/learning-thinking-teaching/courses/WORK/lessons/WORK-08.md": "b003b3811affffc5db0263eed56d96ffc0680a418b12e87534793846bff1010f",
+    "learning/learning-thinking-teaching/courses/THINK/lessons/THINK-01.md": "8de86cd104600c337118bcb016b60dd1d0c2c297135a4c0d1a237f1f16073ea1",
+    "learning/learning-thinking-teaching/courses/THINK/lessons/THINK-02.md": "c1a3f9a981a1c4132d47eb42aeffcc9a42630b6031b6cabe82cd811f1daac97d",
+    "learning/learning-thinking-teaching/courses/THINK/lessons/THINK-03.md": "d7f526166107f32684cd13073e12e466018cfc59554d7ce995ba553ff2a94a5b",
+    "learning/learning-thinking-teaching/courses/THINK/lessons/THINK-04.md": "4965776b9e89870e510d9d98cde57d7cc9f9d11daf1584876d2b4ca94658d600",
+    "learning/learning-thinking-teaching/courses/THINK/lessons/THINK-05.md": "d5d965f2c2c66d5f940b9c170797912e168335c612106b02e357a49612950d85",
+    "learning/learning-thinking-teaching/courses/THINK/lessons/THINK-06.md": "cf04d0b57f9361edcdd3778331df9e41bbea81f648279e1c9e3e90fa12c34a77",
+    "learning/learning-thinking-teaching/courses/THINK/lessons/THINK-07.md": "9ea18eab52974be0301e9c0d6b0e1bffdca97504d2daaaf5556c5b2cc8f7ebdc",
+    "learning/learning-thinking-teaching/courses/THINK/lessons/THINK-08.md": "1c6d7c5dc6829f56ef77dcda27fde72dace4f103686a0cd11184729da71802c6",
+    "learning/learning-thinking-teaching/courses/TEACH/lessons/TEACH-01.md": "6003315cf8c840c4830a47fccb56363684aa21adb53888febb57c196a2e65279",
+    "learning/learning-thinking-teaching/courses/TEACH/lessons/TEACH-02.md": "ece32350bd0d3f3c53e1895132535e8bad15b2774092c9f0bd52ddc899bfcdfb",
+    "learning/learning-thinking-teaching/courses/TEACH/lessons/TEACH-03.md": "36106b3b010eec5b1fc8da64aa6b91202ded9548ffdd8b29a56bdb96a5730b7b",
+    "learning/learning-thinking-teaching/courses/TEACH/lessons/TEACH-04.md": "9fa83bade720e4eabdcd74e89e9cfa1f291f62055c4d1890b9ec21367e084819",
+    "learning/learning-thinking-teaching/courses/TEACH/lessons/TEACH-05.md": "11033a29e81eb672b82e2f439e63e0fab6da84ea08c516f5e89e037bae2e8896",
+    "learning/learning-thinking-teaching/courses/TEACH/lessons/TEACH-06.md": "832ea9ac3300ea0bf9da552b59d6fc155fce84e435bca3a48bcaa2184234fb02",
+    "learning/learning-thinking-teaching/courses/TEACH/lessons/TEACH-07.md": "7727eeed4941c4a0980e0212567bc216df3dbe96bde9e92d6d0a4010f093587e",
+    "learning/learning-thinking-teaching/courses/TEACH/lessons/TEACH-08.md": "6c0d13f6d9f09ff6408870d8c616f38c57aeb44af635c076b67f62fd5a361514",
+    "learning/learning-thinking-teaching/courses/TEACH/lessons/TEACH-09.md": "c6a466320cd3344a7b37c7f745f8e1b8b457f917409776a971aaf34f25aa1232",
+    "learning/learning-thinking-teaching/courses/TEACH/lessons/TEACH-10.md": "08b41ba61eadb761d3c83039fdac8205025d0359c2db1a8e80c46b5e891bb4a3",
+    "learning/learning-thinking-teaching/courses/TEACH/lessons/TEACH-11.md": "b982b80969274cb791b7f2729b236f8d5b9c9bc93dd167be3d2ada3cdd1a6b6a",
+    "learning/learning-thinking-teaching/courses/TEACH/lessons/TEACH-12.md": "c0fdcda49ea5f32bf0ef8a0e11d3de630a77adb9c064e7409501b4cd566f662c",
+    "learning/learning-thinking-teaching/courses/SPEAK/lessons/SPEAK-01.md": "2a641a36e047545959430e2e4a18137a2b6d3566467001c6cee9e99b65ac0688",
+    "learning/learning-thinking-teaching/courses/SPEAK/lessons/SPEAK-02.md": "1495b055bce855c54861c1076a0b42627c6d95b3eb6c5c448c7d17c8b94ad015",
+    "learning/learning-thinking-teaching/courses/SPEAK/lessons/SPEAK-03.md": "12ce1ef1f9275dcfa1eb37ee60cb8726a999a7e7fd4402660bb6e756d9e5671d",
+    "learning/learning-thinking-teaching/courses/SPEAK/lessons/SPEAK-04.md": "627283bded28a6c698fdf49ec66636d010e63b90a54c50be27cd664db209b48e",
+    "learning/learning-thinking-teaching/courses/SPEAK/lessons/SPEAK-05.md": "d60d018221bca4c654bb6086c6e5744b26cd54187963ec24165cb2e862f89338",
+    "learning/learning-thinking-teaching/courses/SPEAK/lessons/SPEAK-06.md": "88f6aa8e12f1d9438d34a37f019687f542be2935cc8609c8356f6b5c693b287f",
+    "learning/learning-thinking-teaching/courses/SPEAK/lessons/SPEAK-07.md": "a37405de0125465f854db47d4af5e26c15d3471ad590c76938553edb9383edb0",
+    "learning/learning-thinking-teaching/courses/SPEAK/lessons/SPEAK-08.md": "3de7236d288b62c31a2d2f9390e74fd605037de190cbfb5d427f8bbfd228c6a3",
+    "learning/learning-thinking-teaching/courses/SPEAK/lessons/SPEAK-09.md": "beca18be8128d566bd0787e57829a3d5b0173807160876928365a1a5703c1536",
+    "learning/learning-thinking-teaching/courses/SPEAK/lessons/SPEAK-10.md": "7266e73fe3223c2de567b0d6b561eeb7b295ce00dd6c1ca7b1d1bc57d5013917",
+    "learning/learning-thinking-teaching/courses/SDL/lessons/SDL-01.md": "eea98c3d25c7e30ee38f885e09f03a2d94bb92dd5069e136aa5f3b412c120d91",
+    "learning/learning-thinking-teaching/courses/SDL/lessons/SDL-02.md": "3ae97450946fd410f9364653c400d3536b3377add3b0a25e7f386f66acae88bb",
+    "learning/learning-thinking-teaching/courses/SDL/lessons/SDL-03.md": "16638b9bcc473656ae91814207df2bb9466105e03a0f0ad0cbb322df1566e824",
+    "learning/learning-thinking-teaching/courses/SDL/lessons/SDL-04.md": "79c14eeef86c5291be29e2619176af69d8136021375aa6c133964b03317ffbca",
+    "learning/learning-thinking-teaching/courses/SDL/lessons/SDL-05.md": "767081b2fde5271719aaa6ad6fb8ec005ead951d395e970fe9042a36796f6a4d",
+    "learning/learning-thinking-teaching/courses/SDL/lessons/SDL-06.md": "e49ab6eec37bb568fe616d8dc8418cc32aae661e62a302b38c1406a41f8ee1db",
+    "learning/learning-thinking-teaching/courses/SDL/lessons/SDL-07.md": "c413d90dd1361bdf812176670629d27f75a607439063f399146c9821de5c2974",
+    "learning/learning-thinking-teaching/courses/SDL/lessons/SDL-08.md": "c54dbae58d4af6506ce98d0b0ec9219ff82c5310747f8e6ad38d3295dabefee0",
+    "learning/learning-thinking-teaching/courses/READ/lessons/READ-01.md": "f94829b4dfeaabdea3500299aa70841b672597a892e56ca3cdf3042e8c46b84e",
+    "learning/learning-thinking-teaching/courses/READ/lessons/READ-02.md": "0c667aa765cd025353e07491ef5f67292f27093df955281e4095083fd4164412",
+    "learning/learning-thinking-teaching/courses/READ/lessons/READ-03.md": "a791eb7e04c1a12f36965e347a1df49b0c3c5fcbad73f352155e8a3bf24abe5f",
+    "learning/learning-thinking-teaching/courses/READ/lessons/READ-04.md": "5c6490e2a5d5262ed359e86d5486a0104209bd5572f8ab646e6dcdd5fff10e37",
+    "learning/learning-thinking-teaching/courses/READ/lessons/READ-05.md": "5d0454fad8738773ee13852c38f1020f3cbce73e88a780df5ad2fdf752f2de53",
+    "learning/learning-thinking-teaching/courses/READ/lessons/READ-06.md": "df0c73c65d2a3e85557ff7b92f8bc00dd577cfb49583bc0e1e86e3314a0b6032",
+    "learning/learning-thinking-teaching/courses/READ/lessons/READ-07.md": "575ad0992992c5cbcf0d034eaee4f6c2e68c6e505a8e74a30120ba3bfff826d6",
+    "learning/learning-thinking-teaching/courses/READ/lessons/READ-08.md": "6282c2efcf6ee053d807b9697645e26238aa8d59a485c5a46e7484836426959b",
+    "learning/learning-thinking-teaching/courses/EXPL/lessons/EXPL-01.md": "ee6deaa37891a5e0714b730cebcc40d8637188d00c443ae3faa1a76f6bc21c9a",
+    "learning/learning-thinking-teaching/courses/EXPL/lessons/EXPL-02.md": "4da21c16ac420dd41e1dd3368901641691ef66f890731d22c3d2ab78f67751ff",
+    "learning/learning-thinking-teaching/courses/EXPL/lessons/EXPL-03.md": "0d4dbdd256aa877c08cc693a17cee8f19d2c1aba198fee3a43bee129fbf26020",
+    "learning/learning-thinking-teaching/courses/EXPL/lessons/EXPL-04.md": "8e8f28f3f0356b00128edfdae56a8bb604f72ce60c442b1a43080d54fc10c083",
+    "learning/learning-thinking-teaching/courses/EXPL/lessons/EXPL-05.md": "d4cf0db582e90c74c43ddd667b8076fb64d4cc0ad1ad071f8b72cb4ace90ec3f",
+    "learning/learning-thinking-teaching/courses/EXPL/lessons/EXPL-06.md": "7d1660f0581c6cb3e2bb4d3f55b1efdfa1bab7822596e5b4e0f5442e5091cf21",
+    "learning/learning-thinking-teaching/courses/EXPL/lessons/EXPL-07.md": "6e17492118144d064dfea7a82f7d5fdc0bc9b0b6a5784a47190a0bf4e756653d",
+    "learning/learning-thinking-teaching/courses/EXPL/lessons/EXPL-08.md": "d97e7de50d0365546dce1162dc564853695f659fbf59e00c0a26e2e34adc544c",
+    "learning/learning-thinking-teaching/courses/AIP/examples/loan-notice.md": "b0cff3429526ddabdc3a9663bf437f9a48fad89611eb77460a1cb6956f9e1221",
+    "learning/learning-thinking-teaching/courses/AIP/lessons/AIP-01.md": "0765efa97cc2c030d0289eb21a70387a03aa4ee42f7984b610decd67c5673a80",
+    "learning/learning-thinking-teaching/courses/AIP/lessons/AIP-02.md": "87616d3fe5bd03a3f9cb4da38c492c9ea4a2b246e8d6e97e53a3d8f3344b12fd",
+    "learning/learning-thinking-teaching/courses/AIP/lessons/AIP-03.md": "a2c63098df659eac457dd538b9992db0f146a5e7f11b3a27679c8faf86924160",
+    "learning/learning-thinking-teaching/courses/AIP/lessons/AIP-04.md": "1ff5982d7887f57e052846a3cb7995621e495efbee2fdc3ab872ae378aae9019",
+    "learning/learning-thinking-teaching/courses/AIP/lessons/AIP-05.md": "318ef65fc78f6ab4585aa9f678c9d0e4229844f9a328b2b1d151d9b4a805281b",
+    "learning/learning-thinking-teaching/courses/AIP/lessons/AIP-06.md": "197e0bd5b098a31e477ff344593bfa6963ee3ac5d8de81e29478ec8d8d702be3",
+    "learning/learning-thinking-teaching/courses/AIP/lessons/AIP-07.md": "e5d93d334523102532b4f0e0e589ae0630f8e07389cbc47666c31688e30bab52",
+    "learning/learning-thinking-teaching/courses/AIP/lessons/AIP-08.md": "3a695be6eb224c02be5b0722ed0dd2a8ef258c3fba95b7cbd3b12afd21dc87bb",
+    "learning/learning-thinking-teaching/courses/AIP/lessons/AIP-09.md": "794cd9a1db7831f980232e5b28b5fb3df12b2047552733bb460e47f68a9bcabf",
+    "learning/learning-thinking-teaching/courses/AIP/lessons/AIP-10.md": "0543fab2036a54e5f8fd7254bef881f697311c9951ca1b4a3fff7d8b373ece17",
+    "learning/learning-thinking-teaching/courses/AIP/lessons/AIP-11.md": "0b43eb21a1d583eab24533b68f121b0d84a76f1b80870667718ff0bfa3abcea1",
+    "learning/learning-thinking-teaching/courses/AIP/lessons/AIP-12.md": "512a639a6bad5317d85281a9d531ac240fe0df1ae297862d281e2a8c63cbc72b",
+    "learning/learning-thinking-teaching/courses/AIP/lessons/AIP-13.md": "4c7f7692932a438dae7f5b716fbfe2df77a409d958a6c807c6d23a623b20adcf",
+    "learning/learning-thinking-teaching/courses/AIP/lessons/AIP-14.md": "9288b1e10fee4a9083013622ab0de4bc3f21c96bcd55e462a88958ae7d4437ae",
+    "learning/learning-thinking-teaching/courses/AIP/lessons/AIP-15.md": "31ddc8b35be383185d5bba9879eb263eb5a8eb3df6cc717f4c9d7f08a35c400f",
+    "learning/learning-thinking-teaching/courses/AIP/lessons/AIP-16.md": "d36299afb007a948d6bc16ac884ebec01b32e31d875a473b5f2eda07d3cbfb6a",
+    "learning/learning-thinking-teaching/courses/AIP/lessons/AIP-17.md": "b58fe4df47eb0c7571fe583ef807906036f68b9dca36618a8dd00dfea24c2781",
+    "learning/learning-thinking-teaching/courses/AIP/lessons/AIP-18.md": "75d93b04234ec2b63506ae1864270a58176e117c2eb6377384f9dc9609953edc",
+    "Library/Catalog/SDL-01.md": "f787434f8a2acc5f4620b04b72acd4a7bbebea8907fd68cbab4dd2a54c56aa4a",
+    "Library/Catalog/SDL-02.md": "23417fee513522eece536f73613a82baff16ae1e6b1e21bfeaa191c99dc63425",
+    "Library/Catalog/SDL-03.md": "9d1d3c8ac7ab5b644b0fb856fa939cddb7348ab6ba1b2bdaccda6e3db261eaea",
+    "Library/Catalog/SDL-04.md": "d5b6782511d1916d993c0d1e604a255d6cf72b5252aa2d659edd38811ef75ba8",
+    "Library/Catalog/SDL-05.md": "8c0320bc018b317e6d2d73dbd32c59f692d2fb3eb149f9c497d01e52eccf72a2",
+    "Library/Catalog/SDL-06.md": "8095f5cb76e43496640463aa61e2bb27127984835d18d052682befc7f521df41",
+    "Library/Catalog/SDL-07.md": "2e8ff8e4e84e64127bafb636207dc472ee6cc8e5c3721f9b914b1ff8375c6b3c",
+    "Library/Catalog/SDL-08.md": "4638c4d3310b23165d08e284e7199032ae54aa708320e8ee8d01eb8c964ba05c",
+    "Library/Catalog/READ-01.md": "52d86b995b82aaa7a0eb12cbaf4c04dbea3521c61433a87331893c17bfc0b339",
+    "Library/Catalog/READ-02.md": "7fcaa6b77da6fba998a7c9a9351e684003c7fb52b7fcd8204108a76fa032947f",
+    "Library/Catalog/READ-03.md": "bc3d333e11cd307810525fac586c18bbaa2cbc2061ee7a5c820ffc6ddc88a4aa",
+    "Library/Catalog/READ-04.md": "de8144ec5e7656f5a262c64bc2a5fbcc31ac828aa54c6dc97dac804ce2cba967",
+    "Library/Catalog/READ-05.md": "d9a8afe5dfdafc8fff8d708984ec9df1c291ead2144c4988e60fea0ed80c8ebd",
+    "Library/Catalog/READ-06.md": "c56c4a59074e6cf13b346cd7303c6449803769b0d8d2beefd5ef860983ed0525",
+    "Library/Catalog/READ-07.md": "994ea64b56cad88b416b7b69f563a1e48be83bf0341a39d694c3615925879312",
+    "Library/Catalog/READ-08.md": "d3a954a720c72066b685a0650bbeecbce62d360496a15f9e436df36462c652cd",
+    "Library/Catalog/THINK-01.md": "cc0a693a2658719fa999893eba3273f1ce12b5f1fa540573c070ac6093808eb1",
+    "Library/Catalog/THINK-02.md": "99f01461d81d49376b802a6fca7799969c560db1b7124160a061bb025ef3d33a",
+    "Library/Catalog/THINK-03.md": "b3ec5fc9375c91edd4921753b0d9237e033d4e563e4d9e897a1dc2bd1b013a75",
+    "Library/Catalog/THINK-04.md": "5d0de7dbc03b6513e4c3a57dd3de02eb0fa03e84c16813cc70da371f42ecfe71",
+    "Library/Catalog/THINK-05.md": "09fcdae5daa3543c18e67f5a27c6a10c748af152943b81f73ab1a198de52f2c1",
+    "Library/Catalog/THINK-06.md": "763fbf46585648d6df006d8102a46ac9e462a3b5df2c91df5e8af58ebf3a920b",
+    "Library/Catalog/THINK-07.md": "fa46769051594729a39b73d9df06541e2fb249f755182a38e44c8ab91d91c6a9",
+    "Library/Catalog/THINK-08.md": "79d1ecb761a022816d61da5bde6db769ee596cdce598586723bf1ff990e153e2",
+    "Library/Catalog/WORK-01.md": "01022cc5de7eab9615e0d8df0489c8462b1ea70c0facfb2268747027470db68f",
+    "Library/Catalog/WORK-02.md": "ccaea6639f742d9695e66ac1fcdcb909f62e38157cc2d1da816974ac7e6a235b",
+    "Library/Catalog/WORK-03.md": "2c1edb5514deb5c26504e5830dc9221b2f57fb8a2b98b33a785ad10c7fdb36e6",
+    "Library/Catalog/WORK-04.md": "2496aa9357a018b9b04fdfd5620c681ea761e11cc6f41db39ae3ce8409d2fcc8",
+    "Library/Catalog/WORK-05.md": "741e4742cc1843bfb0f5d6302aeaa7553421389564e7d115dfba4e14836b0149",
+    "Library/Catalog/WORK-06.md": "9f4fb6145f91fd1cd3f351218ce18fc3df0282512927a326d361c803adeb0dad",
+    "Library/Catalog/WORK-07.md": "6aca5318127e97b79e4f1260c97f98710423c1dad54aba61299608f654714566",
+    "Library/Catalog/WORK-08.md": "19e8d1ebbaf3aa29cb545eb303d436ce544a0b2ca3ccd313a1f5006be1628650",
+    "Library/Catalog/TEACH-01.md": "1fb41aba31351237688303d4580d13fd19df65e86eb78f4914566131eb90cfec",
+    "Library/Catalog/TEACH-02.md": "7e1db35ba63b75bee43d9c25669eebc942182e5b184c564be8070878fe06aee5",
+    "Library/Catalog/TEACH-03.md": "cb5990063486ce2061b3c05d9b4de07fc4e886086fe85b7064497760710037e6",
+    "Library/Catalog/TEACH-04.md": "dacc06d2c59c8b05cec56b0e3249eb05528571d747bbaee0dec5959141f7446e",
+    "Library/Catalog/TEACH-05.md": "ca215273662aad232c1fb2d51bb33708744f2f76d367c60ac0140d05007f154e",
+    "Library/Catalog/TEACH-06.md": "1bebe3b87c61821882039cdd73ab6ccd347faace8a98b588a2092c8e13cd5c1f",
+    "Library/Catalog/TEACH-07.md": "2e804e6e72232ea99c1697b683751fbaedd0c07bf469b6b783c9e02c83f70a22",
+    "Library/Catalog/TEACH-08.md": "509d023c3a66f29db68320292692f980e372ae15747f62af55bff3a105ced1bd",
+    "Library/Catalog/TEACH-09.md": "23662d313f38390597b578cea3f4fd12798ee6a5cc7ebee437f7e6f8f5fa173e",
+    "Library/Catalog/TEACH-10.md": "1402b8d88465e7df662165b6916586717a9179b959f1a6bf055226d50d6f125f",
+    "Library/Catalog/TEACH-11.md": "6bf18ff08fc0adebdeecc254f9eba2295132ca1d95aeed11393d55dd38eba068",
+    "Library/Catalog/TEACH-12.md": "18986dc8875793ffb34d8b4676b00ef443361e3e445b47788c2c4c0fd3a6a0b9",
+    "Library/Catalog/EXPL-01.md": "2fcf5c3a4ab4a6240e13fb257e09c479ebe791d381e82721c0be6556c3de6076",
+    "Library/Catalog/EXPL-02.md": "aa04bc23a3ec62228dad97144d2385710747b65b86022f8214b05d12257b54bc",
+    "Library/Catalog/EXPL-03.md": "2f692d9ebe8218ef6989fc92259094c43f0e111e876fcb5362260fd123a4dff3",
+    "Library/Catalog/EXPL-04.md": "566a43a71d25684b3ee6b52a147fe6bd49a13951dd5e106efc29840c9414e286",
+    "Library/Catalog/EXPL-05.md": "f330a6bc5d227182e5dc1ad363aa13404ccc4da30ae629bf3dcc650211983805",
+    "Library/Catalog/EXPL-06.md": "3f7a84e0be9ee31d8dae06bb03086b08994be9625e430421b97d72b27eb4dd77",
+    "Library/Catalog/EXPL-07.md": "26f5520d3e35d7bc654b53d4a95c83f34edb17c6dfa46986295539ac1d0ef144",
+    "Library/Catalog/EXPL-08.md": "478d8106cc297e1086a6c2a9557de27d000aa861d86a71d4cb735dc63ec63d5b",
+    "Library/Catalog/SPEAK-01.md": "eaf7c0a56cb42f00be3da7bb45d137921f9060ccd69db548de013b2cebd3a9f1",
+    "Library/Catalog/SPEAK-02.md": "a377593047074d0cb0d77e628380b3ad6044c61d6e3ff0f447f0aef942a511df",
+    "Library/Catalog/SPEAK-03.md": "e3d3b75ec07bd7fdcd8a39774237e95da3e174ddf6b9a9d01a7e135e89e5e85e",
+    "Library/Catalog/SPEAK-04.md": "280628d16253d50f6d71d1487e45d19738494814e9548b90d9faf0c06d35d901",
+    "Library/Catalog/SPEAK-05.md": "19f65fff7b48e301e8162b28563d26ec3b6e69fa5c817a610f49cfa54a2cbf41",
+    "Library/Catalog/SPEAK-06.md": "eb1c1a12962f58650a908eab6e707d4193ca72532c4ac225e38b1e9930c9a2ba",
+    "Library/Catalog/SPEAK-07.md": "cecae83b2e0c4a879d4d4660e45f0f654f37cd52d6389383baa673c0cea4353b",
+    "Library/Catalog/SPEAK-08.md": "787bcfc73104bb1b0ce6774027791660df0953201c600e5e1505048943a24518",
+    "Library/Catalog/SPEAK-09.md": "3877f423eb00ecad111d90b0199971d28abd1b99fccfa54dd52b5a604ac144d9",
+    "Library/Catalog/SPEAK-10.md": "2c0cab6566e75588a411f53a99041aa4069b0c90f241ce1a4dd975abc568314b",
+    "Library/Catalog/AIP-01.md": "5e195d5dae45a0075e514c99e81fa38962769fd889a642898133924e473e856a",
+    "Library/Catalog/AIP-02.md": "8ebb2d18eecdd0b52bc33262a411191e17b95b0f8327d4208b143223ed625927",
+    "Library/Catalog/AIP-03.md": "2bb595cf01e82d88f03846ed48c1e06f138f78c720307744fc8e9e4baec0219d",
+    "Library/Catalog/AIP-04.md": "570c22adeab72f97f41e883358c86b7e92033104df753274261cfbe7328c23db",
+    "Library/Catalog/AIP-05.md": "5d547aba35390a1331470e0a0a8fbcee7ea4e3ea08f5727d9f08d3ec1317deaa",
+    "Library/Catalog/AIP-06.md": "3c2c50a9e6d3d8a6f607f7209e3012e16d31c40b7b8cb7898f907e5476ac950f",
+    "Library/Catalog/AIP-07.md": "29170c41241a3ea774a1f23263c43789cce368c33691d8d47b29b8efc97a7609",
+    "Library/Catalog/AIP-08.md": "9161a486f1a6229eefb9eb2d29758d2d2564fc6811c60b37285eb9eaef6ab297",
+    "Library/Catalog/AIP-09.md": "60ee211a5744fc9af44be69d1b4cf46ab1dd22508e4f0116a1c5c45db63be862",
+    "Library/Catalog/AIP-10.md": "f344598b46e2eff6914258e6933457ea8fa2d951b6638cf345deb3d0b6b3acd8",
+    "Library/Catalog/AIP-11.md": "45c093ba7476471dd77168fd4e743e115d7e0f26060ed511320d204e30e56efb",
+    "Library/Catalog/AIP-12.md": "09b2af5e76450f70d992fc09e5b5e73e161c363a02a4adb3e064af85f05eeca0",
+    "Library/Catalog/AIP-13.md": "7c59210592fbb4e71716375a3bfcdda57ff4d1fb2a4e30ee9bb31cc01a68b5f9",
+    "Library/Catalog/AIP-14.md": "db33ac91d251a72fefef81656fe3c750cb5fff18eaa048ddd13abe6c8e402e1f",
+    "Library/Catalog/AIP-15.md": "96c7d9e607bd93b61109e709990b4f97fafe81a9e8e9bb467a9b8c697a0228d6",
+    "Library/Catalog/AIP-16.md": "417de0bdda1cd94038d8ff630896b6750a43673da940ed1bc0c016757ac6335c",
+    "Library/Catalog/AIP-17.md": "3347d17caf816d0652bf7769c1c2ef9bd7945795c61dbcd1faa4974d7d697d7d",
+    "Library/Catalog/AIP-18.md": "cbf9400c6caf275e0d44871f00daca2bb3cb169372c87db6f613cc6220434658",
+    "Library/Courses/05-SDL.md": "73181e9b1c1292a659ef3eddedcd827df0e6607edec892a321d79f3d1d28b76c",
+    "Library/Courses/05-READ.md": "2466da5f613da968cd4a7531009b4048a3b7bb90f092130207c16733b70f000c",
+    "Library/Courses/05-THINK.md": "810cfdbf2dc14f6280f6f193cf95000403816494e3d07e6017d77a34e2e35933",
+    "Library/Courses/05-WORK.md": "5189bbb722f61c083cd602c2b62407c8b242dcdb00869c18967b533af3e26164",
+    "Library/Courses/05-TEACH.md": "73b517bc7057712bca14d6f2799dcc078fcaca10e2df516cfb05c9ad536b24f7",
+    "Library/Courses/05-EXPL.md": "303b7491a691d30deeb0f54bdc6a68587990035a92d933f0d39a3be327ddd561",
+    "Library/Courses/05-SPEAK.md": "4e73b3ef674c09b64a3f831d3d449e386653e337fa075d2f113794e184cf8fbf",
+    "Library/Courses/05-AIP.md": "c206e468c40a19d3b5ac4b4ecfdd1c4e251e40573d37e42d37332e6665d13ca1",
+    "README.md": "239f57093c9c09eb96b61412864f4c6ba1bca5f56c9ed88dee0486898334c3f4",
+    "AI Course Library.md": "4a7aade3a2ac8384b03f634d073738b84d74584d39473267bafd1dcdf3d4eeef",
+    "Library/05 Сэтгэлгээ ба амьдралын ур чадвар.md": "b41f190d6940b55ab264efd2e7acde925e9147733e6bc73696ca3d3223fed1f8",
+    "Library/AI_WORKSPACE_GUIDE.md": "8a350beb1dd6511699fc73723cb6cb7645db9f942c8f06dbeefe2ff0c0dcb3b4",
+    "Library/OBSIDIAN_AI_RUNBOOK.md": "64c4fe58e4604324c23a54f34e9aff3f7adf7bbacdde0b3c5080d6aafdce7b70"
+  },
+  "errors": [],
+  "limits": [
+    "static verification is not a content-quality proof; independent reviews recorded separately",
+    "no learner mastery, retention, live AI calls, audio or human trial",
+    "native app scope is recorded separately in native-check.json"
+  ]
+}

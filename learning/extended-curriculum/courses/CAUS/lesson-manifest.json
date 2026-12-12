@@ -1,0 +1,282 @@
+{
+  "schemaVersion": 1,
+  "course": "CAUS",
+  "preparedDate": "2026-11-12",
+  "entries": [
+    {
+      "id": "CAUS-01",
+      "title": "Асуултаа нарийвчлах",
+      "path": "lessons/CAUS-01.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "Scott Cunningham · Causal Inference The Remix",
+          "url": "https://mixtape.scunning.com/03-potential_outcomes_and_randomization",
+          "section": "3.2 Potential Outcomes; 3.3 Treatment Assignment; 3.4 Randomization; 3.5 SUTVA"
+        },
+        {
+          "name": "Joseph A Bulbulia · Methods in causal inference Part1",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11588567/",
+          "section": "Fundamental assumptions: causal consistency, positivity, conditional exchangeability; Summary of Part1"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Population, treatment, comparator, outcome, хугацаа",
+      "independentTask": "Өөр сургалтын сануулга эсвэл ном санал болгох өөрчлөлтийн нэг causal асуулт байгуул. Хоёрдмол treatment ба outcome-ийн тус бүр нэг хувилбарыг засаж, юуг хэмжээгүй үлдээхээ хэл.",
+      "editorialReview": "parent_full_text_and_selected_independent_review",
+      "editorialReviewEvidence": [
+        "../../research-notes/finish-parent-review.md",
+        "../../research-notes/finish-cs-thinking-review.md"
+      ],
+      "reviewFinalizedDate": "2026-11-14"
+    },
+    {
+      "id": "CAUS-02",
+      "title": "Counterfactual ба potential outcomes",
+      "path": "lessons/CAUS-02.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "Scott Cunningham · Causal Inference The Remix",
+          "url": "https://mixtape.scunning.com/03-potential_outcomes_and_randomization",
+          "section": "3.2 Potential Outcomes; 3.3 Treatment Assignment; 3.4 Randomization; 3.5 SUTVA"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Individual/average effect-ийн ялгаа",
+      "independentTask": "Зохиомол 6 хүний боломжит үр дүн байгуулж дундаж нөлөө 0 ч хувь хүнд эерэг/сөрөг нөлөөтэй жишээ гарга. Дараа нь нэг бүлэгт хуваарилаад ажиглагдахгүй нүдийг нуу; бодит өгөгдлөөс мэдэхгүйг нэрлэ.",
+      "editorialReview": "parent_full_text_and_selected_independent_review",
+      "editorialReviewEvidence": [
+        "../../research-notes/finish-parent-review.md",
+        "../../research-notes/finish-cs-thinking-review.md"
+      ],
+      "reviewFinalizedDate": "2026-11-14"
+    },
+    {
+      "id": "CAUS-03",
+      "title": "Randomization ба ажиглалтын өгөгдөл",
+      "path": "lessons/CAUS-03.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "Scott Cunningham · Causal Inference The Remix",
+          "url": "https://mixtape.scunning.com/03-potential_outcomes_and_randomization",
+          "section": "3.2 Potential Outcomes; 3.3 Treatment Assignment; 3.4 Randomization; 3.5 SUTVA"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Assignment, selection bias, uncertainty-ийн тайлбар",
+      "independentTask": "Шинэ сануулгын зохиомол туршилтад assignment, хяналт, outcome, attrition, ёс зүй/зөвшөөрөл, түүврийн ерөнхийллийн хязгаарыг бич. Нэг боломжит тэнцвэргүй хуваарилалтыг тайлбарла.",
+      "editorialReview": "parent_full_text_and_selected_independent_review",
+      "editorialReviewEvidence": [
+        "../../research-notes/finish-parent-review.md",
+        "../../research-notes/finish-cs-thinking-review.md"
+      ],
+      "reviewFinalizedDate": "2026-11-14"
+    },
+    {
+      "id": "CAUS-04",
+      "title": "Шалтгааны график",
+      "path": "lessons/CAUS-04.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "Scott Cunningham · Directed Acyclic Graphs",
+          "url": "https://mixtape.scunning.com/04-directed_acyclical_graphs",
+          "section": "4.1 DAG Notation; 4.2 Backdoor Criterion; 4.3 Collider Bias"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "DAG, сум бүрийн таамаглал",
+      "independentTask": "Шинэ сургалтын арга ба тестийн онооны кейст нийтлэг шалтгаан, дамжуулагч, сонголтын collider-ийг тусдаа жижиг графикаар байгуул. Collider дээр сонгогдох нэг бодит мэт боловч зохиомол дүрэм тайлбарла.",
+      "editorialReview": "parent_full_text_and_selected_independent_review",
+      "editorialReviewEvidence": [
+        "../../research-notes/finish-parent-review.md",
+        "../../research-notes/finish-cs-thinking-review.md"
+      ],
+      "reviewFinalizedDate": "2026-11-14"
+    },
+    {
+      "id": "CAUS-05",
+      "title": "Юуг тохируулах вэ?",
+      "path": "lessons/CAUS-05.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "Scott Cunningham · Directed Acyclic Graphs",
+          "url": "https://mixtape.scunning.com/04-directed_acyclical_graphs",
+          "section": "4.1 DAG Notation; 4.2 Backdoor Criterion; 4.3 Collider Bias"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Adjustment set-ийн үндэслэл",
+      "independentTask": "Өөрийн зохиомол кейст хоёр өөр adjustment set боломжтой график эсвэл огт хангалттай хэмжсэн багцгүй график байгуул. Ямар асуулт, ямар зам, ямар үлдсэн таамаг байгааг үгээр хамгаал.",
+      "editorialReview": "parent_full_text_and_selected_independent_review",
+      "editorialReviewEvidence": [
+        "../../research-notes/finish-parent-review.md",
+        "../../research-notes/finish-cs-thinking-review.md"
+      ],
+      "reviewFinalizedDate": "2026-11-14"
+    },
+    {
+      "id": "CAUS-06",
+      "title": "Таних нөхцөл",
+      "path": "lessons/CAUS-06.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "Joseph A Bulbulia · Methods in causal inference Part1",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11588567/",
+          "section": "Fundamental assumptions: causal consistency, positivity, conditional exchangeability; Summary of Part1"
+        },
+        {
+          "name": "Scott Cunningham · Causal Inference The Remix",
+          "url": "https://mixtape.scunning.com/03-potential_outcomes_and_randomization",
+          "section": "3.2 Potential Outcomes; 3.3 Treatment Assignment; 3.4 Randomization; 3.5 SUTVA"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Аль нөхцөл яагаад шаардлагатай, шалгаж чадахгүй хэсэг",
+      "independentTask": "Сануулах үйлчилгээний судалгааны зохиомол протоколд дөрвөн таних нөхцөл, тус бүрийг зөрчих кейс, дизайнаар бууруулах арга ба өгөгдлөөр бүрэн шалгаж чадахгүй хэсгийг бич.",
+      "editorialReview": "parent_full_text_and_selected_independent_review",
+      "editorialReviewEvidence": [
+        "../../research-notes/finish-parent-review.md",
+        "../../research-notes/finish-cs-thinking-review.md"
+      ],
+      "reviewFinalizedDate": "2026-11-14"
+    },
+    {
+      "id": "CAUS-07",
+      "title": "Үнэлэх ба тодорхой бус байдал",
+      "path": "lessons/CAUS-07.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "Scott Cunningham · Unconfoundedness",
+          "url": "https://mixtape.scunning.com/05-causal_cross_sectional_designs",
+          "section": "Unconfoundedness; conditioning and matching; propensity scores; estimation and sensitivity"
+        },
+        {
+          "name": "Joseph A Bulbulia · Methods in causal inference Part1",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11588567/",
+          "section": "Fundamental assumptions: causal consistency, positivity, conditional exchangeability; Summary of Part1"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Давтан тооцогдох хүснэгт, interval-ийн нөхцөл",
+      "independentTask": "Хоёр түвшин, treatment/control тус бүр дүн ба n-тэй өөр өгөгдөл зохио. Шууд нийт дундажийн ялгаа ба стандартчилсан ялгааг харьцуулж, таних нөхцөл, давхцал, хувь/хувийн пункт, интервал тооцоход шаардагдах нөхцөлийг бич.",
+      "editorialReview": "parent_full_text_and_selected_independent_review",
+      "editorialReviewEvidence": [
+        "../../research-notes/finish-parent-review.md",
+        "../../research-notes/finish-cs-thinking-review.md"
+      ],
+      "reviewFinalizedDate": "2026-11-14"
+    },
+    {
+      "id": "CAUS-08",
+      "title": "Өөр судалгааны загвар",
+      "path": "lessons/CAUS-08.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "Scott Cunningham · Difference-in-Differences",
+          "url": "https://mixtape.scunning.com/09-difference_in_differences",
+          "section": "9.2 Four Averages and Three Subtractions; 9.3 Potential Outcomes and Identification; 9.5–9.6 evidence and falsification"
+        },
+        {
+          "name": "Scott Cunningham · Regression Discontinuity",
+          "url": "https://mixtape.scunning.com/06-regression_discontinuity",
+          "section": "6.1 Birds Eye View; 6.2 Identification Assumptions; 6.4 Challenges to Identification"
+        },
+        {
+          "name": "Scott Cunningham · Instrumental Variables",
+          "url": "https://mixtape.scunning.com/07-instrumental_variables",
+          "section": "7.2 IV and Wald Estimator; 7.5 LATE: independence, exclusion, nonzero first stage, monotonicity"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Нэг аргын дизайны тайлбар, falsification санал",
+      "independentTask": "DiD-ийн шинэ зохиомол кейс сонгож дөрвөн дундаж, хуваарилалт, ижил хандлага, урьдчилсан нөлөөгүй байх, нэг няцаах шалгалт ба түүгээр баталж чадахгүй зүйлийг бич. Эсвэл RD/IV-ийн зөвхөн дизайны тайлбарыг гол таних нөхцөлтэй хамгаал.",
+      "editorialReview": "parent_full_text_and_selected_independent_review",
+      "editorialReviewEvidence": [
+        "../../research-notes/finish-parent-review.md",
+        "../../research-notes/finish-cs-thinking-review.md"
+      ],
+      "reviewFinalizedDate": "2026-11-14"
+    },
+    {
+      "id": "CAUS-09",
+      "title": "Мэдрэмж ба дүгнэлтийн хил",
+      "path": "lessons/CAUS-09.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "Scott Cunningham · Unconfoundedness",
+          "url": "https://mixtape.scunning.com/05-causal_cross_sectional_designs",
+          "section": "Unconfoundedness; conditioning and matching; propensity scores; estimation and sensitivity"
+        },
+        {
+          "name": "Joseph A Bulbulia · Methods in causal inference Part1",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11588567/",
+          "section": "Fundamental assumptions: causal consistency, positivity, conditional exchangeability; Summary of Part1"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Robustness/sensitivity тэмдэглэл, мэдэхгүй үлдсэн зүйл",
+      "independentTask": "Өөрийн зохиомол судалгаанд үл хэмжсэн нийтлэг шалтгаан, дутуу үр дүн, хэмжилтийн алдаа тус бүрийн нэг сценари зохио. Дүгнэлтийн аль хэсэг хадгалагдах, юуг шинээр хэмжих, юуг одоо нотлохгүйг тэмдэглэ.",
+      "editorialReview": "parent_full_text_and_selected_independent_review",
+      "editorialReviewEvidence": [
+        "../../research-notes/finish-parent-review.md",
+        "../../research-notes/finish-cs-thinking-review.md"
+      ],
+      "reviewFinalizedDate": "2026-11-14"
+    },
+    {
+      "id": "CAUS-10",
+      "title": "Бие даасан судалгааны санал",
+      "path": "lessons/CAUS-10.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "Scott Cunningham · Causal Inference The Remix",
+          "url": "https://mixtape.scunning.com/03-potential_outcomes_and_randomization",
+          "section": "3.2 Potential Outcomes; 3.3 Treatment Assignment; 3.4 Randomization; 3.5 SUTVA"
+        },
+        {
+          "name": "Scott Cunningham · Directed Acyclic Graphs",
+          "url": "https://mixtape.scunning.com/04-directed_acyclical_graphs",
+          "section": "4.1 DAG Notation; 4.2 Backdoor Criterion; 4.3 Collider Bias"
+        },
+        {
+          "name": "Scott Cunningham · Unconfoundedness",
+          "url": "https://mixtape.scunning.com/05-causal_cross_sectional_designs",
+          "section": "Unconfoundedness; conditioning and matching; propensity scores; estimation and sensitivity"
+        },
+        {
+          "name": "Scott Cunningham · Difference-in-Differences",
+          "url": "https://mixtape.scunning.com/09-difference_in_differences",
+          "section": "9.2 Four Averages and Three Subtractions; 9.3 Potential Outcomes and Identification; 9.5–9.6 evidence and falsification"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Богино протокол + шинжилгээ + өөрчилсөн нөхцөлд хамгаалалт",
+      "independentTask": "Зохиомол 12 оролцогчийн өмнөх идэвх, treatment, хугацааны outcome-тай өгөгдөл өөрөө байгуул. Нэг шинэ сургалтын арга эсвэл сануулгын асуулт, DAG, дизайн, таних нөхцөл, standardization эсвэл DiD тооцоо, missingness/sensitivity, ёс зүй ба өгөгдлийн хилтэй протокол бэлтгэ. Үнэлэгч assignment эсвэл нэг нийтлэг шалтгааныг солиход дүгнэлтээ дахин хамгаал.",
+      "editorialReview": "parent_full_text_and_selected_independent_review",
+      "editorialReviewEvidence": [
+        "../../research-notes/finish-parent-review.md",
+        "../../research-notes/finish-cs-thinking-review.md"
+      ],
+      "reviewFinalizedDate": "2026-11-14"
+    }
+  ]
+}

@@ -1,0 +1,560 @@
+{
+  "schemaVersion": 1,
+  "course": "AIWEB",
+  "preparedDate": "2026-11-12",
+  "lessonCount": 16,
+  "entries": [
+    {
+      "id": "AIWEB-01",
+      "title": "Асуудал, хэрэглэгч, ажлын хил",
+      "path": "lessons/AIWEB-01.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "url": "https://www.w3.org/WAI/planning/involving-users/",
+          "name": "W3C — Involving Users",
+          "checkedDate": "2026-11-12",
+          "section": "How Involving Users Early Helps; Combine User Involvement with Standards"
+        },
+        {
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html",
+          "name": "OWASP — Threat Modeling",
+          "checkedDate": "2026-11-12",
+          "section": "System Modeling"
+        }
+      ],
+      "editorialReview": "author_second_pass",
+      "independentReview": "full_text_pedagogical_review_completed",
+      "plannedArtifact": "Product brief, хийх/хойшлуулах ажил, эрсдэлийн эхний зураг",
+      "runtimeLimits": "Fresh existing teacher fixtures tested; new learner book app, AT, public/paid deploy, Docker/Linux/hosted CI not executed.",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewEvidence": "../../research-notes/finish-human-review.md",
+      "independentReviewScope": "All16 full lesson bodies and PLAN alignment; fresh runtime evidence is separately reported, not learner or AT certification"
+    },
+    {
+      "id": "AIWEB-02",
+      "title": "Хэрэглэгчийн судалгаа ба урсгал",
+      "path": "lessons/AIWEB-02.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "url": "https://www.w3.org/WAI/planning/involving-users/",
+          "name": "W3C — Involving Users",
+          "checkedDate": "2026-11-12",
+          "section": "How to Involve Users throughout Your Project; Getting a Range of Users; Working with Users"
+        },
+        {
+          "url": "https://www.w3.org/WAI/curricula/designer-modules/information-design/",
+          "name": "Information Design",
+          "checkedDate": "2026-11-12",
+          "section": "Learning outcomes"
+        }
+      ],
+      "editorialReview": "author_second_pass",
+      "independentReview": "full_text_pedagogical_review_completed",
+      "plannedArtifact": "User flow, саадын тэмдэглэл, өөрчилсөн зураг; бодит/хийсвэр туршилт ялгаатай",
+      "runtimeLimits": "Fresh existing teacher fixtures tested; new learner book app, AT, public/paid deploy, Docker/Linux/hosted CI not executed.",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewEvidence": "../../research-notes/finish-human-review.md",
+      "independentReviewScope": "All16 full lesson bodies and PLAN alignment; fresh runtime evidence is separately reported, not learner or AT certification"
+    },
+    {
+      "id": "AIWEB-03",
+      "title": "Шалгаж болох шаардлага",
+      "path": "lessons/AIWEB-03.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "url": "https://www.w3.org/TR/WCAG22/",
+          "name": "WCAG2.2",
+          "checkedDate": "2026-11-12",
+          "section": "Conformance Requirements"
+        },
+        {
+          "url": "https://www.w3.org/WAI/test-evaluate/",
+          "name": "W3C evaluation overview",
+          "checkedDate": "2026-11-12",
+          "section": "Evaluation overview: tools and human evaluation"
+        },
+        {
+          "url": "https://sre.google/workbook/implementing-slos/",
+          "name": "Google SRE — Implementing SLOs",
+          "checkedDate": "2026-11-12",
+          "section": "Choosing SLIs and SLOs"
+        }
+      ],
+      "editorialReview": "author_second_pass",
+      "independentReview": "full_text_pedagogical_review_completed",
+      "plannedArtifact": "Хэрэглэгчийн үйлдэл → хүлээх үр дүн → шалгах арга гэсэн matrix",
+      "runtimeLimits": "Fresh existing teacher fixtures tested; new learner book app, AT, public/paid deploy, Docker/Linux/hosted CI not executed.",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewEvidence": "../../research-notes/finish-human-review.md",
+      "independentReviewScope": "All16 full lesson bodies and PLAN alignment; fresh runtime evidence is separately reported, not learner or AT certification"
+    },
+    {
+      "id": "AIWEB-04",
+      "title": "Өгөгдөл, архитектур, хил",
+      "path": "lessons/AIWEB-04.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html",
+          "name": "OWASP Threat Modeling",
+          "checkedDate": "2026-11-12",
+          "section": "System Modeling; Data Flow Diagrams"
+        },
+        {
+          "url": "https://www.postgresql.org/docs/18/ddl-constraints.html",
+          "name": "PostgreSQL18 Constraints",
+          "checkedDate": "2026-11-12",
+          "section": "Primary Keys; Foreign Keys"
+        },
+        {
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html",
+          "name": "OWASP Authorization",
+          "checkedDate": "2026-11-12",
+          "section": "Least Privileges; Validate Permissions on Every Request"
+        }
+      ],
+      "editorialReview": "author_second_pass",
+      "independentReview": "full_text_pedagogical_review_completed",
+      "plannedArtifact": "Schema, data-flow, trust boundary, шийдвэрийн товч тайлбар",
+      "runtimeLimits": "Fresh existing teacher fixtures tested; new learner book app, AT, public/paid deploy, Docker/Linux/hosted CI not executed.",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewEvidence": "../../research-notes/finish-human-review.md",
+      "independentReviewScope": "All16 full lesson bodies and PLAN alignment; fresh runtime evidence is separately reported, not learner or AT certification"
+    },
+    {
+      "id": "AIWEB-05",
+      "title": "AI-д ажлыг өгөх гэрээ",
+      "path": "lessons/AIWEB-05.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "url": "https://csrc.nist.gov/pubs/sp/800/218/final",
+          "name": "NIST SSDF1.1",
+          "checkedDate": "2026-11-12",
+          "section": "SSDF1.1 abstract: secure practices integrated into lifecycle"
+        },
+        {
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html",
+          "name": "OWASP Threat Modeling",
+          "checkedDate": "2026-11-12",
+          "section": "Threat Response; Threat Assessment"
+        }
+      ],
+      "editorialReview": "author_second_pass",
+      "independentReview": "full_text_pedagogical_review_completed",
+      "plannedArtifact": "AI task brief, бодит diff, source/version check, хүн шалгах тэмдэглэл",
+      "runtimeLimits": "Fresh existing teacher fixtures tested; new learner book app, AT, public/paid deploy, Docker/Linux/hosted CI not executed.",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewEvidence": "../../research-notes/finish-human-review.md",
+      "independentReviewScope": "All16 full lesson bodies and PLAN alignment; fresh runtime evidence is separately reported, not learner or AT certification"
+    },
+    {
+      "id": "AIWEB-06",
+      "title": "Эхний бүтэн урсгал",
+      "path": "lessons/AIWEB-06.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "url": "https://fastapi.tiangolo.com/tutorial/testing/",
+          "name": "FastAPI Testing",
+          "checkedDate": "2026-11-12",
+          "section": "Using TestClient"
+        },
+        {
+          "url": "https://fastapi.tiangolo.com/reference/testclient/",
+          "name": "TestClient reference",
+          "checkedDate": "2026-11-12",
+          "section": "TestClient reference"
+        },
+        {
+          "url": "https://www.postgresql.org/docs/18/tutorial-transactions.html",
+          "name": "PostgreSQL18 Transactions",
+          "checkedDate": "2026-11-12",
+          "section": "Transactions: BEGIN; COMMIT; ROLLBACK"
+        }
+      ],
+      "editorialReview": "author_second_pass",
+      "independentReview": "full_text_pedagogical_review_completed",
+      "plannedArtifact": "Нэг end-to-end үйлдэл, RED/GREEN нотолгоо, commit/diff тайлбар",
+      "runtimeLimits": "Fresh existing teacher fixtures tested; new learner book app, AT, public/paid deploy, Docker/Linux/hosted CI not executed.",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewEvidence": "../../research-notes/finish-human-review.md",
+      "independentReviewScope": "All16 full lesson bodies and PLAN alignment; fresh runtime evidence is separately reported, not learner or AT certification"
+    },
+    {
+      "id": "AIWEB-07",
+      "title": "Найдвартай өгөгдөл",
+      "path": "lessons/AIWEB-07.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "url": "https://www.postgresql.org/docs/18/ddl-constraints.html",
+          "name": "PostgreSQL18 Constraints",
+          "checkedDate": "2026-11-12",
+          "section": "Unique Constraints; Foreign Keys"
+        },
+        {
+          "url": "https://www.postgresql.org/docs/18/tutorial-transactions.html",
+          "name": "Transactions",
+          "checkedDate": "2026-11-12",
+          "section": "Transactions"
+        },
+        {
+          "url": "https://www.postgresql.org/docs/18/transaction-iso.html",
+          "name": "Transaction Isolation",
+          "checkedDate": "2026-11-12",
+          "section": "Read Committed; serialization failures"
+        }
+      ],
+      "editorialReview": "author_second_pass",
+      "independentReview": "full_text_pedagogical_review_completed",
+      "plannedArtifact": "Constraint, parameterized query, rollback/өгөгдөл хадгалалтын тест",
+      "runtimeLimits": "Fresh existing teacher fixtures tested; new learner book app, AT, public/paid deploy, Docker/Linux/hosted CI not executed.",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewEvidence": "../../research-notes/finish-human-review.md",
+      "independentReviewScope": "All16 full lesson bodies and PLAN alignment; fresh runtime evidence is separately reported, not learner or AT certification"
+    },
+    {
+      "id": "AIWEB-08",
+      "title": "Нэвтрэх ба эрх",
+      "path": "lessons/AIWEB-08.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html",
+          "name": "OWASP Authorization",
+          "checkedDate": "2026-11-12",
+          "section": "Deny by Default; Validate Permissions on Every Request; Create Unit and Integration Test Cases"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/OWASP/ASVS/v5.0.0/5.0/en/0x17-V8-Authorization.md",
+          "name": "ASVS5.0.0 V8",
+          "checkedDate": "2026-11-12",
+          "section": "8.1.1; V8.2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/OWASP/ASVS/v5.0.0/5.0/en/0x15-V6-Authentication.md",
+          "name": "V6 Authentication",
+          "checkedDate": "2026-11-12",
+          "section": "6.1.1"
+        }
+      ],
+      "editorialReview": "author_second_pass",
+      "independentReview": "full_text_pedagogical_review_completed",
+      "plannedArtifact": "Эрхийн matrix, request бүрийн deny/allow тест, session lifecycle",
+      "runtimeLimits": "Fresh existing teacher fixtures tested; new learner book app, AT, public/paid deploy, Docker/Linux/hosted CI not executed.",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewEvidence": "../../research-notes/finish-human-review.md",
+      "independentReviewScope": "All16 full lesson bodies and PLAN alignment; fresh runtime evidence is separately reported, not learner or AT certification"
+    },
+    {
+      "id": "AIWEB-09",
+      "title": "Аюулгүй хөгжүүлэлт",
+      "path": "lessons/AIWEB-09.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html",
+          "name": "OWASP Input Validation",
+          "checkedDate": "2026-11-12",
+          "section": "Server-side validation; allowlist validation"
+        },
+        {
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html",
+          "name": "XSS Prevention",
+          "checkedDate": "2026-11-12",
+          "section": "Output encoding; HTML sanitization"
+        },
+        {
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html",
+          "name": "CSRF Prevention",
+          "checkedDate": "2026-11-12",
+          "section": "Cookie credentials and request-forgery mitigation"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/OWASP/ASVS/v5.0.0/5.0/en/0x13-V4-API-and-Web-Service.md",
+          "name": "ASVS V4",
+          "checkedDate": "2026-11-12",
+          "section": "V4 API and Web Service selected request requirements"
+        }
+      ],
+      "editorialReview": "author_second_pass",
+      "independentReview": "full_text_pedagogical_review_completed",
+      "plannedArtifact": "Сонгосон ASVS requirement → код → test → үлдсэн эрсдэлийн холбоос",
+      "runtimeLimits": "Fresh existing teacher fixtures tested; new learner book app, AT, public/paid deploy, Docker/Linux/hosted CI not executed.",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewEvidence": "../../research-notes/finish-human-review.md",
+      "independentReviewScope": "All16 full lesson bodies and PLAN alignment; fresh runtime evidence is separately reported, not learner or AT certification"
+    },
+    {
+      "id": "AIWEB-10",
+      "title": "Хүртээмж",
+      "path": "lessons/AIWEB-10.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "url": "https://www.w3.org/WAI/tutorials/forms/labels/",
+          "name": "Labels",
+          "checkedDate": "2026-11-12",
+          "section": "Associating labels with form controls"
+        },
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/keyboard.html",
+          "name": "Keyboard2.1.1",
+          "checkedDate": "2026-11-12",
+          "section": "2.1.1 Keyboard: Intent"
+        },
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/focus-not-obscured-minimum.html",
+          "name": "Focus2.4.11",
+          "checkedDate": "2026-11-12",
+          "section": "2.4.11 Focus Not Obscured (Minimum): Intent"
+        },
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+          "name": "Contrast1.4.3",
+          "checkedDate": "2026-11-12",
+          "section": "1.4.3 Contrast (Minimum): Intent"
+        },
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/reflow.html",
+          "name": "Reflow1.4.10",
+          "checkedDate": "2026-11-12",
+          "section": "1.4.10 Reflow: Intent"
+        },
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/error-identification.html",
+          "name": "Error3.3.1",
+          "checkedDate": "2026-11-12",
+          "section": "3.3.1 Error Identification: Intent"
+        },
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html",
+          "name": "Status4.1.3",
+          "checkedDate": "2026-11-12",
+          "section": "4.1.3 Status Messages: Intent"
+        },
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/accessible-authentication-minimum.html",
+          "name": "Auth3.3.8",
+          "checkedDate": "2026-11-12",
+          "section": "3.3.8 Accessible Authentication (Minimum): Intent"
+        }
+      ],
+      "editorialReview": "author_second_pass",
+      "independentReview": "full_text_pedagogical_review_completed",
+      "plannedArtifact": "WCAG 2.2 AA-д сонгосон шаардлагын automated + гар/assistive technology шалгалтын тайлан",
+      "runtimeLimits": "Fresh existing teacher fixtures tested; new learner book app, AT, public/paid deploy, Docker/Linux/hosted CI not executed.",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewEvidence": "../../research-notes/finish-human-review.md",
+      "independentReviewScope": "All16 full lesson bodies and PLAN alignment; fresh runtime evidence is separately reported, not learner or AT certification"
+    },
+    {
+      "id": "AIWEB-11",
+      "title": "Чанартай UI, агуулга",
+      "path": "lessons/AIWEB-11.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "url": "https://www.w3.org/WAI/curricula/designer-modules/visual-design/",
+          "name": "Visual Design",
+          "checkedDate": "2026-11-12",
+          "section": "Learning outcomes"
+        },
+        {
+          "url": "https://www.w3.org/WAI/curricula/designer-modules/information-design/",
+          "name": "Information Design",
+          "checkedDate": "2026-11-12",
+          "section": "Learning outcomes"
+        },
+        {
+          "url": "https://www.w3.org/WAI/curricula/designer-modules/interaction-design/",
+          "name": "Interaction Design",
+          "checkedDate": "2026-11-12",
+          "section": "Learning outcomes"
+        },
+        {
+          "url": "https://www.w3.org/WAI/tutorials/page-structure/headings/",
+          "name": "Headings",
+          "checkedDate": "2026-11-12",
+          "section": "Headings and page structure"
+        },
+        {
+          "url": "https://www.w3.org/WAI/tutorials/forms/notifications/",
+          "name": "Form Notifications",
+          "checkedDate": "2026-11-12",
+          "section": "Form error and success notifications"
+        },
+        {
+          "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascading_variables/Using_custom_properties",
+          "name": "Custom properties",
+          "checkedDate": "2026-11-12",
+          "section": "Custom properties definition; var()"
+        },
+        {
+          "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/length",
+          "name": "CSS length",
+          "checkedDate": "2026-11-12",
+          "section": "rem and ch definitions"
+        }
+      ],
+      "editorialReview": "author_second_pass",
+      "independentReview": "full_text_pedagogical_review_completed",
+      "plannedArtifact": "Design tokens, responsive дэлгэцүүд, Монгол текст/урт өгөгдлийн кейс",
+      "runtimeLimits": "Fresh existing teacher fixtures tested; new learner book app, AT, public/paid deploy, Docker/Linux/hosted CI not executed.",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewEvidence": "../../research-notes/finish-human-review.md",
+      "independentReviewScope": "All16 full lesson bodies and PLAN alignment; fresh runtime evidence is separately reported, not learner or AT certification"
+    },
+    {
+      "id": "AIWEB-12",
+      "title": "Тест ба AI-ийн ажлыг хянах",
+      "path": "lessons/AIWEB-12.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "url": "https://fastapi.tiangolo.com/tutorial/testing/",
+          "name": "FastAPI Testing",
+          "checkedDate": "2026-11-12",
+          "section": "Using TestClient"
+        },
+        {
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html",
+          "name": "OWASP Authorization",
+          "checkedDate": "2026-11-12",
+          "section": "Create Unit and Integration Test Cases"
+        },
+        {
+          "url": "https://www.w3.org/WAI/test-evaluate/",
+          "name": "W3C evaluation",
+          "checkedDate": "2026-11-12",
+          "section": "Evaluation tools and human assessment"
+        }
+      ],
+      "editorialReview": "author_second_pass",
+      "independentReview": "full_text_pedagogical_review_completed",
+      "plannedArtifact": "Unit/integration/E2E, хоёр хэрэглэгчийн эрх, boundary ба negative кейс, coverage-ийн ил хүрээ",
+      "runtimeLimits": "Fresh existing teacher fixtures tested; new learner book app, AT, public/paid deploy, Docker/Linux/hosted CI not executed.",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewEvidence": "../../research-notes/finish-human-review.md",
+      "independentReviewScope": "All16 full lesson bodies and PLAN alignment; fresh runtime evidence is separately reported, not learner or AT certification"
+    },
+    {
+      "id": "AIWEB-13",
+      "title": "Алдаа, давхар үйлдэл, гүйцэтгэл",
+      "path": "lessons/AIWEB-13.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "url": "https://www.postgresql.org/docs/18/transaction-iso.html",
+          "name": "PostgreSQL18 Isolation",
+          "checkedDate": "2026-11-12",
+          "section": "Serialization failures and retry"
+        },
+        {
+          "url": "https://sre.google/workbook/implementing-slos/",
+          "name": "Google SRE — Implementing SLOs",
+          "checkedDate": "2026-11-12",
+          "section": "Indicator and measurement choices"
+        }
+      ],
+      "editorialReview": "author_second_pass",
+      "independentReview": "full_text_pedagogical_review_completed",
+      "plannedArtifact": "Timeout/retry/idempotency-ийн тохирох бодлого, data-integrity тест, хэмжсэн latency",
+      "runtimeLimits": "Fresh existing teacher fixtures tested; new learner book app, AT, public/paid deploy, Docker/Linux/hosted CI not executed.",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewEvidence": "../../research-notes/finish-human-review.md",
+      "independentReviewScope": "All16 full lesson bodies and PLAN alignment; fresh runtime evidence is separately reported, not learner or AT certification"
+    },
+    {
+      "id": "AIWEB-14",
+      "title": "Ажиллуулах орчин ба release",
+      "path": "lessons/AIWEB-14.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "url": "https://csrc.nist.gov/pubs/sp/800/218/final",
+          "name": "NIST SSDF1.1",
+          "checkedDate": "2026-11-12",
+          "section": "Secure lifecycle abstract; document history"
+        },
+        {
+          "url": "https://www.postgresql.org/docs/18/backup-dump.html",
+          "name": "PostgreSQL18 SQL Dump",
+          "checkedDate": "2026-11-12",
+          "section": "Restoring the Dump"
+        }
+      ],
+      "editorialReview": "author_second_pass",
+      "independentReview": "full_text_pedagogical_review_completed",
+      "plannedArtifact": "Давтагдах runbook, staging evidence; public/paid ажиллагааны тусдаа шийдвэр",
+      "runtimeLimits": "Fresh existing teacher fixtures tested; new learner book app, AT, public/paid deploy, Docker/Linux/hosted CI not executed.",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewEvidence": "../../research-notes/finish-human-review.md",
+      "independentReviewScope": "All16 full lesson bodies and PLAN alignment; fresh runtime evidence is separately reported, not learner or AT certification"
+    },
+    {
+      "id": "AIWEB-15",
+      "title": "Хяналт, backup, сэргээх",
+      "path": "lessons/AIWEB-15.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "url": "https://sre.google/workbook/implementing-slos/",
+          "name": "Google SRE — Implementing SLOs",
+          "checkedDate": "2026-11-12",
+          "section": "SLI/SLO; Documenting the SLO and Error Budget Policy"
+        },
+        {
+          "url": "https://www.postgresql.org/docs/18/backup-dump.html",
+          "name": "PostgreSQL18 SQL Dump",
+          "checkedDate": "2026-11-12",
+          "section": "Restoring the Dump"
+        }
+      ],
+      "editorialReview": "author_second_pass",
+      "independentReview": "full_text_pedagogical_review_completed",
+      "plannedArtifact": "SLI/SLO-ийн хүрээ, RPO/RTO зорилт, хэмжсэн restore, incident/update төлөв",
+      "runtimeLimits": "Fresh existing teacher fixtures tested; new learner book app, AT, public/paid deploy, Docker/Linux/hosted CI not executed.",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewEvidence": "../../research-notes/finish-human-review.md",
+      "independentReviewScope": "All16 full lesson bodies and PLAN alignment; fresh runtime evidence is separately reported, not learner or AT certification"
+    },
+    {
+      "id": "AIWEB-16",
+      "title": "Нэгдсэн бүтээл, өөрчилсөн шаардлага",
+      "path": "lessons/AIWEB-16.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "url": "https://www.w3.org/WAI/test-evaluate/",
+          "name": "W3C evaluation",
+          "checkedDate": "2026-11-12",
+          "section": "Automated and human assessment"
+        },
+        {
+          "url": "https://asvs.owasp.org/",
+          "name": "ASVS5.0.0",
+          "checkedDate": "2026-11-12",
+          "section": "Purpose and verification requirements"
+        },
+        {
+          "url": "https://sre.google/workbook/implementing-slos/",
+          "name": "Google SRE SLOs",
+          "checkedDate": "2026-11-12",
+          "section": "Measurement limits"
+        }
+      ],
+      "editorialReview": "author_second_pass",
+      "independentReview": "full_text_pedagogical_review_completed",
+      "plannedArtifact": "Source, design, tests, threat/a11y/reliability тайлан, handoff, бодит тусламжийн бүртгэл",
+      "runtimeLimits": "Fresh existing teacher fixtures tested; new learner book app, AT, public/paid deploy, Docker/Linux/hosted CI not executed.",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewEvidence": "../../research-notes/finish-human-review.md",
+      "independentReviewScope": "All16 full lesson bodies and PLAN alignment; fresh runtime evidence is separately reported, not learner or AT certification"
+    }
+  ]
+}

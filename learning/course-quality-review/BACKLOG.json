@@ -1,0 +1,660 @@
+{
+  "date": "2026-11-12",
+  "requiredCourseRepairs": [
+    {
+      "id": "Q-01-C06",
+      "courseKey": "01:C06",
+      "title": "Өгөгдөл шинжлэх, статистик",
+      "status": "verified_material_and_integration_with_runtime_limits",
+      "required": true,
+      "sourceReport": "audits/core-transfer.json",
+      "topics": [
+        {
+          "title": "Хүснэгтээс хоёр тайлбартай график файл гаргах",
+          "required": true,
+          "topics": [
+            "Нэг aggregate хүснэгтийн мөр/багана→Figure/Axes объект; bar ба histogram эсвэл time-series line-ийн сонголт.",
+            "Нэр/нэгж/n/missing тайлбар, legend, zero baseline ба category/time ялгаа.",
+            "Нэг plotting хэрэгслээр savefig, PNG/SVG/PDF-ийн сонголт, Монгол фонт/overflow-ийг нүдээр шалгах.",
+            "Өөр өгөгдлийн guided export→өөрийн шийдээгүй хоёр график; source/script/output-ийн дахин гаргах холбоо."
+          ],
+          "outcome": "Хоёр зөв нэр/нэгжтэй графикийг эх өгөгдлөөс script-ээр дахин гаргаж, дүрслэл/агрегацийн шийдвэрээ тайлбарлах.",
+          "sourceIds": [
+            "matplotlib"
+          ]
+        }
+      ],
+      "completionEvidenceRequired": [
+        "Complete explanation, worked example and different unsolved transfer task.",
+        "Fresh source checks and appropriate static/calculation/runtime evidence with limits.",
+        "Independent review with material findings resolved.",
+        "Plan, sessions, checkpoint, catalog, index and build-record integration."
+      ],
+      "completed": true,
+      "evidence": {
+        "material": "implementation/core-p2.md",
+        "review": "implementation/core-p2-review.json",
+        "integration": "implementation/integration-review.json",
+        "native": "native-verification.json",
+        "preservation": "integration-verification.json"
+      }
+    },
+    {
+      "id": "Q-01-C07",
+      "courseKey": "01:C07",
+      "title": "Вебийн нөхөлт, JavaScript/TypeScript",
+      "status": "verified_material_and_integration_with_runtime_limits",
+      "required": true,
+      "sourceReport": "audits/core-transfer.json",
+      "topics": [
+        {
+          "title": "Батлагдаагүй вебийн суурийг нөхөх салаа",
+          "required": "conditional_on_diagnostic",
+          "topics": [
+            "Тусдаа богино HTML semantic structure/links/forms шалгалт; CSS selector→declaration→cascade/inheritance→box model гэсэн харагдах before/after.",
+            "Нэг form/layout дээр normal flow, flex/grid-ээс зорилгод хэрэгтэй нэг арга, relative sizing/overflow/responsive/focus/DevTools.",
+            "JS value/function/callback/arrow/object/array/copy/module-ийг нэг DOM event дээр мөрдөх; Promise→await→error гэсэн дараалал.",
+            "Чадвар тус бүрийг existing full-stack1/MDN-ийн яг хэсэгт map хийж дахин бүхэл хуучин курс шаардахгүй; эзэмшсэн чадварыг алгасах нотолгоо."
+          ],
+          "outcome": "Өөрийн шинэ form/layout/fetch-ийг snippet-ийн ойлгоогүй мөргүйгээр бүтээх; баталсан суурийг давтаж ачаалахгүй.",
+          "sourceIds": [
+            "mdn_css"
+          ]
+        }
+      ],
+      "completionEvidenceRequired": [
+        "Complete explanation, worked example and different unsolved transfer task.",
+        "Fresh source checks and appropriate static/calculation/runtime evidence with limits.",
+        "Independent review with material findings resolved.",
+        "Plan, sessions, checkpoint, catalog, index and build-record integration."
+      ],
+      "completed": true,
+      "evidence": {
+        "material": "implementation/core-p2.md",
+        "review": "implementation/core-p2-review.json",
+        "integration": "implementation/integration-review.json",
+        "native": "native-verification.json",
+        "preservation": "integration-verification.json"
+      }
+    },
+    {
+      "id": "Q-01-C08",
+      "courseKey": "01:C08",
+      "title": "Python API ба PostgreSQL",
+      "status": "verified_material_and_integration_with_runtime_limits",
+      "required": true,
+      "sourceReport": "audits/core-transfer.json",
+      "topics": [
+        {
+          "title": "Хоёр зохиомол password account-ийн нэвтрэлтээс DB session хүртэл",
+          "required": true,
+          "topics": [
+            "Account fixture/schema ба Argon2 verify; password/username шалгах boundary, generic error ба secret-free startup.",
+            "Login attempt counter/window/backoff-ийн нэг bounded бодлого, account/IP ялгаа, denial-of-service tradeoff ба clock-оор шалгах кейс.",
+            "JWT issuance→current_user→owner query→durable revoked jti/expiry cleanup; restart дараах revoke кейс.",
+            "C10 secure_api ба bridge_demo-г дахин бичихгүйгээр ялгааг мөрдөх guided trace; W3-оос өөр domain-ийн жижиг login жишээ, шийдээгүй transfer."
+          ],
+          "outcome": "Login/expiry/logout/replay/restart/throttle ба хоёр хэрэглэгчийн deny тестийг өөрийн W3-д учиртай холбох.",
+          "sourceIds": [
+            "owasp_auth"
+          ]
+        }
+      ],
+      "completionEvidenceRequired": [
+        "Complete explanation, worked example and different unsolved transfer task.",
+        "Fresh source checks and appropriate static/calculation/runtime evidence with limits.",
+        "Independent review with material findings resolved.",
+        "Plan, sessions, checkpoint, catalog, index and build-record integration."
+      ],
+      "completed": true,
+      "evidence": {
+        "material": "implementation/core-security-operations.md",
+        "review": "implementation/core-security-operations-review.json",
+        "integration": "implementation/integration-review.json",
+        "native": "native-verification.json",
+        "preservation": "integration-verification.json"
+      }
+    },
+    {
+      "id": "Q-01-C09",
+      "courseKey": "01:C09",
+      "title": "React ба системийн холбоо",
+      "status": "verified_material_and_integration_with_runtime_limits",
+      "required": true,
+      "sourceReport": "audits/core-transfer.json",
+      "topics": [
+        {
+          "title": "URL ба хэрэглэгчийн төлөвтэй list/detail урсгал",
+          "required": true,
+          "topics": [
+            "Нэг maintained routing арга сонгож path/query parameter→parse→load→404/401/error→UI-г мөрдөх; framework-үүдийг давхар шаардахгүй.",
+            "Back/forward/direct URL/refresh ба route source-of-truth; filter state-ийг URL-тай холбох.",
+            "User өөрчлөгдөхөд old data/cache/late response арилгах ба login/logout boundary; server permission-ийг client guard-аар орлуулахгүй.",
+            "Guided small two-route жишээ→өөрийн W3 шийдээгүй route; component ба real-server tests-ийн ялгаа."
+          ],
+          "outcome": "Deep link ба хэрэглэгч солиход зөв UI state, data leakage-гүй route урсгал.",
+          "sourceIds": [
+            "react_patterns"
+          ]
+        }
+      ],
+      "completionEvidenceRequired": [
+        "Complete explanation, worked example and different unsolved transfer task.",
+        "Fresh source checks and appropriate static/calculation/runtime evidence with limits.",
+        "Independent review with material findings resolved.",
+        "Plan, sessions, checkpoint, catalog, index and build-record integration."
+      ],
+      "completed": true,
+      "evidence": {
+        "material": "implementation/core-p2.md",
+        "review": "implementation/core-p2-review.json",
+        "integration": "implementation/integration-review.json",
+        "native": "native-verification.json",
+        "preservation": "integration-verification.json"
+      }
+    },
+    {
+      "id": "Q-01-C11",
+      "courseKey": "01:C11",
+      "title": "Linux, deploy, CI, арчилгаа",
+      "status": "verified_material_and_integration_with_runtime_limits",
+      "required": true,
+      "sourceReport": "audits/core-transfer.json",
+      "topics": [
+        {
+          "title": "Нэг локал Linux service-ийг эхлүүлж оношлох",
+          "required": true,
+          "topics": [
+            "Тусгаарласан Linux орчны prerequisite шалгах; Bash cwd/pipe/exit/env ба ownership/permission-ийг бодит output-оор унших.",
+            "Нэг minimal service unit, executable/cwd/user/env file, daemon reload/start/status/stop/restart/journal; дутуу config ба wrong-user кейс.",
+            "Зөвхөн өөрийн process/service-д bounded failure→log→restore; системийн нийт өөрчлөлтийг багасгах."
+          ],
+          "outcome": "Өөрийн service-ийн асалт/алдаа/сэргэлтийг unit/config/log-оор тайлбарлах.",
+          "sourceIds": [
+            "systemd"
+          ]
+        },
+        {
+          "title": "FastAPI+PostgreSQL Compose ба DB оролцсон CI",
+          "required": true,
+          "topics": [
+            "Health fixture-ээс бодит app database service-name/port/limited-role/secret/migration/pool/readiness-д холбох.",
+            "Rebuild/recreate ба persistence/volume; data volume-г устгахгүй тусдаа restore; startup/dependency failure.",
+            "Fresh CI runner-д PostgreSQL service health/schema, required DB test no-skip gate, frontend npm ci/typecheck/test/build ба bounded E2E.",
+            "Hosted run-гүй local rehearsal-г зөв шошголох; public publish шаардахгүй; one failed test prevents release."
+          ],
+          "outcome": "Өөрийн app/DB-ийг дахин байгуулж, DB integration skip болоогүй автомат шалгалт ба restore-г нотлох.",
+          "sourceIds": [
+            "github_pg"
+          ]
+        }
+      ],
+      "completionEvidenceRequired": [
+        "Complete explanation, worked example and different unsolved transfer task.",
+        "Fresh source checks and appropriate static/calculation/runtime evidence with limits.",
+        "Independent review with material findings resolved.",
+        "Plan, sessions, checkpoint, catalog, index and build-record integration."
+      ],
+      "completed": true,
+      "evidence": {
+        "material": "implementation/core-security-operations.md",
+        "review": "implementation/core-security-operations-review.json",
+        "integration": "implementation/integration-review.json",
+        "native": "native-verification.json",
+        "preservation": "integration-verification.json"
+      }
+    },
+    {
+      "id": "Q-01-A01",
+      "courseKey": "01:A01",
+      "title": "Системийн зааг, зэрэг хүсэлт ба гүйцэтгэл",
+      "status": "verified_material_and_integration_with_runtime_limits",
+      "required": true,
+      "sourceReport": "audits/core-transfer.json",
+      "topics": [
+        {
+          "title": "PostgreSQL хоёр session-ий race ба retry-г мөрдөх",
+          "required": true,
+          "topics": [
+            "Тусдаа шинэ fixture schema/capacity1; хоёр session-ийн зориудын read-read-write-write race; confirmed count+remaining+receipt invariant.",
+            "Bounded barrier/timeouts/worker exceptions/cleanup; transaction boundary-г synchronization цэгтэй холбох.",
+            "Conditional UPDATE эсвэл row lock-оос нэг strategy; atomic receipt/payload conflict; isolation сонголт ба SQLSTATE serialization/deadlock retry зөвхөн бүх transaction.",
+            "Commit-before/after-response failure ялгаа; independent өөр нөөцийн ажил; simulation/runtime evidence-г тусад нь хадгалах."
+          ],
+          "outcome": "Яг нэг confirmed, нэг receipt/нөлөө, bounded retry ба rollback-ийн бодит DB trace-г өөрийн үгээр хамгаалах.",
+          "sourceIds": [
+            "pg_isolation"
+          ]
+        }
+      ],
+      "completionEvidenceRequired": [
+        "Complete explanation, worked example and different unsolved transfer task.",
+        "Fresh source checks and appropriate static/calculation/runtime evidence with limits.",
+        "Independent review with material findings resolved.",
+        "Plan, sessions, checkpoint, catalog, index and build-record integration."
+      ],
+      "completed": true,
+      "evidence": {
+        "material": "implementation/a01.md",
+        "review": "implementation/a01-review.json",
+        "integration": "implementation/integration-review.json",
+        "native": "native-verification.json",
+        "preservation": "integration-verification.json"
+      }
+    },
+    {
+      "id": "Q-01-A04",
+      "courseKey": "01:A04",
+      "title": "Нэгдсэн бие даасан төсөл",
+      "status": "verified_material_and_integration_with_runtime_limits",
+      "required": true,
+      "sourceReport": "audits/core-transfer.json",
+      "topics": [
+        {
+          "title": "Бодит loopback ачаалал ба failure хэмжих гүүр",
+          "required": true,
+          "topics": [
+            "Нэг local synthetic service дээр bounded target guard/concurrency/duration/stop/cleanup-тай runner; шинэ олон monitoring хэрэгсэл шаардахгүй.",
+            "Request бүр elapsed/status/business result/timeout; completed-latency p50/p95 ба errors/throughput, dataset/runtime/commit/config raw results.",
+            "Closed-worker vs arrival-rate model-ийн ялгааг нэг удаашруулсан endpoint-оор харьцуулж coordinated omission-ийн хязгаарыг нэрлэх.",
+            "Ачаалал дунд data invariant/permission/replay-г шалгах; нэг bottleneck before/after; failure-stop→recovery→restore/replay correctness.",
+            "Багшийн өөр domain жишээ→өөрийн W6-ийн шийдээгүй load/incident work; template PASS-г evidence гэж үзэхгүй."
+          ],
+          "outcome": "Хэмжсэн latency/throughput/errors ба DB correctness бүхий raw тайлан, bounded failure/recovery trace.",
+          "sourceIds": [
+            "k6_model"
+          ]
+        }
+      ],
+      "completionEvidenceRequired": [
+        "Complete explanation, worked example and different unsolved transfer task.",
+        "Fresh source checks and appropriate static/calculation/runtime evidence with limits.",
+        "Independent review with material findings resolved.",
+        "Plan, sessions, checkpoint, catalog, index and build-record integration."
+      ],
+      "completed": true,
+      "evidence": {
+        "material": "implementation/a04.md",
+        "review": "implementation/web-fixes.json",
+        "integration": "implementation/integration-review.json",
+        "native": "native-verification.json",
+        "preservation": "integration-verification.json"
+      }
+    },
+    {
+      "id": "Q-03-WEB-01",
+      "courseKey": "03:WEB-01",
+      "title": "Модуль 01 — JavaScript-ийн бат суурь",
+      "status": "verified_material_and_integration_with_runtime_limits",
+      "required": true,
+      "sourceReport": "audits/web.json",
+      "topics": [
+        {
+          "topic": "Truthy/falsy-ийн зөв хүрээ",
+          "outcome": "Boolean(0n), Boolean([]), Boolean(\"\")-ийн ялгааг зөв тааж тайлбарлах.",
+          "boundedWork": "Одоогийн79–99 ба summary238-р мөрийг засаж, 4 утгатай нэг таамаглах дасгал нэм; шинэ BigInt курс нэмэхгүй."
+        }
+      ],
+      "completionEvidenceRequired": [
+        "Complete explanation, worked example and different unsolved transfer task.",
+        "Fresh source checks and appropriate static/calculation/runtime evidence with limits.",
+        "Independent review with material findings resolved.",
+        "Plan, sessions, checkpoint, catalog, index and build-record integration."
+      ],
+      "completed": true,
+      "evidence": {
+        "material": "implementation/web-fixes.json",
+        "review": "implementation/web-fixes.json",
+        "integration": "implementation/integration-review.json",
+        "native": "native-verification.json",
+        "preservation": "integration-verification.json"
+      }
+    },
+    {
+      "id": "Q-03-WEB-02",
+      "courseKey": "03:WEB-02",
+      "title": "Модуль 02 — Асинхрон JavaScript",
+      "status": "verified_material_and_integration_with_runtime_limits",
+      "required": true,
+      "sourceReport": "audits/web.json",
+      "topics": [
+        {
+          "topic": "HTTP status, body, parse, cancellation-ийг ялгах",
+          "outcome": "204 дээр body parse хийхгүй;404/abort/malformed JSON-ийн аль алхамд алдаа үүссэнийг ялгах; intentional cancel-ийг UI failure гэж харуулахгүй.",
+          "boundedWork": "06-fetch-api-ийн helper ба тайлбарыг зас; 5 мөртэй case table, нэг локал/зохиомол Response дасгал нэм. React дахь cancellation-ийг WEB08 руу холбож, шинээр давхар hook курс нэмэхгүй."
+        }
+      ],
+      "completionEvidenceRequired": [
+        "Complete explanation, worked example and different unsolved transfer task.",
+        "Fresh source checks and appropriate static/calculation/runtime evidence with limits.",
+        "Independent review with material findings resolved.",
+        "Plan, sessions, checkpoint, catalog, index and build-record integration."
+      ],
+      "completed": true,
+      "evidence": {
+        "material": "implementation/web-fixes.json",
+        "review": "implementation/web-fixes.json",
+        "integration": "implementation/integration-review.json",
+        "native": "native-verification.json",
+        "preservation": "integration-verification.json"
+      }
+    },
+    {
+      "id": "Q-03-WEB-05",
+      "courseKey": "03:WEB-05",
+      "title": "Модуль 05 — Өгөгдлийн сан ба MongoDB",
+      "status": "verified_material_and_integration_with_runtime_limits",
+      "required": true,
+      "sourceReport": "audits/web.json",
+      "topics": [
+        {
+          "topic": "Selectivity ба EXPLAIN-ийн бодит хэмжилт",
+          "outcome": "nReturned,totalDocsExamined,totalKeysExamined ба ижил query-ийн үр дүнг харьцуулж index-ийн ашиг/зардлыг нөхцөлтэй тайлбарлах.",
+          "boundedWork": "07-indexing-performance-ийн нэг буруу дүрэм/зураг/summary-г зас; хазайлттай boolean эсвэл status dataset-ийн нэг before/after дасгал, бага dataset-д хэмжилтийн хязгаарын нэг тэмдэглэл нэм."
+        }
+      ],
+      "completionEvidenceRequired": [
+        "Complete explanation, worked example and different unsolved transfer task.",
+        "Fresh source checks and appropriate static/calculation/runtime evidence with limits.",
+        "Independent review with material findings resolved.",
+        "Plan, sessions, checkpoint, catalog, index and build-record integration."
+      ],
+      "completed": true,
+      "evidence": {
+        "material": "implementation/web-fixes.json",
+        "review": "implementation/web-fixes.json",
+        "integration": "implementation/integration-review.json",
+        "native": "native-verification.json",
+        "preservation": "integration-verification.json"
+      }
+    },
+    {
+      "id": "Q-03-WEB-12",
+      "courseKey": "03:WEB-12",
+      "title": "Модуль 12 — WebSockets ба Real-time (нэмэлт гүнзгий)",
+      "status": "verified_material_and_integration_with_runtime_limits",
+      "required": true,
+      "sourceReport": "audits/web.json",
+      "topics": [
+        {
+          "topic": "Reconnect дараах missing/duplicate event-ийн нотолгоо",
+          "outcome": "ClientB тасарсан үеийн мессежийг cursor/history-оор нөхөхөд нэг messageID нэг л харагдахыг тайлбарлаж/шалгах; reconnect дангаараа recovery бишийг нотлох.",
+          "boundedWork": "08-scaling-production-д гурван event-ийн timeline, нэг хоёр-client дасгалын acceptance table нэм; optional Redis лаборатори шаардахгүй, local single-instance fixture хангалттай."
+        }
+      ],
+      "completionEvidenceRequired": [
+        "Complete explanation, worked example and different unsolved transfer task.",
+        "Fresh source checks and appropriate static/calculation/runtime evidence with limits.",
+        "Independent review with material findings resolved.",
+        "Plan, sessions, checkpoint, catalog, index and build-record integration."
+      ],
+      "completed": true,
+      "evidence": {
+        "material": "implementation/web-fixes.json",
+        "review": "implementation/web-fixes.json",
+        "integration": "implementation/integration-review.json",
+        "native": "native-verification.json",
+        "preservation": "integration-verification.json"
+      }
+    },
+    {
+      "id": "Q-03-WEB-13",
+      "courseKey": "03:WEB-13",
+      "title": "Модуль 13 — GraphQL (нэмэлт гүнзгий)",
+      "status": "verified_material_and_integration_with_runtime_limits",
+      "required": true,
+      "sourceReport": "audits/web.json",
+      "topics": [
+        {
+          "topic": "Operation, transport ба cache-ийн хил",
+          "outcome": "Query-г HTTP GET/POST-оор хүргэж болох; mutation-г GET хийхгүй; subscription transport-agnostic бөгөөд WS/SSE сонголттойг тайлбарлах.",
+          "boundedWork": "16,150,191-р мөрийн тайлбар ба summary-г зас;2operation×transport-ийн нэг хүснэгт, нэг шийдвэрийн асуулт нэм. Full transport implementation хийхгүй."
+        }
+      ],
+      "completionEvidenceRequired": [
+        "Complete explanation, worked example and different unsolved transfer task.",
+        "Fresh source checks and appropriate static/calculation/runtime evidence with limits.",
+        "Independent review with material findings resolved.",
+        "Plan, sessions, checkpoint, catalog, index and build-record integration."
+      ],
+      "completed": true,
+      "evidence": {
+        "material": "implementation/web-fixes.json",
+        "review": "implementation/web-fixes.json",
+        "integration": "implementation/integration-review.json",
+        "native": "native-verification.json",
+        "preservation": "integration-verification.json"
+      }
+    },
+    {
+      "id": "Q-04-CLOUD-01",
+      "courseKey": "04:CLOUD-01",
+      "title": "Модуль 01 — Виртуалчлалын үндэс",
+      "status": "verified_material_and_integration_with_runtime_limits",
+      "required": true,
+      "sourceReport": "audits/extended-cloud.json",
+      "topics": [
+        "Абсолют isolation/full-para hierarchy-г summary/self-check хүртэл нэг утгатай засах.",
+        "Өөрийн VM эсвэл ил шошготой fixture-д create→snapshot→өөрчлөлт→restore/clone dependency lab.",
+        "Шинэ failure нөхцөлд snapshot юуг сэргээх/сэргээхгүй lifecycle report."
+      ],
+      "completionEvidenceRequired": [
+        "Complete explanation, worked example and different unsolved transfer task.",
+        "Fresh source checks and appropriate static/calculation/runtime evidence with limits.",
+        "Independent review with material findings resolved.",
+        "Plan, sessions, checkpoint, catalog, index and build-record integration."
+      ],
+      "completed": true,
+      "evidence": {
+        "material": "implementation/cloud-remaining.json",
+        "review": "implementation/cloud-review.json",
+        "integration": "implementation/integration-review.json",
+        "native": "native-verification.json",
+        "preservation": "integration-verification.json"
+      }
+    },
+    {
+      "id": "Q-04-CLOUD-02",
+      "courseKey": "04:CLOUD-02",
+      "title": "Модуль 02 — CPU, санах ой, I/O виртуалчлал",
+      "status": "verified_material_and_integration_with_runtime_limits",
+      "required": true,
+      "sourceReport": "audits/extended-cloud.json",
+      "topics": [
+        "Хоёр page mapping/offset/permission бүхий normal/error translation worked trace ба өөр бодлого.",
+        "Instruction/device request-ийн normal/VM-exit/PV замын trace.",
+        "RAM/dirty rate/network rate-ийн хүснэгтээр convergence/pause/abort шийдвэр ба шинэ case-ийн dossier."
+      ],
+      "completionEvidenceRequired": [
+        "Complete explanation, worked example and different unsolved transfer task.",
+        "Fresh source checks and appropriate static/calculation/runtime evidence with limits.",
+        "Independent review with material findings resolved.",
+        "Plan, sessions, checkpoint, catalog, index and build-record integration."
+      ],
+      "completed": true,
+      "evidence": {
+        "material": "implementation/cloud-remaining.json",
+        "review": "implementation/cloud-review.json",
+        "integration": "implementation/integration-review.json",
+        "native": "native-verification.json",
+        "preservation": "integration-verification.json"
+      }
+    },
+    {
+      "id": "Q-04-CLOUD-03",
+      "courseKey": "04:CLOUD-03",
+      "title": "Модуль 03 — Контейнер ба Docker",
+      "status": "verified_material_and_integration_with_runtime_limits",
+      "required": true,
+      "sourceReport": "audits/extended-cloud.json",
+      "topics": [
+        "18+ mount/PGDATA contract засаж хуучин volume-ийг устгах/чимээгүй migrate хийхгүй тайлбарлах.",
+        "Нэг тусгаар local project-д synthetic record, recreate persistence, custom-format backup, өөр volume дахь fresh restore лаб.",
+        "Өгөгдлийн агуулга/constraint/шинэ бичилт, mount inspection ба rollback boundary-тай acceptance."
+      ],
+      "completionEvidenceRequired": [
+        "Complete explanation, worked example and different unsolved transfer task.",
+        "Fresh source checks and appropriate static/calculation/runtime evidence with limits.",
+        "Independent review with material findings resolved.",
+        "Plan, sessions, checkpoint, catalog, index and build-record integration."
+      ],
+      "completed": true,
+      "evidence": {
+        "material": "../../full-stack/virtual-systems-services/03-containers-docker/06-persistence-recovery-lab.md",
+        "review": "implementation/cloud03-review.json",
+        "integration": "implementation/integration-review.json",
+        "native": "native-verification.json",
+        "preservation": "integration-verification.json"
+      },
+      "materialSource": "../../full-stack/virtual-systems-services/03-containers-docker/06-persistence-recovery-lab.md"
+    },
+    {
+      "id": "Q-04-CLOUD-04",
+      "courseKey": "04:CLOUD-04",
+      "title": "Модуль 04 — Container orchestration (Kubernetes)",
+      "status": "verified_material_and_integration_with_runtime_limits",
+      "required": true,
+      "sourceReport": "audits/extended-cloud.json",
+      "topics": [
+        "Нэг local namespace/image, Deployment/Service/config/resources/probes бүхий lab.",
+        "Bad image/selector/readiness/OOM/Pending-ийг events/log/endpoints-аар ялгаж засах.",
+        "Failed rollout→undo, least-privilege deny/secret/PVC boundary ба шинэ fault-ийн operational dossier."
+      ],
+      "completionEvidenceRequired": [
+        "Complete explanation, worked example and different unsolved transfer task.",
+        "Fresh source checks and appropriate static/calculation/runtime evidence with limits.",
+        "Independent review with material findings resolved.",
+        "Plan, sessions, checkpoint, catalog, index and build-record integration."
+      ],
+      "completed": true,
+      "evidence": {
+        "material": "implementation/cloud-remaining.json",
+        "review": "implementation/cloud-review.json",
+        "integration": "implementation/integration-review.json",
+        "native": "native-verification.json",
+        "preservation": "integration-verification.json"
+      }
+    },
+    {
+      "id": "Q-04-CLOUD-05",
+      "courseKey": "04:CLOUD-05",
+      "title": "Модуль 05 — Сүлжээ ба хадгалалтын виртуалчлал",
+      "status": "verified_material_and_integration_with_runtime_limits",
+      "required": true,
+      "sourceReport": "audits/extended-cloud.json",
+      "topics": [
+        "Local request→DNS→route/NAT→filter→listener trace, нэг DNS ба нэг deny case.",
+        "Block/file/object update/delete/persistence/backup contract-ийг fixture-ээр харьцуулах.",
+        "Workload/permission/recovery-based сонголт, шинэ failure report; universal ranking-ийг засах."
+      ],
+      "completionEvidenceRequired": [
+        "Complete explanation, worked example and different unsolved transfer task.",
+        "Fresh source checks and appropriate static/calculation/runtime evidence with limits.",
+        "Independent review with material findings resolved.",
+        "Plan, sessions, checkpoint, catalog, index and build-record integration."
+      ],
+      "completed": true,
+      "evidence": {
+        "material": "implementation/cloud-remaining.json",
+        "review": "implementation/cloud-review.json",
+        "integration": "implementation/integration-review.json",
+        "native": "native-verification.json",
+        "preservation": "integration-verification.json"
+      }
+    },
+    {
+      "id": "Q-04-CLOUD-06",
+      "courseKey": "04:CLOUD-06",
+      "title": "Модуль 06 — Үүлэн тооцооллын загвар",
+      "status": "verified_material_and_integration_with_runtime_limits",
+      "required": true,
+      "sourceReport": "audits/extended-cloud.json",
+      "topics": [
+        "NIST characteristics/service-specific responsibility-г counterexample-тай нэг утгатай болгох.",
+        "Synthetic workload-ийн compute/storage/request/network/log/support cost calculation ба rate/date assumptions.",
+        "Хоёр deployment/service хувилбарын control/security/recovery/TCO report, workload өөрчлөх threshold."
+      ],
+      "completionEvidenceRequired": [
+        "Complete explanation, worked example and different unsolved transfer task.",
+        "Fresh source checks and appropriate static/calculation/runtime evidence with limits.",
+        "Independent review with material findings resolved.",
+        "Plan, sessions, checkpoint, catalog, index and build-record integration."
+      ],
+      "completed": true,
+      "evidence": {
+        "material": "implementation/cloud-remaining.json",
+        "review": "implementation/cloud-review.json",
+        "integration": "implementation/integration-review.json",
+        "native": "native-verification.json",
+        "preservation": "integration-verification.json"
+      }
+    },
+    {
+      "id": "Q-04-CLOUD-07",
+      "courseKey": "04:CLOUD-07",
+      "title": "Модуль 07 — Cloud практик",
+      "status": "verified_material_and_integration_with_runtime_limits",
+      "required": true,
+      "sourceReport": "audits/extended-cloud.json",
+      "topics": [
+        "Нэг event workload-д duplicate/timeout/partial-failure ба durable idempotent effect lab.",
+        "IaC validate→reviewed plan→state/drift/replacement analysis→backup/restore/cleanup dossier.",
+        "Local/mock ба тусдаа зөвшөөрөх live sandbox gate, identity/quota/budget/verified cleanup-ийг ялгах."
+      ],
+      "completionEvidenceRequired": [
+        "Complete explanation, worked example and different unsolved transfer task.",
+        "Fresh source checks and appropriate static/calculation/runtime evidence with limits.",
+        "Independent review with material findings resolved.",
+        "Plan, sessions, checkpoint, catalog, index and build-record integration."
+      ],
+      "completed": true,
+      "evidence": {
+        "material": "implementation/cloud-remaining.json",
+        "review": "implementation/cloud-review.json",
+        "integration": "implementation/integration-review.json",
+        "native": "native-verification.json",
+        "preservation": "integration-verification.json"
+      }
+    },
+    {
+      "id": "Q-04-CLOUD-08",
+      "courseKey": "04:CLOUD-08",
+      "title": "Модуль 08 — Аюулгүй байдал, гүйцэтгэл, шалгалт",
+      "status": "verified_material_and_integration_with_runtime_limits",
+      "required": true,
+      "sourceReport": "audits/extended-cloud.json",
+      "topics": [
+        "Local service-д least-privilege deny/secret-log audit/image review/incident tabletop.",
+        "Representative baseline ба өөр load/resource profile-ийн latency percentiles/throughput/error/saturation measurement.",
+        "Шинэ fault+workload-ийн recovery/RPO-RTO/SLO/cost dossier; уншсаныг mastery гэж хэлэхгүй wording."
+      ],
+      "completionEvidenceRequired": [
+        "Complete explanation, worked example and different unsolved transfer task.",
+        "Fresh source checks and appropriate static/calculation/runtime evidence with limits.",
+        "Independent review with material findings resolved.",
+        "Plan, sessions, checkpoint, catalog, index and build-record integration."
+      ],
+      "completed": true,
+      "evidence": {
+        "material": "implementation/cloud-remaining.json",
+        "review": "implementation/cloud-review.json",
+        "integration": "implementation/integration-review.json",
+        "native": "native-verification.json",
+        "preservation": "integration-verification.json"
+      }
+    }
+  ],
+  "optionalDevelopment": "25 extended-course advanced development ideas remain optional; they are not required repairs or written lessons.",
+  "policyRepairs": "Collection guides and six transferable PLAN notes now treat hours as estimates. C13/A04 project scope follows outcomes and risk, not fixed-hour budgets.",
+  "currentCounts": {
+    "catalogLessons": 341,
+    "catalogCourses": 61,
+    "coreUnits": 60,
+    "coreSupplementalUnits": 8,
+    "newFullLessons": 16,
+    "coreSessionRows": 247,
+    "plannedExtendedCourses": 34,
+    "plannedExtendedUnits": 288
+  },
+  "learnerRuntimeGates": "Materials are prepared; any unexecuted VM/Linux/Docker/K8s/Terraform/hosted CI gate stays pending for an actual learner run. This is not a production deployment or mastery claim."
+}

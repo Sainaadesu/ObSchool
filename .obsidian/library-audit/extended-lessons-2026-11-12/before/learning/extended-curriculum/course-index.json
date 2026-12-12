@@ -1,0 +1,538 @@
+{
+  "schemaVersion": 1,
+  "planDate": "2026-11-11",
+  "purpose": "planning_inventory_only_not_dashboard_catalog",
+  "courseCount": 34,
+  "plannedUnits": 288,
+  "minHours": 748,
+  "maxHours": 1140,
+  "courses": [
+    {
+      "code": "SYS",
+      "title": "Системийн сэтгэлгээ",
+      "group": "thinking",
+      "units": 8,
+      "minHours": 16,
+      "maxHours": 24,
+      "prerequisites": [
+        "Энгийн хүснэгт, хувь, графикийг хэрэгтэй үед нөхнө; код шаардахгүй"
+      ],
+      "path": "courses/SYS/PLAN.md",
+      "sourcesPath": "courses/SYS/SOURCES.md",
+      "materialStatus": "plan_only",
+      "lessonStatus": "not_written"
+    },
+    {
+      "code": "DEC",
+      "title": "Шийдвэр гаргалтын онол",
+      "group": "thinking",
+      "units": 8,
+      "minHours": 16,
+      "maxHours": 24,
+      "prerequisites": [
+        "Хувь, weighted average, нөхцөлт магадлалыг нэгжүүдэд нөхнө"
+      ],
+      "path": "courses/DEC/PLAN.md",
+      "sourcesPath": "courses/DEC/SOURCES.md",
+      "materialStatus": "plan_only",
+      "lessonStatus": "not_written"
+    },
+    {
+      "code": "GAME",
+      "title": "Тоглоомын онол",
+      "group": "thinking",
+      "units": 8,
+      "minHours": 24,
+      "maxHours": 40,
+      "prerequisites": [
+        "Хүснэгт, сөрөг тоо, магадлал/хүлээгдэж буй утга; DEC01–03-ийн чадвар"
+      ],
+      "path": "courses/GAME/PLAN.md",
+      "sourcesPath": "courses/GAME/SOURCES.md",
+      "materialStatus": "plan_only",
+      "lessonStatus": "not_written"
+    },
+    {
+      "code": "CAUS",
+      "title": "Шалтгаант холбооны шинжилгээ",
+      "group": "thinking",
+      "units": 10,
+      "minHours": 30,
+      "maxHours": 50,
+      "prerequisites": [
+        "ST/C06: measurement, sample, probability; estimator-ийн өмнө статистикийн нөхөлт"
+      ],
+      "path": "courses/CAUS/PLAN.md",
+      "sourcesPath": "courses/CAUS/SOURCES.md",
+      "materialStatus": "plan_only",
+      "lessonStatus": "not_written"
+    },
+    {
+      "code": "PROB",
+      "title": "Асуудал шийдвэрлэх арга зүй",
+      "group": "thinking",
+      "units": 8,
+      "minHours": 16,
+      "maxHours": 24,
+      "prerequisites": [
+        "Богино эх уншиж хүснэгт хөтлөх; кодгүй эхэлж болно"
+      ],
+      "path": "courses/PROB/PLAN.md",
+      "sourcesPath": "courses/PROB/SOURCES.md",
+      "materialStatus": "plan_only",
+      "lessonStatus": "not_written"
+    },
+    {
+      "code": "MENT",
+      "title": "Сэтгэлгээний загваруудыг нөхцөлтэй хэрэглэх",
+      "group": "thinking",
+      "units": 8,
+      "minHours": 16,
+      "maxHours": 24,
+      "prerequisites": [
+        "Жишээ, таамаглал, дүгнэлтийн холбоо; хэрэгтэй хэсгийг дотроос нөхнө"
+      ],
+      "path": "courses/MENT/PLAN.md",
+      "sourcesPath": "courses/MENT/SOURCES.md",
+      "materialStatus": "plan_only",
+      "lessonStatus": "not_written"
+    },
+    {
+      "code": "COMP",
+      "title": "Хөрвүүлэгч бүтээх",
+      "group": "computer-science",
+      "units": 10,
+      "minHours": 40,
+      "maxHours": 60,
+      "prerequisites": [
+        "C02: function/module/tests",
+        "C03: recursion/tree/logic",
+        "C04: process/memory; native stage C++/toolchain repair"
+      ],
+      "path": "courses/COMP/PLAN.md",
+      "sourcesPath": "courses/COMP/SOURCES.md",
+      "materialStatus": "plan_only",
+      "lessonStatus": "not_written"
+    },
+    {
+      "code": "PLT",
+      "title": "Програмчлалын хэлний онол",
+      "group": "computer-science",
+      "units": 8,
+      "minHours": 32,
+      "maxHours": 48,
+      "prerequisites": [
+        "C02: function/recursion/tests",
+        "C03: sets/implication/AST"
+      ],
+      "path": "courses/PLT/PLAN.md",
+      "sourcesPath": "courses/PLT/SOURCES.md",
+      "materialStatus": "plan_only",
+      "lessonStatus": "not_written"
+    },
+    {
+      "code": "DIST",
+      "title": "Тархмал систем",
+      "group": "computer-science",
+      "units": 10,
+      "minHours": 40,
+      "maxHours": 60,
+      "prerequisites": [
+        "C02: tests/logs",
+        "C04: process/HTTP/network timeout",
+        "C05: transaction/concurrency"
+      ],
+      "path": "courses/DIST/PLAN.md",
+      "sourcesPath": "courses/DIST/SOURCES.md",
+      "materialStatus": "plan_only",
+      "lessonStatus": "not_written"
+    },
+    {
+      "code": "INFO",
+      "title": "Мэдээллийн онол",
+      "group": "computer-science",
+      "units": 8,
+      "minHours": 24,
+      "maxHours": 40,
+      "prerequisites": [
+        "Basic probability/expectation/logarithms",
+        "C03: sets/functions/sums",
+        "C06: conditional probability/sample; optional C02 code"
+      ],
+      "path": "courses/INFO/PLAN.md",
+      "sourcesPath": "courses/INFO/SOURCES.md",
+      "materialStatus": "plan_only",
+      "lessonStatus": "not_written"
+    },
+    {
+      "code": "PAR",
+      "title": "Зэрэгцээ тооцоолол",
+      "group": "computer-science",
+      "units": 8,
+      "minHours": 32,
+      "maxHours": 48,
+      "prerequisites": [
+        "C02: serial baseline/tests",
+        "C03: complexity/reduction",
+        "C04: process/thread/memory"
+      ],
+      "path": "courses/PAR/PLAN.md",
+      "sourcesPath": "courses/PAR/SOURCES.md",
+      "materialStatus": "plan_only",
+      "lessonStatus": "not_written"
+    },
+    {
+      "code": "FORM",
+      "title": "Формал арга ба зөв байдлын баталгаажуулалт",
+      "group": "computer-science",
+      "units": 8,
+      "minHours": 32,
+      "maxHours": 48,
+      "prerequisites": [
+        "C02: contracts/state/tests",
+        "C03: logic/sets/invariants",
+        "C04: interleaving for concurrency case"
+      ],
+      "path": "courses/FORM/PLAN.md",
+      "sourcesPath": "courses/FORM/SOURCES.md",
+      "materialStatus": "plan_only",
+      "lessonStatus": "not_written"
+    },
+    {
+      "code": "ARCH",
+      "title": "Системийн архитектур ба дизайн",
+      "group": "computer-science",
+      "units": 10,
+      "minHours": 30,
+      "maxHours": 50,
+      "prerequisites": [
+        "C04: HTTP/network boundary",
+        "C05: data/transaction",
+        "C08: API/permissions",
+        "C10/C11: tests/operations/restore"
+      ],
+      "path": "courses/ARCH/PLAN.md",
+      "sourcesPath": "courses/ARCH/SOURCES.md",
+      "materialStatus": "plan_only",
+      "lessonStatus": "not_written"
+    },
+    {
+      "code": "REV",
+      "title": "Програм, файл, протоколын дотоод ажиллагааг шинжлэх",
+      "group": "computer-science",
+      "units": 8,
+      "minHours": 32,
+      "maxHours": 48,
+      "prerequisites": [
+        "C01: backup/diff/hash",
+        "C02: bytes/files/parser/tests",
+        "C04: process/memory; target-specific C/assembly repair"
+      ],
+      "path": "courses/REV/PLAN.md",
+      "sourcesPath": "courses/REV/SOURCES.md",
+      "materialStatus": "plan_only",
+      "lessonStatus": "not_written"
+    },
+    {
+      "code": "NEURO",
+      "title": "Мэдрэл судлал — Neuroscience",
+      "group": "mind-language",
+      "units": 8,
+      "minHours": 16,
+      "maxHours": 24,
+      "prerequisites": [
+        "Эс, мембран, ион, энгийн цахилгаан потенциалын тухай урьдчилан мэдсэн гэж үзэхгүй: эхний хоёр нэгжийн зураг, тоон шугамаар нөхнө. Биологи, хими, calculus-ийн бүтэн курс шаардахгүй; босоо/хэвтээ тэнхлэгтэй график уншихыг шалгана."
+      ],
+      "path": "courses/NEURO/PLAN.md",
+      "sourcesPath": "courses/NEURO/SOURCES.md",
+      "materialStatus": "plan_only",
+      "lessonStatus": "not_written"
+    },
+    {
+      "code": "SOCPSY",
+      "title": "Нийгмийн сэтгэл судлал — Social Psychology",
+      "group": "mind-language",
+      "units": 8,
+      "minHours": 16,
+      "maxHours": 24,
+      "prerequisites": [
+        "Богино кейс уншиж, ажигласан үйлдэл ба таамагласан шалтгааныг ялгаж эхэлнэ. Хувь/бүлгийн харьцуулалтыг хэрэгтэй үед нөхнө; статистикийн бүтэн курс эхний босго биш."
+      ],
+      "path": "courses/SOCPSY/PLAN.md",
+      "sourcesPath": "courses/SOCPSY/SOURCES.md",
+      "materialStatus": "plan_only",
+      "lessonStatus": "not_written"
+    },
+    {
+      "code": "BEHAV",
+      "title": "Зан үйлийн эдийн засаг — Behavioral Economics",
+      "group": "mind-language",
+      "units": 8,
+      "minHours": 16,
+      "maxHours": 24,
+      "prerequisites": [
+        "Хувь, нийт өртөг, хугацааны нэгжийг жижиг жишээгээр шалгаж нөхнө. Expected value/utility-г хүснэгтээр шинээр байгуулж болно; calculus эсвэл economics-ийн бүтэн курс эхэнд шаардахгүй."
+      ],
+      "path": "courses/BEHAV/PLAN.md",
+      "sourcesPath": "courses/BEHAV/SOURCES.md",
+      "materialStatus": "plan_only",
+      "lessonStatus": "not_written"
+    },
+    {
+      "code": "MIND",
+      "title": "Оюун санааны философи — Philosophy of Mind",
+      "group": "mind-language",
+      "units": 8,
+      "minHours": 16,
+      "maxHours": 24,
+      "prerequisites": [
+        "Богино аргументын үндэслэл ба дүгнэлтийг ялгах хэрэгтэй; [LC](../../../transferable-skills/LC/PLAN.md)-ийн холбогдох жижиг ажлаар нөхөж болно. Neuroscience-ийн бүтэн курс заавал биш; хэрэгтэй биологийн нэрийг жишээн дээр тайлбарлана."
+      ],
+      "path": "courses/MIND/PLAN.md",
+      "sourcesPath": "courses/MIND/SOURCES.md",
+      "materialStatus": "plan_only",
+      "lessonStatus": "not_written"
+    },
+    {
+      "code": "LING",
+      "title": "Хэл шинжлэл — Linguistics",
+      "group": "mind-language",
+      "units": 8,
+      "minHours": 16,
+      "maxHours": 24,
+      "prerequisites": [
+        "Монгол богино өгүүлбэр уншиж, жишээг харьцуулах чадвар хангалттай. Олон хэл мэдэх, IPA эсвэл formal grammar өмнө үзсэн байхыг шаардахгүй; хэрэгтэй тэмдэглэгээг авиа/үгтэй нь холбож байгуулна."
+      ],
+      "path": "courses/LING/PLAN.md",
+      "sourcesPath": "courses/LING/SOURCES.md",
+      "materialStatus": "plan_only",
+      "lessonStatus": "not_written"
+    },
+    {
+      "code": "EPI",
+      "title": "Танин мэдэхүйн философи — Epistemology",
+      "group": "philosophy-society",
+      "units": 8,
+      "minHours": 16,
+      "maxHours": 24,
+      "prerequisites": [
+        "Үндэслэл–дүгнэлтийг ялгах хэрэгтэй. [LC](../../../transferable-skills/LC/PLAN.md)-ийн аргумент ба мэдлэгийн холбогдох жишээгээр нөхөж болно; философийн урьдчилсан курс заавал биш."
+      ],
+      "path": "courses/EPI/PLAN.md",
+      "sourcesPath": "courses/EPI/SOURCES.md",
+      "materialStatus": "plan_only",
+      "lessonStatus": "not_written"
+    },
+    {
+      "code": "ETH",
+      "title": "Ёс зүй — Ethics",
+      "group": "philosophy-society",
+      "units": 8,
+      "minHours": 16,
+      "maxHours": 24,
+      "prerequisites": [
+        "Үндэслэл–дүгнэлт, эсрэг жишээг ялгах хэрэгтэй; [LC](../../../transferable-skills/LC/PLAN.md)-ийн жижиг ажлаар нөхөж болно. Хууль эсвэл шашны өмнөх курс шаардахгүй."
+      ],
+      "path": "courses/ETH/PLAN.md",
+      "sourcesPath": "courses/ETH/SOURCES.md",
+      "materialStatus": "plan_only",
+      "lessonStatus": "not_written"
+    },
+    {
+      "code": "EXIST",
+      "title": "Экзистенциализм — Existentialism",
+      "group": "philosophy-society",
+      "units": 8,
+      "minHours": 16,
+      "maxHours": 24,
+      "prerequisites": [
+        "Богино эх уншиж гол санаа, үндэслэлийг ялгах боломжтой байхад эхэлнэ. [LC](../../../transferable-skills/LC/PLAN.md) тусална; шашны итгэл үнэмшил эсвэл нэг философийн сургуульд зөвшөөрөх шаардлагагүй."
+      ],
+      "path": "courses/EXIST/PLAN.md",
+      "sourcesPath": "courses/EXIST/SOURCES.md",
+      "materialStatus": "plan_only",
+      "lessonStatus": "not_written"
+    },
+    {
+      "code": "PHSCI",
+      "title": "Шинжлэх ухааны философи — Philosophy of Science",
+      "group": "philosophy-society",
+      "units": 8,
+      "minHours": 16,
+      "maxHours": 24,
+      "prerequisites": [
+        "Ажиглалт, таамаг, шалгах үр дүнг ялгах суурь хэрэгтэй; [ST](../../../transferable-skills/ST/PLAN.md)-ийн холбогдох хэсгийг сонгож нөхнө. Байгалийн шинжлэх ухааны бүх курс, formal logic өмнө үзсэн гэж тооцохгүй."
+      ],
+      "path": "courses/PHSCI/PLAN.md",
+      "sourcesPath": "courses/PHSCI/SOURCES.md",
+      "materialStatus": "plan_only",
+      "lessonStatus": "not_written"
+    },
+    {
+      "code": "HSCI",
+      "title": "Шинжлэх ухааны түүх — History of Science",
+      "group": "philosophy-society",
+      "units": 8,
+      "minHours": 16,
+      "maxHours": 24,
+      "prerequisites": [
+        "Богино түүхэн эх, огноо, зураг/хүснэгт унших чадвар хангалттай. Нэгж бүрд тухайн шинжлэх ухааны ойлголтыг жижиг жишээгээр нөхнө; бүх физик, биологийн курс шаардахгүй."
+      ],
+      "path": "courses/HSCI/PLAN.md",
+      "sourcesPath": "courses/HSCI/SOURCES.md",
+      "materialStatus": "plan_only",
+      "lessonStatus": "not_written"
+    },
+    {
+      "code": "SOC",
+      "title": "Социологи — Sociology",
+      "group": "philosophy-society",
+      "units": 8,
+      "minHours": 16,
+      "maxHours": 24,
+      "prerequisites": [
+        "Богино кейс уншиж харьцуулалт хийх чадвар хангалттай. Хувь, бүлгийн/хувь хүний түвшний ялгаа, түүврийн ойлголтыг хэрэгтэй нэгжид нөхнө; social psychology эсвэл economics бүтэн курс prerequisite биш."
+      ],
+      "path": "courses/SOC/PLAN.md",
+      "sourcesPath": "courses/SOC/SOURCES.md",
+      "materialStatus": "plan_only",
+      "lessonStatus": "not_written"
+    },
+    {
+      "code": "RES",
+      "title": "Судалгааны арга зүй",
+      "group": "practical-life",
+      "units": 8,
+      "minHours": 16,
+      "maxHours": 24,
+      "prerequisites": [
+        "Богино эх уншиж, асуултаа бичих; хувь ба хүснэгтийг шаардлагатай үед нөхнө"
+      ],
+      "path": "courses/RES/PLAN.md",
+      "sourcesPath": "courses/RES/SOURCES.md",
+      "materialStatus": "plan_only",
+      "lessonStatus": "not_written"
+    },
+    {
+      "code": "NEG",
+      "title": "Харилцаа ба хэлэлцээр",
+      "group": "practical-life",
+      "units": 8,
+      "minHours": 16,
+      "maxHours": 24,
+      "prerequisites": [
+        "Монгол хэлээр богино хүсэлт, тайлбар илэрхийлэх"
+      ],
+      "path": "courses/NEG/PLAN.md",
+      "sourcesPath": "courses/NEG/SOURCES.md",
+      "materialStatus": "plan_only",
+      "lessonStatus": "not_written"
+    },
+    {
+      "code": "LAW",
+      "title": "Монгол Улсын эрх зүйн суурь мэдлэг",
+      "group": "practical-life",
+      "units": 8,
+      "minHours": 16,
+      "maxHours": 24,
+      "prerequisites": [
+        "Монгол эх унших; хууль тайлбарласан нэгжийн өмнө хүчинтэй бүтэн эхийн нэвтрэх шалгуурыг нээх"
+      ],
+      "path": "courses/LAW/PLAN.md",
+      "sourceGate": "needs_full_text_verification",
+      "sourcesPath": "courses/LAW/SOURCES.md",
+      "materialStatus": "plan_only",
+      "lessonStatus": "not_written"
+    },
+    {
+      "code": "ECON",
+      "title": "Эдийн засгийн суурь ойлголт",
+      "group": "practical-life",
+      "units": 8,
+      "minHours": 16,
+      "maxHours": 24,
+      "prerequisites": [
+        "Хувь, харьцаа, энгийн графикийг хэрэгтэй үед нөхнө"
+      ],
+      "path": "courses/ECON/PLAN.md",
+      "sourcesPath": "courses/ECON/SOURCES.md",
+      "materialStatus": "plan_only",
+      "lessonStatus": "not_written"
+    },
+    {
+      "code": "MEDIA",
+      "title": "Хэвлэл мэдээлэл ба мэдээллийн суурь боловсрол",
+      "group": "practical-life",
+      "units": 8,
+      "minHours": 16,
+      "maxHours": 24,
+      "prerequisites": [
+        "Богино эх унших, URL болон огноог харах; хайлтын дадлыг эхэнд нөхнө"
+      ],
+      "path": "courses/MEDIA/PLAN.md",
+      "sourcesPath": "courses/MEDIA/SOURCES.md",
+      "materialStatus": "plan_only",
+      "lessonStatus": "not_written"
+    },
+    {
+      "code": "PRIV",
+      "title": "Дижитал нууцлал ба хувийн мэдээллийн хамгаалалт",
+      "group": "practical-life",
+      "units": 8,
+      "minHours": 16,
+      "maxHours": 24,
+      "prerequisites": [
+        "Файл нээх/хадгалах, browser ашиглах"
+      ],
+      "path": "courses/PRIV/PLAN.md",
+      "sourcesPath": "courses/PRIV/SOURCES.md",
+      "materialStatus": "plan_only",
+      "lessonStatus": "not_written"
+    },
+    {
+      "code": "PHYS",
+      "title": "Хүний физиологийн суурь",
+      "group": "practical-life",
+      "units": 8,
+      "minHours": 16,
+      "maxHours": 24,
+      "prerequisites": [
+        "Богино эх унших; эс, энерги, нэгжийн суурийг дотроос нь нөхнө"
+      ],
+      "path": "courses/PHYS/PLAN.md",
+      "sourcesPath": "courses/PHYS/SOURCES.md",
+      "materialStatus": "plan_only",
+      "lessonStatus": "not_written"
+    },
+    {
+      "code": "SLEEP",
+      "title": "Нойрны шинжлэх ухааны суурь",
+      "group": "practical-life",
+      "units": 8,
+      "minHours": 16,
+      "maxHours": 24,
+      "prerequisites": [
+        "Цаг, хугацаа, энгийн график унших; биологийн суурийг дотроос нь нөхнө"
+      ],
+      "path": "courses/SLEEP/PLAN.md",
+      "sourcesPath": "courses/SLEEP/SOURCES.md",
+      "materialStatus": "plan_only",
+      "lessonStatus": "not_written"
+    },
+    {
+      "code": "AIWEB",
+      "title": "AI-тай хамт чанартай веб программ бүтээх",
+      "group": "ai-web",
+      "units": 16,
+      "minHours": 64,
+      "maxHours": 96,
+      "prerequisites": [
+        "01–04 кодгүй; 05–12 Git/programming/SQL/HTTP/API/UI/tests; 13–16 deploy/restore; optional LLM feature C12"
+      ],
+      "path": "courses/AIWEB/PLAN.md",
+      "sourcesPath": "courses/AIWEB/SOURCES.md",
+      "materialStatus": "plan_only",
+      "lessonStatus": "not_written"
+    }
+  ]
+}

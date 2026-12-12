@@ -1,0 +1,18 @@
+{
+  "expected_units": 57,
+  "actual_units": 60,
+  "modules": 18,
+  "markdown": 315,
+  "python_syntax": 91,
+  "javascript_syntax": 34,
+  "errors": [
+    "lesson must link its session plan exactly once: C:\\Users\\sotgo\\full-stack\\learning\\lessons\\C08\\C08-04.md",
+    "lesson must link its session plan exactly once: C:\\Users\\sotgo\\full-stack\\learning\\lessons\\C11\\C11-04.md",
+    "lesson must link its session plan exactly once: C:\\Users\\sotgo\\full-stack\\learning\\lessons\\C11\\C11-05.md",
+    "unexpected lesson ID: C08-04",
+    "unexpected lesson ID: C11-04",
+    "unexpected lesson ID: C11-05"
+  ],
+  "warnings": [],
+  "limits": "Structure/links/Python and plain-JS syntax only; no TS/JSX build, dependency install, runtime or learner assessment."
+}

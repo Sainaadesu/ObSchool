@@ -1,0 +1,230 @@
+{
+  "schemaVersion": 1,
+  "course": "SOC",
+  "preparedDate": "2026-11-13",
+  "entries": [
+    {
+      "id": "SOC-01",
+      "title": "Хувь хүн ба нийгмийн бүтэц",
+      "path": "lessons/SOC-01.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "OpenStax · Introduction to Sociology 3e",
+          "url": "https://openstax.org/books/introduction-sociology-3e/pages/1-1-what-is-sociology",
+          "section": "1.1 What Are Society and Culture?; Studying Patterns: How Sociologists View Society"
+        },
+        {
+          "name": "OpenStax · Introduction to Sociology 3e",
+          "url": "https://openstax.org/books/introduction-sociology-3e/pages/4-3-social-constructions-of-reality",
+          "section": "4.3 Roles and Status; habitualization and institutionalization"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-13",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Гурван түвшний шалтгааны боломжит зураг.",
+      "independentTask": "Зохиомол өөр нөхцөл сонго: гэрээс оролцдог сургалтад төхөөрөмж ижил боловч оролцоо ялгаатай. Хуваарь, гэрийн үүрэг, харилцаа ба өөрийн сонголтыг тусад нь авч гурван түвшний боломжит тайлбар байгуул. Тайлбар бүрд түүнийг сулруулах нэг ажиглалт нэрлэ. Бодит айлын хувийн мэдээлэл цуглуулахгүй; номын сангийн цагийн шийдлийг хуулж болохгүй.",
+      "independentReview": "full_text_pedagogical_review_completed",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewEvidence": "../../research-notes/finish-soc-independent-review.md",
+      "independentReviewScope": "SOC04 parent full read; remaining7 independently read; author second audit separate; no empirical study or mastery"
+    },
+    {
+      "id": "SOC-02",
+      "title": "Социологийн асуулт ба судалгаа",
+      "path": "lessons/SOC-02.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "OpenStax · Introduction to Sociology 3e",
+          "url": "https://openstax.org/books/introduction-sociology-3e/pages/2-2-research-methods",
+          "section": "2.2 Surveys; Field Research; Secondary Data Analysis; population and sample"
+        },
+        {
+          "name": "OpenStax · Introduction to Sociology 3e",
+          "url": "https://openstax.org/books/introduction-sociology-3e/pages/2-3-ethical-concerns",
+          "section": "2.3 Ethical Concerns: privacy, dignity, confidentiality, informed consent, integrity"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-13",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Асуулт–арга–түүвэр–ёс зүйн карт.",
+      "independentTask": "Шинэ нөхцөл: хоёр сургалтын төвийн нийт ирц 80% ба 55%; суралцагч тус бүрийн мэдээлэл өгөөгүй. «Хоёр дахь төвийн хүмүүс хариуцлагагүй» гэсэн мэдэгдлийг шалгах төлөвлөгөө гарга. Нэгтгэлийн түвшин, хариу өгөхгүй байдал, өөр тайлбар, ёс зүйн хязгаар тус бүрийг оруул. Хувь хүний шалтгааныг бэлэн хувиас зохиохгүй; бодит хүнээс асуухгүй.",
+      "independentReview": "full_text_pedagogical_review_completed",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewEvidence": "../../research-notes/finish-soc-independent-review.md",
+      "independentReviewScope": "SOC04 parent full read; remaining7 independently read; author second audit separate; no empirical study or mastery"
+    },
+    {
+      "id": "SOC-03",
+      "title": "Соёл, норм, нийгэмших үйл явц",
+      "path": "lessons/SOC-03.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "OpenStax · Introduction to Sociology 3e",
+          "url": "https://openstax.org/books/introduction-sociology-3e/pages/3-2-elements-of-culture",
+          "section": "3.2 Values and Beliefs; Norms; sanctions and formal/informal norms"
+        },
+        {
+          "name": "OpenStax · Introduction to Sociology 3e",
+          "url": "https://openstax.org/books/introduction-sociology-3e/pages/5-1-theories-of-self-development",
+          "section": "5.1 Sociological Theories of Self-Development: Cooley and Mead; social interaction"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-13",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Өөр соёлын тухай таамгийн хязгаартай тайлбар.",
+      "independentTask": "Хоёр зохиомол цахим бүлэгт ижил хошигнолын зураг нэгэнд нь дэмжигдэж, нөгөөд нь устгагджээ. Зорилго, норм, модераторын албан дүрэм, нийгэмших явцыг ялгасан 200–300 үгийн тайлбар бич. Бүлгийн зорилго, бичгэн дүрэм өгөгдөөгүйг ил үлдээ; хоёр боломжит тайлбар ба тэдгээрийг ялгах нэмэлт мэдээллийг нэрлэ. Гишүүдийн улс/хүйс/насны тухай өгөгдөл байхгүй; тэдгээрийг зохиохгүй. Ойлгох ба зөвтгөх хоёрын ялгааг нэг өгүүлбэрээр харуул.",
+      "independentReview": "full_text_pedagogical_review_completed",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewEvidence": "../../research-notes/finish-soc-independent-review.md",
+      "independentReviewScope": "SOC04 parent full read; remaining7 independently read; author second audit separate; no empirical study or mastery"
+    },
+    {
+      "id": "SOC-04",
+      "title": "Институт ба байгууллага",
+      "path": "lessons/SOC-04.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "SEP · Social Institutions",
+          "url": "https://plato.stanford.edu/entries/social-institutions/",
+          "section": "Introduction; 1 Social Institutions: an Overview; roles, norms, social practices; substantive revision 2025-10-22"
+        },
+        {
+          "name": "OpenStax · Introduction to Sociology 3e",
+          "url": "https://openstax.org/books/introduction-sociology-3e/pages/6-3-formal-organizations",
+          "section": "6.3 The Structure of Bureaucracies: hierarchy, division of labor, explicit rules, impersonality"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-13",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Институт–байгууллага–хувь хүний үүргийн зураг.",
+      "independentTask": "Шинэ нөхцөл: зохиомол сайн дурын орчуулгын бүлэг даргагүй, ээлжлэн ажилладаг. Эх сонгох, чанар шалгах, нийтлэх зөвшөөрөл авах гурван ажлыг зохицуулсан зураг гарга. Албан шатлалгүй байхад хамтын үйлдэл яаж боломжтойг, хаана эрх/хариуцлага тодруулах хэрэгтэйг тайлбарла. Гэрчилгээний шатлалыг шууд хуулж болохгүй.",
+      "independentReview": "full_text_pedagogical_review_completed",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewEvidence": "../../research-notes/finish-soc-independent-review.md",
+      "independentReviewScope": "SOC04 parent full read; remaining7 independently read; author second audit separate; no empirical study or mastery"
+    },
+    {
+      "id": "SOC-05",
+      "title": "Давхраажилт, нөөц, боломж",
+      "path": "lessons/SOC-05.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "OpenStax · Introduction to Sociology 3e",
+          "url": "https://openstax.org/books/introduction-sociology-3e/pages/9-1-what-is-social-stratification",
+          "section": "9.1 social stratification, socioeconomic status, societal patterns, open/closed systems"
+        },
+        {
+          "name": "OpenStax · Introduction to Sociology 3e",
+          "url": "https://openstax.org/books/introduction-sociology-3e/pages/2-2-research-methods",
+          "section": "2.2 Surveys; Field Research; Secondary Data Analysis; population and sample"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-13",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Хэмжих үзүүлэлт ба өөр тайлбартай харьцуулалтын санал.",
+      "independentTask": "Шинэ нөхцөл: төхөөрөмжийг бүгдэд адил болгосны дараа цахим сургалтын оролцооны ялгаа хэвээр үлджээ. Цаг, хэл, тусламжийн харилцаа гэсэн нөөцөөс хоёр өөр механизм сонго. «Төхөөрөмж хангалттай» тайлбарыг хэрхэн засах, ямар хэмжүүрээр ялгахыг санал болго. Бэлэн бүлгийн хувь өгөөгүй тул үр дүнгийн тоо зохиохгүй.",
+      "independentReview": "full_text_pedagogical_review_completed",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewEvidence": "../../research-notes/finish-soc-independent-review.md",
+      "independentReviewScope": "SOC04 parent full read; remaining7 independently read; author second audit separate; no empirical study or mastery"
+    },
+    {
+      "id": "SOC-06",
+      "title": "Эрх мэдэл ба онолын өөр линз",
+      "path": "lessons/SOC-06.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "Open Yale Courses · SOCY151 lecture9",
+          "url": "https://oyc.yale.edu/sociology/socy-151/lecture-9",
+          "section": "Overview; Chapter5 The Paris Manuscripts and the Theory of Alienation; material conditions distinguished from ideas alone"
+        },
+        {
+          "name": "Open Yale Courses · SOCY151 lecture18",
+          "url": "https://oyc.yale.edu/sociology/socy-151/lecture-18",
+          "section": "Chapters1–3: power/domination, three types of authority, basis of legitimacy"
+        },
+        {
+          "name": "Open Yale Courses · SOCY151 lecture22",
+          "url": "https://oyc.yale.edu/sociology/socy-151/lecture-22",
+          "section": "Overview; Chapters2/4 The Division of Labor; mechanical/organic solidarity"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-13",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Гурван асуулт–тайлбар–нотолгооны хүснэгт.",
+      "independentTask": "Өөр нөхцөл: даргагүй зохиомол сайн дурын бүлгийн нэг хүн мэдээллийн сувгийн нууц үг ба эхийн сонголтыг дангаар барьдаг. Хоёр линз сонгож эрх мэдэл байж болох эсэхийг тайлбарла; гурав дахь линзийн нэмэх нэг асуултыг бич. Цалин, өмчлөлийн үйлдвэрийн загварыг шууд оноолгүй, ямар нотолгоо хэрэгтэйг хамгаал.",
+      "independentReview": "full_text_pedagogical_review_completed",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewEvidence": "../../research-notes/finish-soc-independent-review.md",
+      "independentReviewScope": "SOC04 parent full read; remaining7 independently read; author second audit separate; no empirical study or mastery"
+    },
+    {
+      "id": "SOC-07",
+      "title": "Өөрчлөлт, технологи, нийгмийн сүлжээ",
+      "path": "lessons/SOC-07.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "OpenStax · Introduction to Sociology 3e",
+          "url": "https://openstax.org/books/introduction-sociology-3e/pages/8-2-media-and-technology-in-society",
+          "section": "8.2 introduction; Types of Media and Technology; New Media and Online Environments"
+        },
+        {
+          "name": "OpenStax · Introduction to Sociology 3e",
+          "url": "https://openstax.org/books/introduction-sociology-3e/pages/21-2-social-movements",
+          "section": "21.2 Theoretical Perspectives on Social Movements: resource mobilization and framing"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-13",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Технологи дангаараа бүх өөрчлөлтийг үүсгэсэн гэх дүгнэлтийн аудит.",
+      "independentTask": "Өөр нөхцөл: цахим үйлчилгээ хаагдаж, зөвхөн утсаар ба биеэр үйлчилдэг боллоо. Мэдээлэл дамжих сүлжээ ба оролцооны ялгаа хэрхэн өөрчлөгдөж болохыг хугацааны зурагтай шинжил. Өмнөх аппын тайлбарыг урвуугаар хуулж болохгүй: утсаар ярих хэл, ажилтны цаг, дамжуулсан мэдээллийн алдаа зэрэг шинэ нөхцөлөөс сонго. Хэмжээгүй үр дүнг таамаг гэж тэмдэглэ.",
+      "independentReview": "full_text_pedagogical_review_completed",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewEvidence": "../../research-notes/finish-soc-independent-review.md",
+      "independentReviewScope": "SOC04 parent full read; remaining7 independently read; author second audit separate; no empirical study or mastery"
+    },
+    {
+      "id": "SOC-08",
+      "title": "Нэгдсэн бүтээл ба хамгаалалт",
+      "path": "lessons/SOC-08.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "SEP · Social Institutions",
+          "url": "https://plato.stanford.edu/entries/social-institutions/",
+          "section": "Introduction; 1 Social Institutions: an Overview; roles, norms, social practices; substantive revision 2025-10-22"
+        },
+        {
+          "name": "OpenStax · Introduction to Sociology 3e",
+          "url": "https://openstax.org/books/introduction-sociology-3e/pages/2-3-ethical-concerns",
+          "section": "2.3 Ethical Concerns: privacy, dignity, confidentiality, informed consent, integrity"
+        },
+        {
+          "name": "Open Yale Courses · SOCY151 lecture18",
+          "url": "https://oyc.yale.edu/sociology/socy-151/lecture-18",
+          "section": "Chapters1–3: power/domination, three types of authority, basis of legitimacy"
+        },
+        {
+          "name": "Open Yale Courses · SOCY151 lecture22",
+          "url": "https://oyc.yale.edu/sociology/socy-151/lecture-22",
+          "section": "Overview; Chapters2/4 The Division of Labor; mechanical/organic solidarity"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-13",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "500–800 үгтэй кейс, түвшний зураг, өөрчилсөн нөхцөлийн хариу.",
+      "independentTask": "Зохиомол номын сангийн кейс зохио: карттай, ижил сонирхолтой хүмүүсийн хэрэглээ ялгаатай; төхөөрөмжийг ижил болгосны дараа ялгаа хэвээр. 500–800 үгээр хоёр онолын тайлбар, хувь хүн/харилцаа–байгууллага–өргөн бүтцийн зураг, дор хаяж хоёр арга бүхий нотолгооны төлөвлөгөө, түүврийн/соёлын хил, нэг эсрэг тайлбар бич. Төхөөрөмж ижил болсон нөхцөл аль дүгнэлтийг өөрчилснийг хамгаал. 2–4 академик/албан эхийн яг хэсэг ба шалгасан огноог өөрөө нээж бүртгэ; бодит судалгаа хийхгүй. Яг тайлангийн шийдэл энд өгөөгүй.",
+      "independentReview": "full_text_pedagogical_review_completed",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewEvidence": "../../research-notes/finish-soc-independent-review.md",
+      "independentReviewScope": "SOC04 parent full read; remaining7 independently read; author second audit separate; no empirical study or mastery"
+    }
+  ]
+}

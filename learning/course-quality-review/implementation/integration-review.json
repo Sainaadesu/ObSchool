@@ -1,0 +1,1077 @@
+{
+  "date": "2026-11-12",
+  "reviewer": "close_integration_review",
+  "status": "passed",
+  "scope": "Independent final integration/policy review only; source files read-only; only this review pair written; no repeat of 95-course subject research or runtime/native QA.",
+  "baseline": ".obsidian/library-audit/content-first-2026-11-11/before/",
+  "checks": [
+    {
+      "name": "new_entry_source_title_frontmatter_session_checkpoint_shelf_overview_manifest_crosswalk",
+      "status": "pass",
+      "count": 16
+    },
+    {
+      "name": "original325_identity_order_and_array_relative_order",
+      "status": "pass",
+      "fields": [
+        "id",
+        "unitId",
+        "path",
+        "shelf",
+        "course",
+        "order"
+      ]
+    },
+    {
+      "name": "learner_PROGRESS_READING_bytes_and_before_hashes",
+      "status": "pass"
+    },
+    {
+      "name": "current_core_session_work_row_count",
+      "status": "pass",
+      "count": 247,
+      "countRule": "Numbered work table rows in 18 distinct manifest SESSIONS files; not estimated minutes."
+    },
+    {
+      "name": "new_session_reading_boundaries_match_actual_source_headings",
+      "status": "pass",
+      "checkedWorkRows": 67,
+      "errors": []
+    },
+    {
+      "name": "audit95_and20required_repair_keys_reconcile",
+      "status": "pass"
+    },
+    {
+      "name": "current_content_first_policy_wording",
+      "status": "pass",
+      "closedFinding": "I-RESIDUAL-PROJECT-TIME-SCOPE"
+    },
+    {
+      "name": "all18_core_session_preambles_allow_added_required_work",
+      "status": "pass",
+      "files": 18
+    }
+  ],
+  "finalCounts": {
+    "catalogEntries": 341,
+    "uniqueCatalogIds": 341,
+    "originalEntries": 325,
+    "newEntries": 16,
+    "learningUnits": 60,
+    "supplementalUnits": 8,
+    "courseOverviews": 61,
+    "coreSessionWorkRows": 247
+  },
+  "originalIdentityOrderChanges": [],
+  "originalArrayRelativeOrderUnchanged": true,
+  "learnerInvariants": [
+    {
+      "path": "PROGRESS.md",
+      "sha256": "c59a13e2274947d828561535fd54123c2f26e45e870d80756cfb4b33a6bf7e29",
+      "beforeSha256": "c59a13e2274947d828561535fd54123c2f26e45e870d80756cfb4b33a6bf7e29",
+      "recordedBeforeSha256": "c59a13e2274947d828561535fd54123c2f26e45e870d80756cfb4b33a6bf7e29",
+      "byteIdentical": true
+    },
+    {
+      "path": "Library/Personal/READING.md",
+      "sha256": "94c6ace7613658075b132b026c742263584baec1241e5cf2e4cf62809d6a8f1e",
+      "beforeSha256": "94c6ace7613658075b132b026c742263584baec1241e5cf2e4cf62809d6a8f1e",
+      "recordedBeforeSha256": "94c6ace7613658075b132b026c742263584baec1241e5cf2e4cf62809d6a8f1e",
+      "byteIdentical": true
+    }
+  ],
+  "catalogEntryCrosswalk": [
+    {
+      "id": "C06-04",
+      "path": "learning/lessons/C06/C06-04.md",
+      "catalogPath": "Library/Catalog/C06-04.md",
+      "sourceSha256": "f61b283c27e8d4c592d473d1fb0987039a6aff7a36a340e77a9049c05ffc6cf3",
+      "catalogSha256": "d67de62a3da259c3e1a766325343f496aeada36f46c29aeb768a6442e9fcb1d7",
+      "sourceTitle": "C06-04 · Хүснэгтээс тайлбартай хоёр график файл гаргах",
+      "overviewKey": "01:C06",
+      "sourceTitleMatches": true,
+      "catalogFieldsMatch": true,
+      "sessions": {
+        "target": "learning/lessons/C06/SESSIONS.md#c06-04",
+        "headingVerified": true,
+        "workRows": 4,
+        "readingBoundariesVerified": true,
+        "readingBoundaryCount": 4
+      },
+      "checkpoint": {
+        "target": "learning/lessons/C06/CHECKPOINT.md",
+        "headingVerified": true,
+        "unitMentioned": true
+      },
+      "shelf": "Library/01 Үндсэн ур чадвар.md",
+      "courseEntrance": "Library/Courses/01-C06.md",
+      "overviewSourceRef": true,
+      "manifestMapping": "pass",
+      "materialEvidence": "learning/BUILD_STATUS.md",
+      "materialEvidenceFileExists": true,
+      "progressProjection": {
+        "learning_status": "Бүртгэлгүй",
+        "study_minutes": 0,
+        "review_date": "empty"
+      },
+      "status": "pass",
+      "issues": []
+    },
+    {
+      "id": "C07-04",
+      "path": "learning/lessons/C07/C07-04.md",
+      "catalogPath": "Library/Catalog/C07-04.md",
+      "sourceSha256": "0c5075daad7cd1832992086c3b3fcbaad3001de1dd1246eda1a9f3d846f97c62",
+      "catalogSha256": "e7088c2db83f69a8d1806faef43a379552c2c74bcc48ddc0ea33980de3be2e41",
+      "sourceTitle": "C07-04 · Батлагдаагүй вебийн суурийг нөхөх: CSS ба JavaScript-ийн холбоо",
+      "overviewKey": "01:C07",
+      "sourceTitleMatches": true,
+      "catalogFieldsMatch": true,
+      "sessions": {
+        "target": "learning/lessons/C07/SESSIONS.md#c07-04",
+        "headingVerified": true,
+        "workRows": 4,
+        "readingBoundariesVerified": true,
+        "readingBoundaryCount": 4
+      },
+      "checkpoint": {
+        "target": "learning/lessons/C07/CHECKPOINT.md",
+        "headingVerified": true,
+        "unitMentioned": true
+      },
+      "shelf": "Library/01 Үндсэн ур чадвар.md",
+      "courseEntrance": "Library/Courses/01-C07.md",
+      "overviewSourceRef": true,
+      "manifestMapping": "pass",
+      "materialEvidence": "learning/BUILD_STATUS.md",
+      "materialEvidenceFileExists": true,
+      "progressProjection": {
+        "learning_status": "Бүртгэлгүй",
+        "study_minutes": 0,
+        "review_date": "empty"
+      },
+      "status": "pass",
+      "issues": []
+    },
+    {
+      "id": "C08-04",
+      "path": "learning/lessons/C08/C08-04.md",
+      "catalogPath": "Library/Catalog/C08-04.md",
+      "sourceSha256": "25fe674608a4c4f3bf5c19f2557be656c880aa86d9150c9651971d301021439a",
+      "catalogSha256": "0ec1c2e59f90255dd68e35b16f1f10a69100801351d4e60e383e4896c66ac612",
+      "sourceTitle": "C08-04 · Нууц үгээр нэвтрэхээс PostgreSQL-д үлдэх session хүртэл",
+      "overviewKey": "01:C08",
+      "sourceTitleMatches": true,
+      "catalogFieldsMatch": true,
+      "sessions": {
+        "target": "learning/lessons/C08/SESSIONS.md#c08-04",
+        "headingVerified": true,
+        "workRows": 5,
+        "readingBoundariesVerified": true,
+        "readingBoundaryCount": 5
+      },
+      "checkpoint": {
+        "target": "learning/lessons/C08/CHECKPOINT.md",
+        "headingVerified": true,
+        "unitMentioned": true
+      },
+      "shelf": "Library/01 Үндсэн ур чадвар.md",
+      "courseEntrance": "Library/Courses/01-C08.md",
+      "overviewSourceRef": true,
+      "manifestMapping": "pass",
+      "materialEvidence": "learning/BUILD_STATUS.md",
+      "materialEvidenceFileExists": true,
+      "progressProjection": {
+        "learning_status": "Бүртгэлгүй",
+        "study_minutes": 0,
+        "review_date": "empty"
+      },
+      "status": "pass",
+      "issues": []
+    },
+    {
+      "id": "C09-04",
+      "path": "learning/lessons/C09/C09-04.md",
+      "catalogPath": "Library/Catalog/C09-04.md",
+      "sourceSha256": "8bfb29dbc82f3ddd6345b9dae79d2f0cf385b8b58cbff3819b0afd24c96c62e3",
+      "catalogSha256": "1cc16686ec32eb24efff4c0161d58fb2411f513c0991e8e683f0d9cf9b03fe3c",
+      "sourceTitle": "C09-04 · Хаягийн мөрөөс list/detail, Back, refresh, хэрэглэгч солих хүртэл",
+      "overviewKey": "01:C09",
+      "sourceTitleMatches": true,
+      "catalogFieldsMatch": true,
+      "sessions": {
+        "target": "learning/lessons/C09/SESSIONS.md#c09-04",
+        "headingVerified": true,
+        "workRows": 4,
+        "readingBoundariesVerified": true,
+        "readingBoundaryCount": 4
+      },
+      "checkpoint": {
+        "target": "learning/lessons/C09/CHECKPOINT.md",
+        "headingVerified": true,
+        "unitMentioned": true
+      },
+      "shelf": "Library/01 Үндсэн ур чадвар.md",
+      "courseEntrance": "Library/Courses/01-C09.md",
+      "overviewSourceRef": true,
+      "manifestMapping": "pass",
+      "materialEvidence": "learning/BUILD_STATUS.md",
+      "materialEvidenceFileExists": true,
+      "progressProjection": {
+        "learning_status": "Бүртгэлгүй",
+        "study_minutes": 0,
+        "review_date": "empty"
+      },
+      "status": "pass",
+      "issues": []
+    },
+    {
+      "id": "C11-04",
+      "path": "learning/lessons/C11/C11-04.md",
+      "catalogPath": "Library/Catalog/C11-04.md",
+      "sourceSha256": "edf9fa7165b9edcac285c9995d52f9da0b60dcd51011b247b0f3e08f7d9be741",
+      "catalogSha256": "d66685d5013ce77729ec77f4d9fdc8f0d960bbb354ded9180232a1b252c6909d",
+      "sourceTitle": "C11-04 · Өөрийн Linux service-ийг анх байгуулж, алдаанаас сэргээх",
+      "overviewKey": "01:C11",
+      "sourceTitleMatches": true,
+      "catalogFieldsMatch": true,
+      "sessions": {
+        "target": "learning/lessons/C11/SESSIONS.md#c11-04",
+        "headingVerified": true,
+        "workRows": 4,
+        "readingBoundariesVerified": true,
+        "readingBoundaryCount": 4
+      },
+      "checkpoint": {
+        "target": "learning/lessons/C11/CHECKPOINT.md",
+        "headingVerified": true,
+        "unitMentioned": true
+      },
+      "shelf": "Library/01 Үндсэн ур чадвар.md",
+      "courseEntrance": "Library/Courses/01-C11.md",
+      "overviewSourceRef": true,
+      "manifestMapping": "pass",
+      "materialEvidence": "learning/BUILD_STATUS.md",
+      "materialEvidenceFileExists": true,
+      "progressProjection": {
+        "learning_status": "Бүртгэлгүй",
+        "study_minutes": 0,
+        "review_date": "empty"
+      },
+      "status": "pass",
+      "issues": []
+    },
+    {
+      "id": "C11-05",
+      "path": "learning/lessons/C11/C11-05.md",
+      "catalogPath": "Library/Catalog/C11-05.md",
+      "sourceSha256": "b4859d5acfa880c48fd9e7644109d576803d8bd5b9c2eac51e90ad9a220ff629",
+      "catalogSha256": "d472e32ac3af075ee7cac85e92537b8eb02fba43043729d5399ab928a3fbc8b5",
+      "sourceTitle": "C11-05 · FastAPI, PostgreSQL, Compose ба DB/browser CI-г нэг урсгалд холбох",
+      "overviewKey": "01:C11",
+      "sourceTitleMatches": true,
+      "catalogFieldsMatch": true,
+      "sessions": {
+        "target": "learning/lessons/C11/SESSIONS.md#c11-05",
+        "headingVerified": true,
+        "workRows": 5,
+        "readingBoundariesVerified": true,
+        "readingBoundaryCount": 5
+      },
+      "checkpoint": {
+        "target": "learning/lessons/C11/CHECKPOINT.md",
+        "headingVerified": true,
+        "unitMentioned": true
+      },
+      "shelf": "Library/01 Үндсэн ур чадвар.md",
+      "courseEntrance": "Library/Courses/01-C11.md",
+      "overviewSourceRef": true,
+      "manifestMapping": "pass",
+      "materialEvidence": "learning/BUILD_STATUS.md",
+      "materialEvidenceFileExists": true,
+      "progressProjection": {
+        "learning_status": "Бүртгэлгүй",
+        "study_minutes": 0,
+        "review_date": "empty"
+      },
+      "status": "pass",
+      "issues": []
+    },
+    {
+      "id": "A01-04",
+      "path": "learning/lessons/A01/A01-04.md",
+      "catalogPath": "Library/Catalog/A01-04.md",
+      "sourceSha256": "d8f22692f36da2b204e8eb60ce75cb0ffdf467335bbbb80d02f01a953fb58be3",
+      "catalogSha256": "3e7078bcd1d0f4c1184923e576ff9ac961b37beb543b5189c145f84905aa0b7e",
+      "sourceTitle": "A01-04 — Хоёр бодит connection дээр transaction, receipt, retry-г мөрдөх",
+      "overviewKey": "01:A01",
+      "sourceTitleMatches": true,
+      "catalogFieldsMatch": true,
+      "sessions": {
+        "target": "learning/lessons/A01/SESSIONS.md#a01-04",
+        "headingVerified": true,
+        "workRows": 5,
+        "readingBoundariesVerified": true,
+        "readingBoundaryCount": 5
+      },
+      "checkpoint": {
+        "target": "learning/lessons/A01/CHECKPOINT.md",
+        "headingVerified": true,
+        "unitMentioned": true
+      },
+      "shelf": "Library/01 Үндсэн ур чадвар.md",
+      "courseEntrance": "Library/Courses/01-A01.md",
+      "overviewSourceRef": true,
+      "manifestMapping": "pass",
+      "materialEvidence": "learning/BUILD_STATUS.md",
+      "materialEvidenceFileExists": true,
+      "progressProjection": {
+        "learning_status": "Бүртгэлгүй",
+        "study_minutes": 0,
+        "review_date": "empty"
+      },
+      "status": "pass",
+      "issues": []
+    },
+    {
+      "id": "A04-04",
+      "path": "learning/lessons/A04/A04-04.md",
+      "catalogPath": "Library/Catalog/A04-04.md",
+      "sourceSha256": "07b4b8f661a1aada6388c1a15ce8e574eb29f3e256a40df5a7d092279b9cab48",
+      "catalogSha256": "f980a3249cdf1a177a5f30318818ccd9cb21f9f8a954abfae2593d667071b002",
+      "sourceTitle": "A04-04 — HTTP хүсэлтийн бодит хугацаа, алдаа, зөв үр дүнг ялгаж хэмжих",
+      "overviewKey": "01:A04",
+      "sourceTitleMatches": true,
+      "catalogFieldsMatch": true,
+      "sessions": {
+        "target": "learning/lessons/A04/SESSIONS.md#a04-04",
+        "headingVerified": true,
+        "workRows": 4,
+        "readingBoundariesVerified": true,
+        "readingBoundaryCount": 4
+      },
+      "checkpoint": {
+        "target": "learning/lessons/A04/CHECKPOINT.md",
+        "headingVerified": true,
+        "unitMentioned": true
+      },
+      "shelf": "Library/01 Үндсэн ур чадвар.md",
+      "courseEntrance": "Library/Courses/01-A04.md",
+      "overviewSourceRef": true,
+      "manifestMapping": "pass",
+      "materialEvidence": "learning/BUILD_STATUS.md",
+      "materialEvidenceFileExists": true,
+      "progressProjection": {
+        "learning_status": "Бүртгэлгүй",
+        "study_minutes": 0,
+        "review_date": "empty"
+      },
+      "status": "pass",
+      "issues": []
+    },
+    {
+      "id": "CLOUD-01-05",
+      "path": "full-stack/virtual-systems-services/01-virtualization-basics/05-isolated-snapshot-lab.md",
+      "catalogPath": "Library/Catalog/CLOUD-01-05.md",
+      "sourceSha256": "6f0303f1f4fee87e6c7437793736863e0f8f020bbc9eab82cd6a9b112ea2383e",
+      "catalogSha256": "b779bb8de5712ab4b4f260311c360ae61f41d47b90aa4a79deeabd9bbb7a174b",
+      "sourceTitle": "05 — Тусгаар VM-ийн snapshot, restore ба clone-ийг шалгах",
+      "overviewKey": "04:CLOUD-01",
+      "sourceTitleMatches": true,
+      "catalogFieldsMatch": true,
+      "sessions": {
+        "target": "full-stack/virtual-systems-services/SESSIONS.md#cloud-01-05",
+        "headingVerified": true,
+        "workRows": 4,
+        "readingBoundariesVerified": true,
+        "readingBoundaryCount": 4
+      },
+      "checkpoint": {
+        "target": "full-stack/virtual-systems-services/CHECKPOINT.md#cloud-01-05",
+        "headingVerified": true,
+        "unitMentioned": true
+      },
+      "shelf": "Library/04 Виртуал систем ба cloud.md",
+      "courseEntrance": "Library/Courses/04-CLOUD-01.md",
+      "overviewSourceRef": true,
+      "manifestMapping": "not_applicable_cloud_reference",
+      "materialEvidence": "full-stack/virtual-systems-services/BUILD_STATUS.md",
+      "materialEvidenceFileExists": true,
+      "progressProjection": {
+        "learning_status": "Бүртгэлгүй",
+        "study_minutes": 0,
+        "review_date": "empty"
+      },
+      "status": "pass",
+      "issues": []
+    },
+    {
+      "id": "CLOUD-02-05",
+      "path": "full-stack/virtual-systems-services/02-cpu-memory-io/05-page-device-migration-lab.md",
+      "catalogPath": "Library/Catalog/CLOUD-02-05.md",
+      "sourceSha256": "d6c1ce8201a763b8c502167179aa42654007b9ef23490ea9962fdf06c25a5b1f",
+      "catalogSha256": "5c50a32910b113c082189e242ca2c46dc57d7865433f3a017a0f60128887c3bf",
+      "sourceTitle": "05 — Хаяг, төхөөрөмжийн хүсэлт, migration-ийн тоон мөр",
+      "overviewKey": "04:CLOUD-02",
+      "sourceTitleMatches": true,
+      "catalogFieldsMatch": true,
+      "sessions": {
+        "target": "full-stack/virtual-systems-services/SESSIONS.md#cloud-02-05",
+        "headingVerified": true,
+        "workRows": 4,
+        "readingBoundariesVerified": true,
+        "readingBoundaryCount": 4
+      },
+      "checkpoint": {
+        "target": "full-stack/virtual-systems-services/CHECKPOINT.md#cloud-02-05",
+        "headingVerified": true,
+        "unitMentioned": true
+      },
+      "shelf": "Library/04 Виртуал систем ба cloud.md",
+      "courseEntrance": "Library/Courses/04-CLOUD-02.md",
+      "overviewSourceRef": true,
+      "manifestMapping": "not_applicable_cloud_reference",
+      "materialEvidence": "full-stack/virtual-systems-services/BUILD_STATUS.md",
+      "materialEvidenceFileExists": true,
+      "progressProjection": {
+        "learning_status": "Бүртгэлгүй",
+        "study_minutes": 0,
+        "review_date": "empty"
+      },
+      "status": "pass",
+      "issues": []
+    },
+    {
+      "id": "CLOUD-03-06",
+      "path": "full-stack/virtual-systems-services/03-containers-docker/06-persistence-recovery-lab.md",
+      "catalogPath": "Library/Catalog/CLOUD-03-06.md",
+      "sourceSha256": "baaa3a611cf50927877c54a0520df623392326ecbee384779fa3d1abce205307",
+      "catalogSha256": "582048ee25c900355d470b167f8f49017850652236ac02ad95eb182ee2813f45",
+      "sourceTitle": "06 — Контейнер солигдоход өгөгдөл үлдэх ба нөөцөөс сэргээх",
+      "overviewKey": "04:CLOUD-03",
+      "sourceTitleMatches": true,
+      "catalogFieldsMatch": true,
+      "sessions": {
+        "target": "full-stack/virtual-systems-services/SESSIONS.md#cloud-03-06",
+        "headingVerified": true,
+        "workRows": 4,
+        "readingBoundariesVerified": true,
+        "readingBoundaryCount": 4
+      },
+      "checkpoint": {
+        "target": "full-stack/virtual-systems-services/CHECKPOINT.md#cloud-03-06",
+        "headingVerified": true,
+        "unitMentioned": true
+      },
+      "shelf": "Library/04 Виртуал систем ба cloud.md",
+      "courseEntrance": "Library/Courses/04-CLOUD-03.md",
+      "overviewSourceRef": true,
+      "manifestMapping": "not_applicable_cloud_reference",
+      "materialEvidence": "full-stack/virtual-systems-services/BUILD_STATUS.md",
+      "materialEvidenceFileExists": true,
+      "progressProjection": {
+        "learning_status": "Бүртгэлгүй",
+        "study_minutes": 0,
+        "review_date": "empty"
+      },
+      "status": "pass",
+      "issues": []
+    },
+    {
+      "id": "CLOUD-04-05",
+      "path": "full-stack/virtual-systems-services/04-orchestration-kubernetes/05-namespace-fault-rollout-lab.md",
+      "catalogPath": "Library/Catalog/CLOUD-04-05.md",
+      "sourceSha256": "35fa16f055ac3d0e1ddb89691c70a129e7842df53aa465f4c7c5e10d8197e6a4",
+      "catalogSha256": "11beb9928725a76066284a1a16da11bec850844c86f4f8200e853d1e8825a910",
+      "sourceTitle": "05 — Нэг namespace-д probe, алдаа, rollout-ийг шалгах",
+      "overviewKey": "04:CLOUD-04",
+      "sourceTitleMatches": true,
+      "catalogFieldsMatch": true,
+      "sessions": {
+        "target": "full-stack/virtual-systems-services/SESSIONS.md#cloud-04-05",
+        "headingVerified": true,
+        "workRows": 4,
+        "readingBoundariesVerified": true,
+        "readingBoundaryCount": 4
+      },
+      "checkpoint": {
+        "target": "full-stack/virtual-systems-services/CHECKPOINT.md#cloud-04-05",
+        "headingVerified": true,
+        "unitMentioned": true
+      },
+      "shelf": "Library/04 Виртуал систем ба cloud.md",
+      "courseEntrance": "Library/Courses/04-CLOUD-04.md",
+      "overviewSourceRef": true,
+      "manifestMapping": "not_applicable_cloud_reference",
+      "materialEvidence": "full-stack/virtual-systems-services/BUILD_STATUS.md",
+      "materialEvidenceFileExists": true,
+      "progressProjection": {
+        "learning_status": "Бүртгэлгүй",
+        "study_minutes": 0,
+        "review_date": "empty"
+      },
+      "status": "pass",
+      "issues": []
+    },
+    {
+      "id": "CLOUD-05-05",
+      "path": "full-stack/virtual-systems-services/05-network-storage-virt/05-network-storage-contract-lab.md",
+      "catalogPath": "Library/Catalog/CLOUD-05-05.md",
+      "sourceSha256": "c953cc483b275b232c3d0d1a8e6d4f094e12a165d6a5400035e80edda12edbde",
+      "catalogSha256": "737726abcee193f506800aa4cf0da551beab968369ea33edd50c1c5a287ea47b",
+      "sourceTitle": "05 — Хүсэлтийн зам ба хадгалалтын contract-ийг шалгах",
+      "overviewKey": "04:CLOUD-05",
+      "sourceTitleMatches": true,
+      "catalogFieldsMatch": true,
+      "sessions": {
+        "target": "full-stack/virtual-systems-services/SESSIONS.md#cloud-05-05",
+        "headingVerified": true,
+        "workRows": 4,
+        "readingBoundariesVerified": true,
+        "readingBoundaryCount": 4
+      },
+      "checkpoint": {
+        "target": "full-stack/virtual-systems-services/CHECKPOINT.md#cloud-05-05",
+        "headingVerified": true,
+        "unitMentioned": true
+      },
+      "shelf": "Library/04 Виртуал систем ба cloud.md",
+      "courseEntrance": "Library/Courses/04-CLOUD-05.md",
+      "overviewSourceRef": true,
+      "manifestMapping": "not_applicable_cloud_reference",
+      "materialEvidence": "full-stack/virtual-systems-services/BUILD_STATUS.md",
+      "materialEvidenceFileExists": true,
+      "progressProjection": {
+        "learning_status": "Бүртгэлгүй",
+        "study_minutes": 0,
+        "review_date": "empty"
+      },
+      "status": "pass",
+      "issues": []
+    },
+    {
+      "id": "CLOUD-06-05",
+      "path": "full-stack/virtual-systems-services/06-cloud-models/05-responsibility-cost-lab.md",
+      "catalogPath": "Library/Catalog/CLOUD-06-05.md",
+      "sourceSha256": "98fa3ac70ddeac21ba79661add5f831a1da7dbd9335ff116f51bbda320690f69",
+      "catalogSha256": "b189c2013a7c928feff67dff091eac5d25259cac151e23a866afbb1e6f871651",
+      "sourceTitle": "05 — Нэг workload-ийн хариуцлага ба нэгжтэй зардал",
+      "overviewKey": "04:CLOUD-06",
+      "sourceTitleMatches": true,
+      "catalogFieldsMatch": true,
+      "sessions": {
+        "target": "full-stack/virtual-systems-services/SESSIONS.md#cloud-06-05",
+        "headingVerified": true,
+        "workRows": 4,
+        "readingBoundariesVerified": true,
+        "readingBoundaryCount": 4
+      },
+      "checkpoint": {
+        "target": "full-stack/virtual-systems-services/CHECKPOINT.md#cloud-06-05",
+        "headingVerified": true,
+        "unitMentioned": true
+      },
+      "shelf": "Library/04 Виртуал систем ба cloud.md",
+      "courseEntrance": "Library/Courses/04-CLOUD-06.md",
+      "overviewSourceRef": true,
+      "manifestMapping": "not_applicable_cloud_reference",
+      "materialEvidence": "full-stack/virtual-systems-services/BUILD_STATUS.md",
+      "materialEvidenceFileExists": true,
+      "progressProjection": {
+        "learning_status": "Бүртгэлгүй",
+        "study_minutes": 0,
+        "review_date": "empty"
+      },
+      "status": "pass",
+      "issues": []
+    },
+    {
+      "id": "CLOUD-07-05",
+      "path": "full-stack/virtual-systems-services/07-cloud-practice/05-durable-event-iac-lab.md",
+      "catalogPath": "Library/Catalog/CLOUD-07-05.md",
+      "sourceSha256": "1dcb8de0a2da62e9e73de3520f48eec5c1c00ba47e7a0edfa945318fad6d31b8",
+      "catalogSha256": "05a38488c8a6ade3cfd045e43e4010e49dcafdb7e9ec79beb4244d662d3c51e3",
+      "sourceTitle": "05 — Давхар event, durable effect ба IaC state review",
+      "overviewKey": "04:CLOUD-07",
+      "sourceTitleMatches": true,
+      "catalogFieldsMatch": true,
+      "sessions": {
+        "target": "full-stack/virtual-systems-services/SESSIONS.md#cloud-07-05",
+        "headingVerified": true,
+        "workRows": 4,
+        "readingBoundariesVerified": true,
+        "readingBoundaryCount": 4
+      },
+      "checkpoint": {
+        "target": "full-stack/virtual-systems-services/CHECKPOINT.md#cloud-07-05",
+        "headingVerified": true,
+        "unitMentioned": true
+      },
+      "shelf": "Library/04 Виртуал систем ба cloud.md",
+      "courseEntrance": "Library/Courses/04-CLOUD-07.md",
+      "overviewSourceRef": true,
+      "manifestMapping": "not_applicable_cloud_reference",
+      "materialEvidence": "full-stack/virtual-systems-services/BUILD_STATUS.md",
+      "materialEvidenceFileExists": true,
+      "progressProjection": {
+        "learning_status": "Бүртгэлгүй",
+        "study_minutes": 0,
+        "review_date": "empty"
+      },
+      "status": "pass",
+      "issues": []
+    },
+    {
+      "id": "CLOUD-08-05",
+      "path": "full-stack/virtual-systems-services/08-security-performance-review/05-security-load-recovery-dossier.md",
+      "catalogPath": "Library/Catalog/CLOUD-08-05.md",
+      "sourceSha256": "ec56a1b58c0c61deeb68f21a2d14a748d69d329d6dcf9f87acf346847b3af59a",
+      "catalogSha256": "d8f237094dd8b187bf318569d3f6691b68b7c265d39d6d2eb2e9eea627f06260",
+      "sourceTitle": "05 — Эрх, ачаалал, сэргээх ажиллагааны dossier",
+      "overviewKey": "04:CLOUD-08",
+      "sourceTitleMatches": true,
+      "catalogFieldsMatch": true,
+      "sessions": {
+        "target": "full-stack/virtual-systems-services/SESSIONS.md#cloud-08-05",
+        "headingVerified": true,
+        "workRows": 4,
+        "readingBoundariesVerified": true,
+        "readingBoundaryCount": 4
+      },
+      "checkpoint": {
+        "target": "full-stack/virtual-systems-services/CHECKPOINT.md#cloud-08-05",
+        "headingVerified": true,
+        "unitMentioned": true
+      },
+      "shelf": "Library/04 Виртуал систем ба cloud.md",
+      "courseEntrance": "Library/Courses/04-CLOUD-08.md",
+      "overviewSourceRef": true,
+      "manifestMapping": "not_applicable_cloud_reference",
+      "materialEvidence": "full-stack/virtual-systems-services/BUILD_STATUS.md",
+      "materialEvidenceFileExists": true,
+      "progressProjection": {
+        "learning_status": "Бүртгэлгүй",
+        "study_minutes": 0,
+        "review_date": "empty"
+      },
+      "status": "pass",
+      "issues": []
+    }
+  ],
+  "crosswalkErrors": [],
+  "c07DiagnosticOrder": {
+    "catalogSorted": [
+      {
+        "id": "C07-04",
+        "order": 19.9
+      },
+      {
+        "id": "C07-01",
+        "order": 20
+      },
+      {
+        "id": "C07-02",
+        "order": 21
+      },
+      {
+        "id": "C07-03",
+        "order": 22
+      }
+    ],
+    "indexDiagnosticBeforeC0701": true,
+    "shelfDiagnosticBeforeC0701": true
+  },
+  "findings": [
+    {
+      "id": "I-README-COUNT",
+      "status": "fixed_verified",
+      "issue": "Root README still says52prepared units while final target manifest is60",
+      "closure": "README24 says60prepared=52original+8supplements; manifest has60."
+    },
+    {
+      "id": "I-C09-PREREQUISITE",
+      "status": "fixed_verified",
+      "issue": "C09 PLAN/lesson opening lists C08/C10 serverpermission as prerequisite; C10 browsercases requireC09. Clarify C10 is later deepening/reference.",
+      "closure": "PLAN87 and C09-04opening requireC08-03/04 serverpermission; C10 is subsequent deepening/reference, not completion gate."
+    },
+    {
+      "id": "I-C07-ROUTE",
+      "status": "fixed_verified",
+      "issue": "Overview says begin with conditional C07-04 diagnostic while catalog order22.1 sorts after C07-03",
+      "closure": "NewC07-04 order19.9 precedes unchanged20/21/22; shelf/INDEX diagnosticfirst and overview conditional route match."
+    },
+    {
+      "id": "I-README-HOURS",
+      "status": "fixed_verified",
+      "issue": "README current60 count is followed by unqualified original425–640/635–950hour totals; make original-estimate and8newunits boundary explicit",
+      "closure": "README28 explicitly calls425–640/635–950 old52-unit estimates and excludes unproved coverage of8supplements."
+    },
+    {
+      "id": "I-RESIDUAL-PROJECT-TIME-SCOPE",
+      "status": "fixed_verified",
+      "severity": "material_policy_consistency",
+      "issue": "Direct C13/A04 work prompts still select or exclude project scope by historicalhour budgets, conflicting with CONTENT_FIRST_POLICY/updated ROADMAP.",
+      "locations": [
+        "learning/lessons/C13/C13-01.md:6",
+        "learning/lessons/C13/C13-01.md:114",
+        "learning/lessons/C13/C13-01.md:121",
+        "learning/lessons/C13/CHECKPOINT.md:9",
+        "learning/lessons/C13/CHECKPOINT.md:10",
+        "learning/lessons/C13/SESSIONS.md:25",
+        "learning/lessons/A04/CHECKPOINT.md:9"
+      ],
+      "requestedClosure": "Choose mandatory outcomes/scope/quality first, mark hours historical estimates, schedule or extend time afterward; make payment/upload/realtime decisions follow domainneed/risk rather than blankethourbudget exclusion.",
+      "closure": "Focused reread confirmed C13objective/workedplan/self-check+W5checkpoint+uploadtransfer and A04W6checkpoint choose outcomes/domainneed/quality before estimates; payment/upload/realtime follow need/risk. All18SESSIONS preambles permit addedtime and old no-extra-time phrase is absent.",
+      "verifiedFiles": [
+        {
+          "path": "learning/lessons/C13/C13-01.md",
+          "sha256": "7bc557cfc92018981d35ca391b79cff0f19406db3c7bc2ec5ea39d38717d858a"
+        },
+        {
+          "path": "learning/lessons/C13/CHECKPOINT.md",
+          "sha256": "819d774c8e7a6144e07038ec2cc4aef98e14f2541313aa3c7b0b290840217149"
+        },
+        {
+          "path": "learning/lessons/C13/SESSIONS.md",
+          "sha256": "ae46609180d58f8530946a8589cc33922b94de24e7ef2d9a8539678dc1a55e96"
+        },
+        {
+          "path": "learning/lessons/A04/CHECKPOINT.md",
+          "sha256": "3d841fa10dc7de174ceeefaa48431f00b6ebdb8249f56cd6d5bd40979a77f3a6"
+        }
+      ]
+    }
+  ],
+  "root341SignalReceived": true,
+  "policyCrosscheck": {
+    "status": "pass",
+    "reviewer": "policy_crosscheck",
+    "scope": "Index and finite repair-plan reconciliation plus current policy wording; not repeating95course source research.",
+    "auditCourseCount": 95,
+    "uniqueAuditKeys": 95,
+    "requiredCourseKeys": [
+      "01:A01",
+      "01:A04",
+      "01:C06",
+      "01:C07",
+      "01:C08",
+      "01:C09",
+      "01:C11",
+      "03:WEB-01",
+      "03:WEB-02",
+      "03:WEB-05",
+      "03:WEB-12",
+      "03:WEB-13",
+      "04:CLOUD-01",
+      "04:CLOUD-02",
+      "04:CLOUD-03",
+      "04:CLOUD-04",
+      "04:CLOUD-05",
+      "04:CLOUD-06",
+      "04:CLOUD-07",
+      "04:CLOUD-08"
+    ],
+    "requiredCount": 20,
+    "backlogRequiredCount": 20,
+    "planCourseSections": 20,
+    "auditBacklogPlanRequiredKeysExactMatch": true,
+    "statistics": {
+      "auditedCourseKeys": 95,
+      "requiredContentRepairCourses": 20,
+      "weeklyHoursCauses": {
+        "not_supported": 93,
+        "plausible_not_proven": 2
+      },
+      "findings": {
+        "deliberate_scope": 37,
+        "no_time_cap_evidence": 38,
+        "instructional_gap": 18,
+        "scope_gap": 2
+      }
+    },
+    "causalityConclusion": "No direct evidence that weekly10hcausedblanketcontentdeletion;somefixedproject/unitbudgetwordingandfiniteinstructionalgapsneedrepair.",
+    "currentPolicyFilesComparedToBefore": [
+      "ROADMAP.md",
+      "AI_GUIDE.md",
+      "learning/transferable-skills/LC/PLAN.md",
+      "learning/transferable-skills/CP/PLAN.md",
+      "learning/transferable-skills/LS/PLAN.md",
+      "learning/transferable-skills/ST/PLAN.md",
+      "learning/transferable-skills/FL/PLAN.md",
+      "learning/transferable-skills/TC/PLAN.md"
+    ],
+    "policyInterpretation": "10weekly hours are scheduling availability. Finite course scope is set by outcomes, prerequisites and assessed artifacts; estimates may expand.93not_supported and2plausible_not_proven do not establish blanket10hcausality.",
+    "sourceHashes": {
+      "audit-index.json": "90cdbc6187b5d0d7516b97a379ed4e1e98eeb8bab41b66af81e91f4070e93969",
+      "PLAN.md": "a51c3d2510e3be326374f1aa40ac044fcf1c258ed55b5442231cc1060003fe38",
+      "CONTENT_FIRST_POLICY.md": "71fe8838872866b371b5182380c3ee1f7a0fb989aa0fd7183f5b6abea0b3978e"
+    },
+    "directProjectPromptsAligned": true,
+    "sessionPolicyClarification": [
+      {
+        "path": "learning/lessons/C00/SESSIONS.md",
+        "estimatePreambleAllowsExpansion": true,
+        "explicitBodyAdditionalTimeAllowed": false,
+        "oldNoExtraTimePhraseAbsent": true
+      },
+      {
+        "path": "learning/lessons/C01/SESSIONS.md",
+        "estimatePreambleAllowsExpansion": true,
+        "explicitBodyAdditionalTimeAllowed": true,
+        "oldNoExtraTimePhraseAbsent": true
+      },
+      {
+        "path": "learning/lessons/C02/SESSIONS.md",
+        "estimatePreambleAllowsExpansion": true,
+        "explicitBodyAdditionalTimeAllowed": false,
+        "oldNoExtraTimePhraseAbsent": true
+      },
+      {
+        "path": "learning/lessons/C03/SESSIONS.md",
+        "estimatePreambleAllowsExpansion": true,
+        "explicitBodyAdditionalTimeAllowed": false,
+        "oldNoExtraTimePhraseAbsent": true
+      },
+      {
+        "path": "learning/lessons/C04/SESSIONS.md",
+        "estimatePreambleAllowsExpansion": true,
+        "explicitBodyAdditionalTimeAllowed": false,
+        "oldNoExtraTimePhraseAbsent": true
+      },
+      {
+        "path": "learning/lessons/C05/SESSIONS.md",
+        "estimatePreambleAllowsExpansion": true,
+        "explicitBodyAdditionalTimeAllowed": false,
+        "oldNoExtraTimePhraseAbsent": true
+      },
+      {
+        "path": "learning/lessons/C06/SESSIONS.md",
+        "estimatePreambleAllowsExpansion": true,
+        "explicitBodyAdditionalTimeAllowed": false,
+        "oldNoExtraTimePhraseAbsent": true
+      },
+      {
+        "path": "learning/lessons/C07/SESSIONS.md",
+        "estimatePreambleAllowsExpansion": true,
+        "explicitBodyAdditionalTimeAllowed": true,
+        "oldNoExtraTimePhraseAbsent": true
+      },
+      {
+        "path": "learning/lessons/C08/SESSIONS.md",
+        "estimatePreambleAllowsExpansion": true,
+        "explicitBodyAdditionalTimeAllowed": true,
+        "oldNoExtraTimePhraseAbsent": true
+      },
+      {
+        "path": "learning/lessons/C09/SESSIONS.md",
+        "estimatePreambleAllowsExpansion": true,
+        "explicitBodyAdditionalTimeAllowed": true,
+        "oldNoExtraTimePhraseAbsent": true
+      },
+      {
+        "path": "learning/lessons/C10/SESSIONS.md",
+        "estimatePreambleAllowsExpansion": true,
+        "explicitBodyAdditionalTimeAllowed": true,
+        "oldNoExtraTimePhraseAbsent": true
+      },
+      {
+        "path": "learning/lessons/C11/SESSIONS.md",
+        "estimatePreambleAllowsExpansion": true,
+        "explicitBodyAdditionalTimeAllowed": true,
+        "oldNoExtraTimePhraseAbsent": true
+      },
+      {
+        "path": "learning/lessons/C12/SESSIONS.md",
+        "estimatePreambleAllowsExpansion": true,
+        "explicitBodyAdditionalTimeAllowed": true,
+        "oldNoExtraTimePhraseAbsent": true
+      },
+      {
+        "path": "learning/lessons/C13/SESSIONS.md",
+        "estimatePreambleAllowsExpansion": true,
+        "explicitBodyAdditionalTimeAllowed": true,
+        "oldNoExtraTimePhraseAbsent": true
+      },
+      {
+        "path": "learning/lessons/A01/SESSIONS.md",
+        "estimatePreambleAllowsExpansion": true,
+        "explicitBodyAdditionalTimeAllowed": true,
+        "oldNoExtraTimePhraseAbsent": true
+      },
+      {
+        "path": "learning/lessons/A02/SESSIONS.md",
+        "estimatePreambleAllowsExpansion": true,
+        "explicitBodyAdditionalTimeAllowed": true,
+        "oldNoExtraTimePhraseAbsent": true
+      },
+      {
+        "path": "learning/lessons/A03/SESSIONS.md",
+        "estimatePreambleAllowsExpansion": true,
+        "explicitBodyAdditionalTimeAllowed": true,
+        "oldNoExtraTimePhraseAbsent": true
+      },
+      {
+        "path": "learning/lessons/A04/SESSIONS.md",
+        "estimatePreambleAllowsExpansion": true,
+        "explicitBodyAdditionalTimeAllowed": true,
+        "oldNoExtraTimePhraseAbsent": true
+      }
+    ]
+  },
+  "completionBoundary": {
+    "staticIntegrationContentBlockers": 0,
+    "rootSTATEAtRead": {
+      "goalStatus": "active",
+      "phase": "required_material_authoring_and_verification",
+      "scope": {
+        "courses": 95,
+        "existingLessons": 325,
+        "plannedUnits": 288
+      },
+      "requirements": [
+        "Audit all 61 catalog courses and 34 planned courses using actual evidence.",
+        "Separate weekly-time causality from scope and instructional gaps.",
+        "Create finite content-first repair plans without weekly or total-hour ceilings.",
+        "Implement all justified lesson changes with source, pedagogy and assessment review.",
+        "Integrate actual material with Obsidian navigation and build records.",
+        "Preserve learner PROGRESS, personal READING, practice, IDs and history."
+      ],
+      "audits": {
+        "core": "agent",
+        "web": "agent",
+        "extended-cloud": "agent",
+        "transferable": "root"
+      },
+      "completed": {
+        "inventory": true,
+        "backupFiles": 535,
+        "all95CourseLevelAuditRecords": true,
+        "contentFirstPolicy": true,
+        "web5FiniteRepairsReviewed": true,
+        "contentFirstRepairPlan": true
+      },
+      "pending": "Finish all 20 required repairs, independent review, sessions/checkpoints/catalog integration and final invariant checks.",
+      "completionProven": false,
+      "updatedDate": "2026-11-12",
+      "auditIndex": "audit-index.json",
+      "backlog": "BACKLOG.json",
+      "auditStatistics": {
+        "auditedCourseKeys": 95,
+        "requiredContentRepairCourses": 20,
+        "weeklyHoursCauses": {
+          "not_supported": 93,
+          "plausible_not_proven": 2
+        },
+        "findings": {
+          "deliberate_scope": 37,
+          "no_time_cap_evidence": 38,
+          "instructional_gap": 18,
+          "scope_gap": 2
+        }
+      }
+    },
+    "note": "STATE/BACKLOG/BUILD_STATUS final notes remain pending root native UI QA. This is an expected completion gate, not a content integration defect; this report does not claim native or final overall completion.",
+    "policyConsistencyFindingsOpen": 0,
+    "nativeFinalizationOutsideReview": true
+  },
+  "limits": [
+    "Does not rerun runtime, npm, browser, native UI or all95course research.",
+    "Existence/title/crosswalk is not a fresh subject-matter, runtime or source-access certificate.",
+    "Root final STATE/BACKLOG/BUILD_STATUS closure and current native UI evidence are outside this review and may still be in flight."
+  ],
+  "checkerNotes": [
+    "Frontmatter parser restricts whitespace after colon to spaces/tabs; empty review_date cannot absorb next line.",
+    "Source H1 em dash versus catalog middot after A01/A04 unit ID is display separator normalization; substantive title matches."
+  ],
+  "recheckAfterRootPolicyFix": {
+    "files": [
+      "learning/lessons/C13/C13-01.md",
+      "learning/lessons/C13/CHECKPOINT.md",
+      "learning/lessons/C13/SESSIONS.md",
+      "learning/lessons/A04/CHECKPOINT.md"
+    ],
+    "allOldDirectScopeByHourPromptsRemoved": true,
+    "all18SessionEstimatePreamblesVerified": true,
+    "explicitBodyAdditionalTimeClarifications": 12,
+    "learnerInvariantsRechecked": true
+  },
+  "finalReviewedHashMap": {
+    "learning/lessons/C06/C06-04.md": "f61b283c27e8d4c592d473d1fb0987039a6aff7a36a340e77a9049c05ffc6cf3",
+    "Library/Catalog/C06-04.md": "d67de62a3da259c3e1a766325343f496aeada36f46c29aeb768a6442e9fcb1d7",
+    "learning/lessons/C06/SESSIONS.md": "16d5c7c6dd9ad7455adea9c2e6b2296bc42201ca2d0d5ee7634350c1b9c2ccb3",
+    "learning/lessons/C06/CHECKPOINT.md": "6d260edcb1d9bea27fa0d40de2b99ee9938970f14bdaa156285320b100c4821c",
+    "Library/01 Үндсэн ур чадвар.md": "e10ea1fb100806870fb52a5a96d18b385a6c61a49f7847dbce04deefde65b6ba",
+    "Library/Courses/01-C06.md": "873c4f1acf2ecbd261bd1fb51cc34184e7e2d96ae4505b89c63df7ae0a780786",
+    "learning/lessons/C07/C07-04.md": "0c5075daad7cd1832992086c3b3fcbaad3001de1dd1246eda1a9f3d846f97c62",
+    "Library/Catalog/C07-04.md": "e7088c2db83f69a8d1806faef43a379552c2c74bcc48ddc0ea33980de3be2e41",
+    "learning/lessons/C07/SESSIONS.md": "13fc9b9256f508ab522ef78170351965079ba0f0833b473484e288398bcb1bd8",
+    "learning/lessons/C07/CHECKPOINT.md": "de92f1d57c09bfe07c46ce8362e7f97c3fbe522fe4a287e03dc4746aa9ae20cd",
+    "Library/Courses/01-C07.md": "2edfc7fbfd3fcc30bc37fca5a97b99fbd03d20a3ecccab75d10140c57c84e6e7",
+    "learning/lessons/C08/C08-04.md": "25fe674608a4c4f3bf5c19f2557be656c880aa86d9150c9651971d301021439a",
+    "Library/Catalog/C08-04.md": "0ec1c2e59f90255dd68e35b16f1f10a69100801351d4e60e383e4896c66ac612",
+    "learning/lessons/C08/SESSIONS.md": "ffdcf73e44c0653eb561379b450e349b46d858472ddfa11a605e2177b603ce52",
+    "learning/lessons/C08/CHECKPOINT.md": "f928a2f6ecc6292f95b3b71677f8852dd963a0f79f73d733aca9d1c9ee5756e9",
+    "Library/Courses/01-C08.md": "95bcd85da4bff77a570dff6199be8200ff3e122d88b2aaf1eb05900dcf0e5da7",
+    "learning/lessons/C09/C09-04.md": "8bfb29dbc82f3ddd6345b9dae79d2f0cf385b8b58cbff3819b0afd24c96c62e3",
+    "Library/Catalog/C09-04.md": "1cc16686ec32eb24efff4c0161d58fb2411f513c0991e8e683f0d9cf9b03fe3c",
+    "learning/lessons/C09/SESSIONS.md": "b404667a1b517e272aa34c9ff4d42dead139bffc23074d23916dcf4e0bedcec9",
+    "learning/lessons/C09/CHECKPOINT.md": "748484b258d5acec9a2b6b11d2e0385ed689aace6d273964991691635352d7c6",
+    "Library/Courses/01-C09.md": "80d0450062a25830fe39822c3f986f77f5d0c8f1490b211c34cbd60088fd1721",
+    "learning/lessons/C11/C11-04.md": "edf9fa7165b9edcac285c9995d52f9da0b60dcd51011b247b0f3e08f7d9be741",
+    "Library/Catalog/C11-04.md": "d66685d5013ce77729ec77f4d9fdc8f0d960bbb354ded9180232a1b252c6909d",
+    "learning/lessons/C11/SESSIONS.md": "4a4f3d5d7a69ce071730c2024dc8b99c3d1bc3c7e86551cac4b77de19f03c9e0",
+    "learning/lessons/C11/CHECKPOINT.md": "78a41263d04d1fad54bae99f0176c194baf243bb97dcd9792981d4b38a0c2b73",
+    "Library/Courses/01-C11.md": "5e6cb3c0b8695981f87fa18a231d92910ca1a091ad8c3cbd77c15a34b186a008",
+    "learning/lessons/C11/C11-05.md": "b4859d5acfa880c48fd9e7644109d576803d8bd5b9c2eac51e90ad9a220ff629",
+    "Library/Catalog/C11-05.md": "d472e32ac3af075ee7cac85e92537b8eb02fba43043729d5399ab928a3fbc8b5",
+    "learning/lessons/A01/A01-04.md": "d8f22692f36da2b204e8eb60ce75cb0ffdf467335bbbb80d02f01a953fb58be3",
+    "Library/Catalog/A01-04.md": "3e7078bcd1d0f4c1184923e576ff9ac961b37beb543b5189c145f84905aa0b7e",
+    "learning/lessons/A01/SESSIONS.md": "fd2ae25a476bbb5940a943306544f443f65b512aaaad7c73dca4a632c567de83",
+    "learning/lessons/A01/CHECKPOINT.md": "3dd8ee295703641b215489e72d2372416d131f530494d26f5f59b6cdc5404da7",
+    "Library/Courses/01-A01.md": "1dcb9363b06346ddcd519f05379eb247a7b6ab2fdb1c5a35458ee9baea251b6e",
+    "learning/lessons/A04/A04-04.md": "07b4b8f661a1aada6388c1a15ce8e574eb29f3e256a40df5a7d092279b9cab48",
+    "Library/Catalog/A04-04.md": "f980a3249cdf1a177a5f30318818ccd9cb21f9f8a954abfae2593d667071b002",
+    "learning/lessons/A04/SESSIONS.md": "56d82accfaa7df9e57822c829d12f8d16a6044fe5bf5b5ed3463d5ef3e592c58",
+    "learning/lessons/A04/CHECKPOINT.md": "3d841fa10dc7de174ceeefaa48431f00b6ebdb8249f56cd6d5bd40979a77f3a6",
+    "Library/Courses/01-A04.md": "094c15f27ec6cdda18715459b2d2be1ef6e7c26dba6414e919b0a8fc12264ec4",
+    "full-stack/virtual-systems-services/01-virtualization-basics/05-isolated-snapshot-lab.md": "6f0303f1f4fee87e6c7437793736863e0f8f020bbc9eab82cd6a9b112ea2383e",
+    "Library/Catalog/CLOUD-01-05.md": "b779bb8de5712ab4b4f260311c360ae61f41d47b90aa4a79deeabd9bbb7a174b",
+    "full-stack/virtual-systems-services/SESSIONS.md": "608498be1022c6a1059a99b081826f2ca45b0b8ad2353a1baf187221a0a2a684",
+    "full-stack/virtual-systems-services/CHECKPOINT.md": "ccb7786b45de61f9c63ec7b8f525f2b4b0fb674c372f981c5b6a0c11941e7b54",
+    "Library/04 Виртуал систем ба cloud.md": "5ddc6a440a45aa624fe600d015b67da8540fe5e3cee4bd7be628cdaa678e6800",
+    "Library/Courses/04-CLOUD-01.md": "e213e37630e333ba5c729b18572f5d7c152bddb54fa4d46ace1740feeb67c1d2",
+    "full-stack/virtual-systems-services/02-cpu-memory-io/05-page-device-migration-lab.md": "d6c1ce8201a763b8c502167179aa42654007b9ef23490ea9962fdf06c25a5b1f",
+    "Library/Catalog/CLOUD-02-05.md": "5c50a32910b113c082189e242ca2c46dc57d7865433f3a017a0f60128887c3bf",
+    "Library/Courses/04-CLOUD-02.md": "85e93522c8e53d99ff38842b34ff4a2aafa1a9080f48ebbcd0d555c1568075db",
+    "full-stack/virtual-systems-services/03-containers-docker/06-persistence-recovery-lab.md": "baaa3a611cf50927877c54a0520df623392326ecbee384779fa3d1abce205307",
+    "Library/Catalog/CLOUD-03-06.md": "582048ee25c900355d470b167f8f49017850652236ac02ad95eb182ee2813f45",
+    "Library/Courses/04-CLOUD-03.md": "001187e346a886b3019ab2af99d3e8f4555d08ec2e681bfd608104f2d28035de",
+    "full-stack/virtual-systems-services/04-orchestration-kubernetes/05-namespace-fault-rollout-lab.md": "35fa16f055ac3d0e1ddb89691c70a129e7842df53aa465f4c7c5e10d8197e6a4",
+    "Library/Catalog/CLOUD-04-05.md": "11beb9928725a76066284a1a16da11bec850844c86f4f8200e853d1e8825a910",
+    "Library/Courses/04-CLOUD-04.md": "81aa2e04cb094774a82ca7e7aaa05370c212b8f4df01fbf45fc0b7e16fa0d1bf",
+    "full-stack/virtual-systems-services/05-network-storage-virt/05-network-storage-contract-lab.md": "c953cc483b275b232c3d0d1a8e6d4f094e12a165d6a5400035e80edda12edbde",
+    "Library/Catalog/CLOUD-05-05.md": "737726abcee193f506800aa4cf0da551beab968369ea33edd50c1c5a287ea47b",
+    "Library/Courses/04-CLOUD-05.md": "7e9141f8c88390ad2c74927bbb6314f27d5ebbacf836f47a08e3d4ac73e20a20",
+    "full-stack/virtual-systems-services/06-cloud-models/05-responsibility-cost-lab.md": "98fa3ac70ddeac21ba79661add5f831a1da7dbd9335ff116f51bbda320690f69",
+    "Library/Catalog/CLOUD-06-05.md": "b189c2013a7c928feff67dff091eac5d25259cac151e23a866afbb1e6f871651",
+    "Library/Courses/04-CLOUD-06.md": "94368ffdcc3d3a06a08e2661162296dfd0389af974d79eef4e3342305a7a98c0",
+    "full-stack/virtual-systems-services/07-cloud-practice/05-durable-event-iac-lab.md": "1dcb8de0a2da62e9e73de3520f48eec5c1c00ba47e7a0edfa945318fad6d31b8",
+    "Library/Catalog/CLOUD-07-05.md": "05a38488c8a6ade3cfd045e43e4010e49dcafdb7e9ec79beb4244d662d3c51e3",
+    "Library/Courses/04-CLOUD-07.md": "9b754a8b1d15bed329f7f675ecd30f40a12048ec661426b7c1b23a90755162e8",
+    "full-stack/virtual-systems-services/08-security-performance-review/05-security-load-recovery-dossier.md": "ec56a1b58c0c61deeb68f21a2d14a748d69d329d6dcf9f87acf346847b3af59a",
+    "Library/Catalog/CLOUD-08-05.md": "d8f237094dd8b187bf318569d3f6691b68b7c265d39d6d2eb2e9eea627f06260",
+    "Library/Courses/04-CLOUD-08.md": "a3c3accca8156385ada17e77b149040de6ee0dd621883b1ede0b3db3a53c8070",
+    "Library/System/catalog.json": "cda37691282b1a73faa5e7e753332c5564c5bf696026628709c3705b41fc830d",
+    "Library/System/course-overviews.json": "13f9f113c4ec2cb5be749a94d99ff04af7105a716444c42f129957dca5421dbc",
+    "learning/manifest.json": "6f49c6731291dc76175f00d4b279e94c9563b363dc01b23b2d9a237649a89435",
+    "learning/INDEX.md": "d14149b054ac845db987dbad31176d23a97ab8c223a2d921da7cb3066f2b71a3",
+    "README.md": "6052b65865f496f520ba1ae31cda1d860812c82496f64ab4d6592b126a65f025",
+    "ROADMAP.md": "3cc785019bb582fe28711291b3092f52bcb8db7ec737f8a2c352633be95fb03b",
+    "AI_GUIDE.md": "6283e4c31ecd7bd6c8b5d40d9a370e17ca66c2ebafcb8d7444e3abc73265c230",
+    "learning/course-quality-review/PLAN.md": "a51c3d2510e3be326374f1aa40ac044fcf1c258ed55b5442231cc1060003fe38",
+    "learning/lessons/C13/C13-01.md": "7bc557cfc92018981d35ca391b79cff0f19406db3c7bc2ec5ea39d38717d858a",
+    "learning/lessons/C13/CHECKPOINT.md": "819d774c8e7a6144e07038ec2cc4aef98e14f2541313aa3c7b0b290840217149",
+    "learning/lessons/C13/SESSIONS.md": "ae46609180d58f8530946a8589cc33922b94de24e7ef2d9a8539678dc1a55e96"
+  }
+}

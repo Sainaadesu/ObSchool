@@ -1,0 +1,149 @@
+{
+  "status": "verified_complete",
+  "clientDate": "2026-11-11",
+  "checkedAt": "2026-11-11T07:09:51.003942+00:00",
+  "scope": "Improve the existing Obsidian library environment, discovery, reading, personal desk, resume and maintenance instructions; no new lessons.",
+  "requirements": [
+    {
+      "id": "newcomer_and_resume",
+      "status": "proven",
+      "evidence": "Welcome DOM tests, native newcomer/resume checks and actual home screenshot"
+    },
+    {
+      "id": "course_entrances",
+      "status": "proven",
+      "evidence": "All 61 shelf/course keys, 158 source refs, exact course wrapper tests and native61 check"
+    },
+    {
+      "id": "comfortable_reading",
+      "status": "proven",
+      "evidence": "Preference/disclosure/title tests, desktop1440x1000/mobile390x844 images, actual native reader"
+    },
+    {
+      "id": "orientation_and_navigation",
+      "status": "proven",
+      "evidence": "Same-course bounds tests/native navigation; actual C00 course breadcrumb and reader-to-home actions"
+    },
+    {
+      "id": "saved_heading_resume",
+      "status": "proven",
+      "evidence": "Explicit heading-choice tests, native save/remount/resume and browser resume image"
+    },
+    {
+      "id": "personal_notes_and_questions",
+      "status": "proven",
+      "evidence": "Atomic private store, conflict/draft/XSS tests and native actual vault writes"
+    },
+    {
+      "id": "saved_reading_list_and_desk",
+      "status": "proven",
+      "evidence": "Read-only discovery tests, native desk check and desktop/mobile desk images"
+    },
+    {
+      "id": "actionable_monitoring",
+      "status": "proven",
+      "evidence": "Welcome nextStep/question native check plus existing due review/time/mastery regression tests"
+    },
+    {
+      "id": "source_and_progress_integrity",
+      "status": "proven",
+      "evidence": "333 protected SHA256 matches including325 lessons and canonical PROGRESS; native isolation true"
+    },
+    {
+      "id": "future_ai_instructions",
+      "status": "proven",
+      "evidence": "Updated AGENTS/workspace/runbook/system/user guides;73 docs/271 links checked, independent doc audit approved"
+    }
+  ],
+  "sources": {
+    "lessonsChecked": 325,
+    "protectedFilesChecked": 333,
+    "changed": []
+  },
+  "canonicalProgress": {
+    "activeId": "C00-01",
+    "records": 0,
+    "sessions": 0
+  },
+  "personalReading": {
+    "activeId": "C00-01",
+    "entries": 0,
+    "purpose": "Reading convenience only; C00 selection from actual navigation, no study minutes or mastery generated."
+  },
+  "unit": {
+    "passed": 140,
+    "failed": 0,
+    "lines": 99.36,
+    "branches": 94.32,
+    "functions": 97.65,
+    "scope": "CommonJS dashboard, discovery, reading state/store, reader renderer/UI; loader behavior tested separately in suite.",
+    "log": ".obsidian/library-audit/reader-upgrade-2026-11-11/unit-final.log"
+  },
+  "native": {
+    "runId": "reader-upgrade-2026-11-11-3",
+    "passed": 30,
+    "report": ".obsidian/library-audit/reader-native-runtime.json",
+    "fixtureRestored": true,
+    "rootProgressUnchanged": true,
+    "personalReadingUnchanged": true,
+    "sourceUnchanged": true,
+    "boundary": "Automated navigation/study callbacks captured; actual home/course/reader tab actions visually checked separately."
+  },
+  "browser": {
+    "desktopSteps": 46,
+    "mobileSteps": 34,
+    "viewports": [
+      "1440x1000",
+      "390x844"
+    ],
+    "screenshots": [
+      "output/playwright/reader-upgrade-home.png",
+      "output/playwright/reader-upgrade-course.png",
+      "output/playwright/reader-upgrade-desktop.png",
+      "output/playwright/reader-upgrade-desk.png",
+      "output/playwright/reader-upgrade-resume.png",
+      "output/playwright/reader-upgrade-mobile.png",
+      "output/playwright/reader-upgrade-mobile-notes.png",
+      "output/playwright/reader-upgrade-mobile-desk.png"
+    ],
+    "previewServerStopped": true,
+    "boundary": "Memory-only storage, simplified Markdown; full Markdown verified in native Obsidian."
+  },
+  "documents": {
+    "checked": 73,
+    "localLinksChecked": 271,
+    "errors": [],
+    "courseEntrances": 61,
+    "sourceRefsChecked": 158,
+    "commandVerified": {
+      "exitCode": 0,
+      "output": "{ lessons: 325, activeId: 'C00-01', records: 0, sessions: 0 }"
+    }
+  },
+  "review": {
+    "independentReview": "Approved after stale-refresh, draft navigation, creation-event, loader cancellation and exact-path fixes.",
+    "finalDocAudit": "No must-fix or missing requirement found; independent subset40 links valid."
+  },
+  "finalAppObservation": "Home Today shows four sections and C00 resume; QA tab closed; existing notes retained. Actual reader and exact C00 course entrance inspected.",
+  "backups": ".obsidian/library-audit/reader-upgrade-2026-11-11",
+  "codeSha256": {
+    "Library/System/dashboard-data.js": "e662df84963ffe506cad7c41718fe3e6bfe8cc7c8d7480b51af87835fbd44ddc",
+    "Library/System/dashboard-embed.js": "f770497ba20f77fb7d6326f9108bc9cd487d0e309b1a12dc06064b3411cbaa95",
+    "Library/System/dashboard-library.js": "0daa4872ecdbe26940dd28ee6b734e21ad8a54a214d1e02fe18ea569045c5441",
+    "Library/System/dashboard-monitoring.js": "ad4713ba95eea9559a9b2bafdc154e2d7e42081db026bb037cd520babd2de3de",
+    "Library/System/dashboard-ui.js": "779217322b8781d678e0cce80c28581b5ef6714350479fd261e2ac7931538643",
+    "Library/System/dashboard-widgets.js": "e35c37eb97c3e39818e94cea225804e3f6a7c60761a31c6c81001fcec263b6c0",
+    "Library/System/library-discovery.js": "f2d0fba12654d92b69acf6db620a2b2af2823133d6a636e18df5ffa40f5a33d7",
+    "Library/System/progress-core.js": "77def72dc822c5e89b984a8a7bbd187a5f326d464baa2e839cc1f9f843fc7bb3",
+    "Library/System/reader-render.js": "17b27cadc1bd45c60274f231c9d3596110a240bf753879cfb95054be488ba720",
+    "Library/System/reader-ui.js": "b1bebc1b2565651a0850126e70cd1ecc437828e9cc4a38f636154386dc595a12",
+    "Library/System/reading-core.js": "e96f687def86dd1b6595900865d1aa7b2572075fdf2ae30e4c89457166e52e39",
+    "Library/System/reading-store.js": "8e0ab78bad33e27fa0908dac26c64da33ac1fd1bd0ddbcbfff6a43913221497e",
+    "Library/System/dashboard/view.js": "b1ab65e7877081a082486e4d8cb42458784a0aea211dd9436618e37f367bf818",
+    "Library/System/reader/view.js": "f5b47bd382fa289716751596892937c896ad7ec9f72bc326abf14842267ae7d1",
+    "Library/System/discover/view.js": "47a5e50b02e1638bc4a578fd582fe6fe6945f5740f81bbf36f7d9160b51537c3",
+    ".obsidian/snippets/course-library.css": "1da6d42e9e75674660a0e08974c498bc3091556d5f2d8e4908dfbc5875254f8e",
+    "Library/System/course-overviews.json": "41e9dff82543bbbdd8d92087a3ef22b976e6ddfb0413cd2140ca6999b3065295",
+    "Library/System/package.json": "b19d683e366a7a03df45538b182a884bf7b8ec8a68edfc0d0c1bda92af0bfa83"
+  }
+}

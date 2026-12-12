@@ -1,0 +1,120 @@
+{
+  "date": "2026-11-12",
+  "runtime": {
+    "python": "3.14.3",
+    "node": "v24.13.1"
+  },
+  "fixtures": [
+    {
+      "course": "04:CLOUD-01",
+      "kind": "node",
+      "extractedFrom": "full-stack/virtual-systems-services/01-virtualization-basics/05-isolated-snapshot-lab.md",
+      "command": "node snapshot.mjs",
+      "exitCode": 0,
+      "stdout": "PASS: disk/settings restored; external report unchanged; clone dependency checked",
+      "stderr": "",
+      "sourceSha256": "9112fe30ac0b41a97f4df91c894ae596f33bda25e2286f95787c91d7908bfa3f"
+    },
+    {
+      "course": "04:CLOUD-02",
+      "kind": "node",
+      "extractedFrom": "full-stack/virtual-systems-services/02-cpu-memory-io/05-page-device-migration-lab.md",
+      "command": "node page-migration.mjs",
+      "exitCode": 0,
+      "stdout": "PASS: address, offset and both permission boundaries\nPASS: converging and non-converging pre-copy fixtures",
+      "stderr": "",
+      "sourceSha256": "5ee137703873600eb5b26a29cfb4082618e8f598b803a3f3df83f30a0226c43c"
+    },
+    {
+      "course": "04:CLOUD-05",
+      "kind": "node",
+      "extractedFrom": "full-stack/virtual-systems-services/05-network-storage-virt/05-network-storage-contract-lab.md",
+      "command": "node contracts.mjs",
+      "exitCode": 0,
+      "stdout": "PASS: distinct request boundaries\nPASS: update, denied write, delete, client recreation, fresh restore model",
+      "stderr": "",
+      "sourceSha256": "392b0ba9a7011e0cc4180e089187c52a21e81c35ce051a9bab4b27f7dc4561aa"
+    },
+    {
+      "course": "04:CLOUD-05",
+      "kind": "node",
+      "extractedFrom": "full-stack/virtual-systems-services/05-network-storage-virt/05-network-storage-contract-lab.md",
+      "command": "node loopback.mjs",
+      "exitCode": 0,
+      "stdout": "{\"addresses\":[{\"address\":\"::1\",\"family\":6},{\"address\":\"127.0.0.1\",\"family\":4}],\"result\":\"PASS: local HTTP 200/404\"}",
+      "stderr": "",
+      "sourceSha256": "58114cc79993b53f8be0fb7029055c40f8be1e3e1c7b38a028be6ae3e72dd484"
+    },
+    {
+      "course": "04:CLOUD-06",
+      "kind": "node",
+      "extractedFrom": "full-stack/virtual-systems-services/06-cloud-models/05-responsibility-cost-lab.md",
+      "command": "node cost.mjs",
+      "exitCode": 0,
+      "stdout": "PASS: unit costs, transfer sensitivity and labor threshold",
+      "stderr": "",
+      "sourceSha256": "bd722bbdc1054a17193cfb61fb438f1ae4bc202f7f367c42a05898d764b2d0b8"
+    },
+    {
+      "course": "04:CLOUD-07",
+      "kind": "python",
+      "extractedFrom": "full-stack/virtual-systems-services/07-cloud-practice/05-durable-event-iac-lab.md",
+      "command": "python event_lab.py NEW-TEMP-RUN",
+      "exitCode": 0,
+      "stdout": "PASS: separate-process retry, rollback, durable commit, conflict, FK and fresh backup content\nLab data retained at: C:\\Users\\sotgo\\AppData\\Local\\Temp\\cloud-seven-final-jn85283p\\event-run",
+      "stderr": "",
+      "sourceSha256": "e9bd662933bf41e7975e8c68a1b963c8f38af954131ef3385a1d72ce503c08eb"
+    },
+    {
+      "course": "04:CLOUD-08",
+      "kind": "node",
+      "extractedFrom": "full-stack/virtual-systems-services/08-security-performance-review/05-security-load-recovery-dossier.md",
+      "command": "node dossier.mjs NEW-TEMP-RUN",
+      "exitCode": 0,
+      "stdout": "{\n  \"baseline\": {\n    \"concurrency\": 2,\n    \"count\": 40,\n    \"errors\": 0,\n    \"elapsedSeconds\": 0.33919350000000004,\n    \"completedRps\": 117.92678810177671,\n    \"successRps\": 117.92678810177671,\n    \"successP50ms\": 15.809599999999989,\n    \"successP95ms\": 26.614300000000014,\n    \"successP99ms\": 29.908600000000035,\n    \"attempts\": [\n      {\n        \"attemptId\": 0,\n        \"status\": 200,\n        \"ms\": 26.557199999999995\n      },\n      {\n        \"attemptId\": 2,\n        \"status\": 200,\n        \"ms\": 18.197699999999998\n      },\n      {\n        \"attemptId\": 4,\n        \"status\": 200,\n        \"ms\": 15.316599999999994\n      },\n      {\n        \"attemptId\": 6,\n        \"status\": 200,\n        \"ms\": 16.279300000000006\n      },\n      {\n        \"attemptId\": 8,\n        \"status\": 200,\n        \"ms\": 15.191300000000012\n      },\n      {\n        \"attemptId\": 10,\n        \"status\": 200,\n        \"ms\": 15.296399999999977\n      },\n      {\n        \"attemptId\": 12,\n        \"status\": 200,\n        \"ms\": 16.162199999999984\n      },\n      {\n        \"attemptId\": 14,\n        \"status\": 200,\n        \"ms\": 16.025300000000016\n      },\n      {\n        \"attemptId\": 16,\n        \"status\": 200,\n        \"ms\": 14.419600000000003\n      },\n      {\n        \"attemptId\": 18,\n        \"status\": 200,\n        \"ms\": 15.388499999999965\n      },\n      {\n        \"attemptId\": 20,\n        \"status\": 200,\n        \"ms\": 16.20270000000005\n      },\n      {\n        \"attemptId\": 22,\n        \"status\": 200,\n        \"ms\": 14.794499999999971\n      },\n      {\n        \"attemptId\": 24,\n        \"status\": 200,\n        \"ms\": 16.571200000000033\n      },\n      {\n        \"attemptId\": 26,\n        \"status\": 200,\n        \"ms\": 29.908600000000035\n      },\n      {\n        \"attemptId\": 28,\n        \"status\": 200,\n        \"ms\": 14.508199999999988\n      },\n      {\n        \"attemptId\": 30,\n        \"status\": 200,\n        \"ms\": 16.292500000000018\n      },\n      {\n        \"attemptId\": 32,\n        \"status\": 200,\n        \"ms\": 14.400300000000016\n      },\n      {\n        \"attemptId\": 34,\n        \"status\": 200,\n        \"ms\": 15.707899999999995\n      },\n      {\n        \"attemptId\": 36,\n        \"status\": 200,\n        \"ms\": 16.66149999999999\n      },\n      {\n        \"attemptId\": 38,\n        \"status\": 200,\n        \"ms\": 14.904699999999991\n      },\n      {\n        \"attemptId\": 1,\n        \"status\": 200,\n        \"ms\": 26.614300000000014\n      },\n      {\n        \"attemptId\": 3,\n        \"status\": 200,\n        \"ms\": 18.082600000000014\n      },\n      {\n        \"attemptId\": 5,\n        \"status\": 200,\n        \"ms\": 15.421399999999977\n      },\n      {\n        \"attemptId\": 7,\n        \"status\": 200,\n        \"ms\": 15.930800000000005\n      },\n      {\n        \"attemptId\": 9,\n        \"status\": 200,\n        \"ms\": 15.210300000000018\n      },\n      {\n        \"attemptId\": 11,\n        \"status\": 200,\n        \"ms\": 15.138599999999997\n      },\n      {\n        \"attemptId\": 13,\n        \"status\": 200,\n        \"ms\": 16.20779999999999\n      },\n      {\n        \"attemptId\": 15,\n        \"status\": 200,\n        \"ms\": 15.947400000000016\n      },\n      {\n        \"attemptId\": 17,\n        \"status\": 200,\n        \"ms\": 14.358599999999967\n      },\n      {\n        \"attemptId\": 19,\n        \"status\": 200,\n        \"ms\": 15.495799999999974\n      },\n      {\n        \"attemptId\": 21,\n        \"status\": 200,\n        \"ms\": 16.278999999999996\n      },\n      {\n        \"attemptId\": 23,\n        \"status\": 200,\n        \"ms\": 14.887\n      },\n      {\n        \"attemptId\": 25,\n        \"status\": 200,\n        \"ms\": 17.9058\n      },\n      {\n        \"attemptId\": 27,\n        \"status\": 200,\n        \"ms\": 28.31880000000001\n      },\n      {\n        \"attemptId\": 29,\n        \"status\": 200,\n        \"ms\": 14.469099999999969\n      },\n      {\n        \"attemptId\": 31,\n        \"status\": 200,\n        \"ms\": 16.68040000000002\n      },\n      {\n        \"attemptId\": 33,\n        \"status\": 200,\n        \"ms\": 14.182499999999948\n      },\n      {\n        \"attemptId\": 35,\n        \"status\": 200,\n        \"ms\": 15.809599999999989\n      },\n      {\n        \"attemptId\": 37,\n        \"status\": 200,\n        \"ms\": 16.792100000000005\n      },\n      {\n        \"attemptId\": 39,\n        \"status\": 200,\n        \"ms\": 14.341599999999971\n      }\n    ]\n  },\n  \"stressed\": {\n    \"concurrency\": 10,\n    \"count\": 40,\n    \"errors\": 28,\n    \"elapsedSeconds\": 0.07636609999999996,\n    \"completedRps\": 523.7926252617328,\n    \"successRps\": 157.13778757851986,\n    \"successP50ms\": 20.4581,\n    \"successP95ms\": 25.812000000000012,\n    \"successP99ms\": 25.812000000000012,\n    \"attempts\": [\n      {\n        \"attemptId\": 0,\n        \"status\": 200,\n        \"ms\": 16.102999999999952\n      },\n      {\n        \"attemptId\": 10,\n        \"status\": 200,\n        \"ms\": 19.784999999999968\n      },\n      {\n        \"attemptId\": 20,\n        \"status\": 200,\n        \"ms\": 25.812000000000012\n      },\n      {\n        \"attemptId\": 30,\n        \"status\": 200,\n        \"ms\": 14.626100000000065\n      },\n      {\n        \"attemptId\": 1,\n        \"status\": 200,\n        \"ms\": 21.82030000000003\n      },\n      {\n        \"attemptId\": 11,\n        \"status\": 503,\n        \"ms\": 2.4887999999999693\n      },\n      {\n        \"attemptId\": 21,\n        \"status\": 200,\n        \"ms\": 13.356299999999976\n      },\n      {\n        \"attemptId\": 31,\n        \"status\": 200,\n        \"ms\": 24.20969999999994\n      },\n      {\n        \"attemptId\": 2,\n        \"status\": 200,\n        \"ms\": 21.960300000000018\n      },\n      {\n        \"attemptId\": 12,\n        \"status\": 503,\n        \"ms\": 2.6469999999999914\n      },\n      {\n        \"attemptId\": 22,\n        \"status\": 503,\n        \"ms\": 3.007600000000025\n      },\n      {\n        \"attemptId\": 32,\n        \"status\": 503,\n        \"ms\": 1.824100000000044\n      },\n      {\n        \"attemptId\": 3,\n        \"status\": 200,\n        \"ms\": 22.15269999999998\n      },\n      {\n        \"attemptId\": 13,\n        \"status\": 503,\n        \"ms\": 2.5477000000000203\n      },\n      {\n        \"attemptId\": 23,\n        \"status\": 503,\n        \"ms\": 3.1918000000000006\n      },\n      {\n        \"attemptId\": 33,\n        \"status\": 503,\n        \"ms\": 2.7445999999999913\n      },\n      {\n        \"attemptId\": 4,\n        \"status\": 503,\n        \"ms\": 5.508600000000001\n      },\n      {\n        \"attemptId\": 14,\n        \"status\": 503,\n        \"ms\": 4.055499999999995\n      },\n      {\n        \"attemptId\": 24,\n        \"status\": 503,\n        \"ms\": 4.393500000000017\n      },\n      {\n        \"attemptId\": 34,\n        \"status\": 200,\n        \"ms\": 20.753100000000018\n      },\n      {\n        \"attemptId\": 5,\n        \"status\": 503,\n        \"ms\": 5.5996000000000095\n      },\n      {\n        \"attemptId\": 15,\n        \"status\": 503,\n        \"ms\": 4.0253999999999905\n      },\n      {\n        \"attemptId\": 25,\n        \"status\": 503,\n        \"ms\": 4.6107000000000085\n      },\n      {\n        \"attemptId\": 35,\n        \"status\": 200,\n        \"ms\": 20.4581\n      },\n      {\n        \"attemptId\": 6,\n        \"status\": 503,\n        \"ms\": 5.657800000000009\n      },\n      {\n        \"attemptId\": 16,\n        \"status\": 503,\n        \"ms\": 4.847900000000038\n      },\n      {\n        \"attemptId\": 26,\n        \"status\": 200,\n        \"ms\": 15.732100000000003\n      },\n      {\n        \"attemptId\": 36,\n        \"status\": 503,\n        \"ms\": 2.0498000000000047\n      },\n      {\n        \"attemptId\": 7,\n        \"status\": 503,\n        \"ms\": 6.096299999999985\n      },\n      {\n        \"attemptId\": 17,\n        \"status\": 503,\n        \"ms\": 4.643599999999992\n      },\n      {\n        \"attemptId\": 27,\n        \"status\": 503,\n        \"ms\": 8.61039999999997\n      },\n      {\n        \"attemptId\": 37,\n        \"status\": 503,\n        \"ms\": 3.2830000000000155\n      },\n      {\n        \"attemptId\": 8,\n        \"status\": 503,\n        \"ms\": 6.45169999999996\n      },\n      {\n        \"attemptId\": 18,\n        \"status\": 503,\n        \"ms\": 4.519600000000025\n      },\n      {\n        \"attemptId\": 28,\n        \"status\": 503,\n        \"ms\": 8.672900000000027\n      },\n      {\n        \"attemptId\": 38,\n        \"status\": 503,\n        \"ms\": 2.956600000000037\n      },\n      {\n        \"attemptId\": 9,\n        \"status\": 503,\n        \"ms\": 6.890600000000006\n      },\n      {\n        \"attemptId\": 19,\n        \"status\": 503,\n        \"ms\": 4.347100000000012\n      },\n      {\n        \"attemptId\": 29,\n        \"status\": 503,\n        \"ms\": 8.724699999999984\n      },\n      {\n        \"attemptId\": 39,\n        \"status\": 503,\n        \"ms\": 2.676400000000001\n      }\n    ]\n  },\n  \"earlyTransport\": {\n    \"concurrency\": 1,\n    \"count\": 1,\n    \"errors\": 1,\n    \"elapsedSeconds\": 0.006720299999999952,\n    \"completedRps\": 148.80288082377382,\n    \"successRps\": 0,\n    \"successP50ms\": null,\n    \"successP95ms\": null,\n    \"successP99ms\": null,\n    \"attempts\": [\n      {\n        \"attemptId\": 0,\n        \"status\": 0,\n        \"ms\": 6.704499999999939,\n        \"errorKind\": \"TypeError\"\n      }\n    ]\n  },\n  \"peakActive\": 4,\n  \"rejected\": 28,\n  \"recoveryMs\": 47.7478000000001,\n  \"lostConfirmedIds\": [\n    3\n  ],\n  \"result\": \"PASS: scoped security/load/fresh restore fixture\"\n}",
+      "stderr": "",
+      "sourceSha256": "6ec92ebf4823ad678467cc3e6337865733989abc823a01eb953e673b9ef85158"
+    },
+    {
+      "course": "04:CLOUD-08",
+      "kind": "node",
+      "extractedFrom": "full-stack/virtual-systems-services/08-security-performance-review/05-security-load-recovery-dossier.md",
+      "command": "node measurement-regression.mjs",
+      "exitCode": 0,
+      "stdout": "PASS: observed nonzero error elapsed, six raw failures, null success percentile, safe error kinds",
+      "stderr": "",
+      "sourceSha256": "afefc4b51d1255112490f8beea0888499d3ee80cda00ed6bfb7f86534f1e2f0e"
+    },
+    {
+      "course": "04:CLOUD-04",
+      "kind": "node",
+      "extractedFrom": "full-stack/virtual-systems-services/04-orchestration-kubernetes/05-namespace-fault-rollout-lab.md",
+      "command": "node handler-regression.cjs NEW-TEMP-RUN",
+      "exitCode": 0,
+      "stdout": "PASS: exact handler live/ready/marker branches, no Kubernetes runtime",
+      "stderr": "",
+      "sourceSha256": "06096234aad2a2165c46e26454de206918b4db37a08d39f5e6fa4e76ad026381"
+    }
+  ],
+  "static": {
+    "kustomize": {
+      "exitCode": 0,
+      "kinds": [
+        "ServiceAccount",
+        "ConfigMap",
+        "Service",
+        "Deployment"
+      ],
+      "resourceCount": 4,
+      "limits": "Offline syntax and resource accumulation, not API admission/scheduling/probes/runtime"
+    },
+    "embeddedNodeSyntax": "PASS",
+    "transportErrorTimingRegression": "PASS"
+  },
+  "limits": [
+    "No VM, Kubernetes cluster, Terraform CLI, Docker or paid cloud runtime",
+    "CLOUD04 HTTP/filesystem handler mocks are not cluster proof",
+    "No learner PROGRESS/READING/practice writes"
+  ],
+  "cleanup": "All fixture children terminated; owned temporary directory removed on context exit. No persistent service or VM started."
+}

@@ -1,0 +1,220 @@
+{
+  "schemaVersion": 1,
+  "course": "MENT",
+  "preparedDate": "2026-11-12",
+  "entries": [
+    {
+      "id": "MENT-01",
+      "title": "Загвар ба бодит зүйл",
+      "path": "lessons/MENT-01.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "SEP · Models in Science",
+          "url": "https://plato.stanford.edu/entries/models-science/",
+          "section": "1 Semantics: Models and Representation; 2 Ontology; 3 Epistemology: Learning with Models"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Загварын зориулалт, таамаглал, хил",
+      "independentTask": "Сургалтын эсвэл ажлын нэг урсгалын хоёр өөр зорилготой загвар байгуул. Яагаад ялгаатай объект/холбоо сонгосон, аль асуултад тус бүр хэрэггүйг тайлбарла.",
+      "independentReview": "full_text_pedagogical_review_completed",
+      "independentReviewDate": "2026-11-14",
+      "independentReviewEvidence": "../../research-notes/finish-thinking-review.md",
+      "independentReviewScope": "All24 SYS/PROB/MENT substantive bodies read; seven findings closed after repairs; conceptual arithmetic and stated source/runtime limits, not empirical study or mastery"
+    },
+    {
+      "id": "MENT-02",
+      "title": "Суурь нөхцөлөөс задлах — first principles",
+      "path": "lessons/MENT-02.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "SEP · Models in Science",
+          "url": "https://plato.stanford.edu/entries/models-science/",
+          "section": "1 Semantics: Models and Representation; 2 Ontology; 3 Epistemology: Learning with Models"
+        },
+        {
+          "name": "SEP · Bounded Rationality",
+          "url": "https://plato.stanford.edu/entries/bounded-rationality/",
+          "section": "1.5 Descriptions, Prescriptions, and Normative Standards; 2.1 Accuracy and Effort; 2.2 Satisficing"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Бүтэц задалсан шаардлага; шалгах нөхцөл",
+      "independentTask": "Шинэ сурах арга эсвэл багийн тайлангийн шаардлагыг задлаад хоёр өөр хэрэгжилт санал болго. Нэг хязгаарыг үнэхээр зайлшгүй гэдгийг, нэг таамгийг туршилтаар шалгахыг тайлбарла.",
+      "independentReview": "full_text_pedagogical_review_completed",
+      "independentReviewDate": "2026-11-14",
+      "independentReviewEvidence": "../../research-notes/finish-thinking-review.md",
+      "independentReviewScope": "All24 SYS/PROB/MENT substantive bodies read; seven findings closed after repairs; conceptual arithmetic and stated source/runtime limits, not empirical study or mastery"
+    },
+    {
+      "id": "MENT-03",
+      "title": "Урвуулж бодох — inversion",
+      "path": "lessons/MENT-03.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "MIT Missing Semester · Debugging and Profiling",
+          "url": "https://missing.csail.mit.edu/2020/debugging-profiling/",
+          "section": "Debugging; Logging; Debuggers; Profiling; Resource Monitoring"
+        },
+        {
+          "name": "SEP · Models in Science",
+          "url": "https://plato.stanford.edu/entries/models-science/",
+          "section": "1 Semantics: Models and Representation; 2 Ontology; 3 Epistemology: Learning with Models"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Failure case → шалгах/сэргийлэх арга",
+      "independentTask": "Багийн мэдлэг хуваалцах уулзалтын 3 амжилтын шалгуур өгөөд урвуу кейсүүдээс 3 хамгаалалт гарга. Нэг хамгаалалт өөр шинэ хүндрэл үүсгэх боломжийг шалга.",
+      "independentReview": "full_text_pedagogical_review_completed",
+      "independentReviewDate": "2026-11-14",
+      "independentReviewEvidence": "../../research-notes/finish-thinking-review.md",
+      "independentReviewScope": "All24 SYS/PROB/MENT substantive bodies read; seven findings closed after repairs; conceptual arithmetic and stated source/runtime limits, not empirical study or mastery"
+    },
+    {
+      "id": "MENT-04",
+      "title": "Хоёр дахь үр дагавар",
+      "path": "lessons/MENT-04.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "MIT15.871 · Problem Definition and Model Conceptualization",
+          "url": "https://ocw.mit.edu/courses/15-871-introduction-to-system-dynamics-fall-2013/1f9b8af34891791c665527b64abb5ec5_MIT15_871F13_ass2.pdf",
+          "section": "Assignment2, pp1–3, time horizon, causal-loop polarities, dimensional consistency; A growth and limits (PDF text opened)"
+        },
+        {
+          "name": "Open University · Thinking in systems",
+          "url": "https://www.open.edu/openlearn/digital-computing/systems-thinking-and-practice/content-section-4.1",
+          "section": "4.1 Thinking in systems: connectedness and different perspectives"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Шууд/дам/саатсан нөлөө, uncertainty",
+      "independentTask": "Автомат сануулга нэмэх эсвэл бүх ажлыг оноогоор эрэмбэлэх өөрчлөлтийн хоёр дам нөлөө байгуул. Нэг нь ашигтай, нөгөө нь эрсдэлтэй байг. Холбоос бүрийн таамаг ба шалгах хэмжүүрийг бич.",
+      "independentReview": "full_text_pedagogical_review_completed",
+      "independentReviewDate": "2026-11-14",
+      "independentReviewEvidence": "../../research-notes/finish-thinking-review.md",
+      "independentReviewScope": "All24 SYS/PROB/MENT substantive bodies read; seven findings closed after repairs; conceptual arithmetic and stated source/runtime limits, not empirical study or mastery"
+    },
+    {
+      "id": "MENT-05",
+      "title": "Боломжийн өртөг, хязгаарлах хүчин зүйл",
+      "path": "lessons/MENT-05.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "SEP · Decision Theory",
+          "url": "https://plato.stanford.edu/entries/decision-theory/",
+          "section": "1 Preferences over prospects; 2 Utility measures; 3 Making real decisions; 5 Challenges"
+        },
+        {
+          "name": "MIT15.871 · Mapping Stock and Flow Structure",
+          "url": "https://ocw.mit.edu/courses/15-871-introduction-to-system-dynamics-fall-2013/b950bd7b4f565b7b19145fb16bd55c8e_MIT15_871F13_ass3.pdf",
+          "section": "Assignment3, A Identifying Stock and Flow Variables; B Mapping Networks; C Dynamics of Accumulation; D Goal-Seeking Processes (PDF text opened)"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Bottleneck ба сонголтын өртөг",
+      "independentTask": "Суралцах гурван ажилд цаг, prerequisite, хүлээгдэх үр дүн өг. Ижил хугацаанд хоёр боломжит багц харьцуулж боломжийн өртөг, bottleneck, үнэлгээний тодорхой бус байдлыг бич.",
+      "independentReview": "full_text_pedagogical_review_completed",
+      "independentReviewDate": "2026-11-14",
+      "independentReviewEvidence": "../../research-notes/finish-thinking-review.md",
+      "independentReviewScope": "All24 SYS/PROB/MENT substantive bodies read; seven findings closed after repairs; conceptual arithmetic and stated source/runtime limits, not empirical study or mastery"
+    },
+    {
+      "id": "MENT-06",
+      "title": "Суурь давтамж, итгэл шинэчлэх",
+      "path": "lessons/MENT-06.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "SEP · Bayes Theorem",
+          "url": "https://plato.stanford.edu/entries/bayes-theorem/",
+          "section": "1 Conditional Probabilities and Bayes Theorem; 2 Special Forms"
+        },
+        {
+          "name": "SEP · Bounded Rationality",
+          "url": "https://plato.stanford.edu/entries/bounded-rationality/",
+          "section": "1.5 Descriptions, Prescriptions, and Normative Standards; 2.1 Accuracy and Effort; 2.2 Satisficing"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Эх, base rate, шинэчилсэн дүгнэлт",
+      "independentTask": "Шинэ сурах аргын ганц амжилтын түүхийг үнэлэх эхийн аудит бич. Холбогдох бүлэг, base rate, сонгогдсон тайлангийн эрсдэл, шинэ баримт итгэлийг өөрчлөх нөхцөлийг нэрлэ; бодит судалгааны дүн зохиохгүй.",
+      "independentReview": "full_text_pedagogical_review_completed",
+      "independentReviewDate": "2026-11-14",
+      "independentReviewEvidence": "../../research-notes/finish-thinking-review.md",
+      "independentReviewScope": "All24 SYS/PROB/MENT substantive bodies read; seven findings closed after repairs; conceptual arithmetic and stated source/runtime limits, not empirical study or mastery"
+    },
+    {
+      "id": "MENT-07",
+      "title": "Нэг кейст хоёр загвар",
+      "path": "lessons/MENT-07.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "SEP · Models in Science",
+          "url": "https://plato.stanford.edu/entries/models-science/",
+          "section": "1 Semantics: Models and Representation; 2 Ontology; 3 Epistemology: Learning with Models"
+        },
+        {
+          "name": "MIT Missing Semester · Debugging and Profiling",
+          "url": "https://missing.csail.mit.edu/2020/debugging-profiling/",
+          "section": "Debugging; Logging; Debuggers; Profiling; Resource Monitoring"
+        },
+        {
+          "name": "Open University · Thinking in systems",
+          "url": "https://www.open.edu/openlearn/digital-computing/systems-thinking-and-practice/content-section-4.1",
+          "section": "4.1 Thinking in systems: connectedness and different perspectives"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Харьцуулалт ба шалгаж няцааж болох таамаг",
+      "independentTask": "Багийн хоцрогдсон ажлыг хугацааны хүчин чадал ба мэдээллийн дутуу байдал гэсэн хоёр загвараар шинжил. Нэг ялгах шалгалт, сонгох шалгуур, хоёр загварыг хамт хэрэглэх боломж ба хязгаар бич.",
+      "independentReview": "full_text_pedagogical_review_completed",
+      "independentReviewDate": "2026-11-14",
+      "independentReviewEvidence": "../../research-notes/finish-thinking-review.md",
+      "independentReviewScope": "All24 SYS/PROB/MENT substantive bodies read; seven findings closed after repairs; conceptual arithmetic and stated source/runtime limits, not empirical study or mastery"
+    },
+    {
+      "id": "MENT-08",
+      "title": "Шинэ нөхцөлд хэрэглэх",
+      "path": "lessons/MENT-08.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "SEP · Models in Science",
+          "url": "https://plato.stanford.edu/entries/models-science/",
+          "section": "1 Semantics: Models and Representation; 2 Ontology; 3 Epistemology: Learning with Models"
+        },
+        {
+          "name": "SEP · Bounded Rationality",
+          "url": "https://plato.stanford.edu/entries/bounded-rationality/",
+          "section": "1.5 Descriptions, Prescriptions, and Normative Standards; 2.1 Accuracy and Effort; 2.2 Satisficing"
+        },
+        {
+          "name": "MIT Missing Semester · Debugging and Profiling",
+          "url": "https://missing.csail.mit.edu/2020/debugging-profiling/",
+          "section": "Debugging; Logging; Debuggers; Profiling; Resource Monitoring"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Алхам, шинэ баримтаар зассан хувилбар, хязгаар",
+      "independentTask": "Зохиомол 6 хүний баг долоо хоногт нийт 12 хүн-цагийн нөөцтэй, шинэ материал бэлтгэх/хуучныг засах/суралцах гэсэн 3 ажилтай гэж үз. Хоёр сэтгэлгээний хэрэгслээр зорилго, хязгаар, таамаг, хувилбар, шалгах баримтыг гарга. Хоёроос нэгийг шийдвэрийн үндсэн арга болгон сонгоод шинэ шаардлага ирэхэд зас. Хүний эрх ба өгөгдлийн хамгаалалтыг жингээр арилгахгүй.",
+      "independentReview": "full_text_pedagogical_review_completed",
+      "independentReviewDate": "2026-11-14",
+      "independentReviewEvidence": "../../research-notes/finish-thinking-review.md",
+      "independentReviewScope": "All24 SYS/PROB/MENT substantive bodies read; seven findings closed after repairs; conceptual arithmetic and stated source/runtime limits, not empirical study or mastery"
+    }
+  ]
+}

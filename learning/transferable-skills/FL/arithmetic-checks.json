@@ -1,0 +1,179 @@
+{
+  "date": "2026-11-09",
+  "tool": "C:/Python314/python.exe -X utf8 (stdin audit)",
+  "method": "whole-number cashflow recurrences and Decimal arithmetic; no external financial calculator",
+  "checks_count": 42,
+  "checks": [
+    {
+      "check": "FL01_teacher_date_balances",
+      "result": "passed"
+    },
+    {
+      "check": "FL01_teacher_total_vs_recurrence",
+      "result": "passed"
+    },
+    {
+      "check": "FL01_percentage_scaffold",
+      "result": "passed"
+    },
+    {
+      "check": "FL01_independent_data_date_count_and_deficit",
+      "result": "passed"
+    },
+    {
+      "check": "FL02_teacher_basket_totals",
+      "result": "passed"
+    },
+    {
+      "check": "FL02_teacher_real_ratio",
+      "result": "passed"
+    },
+    {
+      "check": "FL02_disinflation_vs_price_drop",
+      "result": "passed"
+    },
+    {
+      "check": "FL02_independent_base_and_changed_baskets_defined",
+      "result": "passed"
+    },
+    {
+      "check": "FL03_teacher_compound_vs_simple",
+      "result": "passed"
+    },
+    {
+      "check": "FL03_teacher_fee_timing",
+      "result": "passed"
+    },
+    {
+      "check": "FL03_effective_annual_rate",
+      "result": "passed"
+    },
+    {
+      "check": "FL03_independent_four_period_cases_defined",
+      "result": "passed"
+    },
+    {
+      "check": "FL04_teacher_3month_schedule",
+      "result": "passed"
+    },
+    {
+      "check": "FL04_teacher_total_cost",
+      "result": "passed"
+    },
+    {
+      "check": "FL04_teacher_6month_schedule",
+      "result": "passed"
+    },
+    {
+      "check": "FL04_student_A_payment_1_nonnegative",
+      "result": "passed"
+    },
+    {
+      "check": "FL04_student_A_payment_2_nonnegative",
+      "result": "passed"
+    },
+    {
+      "check": "FL04_student_A_payment_3_nonnegative",
+      "result": "passed"
+    },
+    {
+      "check": "FL04_student_A_payment_4_nonnegative",
+      "result": "passed"
+    },
+    {
+      "check": "FL04_student_A_ends_at_zero",
+      "result": "passed"
+    },
+    {
+      "check": "FL04_student_B_payment_1_nonnegative",
+      "result": "passed"
+    },
+    {
+      "check": "FL04_student_B_payment_2_nonnegative",
+      "result": "passed"
+    },
+    {
+      "check": "FL04_student_B_payment_3_nonnegative",
+      "result": "passed"
+    },
+    {
+      "check": "FL04_student_B_payment_4_nonnegative",
+      "result": "passed"
+    },
+    {
+      "check": "FL04_student_B_payment_5_nonnegative",
+      "result": "passed"
+    },
+    {
+      "check": "FL04_student_B_payment_6_nonnegative",
+      "result": "passed"
+    },
+    {
+      "check": "FL04_student_B_payment_7_nonnegative",
+      "result": "passed"
+    },
+    {
+      "check": "FL04_student_B_payment_8_nonnegative",
+      "result": "passed"
+    },
+    {
+      "check": "FL04_student_B_ends_at_zero",
+      "result": "passed"
+    },
+    {
+      "check": "FL04_income_stress_defined",
+      "result": "passed"
+    },
+    {
+      "check": "FL05_teacher_P_Q_payouts",
+      "result": "passed"
+    },
+    {
+      "check": "FL05_teacher_liquidity_gap",
+      "result": "passed"
+    },
+    {
+      "check": "FL05_guided_and_student_limit_cases_defined",
+      "result": "passed"
+    },
+    {
+      "check": "FL06_teacher_sector_scenario",
+      "result": "passed"
+    },
+    {
+      "check": "FL06_teacher_spread_scenario",
+      "result": "passed"
+    },
+    {
+      "check": "FL06_teacher_fee_base",
+      "result": "passed"
+    },
+    {
+      "check": "FL08_teacher_review",
+      "result": "passed"
+    },
+    {
+      "check": "FL08_base_case_can_expose_timing_shortfall_without_new_loan",
+      "result": "passed"
+    },
+    {
+      "check": "FL08_base_case_month_sum_reconciles",
+      "result": "passed"
+    },
+    {
+      "check": "FL08_annual_debt_and_oneoff_periods_defined",
+      "result": "passed"
+    },
+    {
+      "check": "FL08_price_change_timing_defined",
+      "result": "passed"
+    },
+    {
+      "check": "TC06_sample_csv_structure",
+      "result": "passed"
+    }
+  ],
+  "student_answer_key_published": false,
+  "market_or_human_runtime_verified": false,
+  "rounding": "full Decimal precision for verification, lesson text rounds stated approximations"
+}

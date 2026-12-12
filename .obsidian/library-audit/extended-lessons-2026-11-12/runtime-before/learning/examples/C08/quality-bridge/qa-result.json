@@ -1,0 +1,9 @@
+{
+  "date": "2026-11-12",
+  "cluster": ".qa\\89678d0bf3ad4b4187dc1802ab98933e",
+  "port": 55446,
+  "main_service_used": false,
+  "real_postgres_required": true,
+  "test_exit": 0,
+  "cleanup": "own PID/datadir pg_ctl fast stop; datadir retained; bootstrap pwfile removed"
+}

@@ -1,0 +1,165 @@
+{
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "COMP": {
+    "source": "rate*days+1",
+    "env": {
+      "rate": 5,
+      "days": 4
+    },
+    "interpreter": 21,
+    "ir": [
+      [
+        "LOAD",
+        "rate"
+      ],
+      [
+        "LOAD",
+        "days"
+      ],
+      [
+        "MUL",
+        null
+      ],
+      [
+        "PUSH",
+        1
+      ],
+      [
+        "ADD",
+        null
+      ]
+    ],
+    "vm": 21
+  },
+  "PLT": {
+    "lexical": 6,
+    "dynamic": 13
+  },
+  "DIST": {
+    "durableModel": [
+      {
+        "event": [
+          "request",
+          "r7",
+          "b"
+        ],
+        "alive": true,
+        "effects": 1,
+        "response": "committed",
+        "receipts": {
+          "r7": "b"
+        }
+      },
+      {
+        "event": [
+          "crash"
+        ],
+        "alive": false,
+        "effects": 1,
+        "response": "none",
+        "receipts": {
+          "r7": "b"
+        }
+      },
+      {
+        "event": [
+          "restart"
+        ],
+        "alive": true,
+        "effects": 1,
+        "response": "none",
+        "receipts": {
+          "r7": "b"
+        }
+      },
+      {
+        "event": [
+          "request",
+          "r7",
+          "b"
+        ],
+        "alive": true,
+        "effects": 1,
+        "response": "replay",
+        "receipts": {
+          "r7": "b"
+        }
+      }
+    ],
+    "volatileCounterexample": [
+      {
+        "event": [
+          "request",
+          "r7",
+          "b"
+        ],
+        "alive": true,
+        "effects": 1,
+        "response": "committed",
+        "receipts": {
+          "r7": "b"
+        }
+      },
+      {
+        "event": [
+          "crash"
+        ],
+        "alive": false,
+        "effects": 1,
+        "response": "none",
+        "receipts": {}
+      },
+      {
+        "event": [
+          "restart"
+        ],
+        "alive": true,
+        "effects": 1,
+        "response": "none",
+        "receipts": {}
+      },
+      {
+        "event": [
+          "request",
+          "r7",
+          "b"
+        ],
+        "alive": true,
+        "effects": 2,
+        "response": "committed",
+        "receipts": {
+          "r7": "b"
+        }
+      }
+    ]
+  },
+  "INFO": {
+    "entropy": 1.5,
+    "conditional": 0.5,
+    "MI": 0.31127812445913283,
+    "stream": "AABC",
+    "encoded": "001011",
+    "decoded": "AABC",
+    "parity101": "1010",
+    "majority101": "1",
+    "majority001": "0"
+  },
+  "REV": {
+    "text": "ӨҮОУ",
+    "hex": "010800d3a8d2aed09ed0a3",
+    "decoded": "ӨҮОУ",
+    "byteChunksDecoded": [
+      "ӨҮОУ"
+    ]
+  },
+  "ARCH": {
+    "validValue": "private",
+    "crossUserDenied": true,
+    "averageInFlight": 2.0
+  },
+  "limits": [
+    "in-memory DIST model, not disk durability",
+    "synthetic ARCH cache, not HTTP/server",
+    "native LLVM/Ghidra/GPU not executed"
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "course": "FORM",
+  "preparedOn": "2026-11-12",
+  "lessonCount": 8,
+  "lessons": [
+    {
+      "id": "FORM-01",
+      "unitId": "FORM-01",
+      "title": "Шаардлага, contract, property",
+      "path": "learning/extended-curriculum/courses/FORM/lessons/FORM-01.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "Software Foundations Logic",
+          "url": "https://softwarefoundations.cis.upenn.edu/lf-current/Logic.html",
+          "section": "Propositions and Proofs; conjunction/disjunction; quantification",
+          "scope": "predicate ба proof-ийн ялгаа; Rocq ажиллуулаагүй"
+        },
+        {
+          "title": "Lamport Specifying Systems",
+          "url": "https://lamport.azurewebsites.net/tla/book-02-08-08.pdf",
+          "section": "Ch2–3 states/actions; Ch8 fairness; Ch14 TLC",
+          "scope": "state/action/property-ийн mechanism; бүх номын мөр бүрийн аудит биш"
+        }
+      ],
+      "runtimeScope": "2026-11-13-ны бодит TLC 2.19 / Java 21.0.11, 2 user / 1 resource: broken model SingleOwner counterexample {}→{A}→{A,B}, raw exit code 12; fixed model 5 generated / 3 distinct state, queue 0, no error, exit 0. Broken run-ийн nonzero exit нь зориудын property failure; syntax error биш. Энэ finite safety instance л шалгасан; liveness/fairness, arbitrary parameters, Rocq theorem, production code proof хийгдээгүй.",
+      "plannedArtifact": "Ном захиалгын 3 шалгаж болох шаардлага, counterexample",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "FORM-02",
+      "unitId": "FORM-02",
+      "title": "Logic, sets, quantifiers",
+      "path": "learning/extended-curriculum/courses/FORM/lessons/FORM-02.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "Software Foundations Logic",
+          "url": "https://softwarefoundations.cis.upenn.edu/lf-current/Logic.html",
+          "section": "Propositions and Proofs; conjunction/disjunction; quantification",
+          "scope": "predicate ба proof-ийн ялгаа; Rocq ажиллуулаагүй"
+        }
+      ],
+      "runtimeScope": "2026-11-13-ны бодит TLC 2.19 / Java 21.0.11, 2 user / 1 resource: broken model SingleOwner counterexample {}→{A}→{A,B}, raw exit code 12; fixed model 5 generated / 3 distinct state, queue 0, no error, exit 0. Broken run-ийн nonzero exit нь зориудын property failure; syntax error биш. Энэ finite safety instance л шалгасан; liveness/fairness, arbitrary parameters, Rocq theorem, production code proof хийгдээгүй.",
+      "plannedArtifact": "Predicate-ийн үгэн ба тэмдэгт хувилбар, boundary case",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "FORM-03",
+      "unitId": "FORM-03",
+      "title": "State machine ба invariant",
+      "path": "learning/extended-curriculum/courses/FORM/lessons/FORM-03.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "Lamport Specifying Systems",
+          "url": "https://lamport.azurewebsites.net/tla/book-02-08-08.pdf",
+          "section": "Ch2–3 states/actions; Ch8 fairness; Ch14 TLC",
+          "scope": "state/action/property-ийн mechanism; бүх номын мөр бүрийн аудит биш"
+        }
+      ],
+      "runtimeScope": "2026-11-13-ны бодит TLC 2.19 / Java 21.0.11, 2 user / 1 resource: broken model SingleOwner counterexample {}→{A}→{A,B}, raw exit code 12; fixed model 5 generated / 3 distinct state, queue 0, no error, exit 0. Broken run-ийн nonzero exit нь зориудын property failure; syntax error биш. Энэ finite safety instance л шалгасан; liveness/fairness, arbitrary parameters, Rocq theorem, production code proof хийгдээгүй.",
+      "plannedArtifact": "Initial state, next relation, invariant; гараар явуулсан 2 trace",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "FORM-04",
+      "unitId": "FORM-04",
+      "title": "Model checking ба counterexample",
+      "path": "learning/extended-curriculum/courses/FORM/lessons/FORM-04.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "Lamport Specifying Systems",
+          "url": "https://lamport.azurewebsites.net/tla/book-02-08-08.pdf",
+          "section": "Ch2–3 states/actions; Ch8 fairness; Ch14 TLC",
+          "scope": "state/action/property-ийн mechanism; бүх номын мөр бүрийн аудит биш"
+        },
+        {
+          "title": "TLA+ release1.7.4",
+          "url": "https://github.com/tlaplus/tlaplus/releases/tag/v1.7.4",
+          "section": "Xenophanes release; checksums; liveness fix",
+          "scope": "official sha1-тай jar системийн TEMP-д тулгасан; TLC2.19 нэг worker-ээр ажилласан"
+        }
+      ],
+      "runtimeScope": "2026-11-13-ны бодит TLC 2.19 / Java 21.0.11, 2 user / 1 resource: broken model SingleOwner counterexample {}→{A}→{A,B}, raw exit code 12; fixed model 5 generated / 3 distinct state, queue 0, no error, exit 0. Broken run-ийн nonzero exit нь зориудын property failure; syntax error биш. Энэ finite safety instance л шалгасан; liveness/fairness, arbitrary parameters, Rocq theorem, production code proof хийгдээгүй.",
+      "plannedArtifact": "Яг model bound/parameter, checker output, алдааны тайлбар",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "FORM-05",
+      "unitId": "FORM-05",
+      "title": "Concurrency, safety/liveness, fairness",
+      "path": "learning/extended-curriculum/courses/FORM/lessons/FORM-05.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "Lamport Specifying Systems",
+          "url": "https://lamport.azurewebsites.net/tla/book-02-08-08.pdf",
+          "section": "Ch2–3 states/actions; Ch8 fairness; Ch14 TLC",
+          "scope": "state/action/property-ийн mechanism; бүх номын мөр бүрийн аудит биш"
+        }
+      ],
+      "runtimeScope": "2026-11-13-ны бодит TLC 2.19 / Java 21.0.11, 2 user / 1 resource: broken model SingleOwner counterexample {}→{A}→{A,B}, raw exit code 12; fixed model 5 generated / 3 distinct state, queue 0, no error, exit 0. Broken run-ийн nonzero exit нь зориудын property failure; syntax error биш. Энэ finite safety instance л шалгасан; liveness/fairness, arbitrary parameters, Rocq theorem, production code proof хийгдээгүй.",
+      "plannedArtifact": "Safety ба liveness-ийн тусдаа property, fairness-ийн ил assumption",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "FORM-06",
+      "unitId": "FORM-06",
+      "title": "Proof-ийн алхам, induction, Hoare idea",
+      "path": "learning/extended-curriculum/courses/FORM/lessons/FORM-06.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "Software Foundations Induction",
+          "url": "https://softwarefoundations.cis.upenn.edu/lf-current/Induction.html",
+          "section": "Proof by Induction; induction hypothesis",
+          "scope": "base/step логик; machine-proof run биш"
+        },
+        {
+          "title": "Software Foundations Hoare",
+          "url": "https://softwarefoundations.cis.upenn.edu/plf-current/Hoare.html",
+          "section": "Assertions; Hoare Triples; While Loops",
+          "scope": "pre/post/loop invariant-ийн нөхцөл"
+        }
+      ],
+      "runtimeScope": "2026-11-13-ны бодит TLC 2.19 / Java 21.0.11, 2 user / 1 resource: broken model SingleOwner counterexample {}→{A}→{A,B}, raw exit code 12; fixed model 5 generated / 3 distinct state, queue 0, no error, exit 0. Broken run-ийн nonzero exit нь зориудын property failure; syntax error биш. Энэ finite safety instance л шалгасан; liveness/fairness, arbitrary parameters, Rocq theorem, production code proof хийгдээгүй.",
+      "plannedArtifact": "Нэг proof outline, base/step, хэрэгтэй assumption; tool proof бол яг theorem-ээ заах",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "FORM-07",
+      "unitId": "FORM-07",
+      "title": "Refinement ба implementation gap",
+      "path": "learning/extended-curriculum/courses/FORM/lessons/FORM-07.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "Lamport Specifying Systems",
+          "url": "https://lamport.azurewebsites.net/tla/book-02-08-08.pdf",
+          "section": "Ch2–3 states/actions; Ch8 fairness; Ch14 TLC",
+          "scope": "state/action/property-ийн mechanism; бүх номын мөр бүрийн аудит биш"
+        },
+        {
+          "title": "Software Foundations Hoare",
+          "url": "https://softwarefoundations.cis.upenn.edu/plf-current/Hoare.html",
+          "section": "Assertions; Hoare Triples; While Loops",
+          "scope": "pre/post/loop invariant-ийн нөхцөл"
+        }
+      ],
+      "runtimeScope": "2026-11-13-ны бодит TLC 2.19 / Java 21.0.11, 2 user / 1 resource: broken model SingleOwner counterexample {}→{A}→{A,B}, raw exit code 12; fixed model 5 generated / 3 distinct state, queue 0, no error, exit 0. Broken run-ийн nonzero exit нь зориудын property failure; syntax error биш. Энэ finite safety instance л шалгасан; liveness/fairness, arbitrary parameters, Rocq theorem, production code proof хийгдээгүй.",
+      "plannedArtifact": "Model→code mapping, зөрөх failure case, тестээр нөхөх зүйл",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "FORM-08",
+      "unitId": "FORM-08",
+      "title": "Загварын бүтээл ба хамгаалалт",
+      "path": "learning/extended-curriculum/courses/FORM/lessons/FORM-08.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "Software Foundations Logic",
+          "url": "https://softwarefoundations.cis.upenn.edu/lf-current/Logic.html",
+          "section": "Propositions and Proofs; conjunction/disjunction; quantification",
+          "scope": "predicate ба proof-ийн ялгаа; Rocq ажиллуулаагүй"
+        },
+        {
+          "title": "Lamport Specifying Systems",
+          "url": "https://lamport.azurewebsites.net/tla/book-02-08-08.pdf",
+          "section": "Ch2–3 states/actions; Ch8 fairness; Ch14 TLC",
+          "scope": "state/action/property-ийн mechanism; бүх номын мөр бүрийн аудит биш"
+        },
+        {
+          "title": "Software Foundations Induction",
+          "url": "https://softwarefoundations.cis.upenn.edu/lf-current/Induction.html",
+          "section": "Proof by Induction; induction hypothesis",
+          "scope": "base/step логик; machine-proof run биш"
+        },
+        {
+          "title": "Software Foundations Hoare",
+          "url": "https://softwarefoundations.cis.upenn.edu/plf-current/Hoare.html",
+          "section": "Assertions; Hoare Triples; While Loops",
+          "scope": "pre/post/loop invariant-ийн нөхцөл"
+        },
+        {
+          "title": "TLA+ release1.7.4",
+          "url": "https://github.com/tlaplus/tlaplus/releases/tag/v1.7.4",
+          "section": "Xenophanes release; checksums; liveness fix",
+          "scope": "official sha1-тай jar системийн TEMP-д тулгасан; TLC2.19 нэг worker-ээр ажилласан"
+        }
+      ],
+      "runtimeScope": "2026-11-13-ны бодит TLC 2.19 / Java 21.0.11, 2 user / 1 resource: broken model SingleOwner counterexample {}→{A}→{A,B}, raw exit code 12; fixed model 5 generated / 3 distinct state, queue 0, no error, exit 0. Broken run-ийн nonzero exit нь зориудын property failure; syntax error биш. Энэ finite safety instance л шалгасан; liveness/fairness, arbitrary parameters, Rocq theorem, production code proof хийгдээгүй.",
+      "plannedArtifact": "Spec, properties, counterexample/fix, шалгасан bound, дараах давтлага",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    }
+  ],
+  "learnerProgressChanged": false,
+  "reviewedOn": "2026-11-13",
+  "verificationReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+}

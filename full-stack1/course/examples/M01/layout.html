@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="mn">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Суралцах самбар — CSS жишээ</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Үндсэн агуулгад очих</a>
+    <header class="site-header">
+      <p>Миний сургалт</p>
+      <nav class="navigation" aria-label="Хуудасны хэсгүүд">
+        <a href="#tasks">Ажлууд</a>
+        <a href="#practice-form">Form турших</a>
+      </nav>
+    </header>
+    <main id="main-content" class="page">
+      <h1>Суралцах ажлын самбар</h1>
+      <p>Жагсаалт ба form нарийн дэлгэцэд дараалан байрлана.</p>
+      <div class="board">
+        <section class="panel" id="tasks" aria-labelledby="tasks-heading">
+          <h2 id="tasks-heading">Өнөөдрийн ажлууд</h2>
+          <ul class="task-list">
+            <li class="task"><span>HTML давтах</span><strong>Дуусаагүй</strong></li>
+            <li class="task"><span>Git тэмдэглэл унших</span><strong>Дууссан</strong></li>
+          </ul>
+        </section>
+        <section class="panel" aria-labelledby="form-heading">
+          <h2 id="form-heading">Ажлын нэр илгээж турших</h2>
+          <form id="practice-form" action="/layout" method="get">
+            <label for="task-title">Ажлын нэр (заавал)</label>
+            <input id="task-title" name="title" type="text" required
+                   minlength="2" maxlength="60" aria-describedby="title-help">
+            <p id="title-help">2–60 тэмдэгт. Илгээхэд жагсаалтад хадгалахгүй.</p>
+            <button type="submit">Хүсэлт илгээх</button>
+          </form>
+        </section>
+      </div>
+    </main>
+    <footer class="page"><p>M01 · Зохиомол өгөгдөлтэй сургалтын жишээ.</p></footer>
+  </body>
+</html>

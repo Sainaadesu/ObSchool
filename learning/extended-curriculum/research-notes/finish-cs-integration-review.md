@@ -1,0 +1,15 @@
+# Library migration · read-only code review
+
+2026-11-13. Уншсан файлууд: `Library/System/tests/extended-curriculum.test.cjs`, `learning/extended-curriculum/research-notes/integrate-library.py`. Энэ reviewer эдгээр parent-owned файлд өөрчлөлт хийгээгүй. Доорх нь root agent-д хүргэсэн review-time findings; түүний дараах засвар/тестийн үр дүнг root-ийн эцсийн тайлангаас тулгана.
+
+1. **MEDIUM/HIGH · partial publication before validation:** migration нь бүх288 source/support/manifest ба final uniqueID-г бүрэн preflight хийхээс өмнө course loop дотор Catalog cards/entrance-ийг бичдэг. Хожуу алдаа гарвал дутуу навигац үлдэнэ; output path/ID collision байвал assertion-аас өмнө card дарагдаж болно. Бүх оролт/ID/output path/baseline хамгаалалтыг эхэлж шалгаад memory/staging-д бүх output бэлтгэж, дараа бичих санал өгсөн. PROGRESS/READING hash-ийг before+after хоёул шалгана.
+2. **MEDIUM · Windows newline test:** Python Path.write_text default нь Windows дээр CRLF үүсгэнэ; test-ийн `card.includes('entry_id: ID\n')` болон source_path/material_status LF-only assertion буруу унаж болно. Бодит owned BUILD_STATUS файл CRLF болохыг байтаар тулгасан. Test input normalizeCRLF→LF хийх эсвэл regex optionalCR хэрэглэ; publish үед newline='\n' сонгох нь мөн боломжтой.
+3. **LOW · invariants in tests:** canonical parser roundtrip нь serialization identity-г сайн шалгадаг ч production before/after hash эсвэл шинэ learner record үүсээгүйг дангаараа шалгаагүй. Backup baseline-тай hash equality, oldEntries projection equality, unique catalogPath/overview key/output collision-ийг integration receipt-д тусад нь тулгах саналтай.
+
+Зөв хамгаалалтууд: old catalog prefix object equality, unrelated newID reject, exact planned ID inventory, manifest/set correspondence, H1/source route, one-source navigation, sourceRefs, support файлын байдал, шинэ overview/entrance courseKey, canonical progress/read parser хэрэглэсэн. Script root PROGRESS/READING-ийг бичих кодгүй. Material-ready ба learner mastery ялгааг текстэд үлдээсэн. Static preparation contracts нь бүх lesson facts/runtime-г батлахгүй гэдгийг test comment зөв тайлбарласан.
+
+## Засварын дараах давтан review
+
+Root agent дээрх хоёр үндсэн finding-ийг зассаны дараа publisher, гурван fault-injection test, CRLF-normalized JS contract-ийг дахин бүтнээр уншив. Бүх output одоо memory-д бэлтгэгдэж, full source/support/manifest/ID/path collision ба protected record hash шалгалт staging-ээс өмнө дуусна. Metadata registry-ийн original bytes-ийг staging-ийн дараа дахин тулгаж, UTF-8 byte-уудыг per-file `os.replace`-ээр нийтэлнэ. Өмнөх хоёр blocker шийдэгдсэн; одоогийн локал one-off migration-д үлдсэн blocking finding илрээгүй.
+
+Root-ийн мэдэгдсэн RED3→GREEN3 болон `--check` PASS нь түүний runtime receipt; энэ reviewer тухайн test run-ийг давтаж ажиллуулаагүй. Per-file atomic replace нь whole-vault transaction биш гэдэг хязгаар зөв. OS failure дундуур тасалбал retained staging/backup ба идемпотент preflight-аар үргэлжлүүлж/сэргээнэ; learner data-г migration бичдэггүй.

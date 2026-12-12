@@ -1,0 +1,13 @@
+{
+  "name": "sainaa-m03-browser-examples",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.cjs",
+    "test:example": "node 06-integration/e2e.mjs",
+    "verify": "node verify.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.58.2"
+  }
+}

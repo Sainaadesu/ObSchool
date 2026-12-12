@@ -1,0 +1,5 @@
+[
+  {"id":"h1","query":"ном зээлнэ","user":"bob","relevant_ids":["p2"],"allowed_ids":["p1","p2","p3","b1"],"must_abstain":false},
+  {"id":"h2","query":"цалин","user":"bob","relevant_ids":["b1"],"allowed_ids":["p1","p2","p3","b1"],"must_abstain":false},
+  {"id":"h3","query":"эмчилгээ","user":"bob","relevant_ids":[],"allowed_ids":["p1","p2","p3","b1"],"must_abstain":true}
+]

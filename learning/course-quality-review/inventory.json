@@ -1,0 +1,1319 @@
+{
+  "date": "2026-11-11",
+  "catalogCourses": 61,
+  "plannedCourses": 34,
+  "courseTotal": 95,
+  "existingLessons": 325,
+  "plannedUnits": 288,
+  "courses": [
+    {
+      "key": "01:C00",
+      "title": "Одоогийн чадвар ба хэрэгцээ",
+      "kind": "course_or_module",
+      "sourcePaths": [
+        "learning/lessons/C00/C00-01.md"
+      ],
+      "existingUnitCount": 1,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "01:C01",
+      "title": "Компьютер, файл, хэрэгсэл, Git",
+      "kind": "course_or_module",
+      "sourcePaths": [
+        "learning/lessons/C01/C01-01.md",
+        "learning/lessons/C01/C01-02.md",
+        "learning/lessons/C01/C01-03.md"
+      ],
+      "existingUnitCount": 3,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "01:C02",
+      "title": "Python ба програмчлал",
+      "kind": "course_or_module",
+      "sourcePaths": [
+        "learning/lessons/C02/C02-01.md",
+        "learning/lessons/C02/C02-02.md",
+        "learning/lessons/C02/C02-03.md"
+      ],
+      "existingUnitCount": 3,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "01:C03",
+      "title": "Алгоритм, өгөгдлийн бүтэц, математик сэтгэлгээ",
+      "kind": "course_or_module",
+      "sourcePaths": [
+        "learning/lessons/C03/C03-01.md",
+        "learning/lessons/C03/C03-02.md",
+        "learning/lessons/C03/C03-03.md"
+      ],
+      "existingUnitCount": 3,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "01:C04",
+      "title": "OS, сүлжээ, HTTP, оношлогоо",
+      "kind": "course_or_module",
+      "sourcePaths": [
+        "learning/lessons/C04/C04-01.md",
+        "learning/lessons/C04/C04-02.md",
+        "learning/lessons/C04/C04-03.md"
+      ],
+      "existingUnitCount": 3,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "01:C05",
+      "title": "SQL ба найдвартай өгөгдөл",
+      "kind": "course_or_module",
+      "sourcePaths": [
+        "learning/lessons/C05/C05-01.md",
+        "learning/lessons/C05/C05-02.md",
+        "learning/lessons/C05/C05-03.md"
+      ],
+      "existingUnitCount": 3,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "01:C06",
+      "title": "Өгөгдөл шинжлэх, статистик",
+      "kind": "course_or_module",
+      "sourcePaths": [
+        "learning/lessons/C06/C06-01.md",
+        "learning/lessons/C06/C06-02.md",
+        "learning/lessons/C06/C06-03.md"
+      ],
+      "existingUnitCount": 3,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "01:C07",
+      "title": "Вебийн нөхөлт, JavaScript/TypeScript",
+      "kind": "course_or_module",
+      "sourcePaths": [
+        "learning/lessons/C07/C07-01.md",
+        "learning/lessons/C07/C07-02.md",
+        "learning/lessons/C07/C07-03.md"
+      ],
+      "existingUnitCount": 3,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "01:C08",
+      "title": "Python API ба PostgreSQL",
+      "kind": "course_or_module",
+      "sourcePaths": [
+        "learning/lessons/C08/C08-01.md",
+        "learning/lessons/C08/C08-02.md",
+        "learning/lessons/C08/C08-03.md"
+      ],
+      "existingUnitCount": 3,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "01:C09",
+      "title": "React ба системийн холбоо",
+      "kind": "course_or_module",
+      "sourcePaths": [
+        "learning/lessons/C09/C09-01.md",
+        "learning/lessons/C09/C09-02.md",
+        "learning/lessons/C09/C09-03.md"
+      ],
+      "existingUnitCount": 3,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "01:C10",
+      "title": "Найдвартай код, тест, эрх, security",
+      "kind": "course_or_module",
+      "sourcePaths": [
+        "learning/lessons/C10/C10-01.md",
+        "learning/lessons/C10/C10-02.md",
+        "learning/lessons/C10/C10-03.md"
+      ],
+      "existingUnitCount": 3,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "01:C11",
+      "title": "Linux, deploy, CI, арчилгаа",
+      "kind": "course_or_module",
+      "sourcePaths": [
+        "learning/lessons/C11/C11-01.md",
+        "learning/lessons/C11/C11-02.md",
+        "learning/lessons/C11/C11-03.md"
+      ],
+      "existingUnitCount": 3,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "01:C12",
+      "title": "AI интеграц ба үнэлгээ",
+      "kind": "course_or_module",
+      "sourcePaths": [
+        "learning/lessons/C12/C12-01.md",
+        "learning/lessons/C12/C12-02.md",
+        "learning/lessons/C12/C12-03.md"
+      ],
+      "existingUnitCount": 3,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "01:C13",
+      "title": "Бүтээгдэхүүн, хамтын ажил, бие даасан төсөл",
+      "kind": "course_or_module",
+      "sourcePaths": [
+        "learning/lessons/C13/C13-01.md",
+        "learning/lessons/C13/C13-02.md",
+        "learning/lessons/C13/C13-03.md"
+      ],
+      "existingUnitCount": 3,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "01:A01",
+      "title": "Системийн зааг, зэрэг хүсэлт ба гүйцэтгэл",
+      "kind": "course_or_module",
+      "sourcePaths": [
+        "learning/lessons/A01/A01-01.md",
+        "learning/lessons/A01/A01-02.md",
+        "learning/lessons/A01/A01-03.md"
+      ],
+      "existingUnitCount": 3,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "01:A02",
+      "title": "Найдвартай өгөгдлийн урсгал",
+      "kind": "course_or_module",
+      "sourcePaths": [
+        "learning/lessons/A02/A02-01.md",
+        "learning/lessons/A02/A02-02.md",
+        "learning/lessons/A02/A02-03.md"
+      ],
+      "existingUnitCount": 3,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "01:A03",
+      "title": "Эхтэй AI хариу ба үнэлгээ",
+      "kind": "course_or_module",
+      "sourcePaths": [
+        "learning/lessons/A03/A03-01.md",
+        "learning/lessons/A03/A03-02.md",
+        "learning/lessons/A03/A03-03.md"
+      ],
+      "existingUnitCount": 3,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "01:A04",
+      "title": "Нэгдсэн бие даасан төсөл",
+      "kind": "course_or_module",
+      "sourcePaths": [
+        "learning/lessons/A04/A04-01.md",
+        "learning/lessons/A04/A04-02.md",
+        "learning/lessons/A04/A04-03.md"
+      ],
+      "existingUnitCount": 3,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "02:D00",
+      "title": "Түвшин тогтоох",
+      "kind": "course_or_module",
+      "sourcePaths": [
+        "full-stack1/course/lessons/D00.md"
+      ],
+      "existingUnitCount": 1,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "02:M01",
+      "title": "Веб, HTML/CSS-ийн нөхөлт, Git, орчин",
+      "kind": "course_or_module",
+      "sourcePaths": [
+        "full-stack1/course/lessons/M01/M01-01.md",
+        "full-stack1/course/lessons/M01/M01-02.md",
+        "full-stack1/course/lessons/M01/M01-03.md",
+        "full-stack1/course/lessons/M01/M01-04.md"
+      ],
+      "existingUnitCount": 4,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "02:M02",
+      "title": "JavaScript-ийн найдвартай суурь",
+      "kind": "course_or_module",
+      "sourcePaths": [
+        "full-stack1/course/lessons/M02/M02-01.md",
+        "full-stack1/course/lessons/M02/M02-02.md",
+        "full-stack1/course/lessons/M02/M02-03.md",
+        "full-stack1/course/lessons/M02/M02-04.md",
+        "full-stack1/course/lessons/M02/M02-05.md",
+        "full-stack1/course/lessons/M02/M02-06.md",
+        "full-stack1/course/lessons/M02/M02-07.md"
+      ],
+      "existingUnitCount": 7,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "02:M03",
+      "title": "DOM, async, HTTP, browser",
+      "kind": "course_or_module",
+      "sourcePaths": [
+        "full-stack1/course/lessons/M03/M03-01.md",
+        "full-stack1/course/lessons/M03/M03-02.md",
+        "full-stack1/course/lessons/M03/M03-03.md",
+        "full-stack1/course/lessons/M03/M03-04.md",
+        "full-stack1/course/lessons/M03/M03-05.md",
+        "full-stack1/course/lessons/M03/M03-06.md"
+      ],
+      "existingUnitCount": 6,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "02:M04",
+      "title": "TypeScript",
+      "kind": "course_or_module",
+      "sourcePaths": [
+        "full-stack1/course/lessons/M04/M04-01.md",
+        "full-stack1/course/lessons/M04/M04-02.md",
+        "full-stack1/course/lessons/M04/M04-03.md",
+        "full-stack1/course/lessons/M04/M04-04.md",
+        "full-stack1/course/lessons/M04/M04-05.md"
+      ],
+      "existingUnitCount": 5,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "02:M05",
+      "title": "React дэлгэц",
+      "kind": "course_or_module",
+      "sourcePaths": [
+        "full-stack1/course/lessons/M05/M05-01.md",
+        "full-stack1/course/lessons/M05/M05-02.md",
+        "full-stack1/course/lessons/M05/M05-03.md",
+        "full-stack1/course/lessons/M05/M05-04.md",
+        "full-stack1/course/lessons/M05/M05-05.md",
+        "full-stack1/course/lessons/M05/M05-06.md",
+        "full-stack1/course/lessons/M05/M05-07.md"
+      ],
+      "existingUnitCount": 7,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "02:M06",
+      "title": "Node/Express API",
+      "kind": "course_or_module",
+      "sourcePaths": [
+        "full-stack1/course/lessons/M06/M06-01.md",
+        "full-stack1/course/lessons/M06/M06-02.md",
+        "full-stack1/course/lessons/M06/M06-03.md",
+        "full-stack1/course/lessons/M06/M06-04.md",
+        "full-stack1/course/lessons/M06/M06-05.md",
+        "full-stack1/course/lessons/M06/M06-06.md"
+      ],
+      "existingUnitCount": 6,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "02:M07",
+      "title": "SQL, PostgreSQL, өгөгдлийн найдвартай байдал",
+      "kind": "course_or_module",
+      "sourcePaths": [
+        "full-stack1/course/lessons/M07/M07-01.md",
+        "full-stack1/course/lessons/M07/M07-02.md",
+        "full-stack1/course/lessons/M07/M07-03.md",
+        "full-stack1/course/lessons/M07/M07-04.md",
+        "full-stack1/course/lessons/M07/M07-05.md",
+        "full-stack1/course/lessons/M07/M07-06.md",
+        "full-stack1/course/lessons/M07/M07-07.md"
+      ],
+      "existingUnitCount": 7,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "02:M08",
+      "title": "Frontend–API–DB холболт",
+      "kind": "course_or_module",
+      "sourcePaths": [
+        "full-stack1/course/lessons/M08/M08-01.md",
+        "full-stack1/course/lessons/M08/M08-02.md",
+        "full-stack1/course/lessons/M08/M08-03.md",
+        "full-stack1/course/lessons/M08/M08-04.md",
+        "full-stack1/course/lessons/M08/M08-05.md"
+      ],
+      "existingUnitCount": 5,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "02:M09",
+      "title": "Нэвтрэлт, эрх, аюулгүй байдал",
+      "kind": "course_or_module",
+      "sourcePaths": [
+        "full-stack1/course/lessons/M09/M09-01.md",
+        "full-stack1/course/lessons/M09/M09-02.md",
+        "full-stack1/course/lessons/M09/M09-03.md",
+        "full-stack1/course/lessons/M09/M09-04.md",
+        "full-stack1/course/lessons/M09/M09-05.md",
+        "full-stack1/course/lessons/M09/M09-06.md",
+        "full-stack1/course/lessons/M09/M09-07.md"
+      ],
+      "existingUnitCount": 7,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "02:M10",
+      "title": "Бүтэн тест, гүйцэтгэл, CI",
+      "kind": "course_or_module",
+      "sourcePaths": [
+        "full-stack1/course/lessons/M10/M10-01.md",
+        "full-stack1/course/lessons/M10/M10-02.md",
+        "full-stack1/course/lessons/M10/M10-03.md",
+        "full-stack1/course/lessons/M10/M10-04.md",
+        "full-stack1/course/lessons/M10/M10-05.md",
+        "full-stack1/course/lessons/M10/M10-06.md"
+      ],
+      "existingUnitCount": 6,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "02:M11",
+      "title": "Нийтэд ажиллуулах ба арчлах",
+      "kind": "course_or_module",
+      "sourcePaths": [
+        "full-stack1/course/lessons/M11/M11-01.md",
+        "full-stack1/course/lessons/M11/M11-02.md",
+        "full-stack1/course/lessons/M11/M11-03.md",
+        "full-stack1/course/lessons/M11/M11-04.md",
+        "full-stack1/course/lessons/M11/M11-05.md"
+      ],
+      "existingUnitCount": 5,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "02:M12",
+      "title": "Шинэ шаардлагатай бие даасан төгсгөлийн төсөл",
+      "kind": "course_or_module",
+      "sourcePaths": [
+        "full-stack1/course/lessons/M12/M12-01.md",
+        "full-stack1/course/lessons/M12/M12-02.md",
+        "full-stack1/course/lessons/M12/M12-03.md",
+        "full-stack1/course/lessons/M12/M12-04.md",
+        "full-stack1/course/lessons/M12/M12-05.md",
+        "full-stack1/course/lessons/M12/M12-06.md",
+        "full-stack1/course/lessons/M12/M12-07.md"
+      ],
+      "existingUnitCount": 7,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "03:WEB-00",
+      "title": "Модуль 00 — Орчин ба суурь ойлголт",
+      "kind": "reference",
+      "sourcePaths": [
+        "full-stack/00-setup-foundations/01-how-the-web-works.md",
+        "full-stack/00-setup-foundations/02-dev-environment.md",
+        "full-stack/00-setup-foundations/03-command-line.md",
+        "full-stack/00-setup-foundations/04-git-github.md",
+        "full-stack/00-setup-foundations/05-how-to-learn.md",
+        "full-stack/00-setup-foundations/06-html-css-accessibility.md"
+      ],
+      "existingUnitCount": 6,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "03:WEB-01",
+      "title": "Модуль 01 — JavaScript-ийн бат суурь",
+      "kind": "reference",
+      "sourcePaths": [
+        "full-stack/01-javascript-core/01-variables-types.md",
+        "full-stack/01-javascript-core/02-operators-control-flow.md",
+        "full-stack/01-javascript-core/03-functions.md",
+        "full-stack/01-javascript-core/04-arrays-objects.md",
+        "full-stack/01-javascript-core/05-array-methods.md",
+        "full-stack/01-javascript-core/06-es6-modern.md",
+        "full-stack/01-javascript-core/07-this-prototypes.md",
+        "full-stack/01-javascript-core/08-modules.md",
+        "full-stack/01-javascript-core/09-error-handling.md",
+        "full-stack/01-javascript-core/10-dom-events-browser.md"
+      ],
+      "existingUnitCount": 10,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "03:WEB-02",
+      "title": "Модуль 02 — Асинхрон JavaScript",
+      "kind": "reference",
+      "sourcePaths": [
+        "full-stack/02-async-javascript/01-sync-vs-async.md",
+        "full-stack/02-async-javascript/02-event-loop.md",
+        "full-stack/02-async-javascript/03-callbacks.md",
+        "full-stack/02-async-javascript/04-promises.md",
+        "full-stack/02-async-javascript/05-async-await.md",
+        "full-stack/02-async-javascript/06-fetch-api.md"
+      ],
+      "existingUnitCount": 6,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "03:WEB-03",
+      "title": "Модуль 03 — Node.js ба npm",
+      "kind": "reference",
+      "sourcePaths": [
+        "full-stack/03-nodejs-npm/01-what-is-nodejs.md",
+        "full-stack/03-nodejs-npm/02-modules-require.md",
+        "full-stack/03-nodejs-npm/03-npm-packages.md",
+        "full-stack/03-nodejs-npm/04-core-modules.md",
+        "full-stack/03-nodejs-npm/05-async-in-node.md",
+        "full-stack/03-nodejs-npm/06-build-a-cli.md"
+      ],
+      "existingUnitCount": 6,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "03:WEB-04",
+      "title": "Модуль 04 — HTTP, REST API ба Express.js",
+      "kind": "reference",
+      "sourcePaths": [
+        "full-stack/04-http-rest-express/01-http-protocol.md",
+        "full-stack/04-http-rest-express/02-rest-principles.md",
+        "full-stack/04-http-rest-express/03-express-intro.md",
+        "full-stack/04-http-rest-express/04-middleware.md",
+        "full-stack/04-http-rest-express/05-crud-api.md",
+        "full-stack/04-http-rest-express/06-request-validation.md",
+        "full-stack/04-http-rest-express/07-error-handling-api.md",
+        "full-stack/04-http-rest-express/08-api-structure.md",
+        "full-stack/04-http-rest-express/09-rest-best-practices.md"
+      ],
+      "existingUnitCount": 9,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "03:WEB-05",
+      "title": "Модуль 05 — Өгөгдлийн сан ба MongoDB",
+      "kind": "reference",
+      "sourcePaths": [
+        "full-stack/05-databases-mongodb/01-database-fundamentals.md",
+        "full-stack/05-databases-mongodb/02-mongodb-intro.md",
+        "full-stack/05-databases-mongodb/03-crud-mongodb.md",
+        "full-stack/05-databases-mongodb/04-mongoose-models.md",
+        "full-stack/05-databases-mongodb/05-relationships.md",
+        "full-stack/05-databases-mongodb/06-queries-aggregation.md",
+        "full-stack/05-databases-mongodb/07-indexing-performance.md",
+        "full-stack/05-databases-mongodb/08-connect-api-db.md"
+      ],
+      "existingUnitCount": 8,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "03:WEB-06",
+      "title": "Модуль 06 — SQL ба PostgreSQL",
+      "kind": "reference",
+      "sourcePaths": [
+        "full-stack/06-sql-postgresql/01-relational-model.md",
+        "full-stack/06-sql-postgresql/02-postgresql-setup.md",
+        "full-stack/06-sql-postgresql/03-sql-basics.md",
+        "full-stack/06-sql-postgresql/04-joins.md",
+        "full-stack/06-sql-postgresql/05-constraints-relations.md",
+        "full-stack/06-sql-postgresql/06-advanced-queries.md",
+        "full-stack/06-sql-postgresql/07-orm-prisma.md",
+        "full-stack/06-sql-postgresql/08-sql-vs-nosql.md"
+      ],
+      "existingUnitCount": 8,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "03:WEB-07",
+      "title": "Модуль 07 — Authentication ба аюулгүй байдал",
+      "kind": "reference",
+      "sourcePaths": [
+        "full-stack/07-auth-security/01-auth-concepts.md",
+        "full-stack/07-auth-security/02-password-hashing.md",
+        "full-stack/07-auth-security/03-jwt.md",
+        "full-stack/07-auth-security/04-auth-implementation.md",
+        "full-stack/07-auth-security/05-protected-routes.md",
+        "full-stack/07-auth-security/06-web-security.md",
+        "full-stack/07-auth-security/07-security-best-practices.md"
+      ],
+      "existingUnitCount": 7,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "03:WEB-08",
+      "title": "Модуль 08 — React frontend (гүнзгий)",
+      "kind": "reference",
+      "sourcePaths": [
+        "full-stack/08-react-frontend/01-react-fundamentals.md",
+        "full-stack/08-react-frontend/02-state-events.md",
+        "full-stack/08-react-frontend/03-useeffect.md",
+        "full-stack/08-react-frontend/04-hooks-deep.md",
+        "full-stack/08-react-frontend/05-fetching-data.md",
+        "full-stack/08-react-frontend/06-routing.md",
+        "full-stack/08-react-frontend/07-state-management.md",
+        "full-stack/08-react-frontend/08-forms-validation.md",
+        "full-stack/08-react-frontend/09-connect-frontend-backend.md"
+      ],
+      "existingUnitCount": 9,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "03:WEB-09",
+      "title": "Модуль 09 — TypeScript",
+      "kind": "reference",
+      "sourcePaths": [
+        "full-stack/09-typescript/01-why-typescript.md",
+        "full-stack/09-typescript/02-basic-types.md",
+        "full-stack/09-typescript/03-interfaces-types.md",
+        "full-stack/09-typescript/04-functions-generics.md",
+        "full-stack/09-typescript/05-ts-in-node.md",
+        "full-stack/09-typescript/06-ts-in-react.md",
+        "full-stack/09-typescript/07-migrate-js-to-ts.md"
+      ],
+      "existingUnitCount": 7,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "03:WEB-10",
+      "title": "Модуль 10 — Тест, debug, deploy, DevOps",
+      "kind": "reference",
+      "sourcePaths": [
+        "full-stack/10-testing-devops-deploy/01-debugging.md",
+        "full-stack/10-testing-devops-deploy/02-testing-intro.md",
+        "full-stack/10-testing-devops-deploy/03-unit-testing.md",
+        "full-stack/10-testing-devops-deploy/04-api-testing.md",
+        "full-stack/10-testing-devops-deploy/05-git-workflow.md",
+        "full-stack/10-testing-devops-deploy/06-environment-config.md",
+        "full-stack/10-testing-devops-deploy/07-deployment.md",
+        "full-stack/10-testing-devops-deploy/08-ci-cd-basics.md",
+        "full-stack/10-testing-devops-deploy/09-docker-intro.md",
+        "full-stack/10-testing-devops-deploy/10-playwright-e2e.md",
+        "full-stack/10-testing-devops-deploy/11-production-readiness-observability.md"
+      ],
+      "existingUnitCount": 11,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "03:WEB-11",
+      "title": "Модуль 11 — Capstone төсөл",
+      "kind": "reference",
+      "sourcePaths": [
+        "full-stack/11-capstone-project/01-project-overview.md",
+        "full-stack/11-capstone-project/02-planning-design.md",
+        "full-stack/11-capstone-project/03-backend-build.md",
+        "full-stack/11-capstone-project/04-frontend-build.md",
+        "full-stack/11-capstone-project/05-integration.md",
+        "full-stack/11-capstone-project/06-testing-polish.md",
+        "full-stack/11-capstone-project/07-deploy-document.md",
+        "full-stack/11-capstone-project/08-next-steps.md"
+      ],
+      "existingUnitCount": 8,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "03:WEB-12",
+      "title": "Модуль 12 — WebSockets ба Real-time (нэмэлт гүнзгий)",
+      "kind": "reference",
+      "sourcePaths": [
+        "full-stack/12-websockets-realtime/01-what-is-realtime.md",
+        "full-stack/12-websockets-realtime/02-websocket-protocol.md",
+        "full-stack/12-websockets-realtime/03-socketio-intro.md",
+        "full-stack/12-websockets-realtime/04-socketio-client.md",
+        "full-stack/12-websockets-realtime/05-rooms-namespaces.md",
+        "full-stack/12-websockets-realtime/06-auth-websockets.md",
+        "full-stack/12-websockets-realtime/07-build-chat-app.md",
+        "full-stack/12-websockets-realtime/08-scaling-production.md"
+      ],
+      "existingUnitCount": 8,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "03:WEB-13",
+      "title": "Модуль 13 — GraphQL (нэмэлт гүнзгий)",
+      "kind": "reference",
+      "sourcePaths": [
+        "full-stack/13-graphql/01-what-is-graphql.md",
+        "full-stack/13-graphql/02-schema-types.md",
+        "full-stack/13-graphql/03-apollo-server.md",
+        "full-stack/13-graphql/04-resolvers-data.md",
+        "full-stack/13-graphql/05-apollo-client-react.md",
+        "full-stack/13-graphql/06-advanced-graphql.md"
+      ],
+      "existingUnitCount": 6,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "03:WEB-14",
+      "title": "Модуль 14 — System Design (нэмэлт гүнзгий)",
+      "kind": "reference",
+      "sourcePaths": [
+        "full-stack/14-system-design/01-what-is-system-design.md",
+        "full-stack/14-system-design/02-scalability.md",
+        "full-stack/14-system-design/03-caching.md",
+        "full-stack/14-system-design/04-database-scaling.md",
+        "full-stack/14-system-design/05-async-queues.md",
+        "full-stack/14-system-design/06-api-design-microservices.md",
+        "full-stack/14-system-design/07-case-studies.md"
+      ],
+      "existingUnitCount": 7,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "04:CLOUD-00",
+      "title": "Модуль 00 — Танилцуулга ба суурь ойлголт",
+      "kind": "course_or_module",
+      "sourcePaths": [
+        "full-stack/virtual-systems-services/00-introduction/01-what-is-virtualization.md",
+        "full-stack/virtual-systems-services/00-introduction/02-computing-resources.md",
+        "full-stack/virtual-systems-services/00-introduction/03-why-cloud.md"
+      ],
+      "existingUnitCount": 3,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "04:CLOUD-01",
+      "title": "Модуль 01 — Виртуалчлалын үндэс",
+      "kind": "course_or_module",
+      "sourcePaths": [
+        "full-stack/virtual-systems-services/01-virtualization-basics/01-vm-and-hypervisor.md",
+        "full-stack/virtual-systems-services/01-virtualization-basics/02-hypervisor-types.md",
+        "full-stack/virtual-systems-services/01-virtualization-basics/03-virtualization-types.md",
+        "full-stack/virtual-systems-services/01-virtualization-basics/04-vm-lifecycle.md"
+      ],
+      "existingUnitCount": 4,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "04:CLOUD-02",
+      "title": "Модуль 02 — CPU, санах ой, I/O виртуалчлал",
+      "kind": "course_or_module",
+      "sourcePaths": [
+        "full-stack/virtual-systems-services/02-cpu-memory-io/01-cpu-virtualization.md",
+        "full-stack/virtual-systems-services/02-cpu-memory-io/02-memory-virtualization.md",
+        "full-stack/virtual-systems-services/02-cpu-memory-io/03-io-virtualization.md",
+        "full-stack/virtual-systems-services/02-cpu-memory-io/04-live-migration.md"
+      ],
+      "existingUnitCount": 4,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "04:CLOUD-03",
+      "title": "Модуль 03 — Контейнер ба Docker",
+      "kind": "course_or_module",
+      "sourcePaths": [
+        "full-stack/virtual-systems-services/03-containers-docker/01-containers-vs-vm.md",
+        "full-stack/virtual-systems-services/03-containers-docker/02-namespaces-cgroups.md",
+        "full-stack/virtual-systems-services/03-containers-docker/03-docker-basics.md",
+        "full-stack/virtual-systems-services/03-containers-docker/04-dockerfile-images.md",
+        "full-stack/virtual-systems-services/03-containers-docker/05-docker-compose.md"
+      ],
+      "existingUnitCount": 5,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "04:CLOUD-04",
+      "title": "Модуль 04 — Container orchestration (Kubernetes)",
+      "kind": "course_or_module",
+      "sourcePaths": [
+        "full-stack/virtual-systems-services/04-orchestration-kubernetes/01-why-orchestration.md",
+        "full-stack/virtual-systems-services/04-orchestration-kubernetes/02-kubernetes-architecture.md",
+        "full-stack/virtual-systems-services/04-orchestration-kubernetes/03-pods-services-deployments.md",
+        "full-stack/virtual-systems-services/04-orchestration-kubernetes/04-scaling-config.md"
+      ],
+      "existingUnitCount": 4,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "04:CLOUD-05",
+      "title": "Модуль 05 — Сүлжээ ба хадгалалтын виртуалчлал",
+      "kind": "course_or_module",
+      "sourcePaths": [
+        "full-stack/virtual-systems-services/05-network-storage-virt/01-network-virtualization.md",
+        "full-stack/virtual-systems-services/05-network-storage-virt/02-sdn.md",
+        "full-stack/virtual-systems-services/05-network-storage-virt/03-storage-virtualization.md",
+        "full-stack/virtual-systems-services/05-network-storage-virt/04-san-nas.md"
+      ],
+      "existingUnitCount": 4,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "04:CLOUD-06",
+      "title": "Модуль 06 — Үүлэн тооцооллын загвар",
+      "kind": "course_or_module",
+      "sourcePaths": [
+        "full-stack/virtual-systems-services/06-cloud-models/01-what-is-cloud.md",
+        "full-stack/virtual-systems-services/06-cloud-models/02-service-models.md",
+        "full-stack/virtual-systems-services/06-cloud-models/03-deployment-models.md",
+        "full-stack/virtual-systems-services/06-cloud-models/04-cloud-economics.md"
+      ],
+      "existingUnitCount": 4,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "04:CLOUD-07",
+      "title": "Модуль 07 — Cloud практик",
+      "kind": "course_or_module",
+      "sourcePaths": [
+        "full-stack/virtual-systems-services/07-cloud-practice/01-cloud-providers.md",
+        "full-stack/virtual-systems-services/07-cloud-practice/02-compute-storage-services.md",
+        "full-stack/virtual-systems-services/07-cloud-practice/03-serverless.md",
+        "full-stack/virtual-systems-services/07-cloud-practice/04-iac.md"
+      ],
+      "existingUnitCount": 4,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "04:CLOUD-08",
+      "title": "Модуль 08 — Аюулгүй байдал, гүйцэтгэл, шалгалт",
+      "kind": "course_or_module",
+      "sourcePaths": [
+        "full-stack/virtual-systems-services/08-security-performance-review/01-virtualization-security.md",
+        "full-stack/virtual-systems-services/08-security-performance-review/02-cloud-security.md",
+        "full-stack/virtual-systems-services/08-security-performance-review/03-performance-scalability.md",
+        "full-stack/virtual-systems-services/08-security-performance-review/04-exam-prep.md"
+      ],
+      "existingUnitCount": 4,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "05:LC",
+      "title": "Логик, шүүмжлэлт сэтгэлгээ",
+      "kind": "course_or_module",
+      "sourcePaths": [
+        "learning/transferable-skills/LC/lessons/LC-01.md",
+        "learning/transferable-skills/LC/lessons/LC-02.md",
+        "learning/transferable-skills/LC/lessons/LC-03.md",
+        "learning/transferable-skills/LC/lessons/LC-04.md",
+        "learning/transferable-skills/LC/lessons/LC-05.md",
+        "learning/transferable-skills/LC/lessons/LC-06.md",
+        "learning/transferable-skills/LC/lessons/LC-07.md",
+        "learning/transferable-skills/LC/lessons/LC-08.md"
+      ],
+      "existingUnitCount": 8,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "05:CP",
+      "title": "Танин мэдэхүйн сэтгэл судлал",
+      "kind": "course_or_module",
+      "sourcePaths": [
+        "learning/transferable-skills/CP/lessons/CP-01.md",
+        "learning/transferable-skills/CP/lessons/CP-02.md",
+        "learning/transferable-skills/CP/lessons/CP-03.md",
+        "learning/transferable-skills/CP/lessons/CP-04.md",
+        "learning/transferable-skills/CP/lessons/CP-05.md",
+        "learning/transferable-skills/CP/lessons/CP-06.md",
+        "learning/transferable-skills/CP/lessons/CP-07.md",
+        "learning/transferable-skills/CP/lessons/CP-08.md"
+      ],
+      "existingUnitCount": 8,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "05:LS",
+      "title": "Үр дүнтэй суралцах шинжлэх ухаан",
+      "kind": "course_or_module",
+      "sourcePaths": [
+        "learning/transferable-skills/LS/lessons/LS-01.md",
+        "learning/transferable-skills/LS/lessons/LS-02.md",
+        "learning/transferable-skills/LS/lessons/LS-03.md",
+        "learning/transferable-skills/LS/lessons/LS-04.md",
+        "learning/transferable-skills/LS/lessons/LS-05.md",
+        "learning/transferable-skills/LS/lessons/LS-06.md",
+        "learning/transferable-skills/LS/lessons/LS-07.md",
+        "learning/transferable-skills/LS/lessons/LS-08.md"
+      ],
+      "existingUnitCount": 8,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "05:ST",
+      "title": "Шинжлэх ухаанч сэтгэлгээ",
+      "kind": "course_or_module",
+      "sourcePaths": [
+        "learning/transferable-skills/ST/lessons/ST-01.md",
+        "learning/transferable-skills/ST/lessons/ST-02.md",
+        "learning/transferable-skills/ST/lessons/ST-03.md",
+        "learning/transferable-skills/ST/lessons/ST-04.md",
+        "learning/transferable-skills/ST/lessons/ST-05.md",
+        "learning/transferable-skills/ST/lessons/ST-06.md",
+        "learning/transferable-skills/ST/lessons/ST-07.md",
+        "learning/transferable-skills/ST/lessons/ST-08.md"
+      ],
+      "existingUnitCount": 8,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "05:FL",
+      "title": "Санхүүгийн суурь мэдлэг",
+      "kind": "course_or_module",
+      "sourcePaths": [
+        "learning/transferable-skills/FL/lessons/FL-01.md",
+        "learning/transferable-skills/FL/lessons/FL-02.md",
+        "learning/transferable-skills/FL/lessons/FL-03.md",
+        "learning/transferable-skills/FL/lessons/FL-04.md",
+        "learning/transferable-skills/FL/lessons/FL-05.md",
+        "learning/transferable-skills/FL/lessons/FL-06.md",
+        "learning/transferable-skills/FL/lessons/FL-07.md",
+        "learning/transferable-skills/FL/lessons/FL-08.md"
+      ],
+      "existingUnitCount": 8,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "05:TC",
+      "title": "Техникийн англи хэл, харилцаа",
+      "kind": "course_or_module",
+      "sourcePaths": [
+        "learning/transferable-skills/TC/lessons/TC-01.md",
+        "learning/transferable-skills/TC/lessons/TC-02.md",
+        "learning/transferable-skills/TC/lessons/TC-03.md",
+        "learning/transferable-skills/TC/lessons/TC-04.md",
+        "learning/transferable-skills/TC/lessons/TC-05.md",
+        "learning/transferable-skills/TC/lessons/TC-06.md",
+        "learning/transferable-skills/TC/lessons/TC-07.md",
+        "learning/transferable-skills/TC/lessons/TC-08.md"
+      ],
+      "existingUnitCount": 8,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "06:SYS",
+      "title": "Системийн сэтгэлгээ",
+      "kind": "planned_course",
+      "sourcePaths": [
+        "learning/extended-curriculum/courses/SYS/PLAN.md"
+      ],
+      "plannedUnitCount": 8,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "06:DEC",
+      "title": "Шийдвэр гаргалтын онол",
+      "kind": "planned_course",
+      "sourcePaths": [
+        "learning/extended-curriculum/courses/DEC/PLAN.md"
+      ],
+      "plannedUnitCount": 8,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "06:GAME",
+      "title": "Тоглоомын онол",
+      "kind": "planned_course",
+      "sourcePaths": [
+        "learning/extended-curriculum/courses/GAME/PLAN.md"
+      ],
+      "plannedUnitCount": 8,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "06:CAUS",
+      "title": "Шалтгаант холбооны шинжилгээ",
+      "kind": "planned_course",
+      "sourcePaths": [
+        "learning/extended-curriculum/courses/CAUS/PLAN.md"
+      ],
+      "plannedUnitCount": 10,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "06:PROB",
+      "title": "Асуудал шийдвэрлэх арга зүй",
+      "kind": "planned_course",
+      "sourcePaths": [
+        "learning/extended-curriculum/courses/PROB/PLAN.md"
+      ],
+      "plannedUnitCount": 8,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "06:MENT",
+      "title": "Сэтгэлгээний загваруудыг нөхцөлтэй хэрэглэх",
+      "kind": "planned_course",
+      "sourcePaths": [
+        "learning/extended-curriculum/courses/MENT/PLAN.md"
+      ],
+      "plannedUnitCount": 8,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "06:COMP",
+      "title": "Хөрвүүлэгч бүтээх",
+      "kind": "planned_course",
+      "sourcePaths": [
+        "learning/extended-curriculum/courses/COMP/PLAN.md"
+      ],
+      "plannedUnitCount": 10,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "06:PLT",
+      "title": "Програмчлалын хэлний онол",
+      "kind": "planned_course",
+      "sourcePaths": [
+        "learning/extended-curriculum/courses/PLT/PLAN.md"
+      ],
+      "plannedUnitCount": 8,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "06:DIST",
+      "title": "Тархмал систем",
+      "kind": "planned_course",
+      "sourcePaths": [
+        "learning/extended-curriculum/courses/DIST/PLAN.md"
+      ],
+      "plannedUnitCount": 10,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "06:INFO",
+      "title": "Мэдээллийн онол",
+      "kind": "planned_course",
+      "sourcePaths": [
+        "learning/extended-curriculum/courses/INFO/PLAN.md"
+      ],
+      "plannedUnitCount": 8,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "06:PAR",
+      "title": "Зэрэгцээ тооцоолол",
+      "kind": "planned_course",
+      "sourcePaths": [
+        "learning/extended-curriculum/courses/PAR/PLAN.md"
+      ],
+      "plannedUnitCount": 8,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "06:FORM",
+      "title": "Формал арга ба зөв байдлын баталгаажуулалт",
+      "kind": "planned_course",
+      "sourcePaths": [
+        "learning/extended-curriculum/courses/FORM/PLAN.md"
+      ],
+      "plannedUnitCount": 8,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "06:ARCH",
+      "title": "Системийн архитектур ба дизайн",
+      "kind": "planned_course",
+      "sourcePaths": [
+        "learning/extended-curriculum/courses/ARCH/PLAN.md"
+      ],
+      "plannedUnitCount": 10,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "06:REV",
+      "title": "Програм, файл, протоколын дотоод ажиллагааг шинжлэх",
+      "kind": "planned_course",
+      "sourcePaths": [
+        "learning/extended-curriculum/courses/REV/PLAN.md"
+      ],
+      "plannedUnitCount": 8,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "06:NEURO",
+      "title": "Мэдрэл судлал — Neuroscience",
+      "kind": "planned_course",
+      "sourcePaths": [
+        "learning/extended-curriculum/courses/NEURO/PLAN.md"
+      ],
+      "plannedUnitCount": 8,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "06:SOCPSY",
+      "title": "Нийгмийн сэтгэл судлал — Social Psychology",
+      "kind": "planned_course",
+      "sourcePaths": [
+        "learning/extended-curriculum/courses/SOCPSY/PLAN.md"
+      ],
+      "plannedUnitCount": 8,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "06:BEHAV",
+      "title": "Зан үйлийн эдийн засаг — Behavioral Economics",
+      "kind": "planned_course",
+      "sourcePaths": [
+        "learning/extended-curriculum/courses/BEHAV/PLAN.md"
+      ],
+      "plannedUnitCount": 8,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "06:MIND",
+      "title": "Оюун санааны философи — Philosophy of Mind",
+      "kind": "planned_course",
+      "sourcePaths": [
+        "learning/extended-curriculum/courses/MIND/PLAN.md"
+      ],
+      "plannedUnitCount": 8,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "06:LING",
+      "title": "Хэл шинжлэл — Linguistics",
+      "kind": "planned_course",
+      "sourcePaths": [
+        "learning/extended-curriculum/courses/LING/PLAN.md"
+      ],
+      "plannedUnitCount": 8,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "06:EPI",
+      "title": "Танин мэдэхүйн философи — Epistemology",
+      "kind": "planned_course",
+      "sourcePaths": [
+        "learning/extended-curriculum/courses/EPI/PLAN.md"
+      ],
+      "plannedUnitCount": 8,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "06:ETH",
+      "title": "Ёс зүй — Ethics",
+      "kind": "planned_course",
+      "sourcePaths": [
+        "learning/extended-curriculum/courses/ETH/PLAN.md"
+      ],
+      "plannedUnitCount": 8,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "06:EXIST",
+      "title": "Экзистенциализм — Existentialism",
+      "kind": "planned_course",
+      "sourcePaths": [
+        "learning/extended-curriculum/courses/EXIST/PLAN.md"
+      ],
+      "plannedUnitCount": 8,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "06:PHSCI",
+      "title": "Шинжлэх ухааны философи — Philosophy of Science",
+      "kind": "planned_course",
+      "sourcePaths": [
+        "learning/extended-curriculum/courses/PHSCI/PLAN.md"
+      ],
+      "plannedUnitCount": 8,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "06:HSCI",
+      "title": "Шинжлэх ухааны түүх — History of Science",
+      "kind": "planned_course",
+      "sourcePaths": [
+        "learning/extended-curriculum/courses/HSCI/PLAN.md"
+      ],
+      "plannedUnitCount": 8,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "06:SOC",
+      "title": "Социологи — Sociology",
+      "kind": "planned_course",
+      "sourcePaths": [
+        "learning/extended-curriculum/courses/SOC/PLAN.md"
+      ],
+      "plannedUnitCount": 8,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "06:RES",
+      "title": "Судалгааны арга зүй",
+      "kind": "planned_course",
+      "sourcePaths": [
+        "learning/extended-curriculum/courses/RES/PLAN.md"
+      ],
+      "plannedUnitCount": 8,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "06:NEG",
+      "title": "Харилцаа ба хэлэлцээр",
+      "kind": "planned_course",
+      "sourcePaths": [
+        "learning/extended-curriculum/courses/NEG/PLAN.md"
+      ],
+      "plannedUnitCount": 8,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "06:LAW",
+      "title": "Монгол Улсын эрх зүйн суурь мэдлэг",
+      "kind": "planned_course",
+      "sourcePaths": [
+        "learning/extended-curriculum/courses/LAW/PLAN.md"
+      ],
+      "plannedUnitCount": 8,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "06:ECON",
+      "title": "Эдийн засгийн суурь ойлголт",
+      "kind": "planned_course",
+      "sourcePaths": [
+        "learning/extended-curriculum/courses/ECON/PLAN.md"
+      ],
+      "plannedUnitCount": 8,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "06:MEDIA",
+      "title": "Хэвлэл мэдээлэл ба мэдээллийн суурь боловсрол",
+      "kind": "planned_course",
+      "sourcePaths": [
+        "learning/extended-curriculum/courses/MEDIA/PLAN.md"
+      ],
+      "plannedUnitCount": 8,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "06:PRIV",
+      "title": "Дижитал нууцлал ба хувийн мэдээллийн хамгаалалт",
+      "kind": "planned_course",
+      "sourcePaths": [
+        "learning/extended-curriculum/courses/PRIV/PLAN.md"
+      ],
+      "plannedUnitCount": 8,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "06:PHYS",
+      "title": "Хүний физиологийн суурь",
+      "kind": "planned_course",
+      "sourcePaths": [
+        "learning/extended-curriculum/courses/PHYS/PLAN.md"
+      ],
+      "plannedUnitCount": 8,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "06:SLEEP",
+      "title": "Нойрны шинжлэх ухааны суурь",
+      "kind": "planned_course",
+      "sourcePaths": [
+        "learning/extended-curriculum/courses/SLEEP/PLAN.md"
+      ],
+      "plannedUnitCount": 8,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    },
+    {
+      "key": "06:AIWEB",
+      "title": "AI-тай хамт чанартай веб программ бүтээх",
+      "kind": "planned_course",
+      "sourcePaths": [
+        "learning/extended-curriculum/courses/AIWEB/PLAN.md"
+      ],
+      "plannedUnitCount": 16,
+      "auditStatus": "pending",
+      "changeDecision": "await_evidence"
+    }
+  ]
+}

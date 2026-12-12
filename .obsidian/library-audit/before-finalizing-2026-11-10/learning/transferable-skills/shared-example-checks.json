@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-09",
+  "scope": "orientation_and_integrated_capstone_input_feasibility",
+  "csv": {
+    "A": {
+      "rows": 8,
+      "complete_pairs": 7,
+      "calculations_defined": true
+    },
+    "B": {
+      "rows": 8,
+      "complete_pairs": 7,
+      "calculations_defined": true
+    }
+  },
+  "orientation_percentage_and_payment_arithmetic": "passed",
+  "capstone_cost_period_and_reserve_feasibility": "passed",
+  "answer_key_published": false,
+  "learner_experiment_performed": false,
+  "paired_gain_and_complete_case_calculations": "executed; all denominators defined; missing values retained as missing",
+  "integrated_capstone_time_sum": "8–12 hours",
+  "orientation_english_extract_words": 91,
+  "private_arithmetic_key_not_embedded_in_learner_material": true
+}

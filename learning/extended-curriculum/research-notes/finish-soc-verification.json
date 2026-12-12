@@ -1,0 +1,165 @@
+{
+  "checkedDate": "2026-11-13",
+  "courses": {
+    "SOC": [
+      {
+        "id": "SOC-01",
+        "words": 842,
+        "headings": 8,
+        "sessionRows": 4,
+        "localLinks": "passed",
+        "sourceUrls": "passed",
+        "taskManifest": "passed"
+      },
+      {
+        "id": "SOC-02",
+        "words": 812,
+        "headings": 8,
+        "sessionRows": 4,
+        "localLinks": "passed",
+        "sourceUrls": "passed",
+        "taskManifest": "passed"
+      },
+      {
+        "id": "SOC-03",
+        "words": 818,
+        "headings": 8,
+        "sessionRows": 4,
+        "localLinks": "passed",
+        "sourceUrls": "passed",
+        "taskManifest": "passed"
+      },
+      {
+        "id": "SOC-04",
+        "words": 795,
+        "headings": 8,
+        "sessionRows": 4,
+        "localLinks": "passed",
+        "sourceUrls": "passed",
+        "taskManifest": "passed"
+      },
+      {
+        "id": "SOC-05",
+        "words": 808,
+        "headings": 8,
+        "sessionRows": 4,
+        "localLinks": "passed",
+        "sourceUrls": "passed",
+        "taskManifest": "passed"
+      },
+      {
+        "id": "SOC-06",
+        "words": 905,
+        "headings": 8,
+        "sessionRows": 4,
+        "localLinks": "passed",
+        "sourceUrls": "passed",
+        "taskManifest": "passed"
+      },
+      {
+        "id": "SOC-07",
+        "words": 811,
+        "headings": 8,
+        "sessionRows": 4,
+        "localLinks": "passed",
+        "sourceUrls": "passed",
+        "taskManifest": "passed"
+      },
+      {
+        "id": "SOC-08",
+        "words": 910,
+        "headings": 8,
+        "sessionRows": 4,
+        "localLinks": "passed",
+        "sourceUrls": "passed",
+        "taskManifest": "passed"
+      }
+    ],
+    "HSCI": [
+      {
+        "id": "HSCI-01",
+        "words": 509,
+        "headings": 8,
+        "sessionRows": 4,
+        "localLinks": "passed",
+        "sourceUrls": "passed",
+        "taskManifest": "passed"
+      },
+      {
+        "id": "HSCI-02",
+        "words": 789,
+        "headings": 8,
+        "sessionRows": 4,
+        "localLinks": "passed",
+        "sourceUrls": "passed",
+        "taskManifest": "passed"
+      },
+      {
+        "id": "HSCI-03",
+        "words": 770,
+        "headings": 8,
+        "sessionRows": 4,
+        "localLinks": "passed",
+        "sourceUrls": "passed",
+        "taskManifest": "passed"
+      },
+      {
+        "id": "HSCI-04",
+        "words": 633,
+        "headings": 8,
+        "sessionRows": 4,
+        "localLinks": "passed",
+        "sourceUrls": "passed",
+        "taskManifest": "passed"
+      },
+      {
+        "id": "HSCI-05",
+        "words": 534,
+        "headings": 8,
+        "sessionRows": 4,
+        "localLinks": "passed",
+        "sourceUrls": "passed",
+        "taskManifest": "passed"
+      },
+      {
+        "id": "HSCI-06",
+        "words": 504,
+        "headings": 8,
+        "sessionRows": 4,
+        "localLinks": "passed",
+        "sourceUrls": "passed",
+        "taskManifest": "passed"
+      },
+      {
+        "id": "HSCI-07",
+        "words": 533,
+        "headings": 8,
+        "sessionRows": 4,
+        "localLinks": "passed",
+        "sourceUrls": "passed",
+        "taskManifest": "passed"
+      },
+      {
+        "id": "HSCI-08",
+        "words": 551,
+        "headings": 8,
+        "sessionRows": 4,
+        "localLinks": "passed",
+        "sourceUrls": "passed",
+        "taskManifest": "passed"
+      }
+    ]
+  },
+  "lessonCount": 16,
+  "sessionRows": 64,
+  "arithmetic": {
+    "18/60": 0.3,
+    "12/20": 0.6,
+    "6/20": 0.3,
+    "30/40": 0.75,
+    "30/60": 0.5,
+    "(0.6-0.3)*100": 30.0,
+    "diameter20Squared": 400
+  },
+  "limits": "Static documents and arithmetic only; no Obsidian runtime, empirical study, learner evidence, or legal professional certification."
+}

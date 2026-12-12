@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 1,
+  "course": "EPI",
+  "preparedDate": "2026-11-12",
+  "entries": [
+    {
+      "id": "EPI-01",
+      "title": "Мэдэх, итгэх, таах",
+      "path": "lessons/EPI-01.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "SEP · Epistemology",
+          "url": "https://plato.stanford.edu/entries/epistemology/",
+          "section": "2 What is Knowledge; 3–5 Justification, structure, sources"
+        },
+        {
+          "name": "SEP · Analysis of Knowledge",
+          "url": "https://plato.stanford.edu/entries/knowledge-analysis/",
+          "section": "1 Knowledge as Justified True Belief; 3 Gettier Problem; 4 No False Lemmas"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Мэдэгдэл–үнэн эсэх–үндэслэлийн хүснэгт.",
+      "independentTask": "Алдаатай боловч үндэслэлтэй итгэл, үнэн боловч таасан итгэл гэсэн хоёр шинэ зохиомол кейс байгуул. Аль нь яагаад мэдлэгийн асуудал үүсгэж байгааг тайлбарла.",
+      "editorialReviewDate": "2026-11-13",
+      "editorialReviewScope": "Full lesson body and task alignment reviewed; see course-level scoped report."
+    },
+    {
+      "id": "EPI-02",
+      "title": "Мэдлэгийн тодорхойлолт ба эсрэг жишээ",
+      "path": "lessons/EPI-02.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "SEP · Analysis of Knowledge",
+          "url": "https://plato.stanford.edu/entries/knowledge-analysis/",
+          "section": "1 Knowledge as Justified True Belief; 3 Gettier Problem; 4 No False Lemmas"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Нэг Gettier төрлийн зохиомол кейсийн алхамчилсан тайлбар.",
+      "independentTask": "Өөр төхөөрөмж эсвэл эх сурвалжтай Gettier төрлийн кейс зохио. Гурван нөхцөлийг тус тус хамгаалаад, нэг нэмэлт нөхцөлийн санал ба түүний боломжит сул талыг бич.",
+      "editorialReviewDate": "2026-11-13",
+      "editorialReviewScope": "Full lesson body and task alignment reviewed; see course-level scoped report."
+    },
+    {
+      "id": "EPI-03",
+      "title": "Зөвтгөлийн эх",
+      "path": "lessons/EPI-03.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "SEP · Epistemology",
+          "url": "https://plato.stanford.edu/entries/epistemology/",
+          "section": "2 What is Knowledge; 3–5 Justification, structure, sources"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Гурван эхийн давуу/хязгаар ба шалгах арга.",
+      "independentTask": "Хуваарь эсвэл программын хувилбарын талаар гурван өөр эх зөрсөн кейс зохио. Мэдээллийн гарал ба огноог хөөж аль асуултыг эхэлж шалгахыг үндэслэ.",
+      "editorialReviewDate": "2026-11-13",
+      "editorialReviewScope": "Full lesson body and task alignment reviewed; see course-level scoped report."
+    },
+    {
+      "id": "EPI-04",
+      "title": "Зөвтгөлийн бүтэц",
+      "path": "lessons/EPI-04.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "SEP · Foundationalist Theories",
+          "url": "https://plato.stanford.edu/entries/justep-foundational/",
+          "section": "Introduction; basic beliefs and regress arguments"
+        },
+        {
+          "name": "SEP · Coherentist Theories",
+          "url": "https://plato.stanford.edu/entries/justep-coherence/",
+          "section": "1 Coherentism versus Foundationalism; 2 Regress Problem; 7 Truth Conduciveness"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Нэг итгэлийн үндэслэлийн хоёр өөр зураг.",
+      "independentTask": "Өөрийн зохиосон цагийн мэдээлэл эсвэл баримтын мэдэгдэлд хоёр бүтцийн зураг, тус бүрийн давуу ба эсэргүүцэл, одоогоор шийдээгүй зүйлээ бич.",
+      "editorialReviewDate": "2026-11-13",
+      "editorialReviewScope": "Full lesson body and task alignment reviewed; see course-level scoped report."
+    },
+    {
+      "id": "EPI-05",
+      "title": "Найдвартай үйл явц ба хүний мэдэх үндэслэл",
+      "path": "lessons/EPI-05.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "SEP · Internalist vs Externalist Justification",
+          "url": "https://plato.stanford.edu/entries/justep-intext/",
+          "section": "1 Terms of Debates; 2 Arguments for Internalism; 3 Arguments for Externalism"
+        },
+        {
+          "name": "SEP · Reliabilist Epistemology",
+          "url": "https://plato.stanford.edu/entries/reliabilism/",
+          "section": "1.1 Reliability of Mental Processes; 2.3 Generality Problem"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Internal/external тайлбарын харьцуулалт ба эсэргүүцэл.",
+      "independentTask": "Найдвартай арга хэрэглэсэн ч түүнийгээ хамгаалж чаддаггүй хүн, тайлбар сайтай ч найдваргүй арга хэрэглэсэн хүн гэсэн шинэ кейсүүдээр хоёр талын аргумент/эсэргүүцлийг харьцуул.",
+      "editorialReviewDate": "2026-11-13",
+      "editorialReviewScope": "Full lesson body and task alignment reviewed; see course-level scoped report."
+    },
+    {
+      "id": "EPI-06",
+      "title": "Эргэлзээ ба мэдлэгийн хил",
+      "path": "lessons/EPI-06.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "SEP · Skepticism",
+          "url": "https://plato.stanford.edu/entries/skepticism/",
+          "section": "1 Knowledge, Justification and Skepticism; 4 Closure argument; 5 Contextualism"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Эргэлзээний аргумент, нэг хариу, үлдсэн асуудал.",
+      "independentTask": "Өөр мэдлэгийн мэдэгдэлд ердийн ба өргөн эргэлзээ тус бүр байгуул. Нэг философийн хариуг шударгаар тайлбарлаж, ямар утгаар мэдэж байна гэж хэлэх хүрээгээ хамгаал.",
+      "editorialReviewDate": "2026-11-13",
+      "editorialReviewScope": "Full lesson body and task alignment reviewed; see course-level scoped report."
+    },
+    {
+      "id": "EPI-07",
+      "title": "Бусдаас сурах, санал зөрөх",
+      "path": "lessons/EPI-07.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "SEP · Disagreement",
+          "url": "https://plato.stanford.edu/entries/disagreement/",
+          "section": "Introduction; peer disagreement and responses"
+        },
+        {
+          "name": "SEP · Epistemology",
+          "url": "https://plato.stanford.edu/entries/epistemology/",
+          "section": "2 What is Knowledge; 3–5 Justification, structure, sources"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Эхийн зөрүүтэй үед итгэлээ хадгалах/өөрчлөх тэмдэглэл.",
+      "independentTask": "Хоёр зохиомол мэргэжлийн эх ижил асуултад үнэхээр зөрөх кейс байгуул. Итгэлээ багасгах/хадгалах хоёр боломжит аргумент, шийдэхэд хэрэгтэй шинэ баримт, хязгаараа бич.",
+      "editorialReviewDate": "2026-11-13",
+      "editorialReviewScope": "Full lesson body and task alignment reviewed; see course-level scoped report."
+    },
+    {
+      "id": "EPI-08",
+      "title": "Нэгдсэн бүтээл ба хамгаалалт",
+      "path": "lessons/EPI-08.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "SEP · Analysis of Knowledge",
+          "url": "https://plato.stanford.edu/entries/knowledge-analysis/",
+          "section": "1 Knowledge as Justified True Belief; 3 Gettier Problem; 4 No False Lemmas"
+        },
+        {
+          "name": "SEP · Internalist vs Externalist Justification",
+          "url": "https://plato.stanford.edu/entries/justep-intext/",
+          "section": "1 Terms of Debates; 2 Arguments for Internalism; 3 Arguments for Externalism"
+        },
+        {
+          "name": "SEP · Disagreement",
+          "url": "https://plato.stanford.edu/entries/disagreement/",
+          "section": "Introduction; peer disagreement and responses"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "500–700 үгтэй мэдлэгийн аудит ба шинэ кейс.",
+      "independentTask": "«Маргааш хурал 14:00» гэсэн зохиомол мэдэгдэлд хуанлийн мөр, зохион байгуулагчийн мессеж, хуучин screenshot гэсэн 3 эх байна гэж үз. Эхийн огноо ба гарал ямар байхыг өөрөө ил тогтоогоод 500–700 үгтэй мэдлэгийн аудит бич: хоёр онолын тайлбар, нэг хүчтэй эсэргүүцэл, азын кейс, хязгаарласан дүгнэлт орно. Үнэлэгч нэг эх нь үнэн мэдээг санамсаргүй хуулсан гэж нөхцөлийг өөрчилбөл дүгнэлтээ дахин хамгаал.",
+      "editorialReviewDate": "2026-11-13",
+      "editorialReviewScope": "Full lesson body and task alignment reviewed; see course-level scoped report."
+    }
+  ],
+  "editorialReviewDate": "2026-11-13",
+  "editorialReview": {
+    "scope": "Full substantive bodies of all eight lessons read against PLAN; examples, task inputs, provenance, reasoning and limits. Not a fresh audit of every external source.",
+    "report": "../../research-notes/finish-philosophy-review.md",
+    "verification": "../../research-notes/finish-philosophy-review.json"
+  }
+}

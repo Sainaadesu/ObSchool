@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="mn">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Унших номын жижиг жишээ</title>
+<link rel="stylesheet" href="style.css">
+<main>
+  <h1>Унших ном</h1>
+  <form id="book-form">
+    <label for="title">Номын нэр</label>
+    <input id="title" name="title" required maxlength="40" aria-describedby="hint">
+    <p id="hint">1–40 тэмдэгт оруулна.</p>
+    <button>Жагсаалтад нэмэх</button>
+  </form>
+  <button id="load" type="button">Жишээ өгөгдөл татах</button>
+  <p id="status" role="status" aria-live="polite">Одоогоор ном байхгүй.</p>
+  <ul id="books"></ul>
+</main>
+<script type="module" src="app.mjs"></script>
+</html>

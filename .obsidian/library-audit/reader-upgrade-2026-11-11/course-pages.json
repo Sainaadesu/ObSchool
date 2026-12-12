@@ -1,0 +1,307 @@
+[
+  {
+    "path": "Library/Courses/01-C00.md",
+    "courseKey": "01:C00",
+    "sha256": "7fe52e9adbe7bb52ebc6bdb29c49c0b369c3b2f8b235c87488ead4cf47f154bd"
+  },
+  {
+    "path": "Library/Courses/01-C01.md",
+    "courseKey": "01:C01",
+    "sha256": "9eaddfb7c6d8122f7f00d31f55eefd2abcfff85d0d45c321f753785da65bcf4f"
+  },
+  {
+    "path": "Library/Courses/01-C02.md",
+    "courseKey": "01:C02",
+    "sha256": "24d5181a10514475bac2dbbb2273d7a56bbfb42d783aaa361136c2c17b5c8e06"
+  },
+  {
+    "path": "Library/Courses/01-C03.md",
+    "courseKey": "01:C03",
+    "sha256": "52428de8fa6e1b73ec4d6b86e7a3c08b0dce9279fda125b16018252dd95b5555"
+  },
+  {
+    "path": "Library/Courses/01-C04.md",
+    "courseKey": "01:C04",
+    "sha256": "237262196c0d4e2397ca0db1c5c8980970036f3e4b2b1bdf8a701767a54cb6c8"
+  },
+  {
+    "path": "Library/Courses/01-C05.md",
+    "courseKey": "01:C05",
+    "sha256": "ebc01800a7fd78e5dfea1e1d68001331ed93658d6d2a854cd17baf7e3d3e46b8"
+  },
+  {
+    "path": "Library/Courses/01-C06.md",
+    "courseKey": "01:C06",
+    "sha256": "8318c7bd398e107d328e7bcc6042a549f35e4196109371f6eac0d8782553988a"
+  },
+  {
+    "path": "Library/Courses/01-C07.md",
+    "courseKey": "01:C07",
+    "sha256": "2865923cb55788b6c05a253a7672c49ef7a58b504a35e545994daae812bb5993"
+  },
+  {
+    "path": "Library/Courses/01-C08.md",
+    "courseKey": "01:C08",
+    "sha256": "109b7fbf6ea08ca35fdd00c47dfc7f4bd6425e2bf50bfff55fbf4359026e4ef7"
+  },
+  {
+    "path": "Library/Courses/01-C09.md",
+    "courseKey": "01:C09",
+    "sha256": "0c4042a286864e7707f1463765a318d844bc140e35e584bb7a013784a5e97951"
+  },
+  {
+    "path": "Library/Courses/01-C10.md",
+    "courseKey": "01:C10",
+    "sha256": "37828b57782178b05fe017767b6cc16691fc159207cc2a07f63790b18a905f3b"
+  },
+  {
+    "path": "Library/Courses/01-C11.md",
+    "courseKey": "01:C11",
+    "sha256": "296745e351112f78487fc28116dce4aed6437cbcfe74a86b408b7bd4e1938c13"
+  },
+  {
+    "path": "Library/Courses/01-C12.md",
+    "courseKey": "01:C12",
+    "sha256": "98e9be740d65f9004567ce7b0643985287b49d811cd1e36305073c46e564cecf"
+  },
+  {
+    "path": "Library/Courses/01-C13.md",
+    "courseKey": "01:C13",
+    "sha256": "59d70e5d7b0f48ec780730241732c6be3a082730ca6bc44a627a02f8ed8fe268"
+  },
+  {
+    "path": "Library/Courses/01-A01.md",
+    "courseKey": "01:A01",
+    "sha256": "c34fd0c690a65bb9120cb92403dabc10c78e939096a9f1012e80086f3e7cb751"
+  },
+  {
+    "path": "Library/Courses/01-A02.md",
+    "courseKey": "01:A02",
+    "sha256": "4fe9ded831fdb6e2ed72e73a846c5662b5489a9853a5dadef3b14b2c82ec61ed"
+  },
+  {
+    "path": "Library/Courses/01-A03.md",
+    "courseKey": "01:A03",
+    "sha256": "531c912daa59729d71f98d86db820018c83a3f69ef1ac756a99097143f7a3f57"
+  },
+  {
+    "path": "Library/Courses/01-A04.md",
+    "courseKey": "01:A04",
+    "sha256": "99676976e68d01584b9db88d9033d0af74db60e1842607e3c0221ee556373dd8"
+  },
+  {
+    "path": "Library/Courses/02-D00.md",
+    "courseKey": "02:D00",
+    "sha256": "661b401bec155c98e7e486f1257bf875b8c6bef0f399233cf0fa4214a14b8cab"
+  },
+  {
+    "path": "Library/Courses/02-M01.md",
+    "courseKey": "02:M01",
+    "sha256": "ac256918c60d0be542bf0c66f32823f77c9e67e4e5d0a8b7a70d1ca446bc6b62"
+  },
+  {
+    "path": "Library/Courses/02-M02.md",
+    "courseKey": "02:M02",
+    "sha256": "b4dadba83b39ebadd122585d743bd9e7d30896da3a58c93e1ce58868996bd3ad"
+  },
+  {
+    "path": "Library/Courses/02-M03.md",
+    "courseKey": "02:M03",
+    "sha256": "9ab2a18f20ee3393a6f8a35a226806e737fd6d59a1824edd3a2757b5c8416333"
+  },
+  {
+    "path": "Library/Courses/02-M04.md",
+    "courseKey": "02:M04",
+    "sha256": "a71fe73b3416850051b20e4ec27a9da187b5672850901b1444d6418d488d4075"
+  },
+  {
+    "path": "Library/Courses/02-M05.md",
+    "courseKey": "02:M05",
+    "sha256": "f44b5acf6b73adfa62e2e574b4e52447e4832f6cc069a57a3d6334c577961a6d"
+  },
+  {
+    "path": "Library/Courses/02-M06.md",
+    "courseKey": "02:M06",
+    "sha256": "29ada8de024bd9dc261d1c3b17efcb4e7d66e76d64362e94f5a4f6902cdbb0f6"
+  },
+  {
+    "path": "Library/Courses/02-M07.md",
+    "courseKey": "02:M07",
+    "sha256": "6abe998da412fe737fba7e61ed7e6362d6930d0ecc9b6cbfc8ed955151ba86aa"
+  },
+  {
+    "path": "Library/Courses/02-M08.md",
+    "courseKey": "02:M08",
+    "sha256": "5b2e3dbaad2e2d9fbd0560d1f9133fbec93a12863e56bf83dfd9c05cc866ce2b"
+  },
+  {
+    "path": "Library/Courses/02-M09.md",
+    "courseKey": "02:M09",
+    "sha256": "041d240ceef11147a19ddfc131b93dd1a498df10629562e088a03b8a909e5136"
+  },
+  {
+    "path": "Library/Courses/02-M10.md",
+    "courseKey": "02:M10",
+    "sha256": "70d436768e58e176ab0b8b116aab5bb0a6c1623d571312baa264de8d369161d5"
+  },
+  {
+    "path": "Library/Courses/02-M11.md",
+    "courseKey": "02:M11",
+    "sha256": "d4e2332646c16ae357f28d8f1da915d8e1086db11e2e6fd4bedd734cc9d45af0"
+  },
+  {
+    "path": "Library/Courses/02-M12.md",
+    "courseKey": "02:M12",
+    "sha256": "aebce0443c44675d6fbc318e26f407bdea9d9c6fae5d33cdb9987984061b40c8"
+  },
+  {
+    "path": "Library/Courses/03-WEB-00.md",
+    "courseKey": "03:WEB-00",
+    "sha256": "fddeffa23cf05b26b105ead974f469e3fd57a0fd709a9577294643cabb7d3af9"
+  },
+  {
+    "path": "Library/Courses/03-WEB-01.md",
+    "courseKey": "03:WEB-01",
+    "sha256": "f009ef410415f4b38df62b026f29d3608b7ed656cddf63518fc598c89d312982"
+  },
+  {
+    "path": "Library/Courses/03-WEB-02.md",
+    "courseKey": "03:WEB-02",
+    "sha256": "a5cc8aaec6638e8e94e5eaac4e78632997e1a79a85d1457eb6a46531f3a03c65"
+  },
+  {
+    "path": "Library/Courses/03-WEB-03.md",
+    "courseKey": "03:WEB-03",
+    "sha256": "a84115537fd097024443bf1c6bd53963bf46949d0582bfcf5ba5892fde40522b"
+  },
+  {
+    "path": "Library/Courses/03-WEB-04.md",
+    "courseKey": "03:WEB-04",
+    "sha256": "1d9987f9f461919d17c11fb09a7faad5a233021df0d1acfd75a2c8e6ce2f4106"
+  },
+  {
+    "path": "Library/Courses/03-WEB-05.md",
+    "courseKey": "03:WEB-05",
+    "sha256": "b8fc71bf6df948c88bfeb43004f861ee453fad2cc8b3393658601bb10634080e"
+  },
+  {
+    "path": "Library/Courses/03-WEB-06.md",
+    "courseKey": "03:WEB-06",
+    "sha256": "f1eeb9566d58b27bf1811511867192f8ab6ee3505de92201fa19e0425e462a8b"
+  },
+  {
+    "path": "Library/Courses/03-WEB-07.md",
+    "courseKey": "03:WEB-07",
+    "sha256": "89c605bbb41396c83d7f5749ff2696f815b4b55f41aa40367ad82c7346f59d83"
+  },
+  {
+    "path": "Library/Courses/03-WEB-08.md",
+    "courseKey": "03:WEB-08",
+    "sha256": "9c0ab5a6355b58993dfb927e68a05ebc307ce760e991f60e9e1a89888d28aef0"
+  },
+  {
+    "path": "Library/Courses/03-WEB-09.md",
+    "courseKey": "03:WEB-09",
+    "sha256": "79d3745090226d14db737c9fa16097bf1a2d41a783f0617bd1225cd8fb97951a"
+  },
+  {
+    "path": "Library/Courses/03-WEB-10.md",
+    "courseKey": "03:WEB-10",
+    "sha256": "378efc6637bc84c580ae67f4a17bca1b660b6d27e9b1da3d0d1ff16740266853"
+  },
+  {
+    "path": "Library/Courses/03-WEB-11.md",
+    "courseKey": "03:WEB-11",
+    "sha256": "c5dd537fa450bd34ed8f01567e76f1328233fa5fcf567b2e33d25e41a0ae513f"
+  },
+  {
+    "path": "Library/Courses/03-WEB-12.md",
+    "courseKey": "03:WEB-12",
+    "sha256": "91feccb5677feac5424c7804471c2f695823ce102d4c9763249284426f350dce"
+  },
+  {
+    "path": "Library/Courses/03-WEB-13.md",
+    "courseKey": "03:WEB-13",
+    "sha256": "c30a100c535eabd883ddf87bc81163d64aa78bf6b715dd8f280af3651e41f7b7"
+  },
+  {
+    "path": "Library/Courses/03-WEB-14.md",
+    "courseKey": "03:WEB-14",
+    "sha256": "09cc9f09ff5698062f85461b610736828d40e733044748e643ce19e107021cc6"
+  },
+  {
+    "path": "Library/Courses/04-CLOUD-00.md",
+    "courseKey": "04:CLOUD-00",
+    "sha256": "52b0ad8a988e8133fe79e913bb2291cdf1c1ae90ff22c3efbc190d7b3665771b"
+  },
+  {
+    "path": "Library/Courses/04-CLOUD-01.md",
+    "courseKey": "04:CLOUD-01",
+    "sha256": "ebea7b113fae355fc8b7a6b13c79fc38d442b1ba216c6f7bca87d37b9a6bf95c"
+  },
+  {
+    "path": "Library/Courses/04-CLOUD-02.md",
+    "courseKey": "04:CLOUD-02",
+    "sha256": "39a7620c5d7936af639738d68d19cf53d6188a27ef55c9fc61180b1fff9e670a"
+  },
+  {
+    "path": "Library/Courses/04-CLOUD-03.md",
+    "courseKey": "04:CLOUD-03",
+    "sha256": "e26e4136c21fb5ac5f56349554c3082436a8d8138443aef91a5b2430d9ef1ac8"
+  },
+  {
+    "path": "Library/Courses/04-CLOUD-04.md",
+    "courseKey": "04:CLOUD-04",
+    "sha256": "4b3b46c4092c97dd8b1f1e561a354166401eb511384268227a7066004b840cf8"
+  },
+  {
+    "path": "Library/Courses/04-CLOUD-05.md",
+    "courseKey": "04:CLOUD-05",
+    "sha256": "8b16d80ef9aa3e753b5ae92c15c87daca988e089e4ea289ac96c6e3ba998761c"
+  },
+  {
+    "path": "Library/Courses/04-CLOUD-06.md",
+    "courseKey": "04:CLOUD-06",
+    "sha256": "f689472cf1102524eb5e95f491e9af94e8f104be98362fa136104538f936f753"
+  },
+  {
+    "path": "Library/Courses/04-CLOUD-07.md",
+    "courseKey": "04:CLOUD-07",
+    "sha256": "4cb0cb3451d47c151ff2f639a1350362beca32e906e1a914a99185ac3e14a51c"
+  },
+  {
+    "path": "Library/Courses/04-CLOUD-08.md",
+    "courseKey": "04:CLOUD-08",
+    "sha256": "980e4b0ac1f7c145756602b6aeec35391006f2bd6c16d363b7e7da8f7829fd46"
+  },
+  {
+    "path": "Library/Courses/05-LC.md",
+    "courseKey": "05:LC",
+    "sha256": "ab5dbe1ba7a31965ca218a3d8c548f63c69ba65135fd0035c9b5201e06322b51"
+  },
+  {
+    "path": "Library/Courses/05-CP.md",
+    "courseKey": "05:CP",
+    "sha256": "03fb1d36bddfdd1706877d20aef96047c44814c6255d2d087017610778ee93b5"
+  },
+  {
+    "path": "Library/Courses/05-LS.md",
+    "courseKey": "05:LS",
+    "sha256": "ac836d47fbdbb7dd156b7dbc01a4051bd656563abc6eb5d7783176ae5b290b12"
+  },
+  {
+    "path": "Library/Courses/05-ST.md",
+    "courseKey": "05:ST",
+    "sha256": "000d508e7e054db949149e371547c51b5f0d3c434b9608ac8e1ad586e14e7b28"
+  },
+  {
+    "path": "Library/Courses/05-FL.md",
+    "courseKey": "05:FL",
+    "sha256": "50f8edcb47947f70050914ec549e0984afba40ad3b10d90e89ad05d363125f96"
+  },
+  {
+    "path": "Library/Courses/05-TC.md",
+    "courseKey": "05:TC",
+    "sha256": "029f8af186c7ad0c328762dc3108b635bb3689286a2681672f52f8ac5c230773"
+  }
+]

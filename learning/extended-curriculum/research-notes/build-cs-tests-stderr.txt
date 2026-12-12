@@ -1,0 +1,32 @@
+test_folding_preserves_input (test_mini_language.PipelineTests.test_folding_preserves_input) ... ok
+test_invalid_ir (test_mini_language.PipelineTests.test_invalid_ir) ... ok
+test_invalid_node_rejected (test_mini_language.PipelineTests.test_invalid_node_rejected) ... ok
+test_invalid_syntax (test_mini_language.PipelineTests.test_invalid_syntax) ... ok
+test_pipeline_and_precedence (test_mini_language.PipelineTests.test_pipeline_and_precedence) ... ok
+test_positions_comments (test_mini_language.PipelineTests.test_positions_comments) ... ok
+test_types_and_environment (test_mini_language.PipelineTests.test_types_and_environment) ... ok
+test_closure_scope (test_language_rules.RuleTests.test_closure_scope) ... ok
+test_closure_snapshot_is_immutable (test_language_rules.RuleTests.test_closure_snapshot_is_immutable) ... ok
+test_rule_boundaries (test_language_rules.RuleTests.test_rule_boundaries) ... ok
+test_small_step (test_language_rules.RuleTests.test_small_step) ... ok
+test_types (test_language_rules.RuleTests.test_types) ... ok
+test_crash_replay_conflict (test_failure_model.FailureTests.test_crash_replay_conflict) ... ok
+test_down_and_bad_events (test_failure_model.FailureTests.test_down_and_bad_events) ... ok
+test_volatile_counterexample (test_failure_model.FailureTests.test_volatile_counterexample) ... ok
+test_entropy (test_information.InformationTests.test_entropy) ... ok
+test_joint (test_information.InformationTests.test_joint) ... ok
+test_noise (test_information.InformationTests.test_noise) ... ok
+test_prefix_roundtrip (test_information.InformationTests.test_prefix_roundtrip) ... ok
+test_partition (test_parallel_words.ParallelTests.test_partition) ... ok
+test_real_processes_and_failure (test_parallel_words.ParallelTests.test_real_processes_and_failure) ... ok
+test_serial_merge (test_parallel_words.ParallelTests.test_serial_merge) ... ok
+test_cache_permission_every_time (test_scoped_cache.ArchitectureTests.test_cache_permission_every_time) ... ok
+test_capacity_validation (test_scoped_cache.ArchitectureTests.test_capacity_validation) ... ok
+test_malformed (test_owned_format.FormatTests.test_malformed) ... ok
+test_roundtrip_and_readonly (test_owned_format.FormatTests.test_roundtrip_and_readonly) ... ok
+test_stream (test_owned_format.FormatTests.test_stream) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 1.104s
+
+OK

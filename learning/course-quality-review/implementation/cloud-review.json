@@ -1,0 +1,942 @@
+{
+  "date": "2026-11-12",
+  "reviewer": "cloud_final_review",
+  "status": "passed_with_explicit_runtime_limits",
+  "scope": "Seven remaining CLOUD repairs only; excludes CLOUD03 and the 43-course audit",
+  "freshFullLessonReads": 7,
+  "originalDiffsReviewed": 20,
+  "sourceChecks": [
+    {
+      "date": "2026-11-12",
+      "courses": [
+        "01"
+      ],
+      "url": "https://docs.oracle.com/en/virtualization/virtualbox/7.2/user/working-with-vms.html",
+      "section": "Taking/Restoring/Deleting Snapshots; Snapshot Contents",
+      "access": "opened_and_relevant_text_read",
+      "checked": "Settings/disks/memory and alternate snapshot tree; normal disk mode caveat"
+    },
+    {
+      "date": "2026-11-12",
+      "courses": [
+        "01"
+      ],
+      "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-125.pdf",
+      "section": "3.1 Guest OS Isolation, printed3-1–3-2",
+      "access": "opened_and_relevant_text_read",
+      "checked": "Isolation reduces direct interference; shared hypervisor escape/share attack risks remain; historical2011 source not product security guarantee"
+    },
+    {
+      "date": "2026-11-12",
+      "courses": [
+        "01",
+        "02",
+        "05"
+      ],
+      "url": "https://docs.oracle.com/en/virtualization/virtualbox/7.1/user/networkingdetails.html",
+      "section": "Virtual Networking Hardware; Introduction to Networking Modes",
+      "access": "opened_and_relevant_text_read",
+      "checked": "Special virtio interface/driver; Not attached, NAT, internal and host-only boundaries"
+    },
+    {
+      "date": "2026-11-12",
+      "courses": [
+        "02"
+      ],
+      "url": "https://docs.kernel.org/virt/kvm/api.html",
+      "section": "5. kvm_run structure; KVM_EXIT_IO/MMIO and completion note",
+      "access": "opened_and_relevant_text_read",
+      "checked": "Execution return reasons and I/O completion boundary; API does not validate synthetic address/rate benchmark"
+    },
+    {
+      "date": "2026-11-12",
+      "courses": [
+        "02"
+      ],
+      "url": "https://www.qemu.org/docs/master/devel/migration/main.html",
+      "section": "Migration framework; Saving device state; Iterative device migration",
+      "access": "opened_and_relevant_text_read",
+      "checked": "Guest runs during iterative transfer; final state pause and device state matter"
+    },
+    {
+      "date": "2026-11-12",
+      "courses": [
+        "04"
+      ],
+      "url": "https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/",
+      "section": "Readiness/liveness TCP example; startup dependencies",
+      "access": "opened_and_relevant_text_read",
+      "checked": "Readiness removes ready traffic, liveness failure restarts; not interchangeable"
+    },
+    {
+      "date": "2026-11-12",
+      "courses": [
+        "04"
+      ],
+      "url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+      "section": "Failed Deployment/ProgressDeadlineExceeded",
+      "access": "opened_and_relevant_text_read",
+      "checked": "Progress deadline reports condition; no automatic rollback"
+    },
+    {
+      "date": "2026-11-12",
+      "courses": [
+        "04"
+      ],
+      "url": "https://kubernetes.io/docs/tasks/manage-kubernetes-objects/declarative-config/",
+      "section": "Merge patch calculation; primitive/map field tables",
+      "access": "opened_and_relevant_text_read",
+      "checked": "Apply removal depends on last-applied; explicit null removal avoids hidden nodeSelector retained by apply"
+    },
+    {
+      "date": "2026-11-12",
+      "courses": [
+        "04",
+        "08"
+      ],
+      "url": "https://kubernetes.io/docs/tasks/configure-pod-container/security-context/",
+      "section": "Security Context settings",
+      "access": "opened_and_relevant_text_read",
+      "checked": "readOnlyRootFilesystem and privilege escalation boundaries; actual admission/runtime not tested"
+    },
+    {
+      "date": "2026-11-12",
+      "courses": [
+        "05"
+      ],
+      "url": "https://docs.aws.amazon.com/ebs/latest/userguide/ebs-volumes.html",
+      "section": "Amazon EBS volumes",
+      "access": "opened_and_relevant_text_read",
+      "checked": "Block interface; persistence independent of EC2 running life; AZ/attachment constraints"
+    },
+    {
+      "date": "2026-11-12",
+      "courses": [
+        "05"
+      ],
+      "url": "https://docs.aws.amazon.com/efs/latest/ug/whatisefs.html",
+      "section": "What is Amazon EFS?",
+      "access": "opened_and_relevant_text_read",
+      "checked": "NFSv4 file service; this is not universal NAS speed comparison"
+    },
+    {
+      "date": "2026-11-12",
+      "courses": [
+        "05"
+      ],
+      "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html",
+      "section": "What is Amazon S3?; How Amazon S3 works",
+      "access": "opened_and_relevant_text_read",
+      "checked": "Object storage distinction; no live account/permission test inferred"
+    },
+    {
+      "date": "2026-11-12",
+      "courses": [
+        "05"
+      ],
+      "url": "https://nodejs.org/docs/latest-v24.x/api/dns.html",
+      "section": "Implementation considerations: dns.lookup versus dns.resolve",
+      "access": "opened_and_relevant_text_read",
+      "checked": "OS resolver may use hosts/config; lookup localhost is not proof of network DNS query"
+    },
+    {
+      "date": "2026-11-12",
+      "courses": [
+        "06"
+      ],
+      "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-145.pdf",
+      "section": "2. Definition, printedpp2–3 (PDFpages6–7)",
+      "access": "opened_and_relevant_text_read",
+      "checked": "Network access, pooling, elasticity, metering; service/deployment taxonomy not security certification"
+    },
+    {
+      "date": "2026-11-12",
+      "courses": [
+        "06",
+        "08"
+      ],
+      "url": "https://aws.amazon.com/compliance/shared-responsibility-model/",
+      "section": "Customer responsibility; EC2 vs abstracted services",
+      "access": "opened_and_relevant_text_read",
+      "checked": "Guest OS responsibility differs by service; data/IAM/customer controls remain"
+    },
+    {
+      "date": "2026-11-12",
+      "courses": [
+        "07"
+      ],
+      "url": "https://docs.aws.amazon.com/lambda/latest/dg/invocation-async-error-handling.html",
+      "section": "How Lambda handles errors/retries with asynchronous invocation",
+      "access": "opened_and_relevant_text_read",
+      "checked": "Duplicate events possible even without function error; invocation-mode specific"
+    },
+    {
+      "date": "2026-11-12",
+      "courses": [
+        "07"
+      ],
+      "url": "https://docs.python.org/3.14/library/sqlite3.html",
+      "section": "Connection.backup; transaction control",
+      "access": "opened_and_relevant_text_read",
+      "checked": "Consistent backup API to another connection; actual local evidence separate"
+    },
+    {
+      "date": "2026-11-12",
+      "courses": [
+        "07"
+      ],
+      "url": "https://www.sqlite.org/lang_transaction.html",
+      "section": "2.2 DEFERRED, IMMEDIATE, EXCLUSIVE",
+      "access": "opened_and_relevant_text_read",
+      "checked": "BEGIN IMMEDIATE begins write transaction; BUSY possible with another writer"
+    },
+    {
+      "date": "2026-11-12",
+      "courses": [
+        "07"
+      ],
+      "url": "https://developer.hashicorp.com/terraform/language/state",
+      "section": "State purpose; remote object bindings",
+      "access": "opened_and_relevant_text_read",
+      "checked": "State mapping is not the resource/data itself"
+    },
+    {
+      "date": "2026-11-12",
+      "courses": [
+        "07"
+      ],
+      "url": "https://developer.hashicorp.com/terraform/cli/commands/plan",
+      "section": "-out=FILENAME and saved plan sensitivity",
+      "access": "opened_and_relevant_text_read",
+      "checked": "Saved plan drives apply; cleartext sensitive values may remain in plan artifact"
+    },
+    {
+      "date": "2026-11-12",
+      "courses": [
+        "07"
+      ],
+      "url": "https://developer.hashicorp.com/terraform/language/resources/terraform-data",
+      "section": "Arguments: input/triggers_replace",
+      "access": "opened_and_relevant_text_read",
+      "checked": "Input stored in state; triggers_replace change causes replacement; code contains no provider/provisioner"
+    },
+    {
+      "date": "2026-11-12",
+      "courses": [
+        "08"
+      ],
+      "url": "https://sre.google/sre-book/monitoring-distributed-systems/",
+      "section": "Four Golden Signals; tail latency",
+      "access": "opened_and_relevant_text_read",
+      "checked": "Success/error latency should be separated, errors and saturation count; small run not production SLO"
+    },
+    {
+      "date": "2026-11-12",
+      "courses": [
+        "05",
+        "08"
+      ],
+      "url": "https://nodejs.org/docs/latest-v24.x/api/http.html",
+      "section": "server.close and server.closeAllConnections",
+      "access": "opened_and_relevant_text_read",
+      "checked": "Lifecycle functions exist for bounded local listeners; live production service not certified"
+    }
+  ],
+  "replayedTests": [
+    {
+      "course": "04:CLOUD-01",
+      "command": "node.EXE snapshot.mjs ",
+      "extractedCodeSha256": "9112fe30ac0b41a97f4df91c894ae596f33bda25e2286f95787c91d7908bfa3f",
+      "exitCode": 0,
+      "stderr": "",
+      "source": "Exact fenced source extracted in this independent review; no code edits",
+      "stdout": "PASS: disk/settings restored; external report unchanged; clone dependency checked\n"
+    },
+    {
+      "course": "04:CLOUD-02",
+      "command": "node.EXE trace.mjs ",
+      "extractedCodeSha256": "5ee137703873600eb5b26a29cfb4082618e8f598b803a3f3df83f30a0226c43c",
+      "exitCode": 0,
+      "stderr": "",
+      "source": "Exact fenced source extracted in this independent review; no code edits",
+      "stdout": "PASS: address, offset and both permission boundaries\nPASS: converging and non-converging pre-copy fixtures\n"
+    },
+    {
+      "course": "04:CLOUD-05",
+      "command": "node.EXE contracts.mjs ",
+      "extractedCodeSha256": "392b0ba9a7011e0cc4180e089187c52a21e81c35ce051a9bab4b27f7dc4561aa",
+      "exitCode": 0,
+      "stderr": "",
+      "source": "Exact fenced source extracted in this independent review; no code edits",
+      "stdout": "PASS: distinct request boundaries\nPASS: update, denied write, delete, client recreation, fresh restore model\n"
+    },
+    {
+      "course": "04:CLOUD-05",
+      "command": "node.EXE loopback.mjs ",
+      "extractedCodeSha256": "58114cc79993b53f8be0fb7029055c40f8be1e3e1c7b38a028be6ae3e72dd484",
+      "exitCode": 0,
+      "stderr": "",
+      "source": "Exact fenced source extracted in this independent review; no code edits",
+      "stdout": "{\"addresses\":[{\"address\":\"::1\",\"family\":6},{\"address\":\"127.0.0.1\",\"family\":4}],\"result\":\"PASS: local HTTP 200/404\"}\n"
+    },
+    {
+      "course": "04:CLOUD-06",
+      "command": "node.EXE cost.mjs ",
+      "extractedCodeSha256": "bd722bbdc1054a17193cfb61fb438f1ae4bc202f7f367c42a05898d764b2d0b8",
+      "exitCode": 0,
+      "stderr": "",
+      "source": "Exact fenced source extracted in this independent review; no code edits",
+      "stdout": "PASS: unit costs, transfer sensitivity and labor threshold\n"
+    },
+    {
+      "course": "04:CLOUD-07",
+      "command": "python.exe event_lab.py sqlite-run",
+      "extractedCodeSha256": "e9bd662933bf41e7975e8c68a1b963c8f38af954131ef3385a1d72ce503c08eb",
+      "exitCode": 0,
+      "stderr": "",
+      "source": "Exact fenced source extracted in this independent review; no code edits",
+      "stdout": "PASS: separate-process retry, rollback, durable commit, conflict, FK and fresh backup content\nLab data retained at: TEMP\\sqlite-run\n"
+    },
+    {
+      "course": "04:CLOUD-08",
+      "command": "node.EXE dossier.mjs http-run",
+      "extractedCodeSha256": "6ec92ebf4823ad678467cc3e6337865733989abc823a01eb953e673b9ef85158",
+      "exitCode": 0,
+      "stderr": "",
+      "source": "Exact fenced source extracted in this independent review; no code edits",
+      "stdoutSummary": {
+        "result": "PASS: scoped security/load/fresh restore fixture",
+        "peakActive": 4,
+        "rejected": 28,
+        "lostConfirmedIds": [
+          3
+        ],
+        "recoveryMs": 79.95680000000004
+      },
+      "profiles": {
+        "baseline": {
+          "concurrency": 2,
+          "count": 40,
+          "errors": 0,
+          "elapsedSeconds": 0.5486701,
+          "completedRps": 72.90355351968331,
+          "successRps": 72.90355351968331,
+          "successP50ms": 30.245499999999993,
+          "successP95ms": 32.58299999999997,
+          "successP99ms": 35.510399999999976
+        },
+        "stressed": {
+          "concurrency": 10,
+          "count": 40,
+          "errors": 28,
+          "elapsedSeconds": 0.05825739999999996,
+          "completedRps": 686.6080532258568,
+          "successRps": 205.98241596775702,
+          "successP50ms": 18.390600000000063,
+          "successP95ms": 27.538299999999936,
+          "successP99ms": 27.538299999999936
+        },
+        "earlyTransport": {
+          "concurrency": 1,
+          "count": 1,
+          "errors": 1,
+          "elapsedSeconds": 0.011252299999999991,
+          "completedRps": 88.87071976395944,
+          "successRps": 0,
+          "successP50ms": null,
+          "successP95ms": null,
+          "successP99ms": null
+        }
+      },
+      "attemptEvidence": {
+        "baseline": 40,
+        "stressed": 40,
+        "earlyTransport": [
+          {
+            "attemptId": 0,
+            "status": 0,
+            "ms": 11.145099999999957,
+            "errorKind": "TypeError"
+          }
+        ]
+      }
+    }
+  ],
+  "findings": [
+    {
+      "id": "R-PENDING-REMOVAL",
+      "severity": "medium",
+      "path": "full-stack/virtual-systems-services/04-orchestration-kubernetes/05-namespace-fault-rollout-lab.md",
+      "line": 187,
+      "issue": "Baseline apply alone can leave imperatively added selector",
+      "closure": "Explicit null merge-patch removes nodeSelector; scoped helper and rollout recheck",
+      "status": "closed_verified_in_current_text"
+    },
+    {
+      "id": "R-RESERVATION-KEY",
+      "severity": "medium",
+      "path": "full-stack/virtual-systems-services/07-cloud-practice/05-durable-event-iac-lab.md",
+      "line": 222,
+      "issue": "Retry key/payload scope must distinguish operation identity and conflicting book",
+      "closure": "Unsolved task specifies composite tenant/user/request key, book payload conflict and transactional capacity",
+      "status": "closed_verified_in_current_text"
+    },
+    {
+      "id": "R-REAL-ERROR-TIMING",
+      "severity": "medium",
+      "path": "full-stack/virtual-systems-services/08-security-performance-review/05-security-load-recovery-dossier.md",
+      "line": 118,
+      "issue": "Timeout configuration was not evidence of elapsed failure latency",
+      "closure": "Every failed attempt records actual performance.now difference and safe kind; closed-listener test measured early refusal",
+      "status": "closed_verified_in_current_text"
+    },
+    {
+      "id": "R-HANDLER-TYPE",
+      "severity": "medium",
+      "path": "full-stack/virtual-systems-services/07-cloud-practice/03-serverless.md",
+      "line": 50,
+      "issue": "Non-string name could throw before meaningful response",
+      "closure": "String guard, trim/80limit; independently locally invoked invalid/non-string events and bounded Mongolian name",
+      "status": "closed_verified_in_current_text"
+    },
+    {
+      "id": "R-SCOPED-READINESS",
+      "severity": "medium",
+      "path": "full-stack/virtual-systems-services/04-orchestration-kubernetes/05-namespace-fault-rollout-lab.md",
+      "line": 185,
+      "issue": "Bare kubectl exec could use current unintended context/namespace",
+      "closure": "Both readiness create/unlink commands now use Invoke-Cloud04Kube",
+      "status": "closed_verified_in_current_text"
+    },
+    {
+      "id": "R-VIRT-ABSOLUTES",
+      "severity": "medium",
+      "path": "full-stack/virtual-systems-services/01-virtualization-basics/03-virtualization-types.md",
+      "line": 37,
+      "issue": "Old any-OS/fixedspeed/full-kernel-change bullets contradicted qualified explanation",
+      "closure": "Full/hardware compatibility bounded; PV kernel vs device driver; fixed speed ranks removed",
+      "status": "closed_verified_in_current_text"
+    },
+    {
+      "id": "R-DNS-LOOKUP",
+      "severity": "low",
+      "path": "full-stack/virtual-systems-services/05-network-storage-virt/05-network-storage-contract-lab.md",
+      "line": 52,
+      "issue": "lookup localhost was described as DNS query proof",
+      "closure": "Prose now says OS resolver observation; DNS query not proven; official NodeDNS source added",
+      "status": "closed_verified_in_current_text"
+    },
+    {
+      "id": "R-DAS-SHARE",
+      "severity": "low",
+      "path": "full-stack/virtual-systems-services/05-network-storage-virt/04-san-nas.md",
+      "line": 38,
+      "issue": "DAS caption still said sharing impossible despite host OS/app export boundary",
+      "closure": "Caption now distinguishes local direct attachment and separate network file-service layer",
+      "status": "closed_verified_in_current_text"
+    }
+  ],
+  "limitations": [
+    "No live VM/snapshot/clone/RAM capture/CPU counter/IOMMU/migration executed",
+    "No Kubernetes cluster/admission/Pod/probe/Service/rollout/RBAC/PVC runtime executed; offline assembly and syntax only",
+    "No Terraform CLI init/validate/plan/apply/state/cleanup or provider/backend runtime executed",
+    "No cloud account/IAM/queue/billing/secret rotation/image scan/NAS/SAN benchmark executed",
+    "Sources sampled key mechanisms/corrections; no claim every cited URL or entire vendor manual was fully audited",
+    "Twenty originals reviewed by full diffs and adjacent context, not complete re-audit of all unchanged content",
+    "Local SQLite/HTTP/in-memory fixtures cannot establish production durability/isolation/concurrency/SLO or learner independent/retained mastery",
+    "All temporary execution files were in system temp and cleaned; only review.md/json artifacts written in vault"
+  ],
+  "fixtureEnvironment": {
+    "node": "v24.13.1",
+    "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+    "temporaryDirectories": "fresh system temporary directory, cleaned by TemporaryDirectory context manager",
+    "externalMutation": "none; only bounded loopback clients/listeners and disposable SQLite/JSON files"
+  },
+  "powerShellStatic": {
+    "kind": "AST parse only; no fenced commands executed",
+    "blocks": 11,
+    "errorCount": 0.0,
+    "details": [
+      {
+        "course": "04:CLOUD-01",
+        "block": 1,
+        "errorCount": 0,
+        "errors": []
+      },
+      {
+        "course": "04:CLOUD-04",
+        "block": 1,
+        "errorCount": 0,
+        "errors": []
+      },
+      {
+        "course": "04:CLOUD-04",
+        "block": 2,
+        "errorCount": 0,
+        "errors": []
+      },
+      {
+        "course": "04:CLOUD-04",
+        "block": 3,
+        "errorCount": 0,
+        "errors": []
+      },
+      {
+        "course": "04:CLOUD-04",
+        "block": 4,
+        "errorCount": 0,
+        "errors": []
+      },
+      {
+        "course": "04:CLOUD-04",
+        "block": 5,
+        "errorCount": 0,
+        "errors": []
+      },
+      {
+        "course": "04:CLOUD-04",
+        "block": 6,
+        "errorCount": 0,
+        "errors": []
+      },
+      {
+        "course": "04:CLOUD-04",
+        "block": 7,
+        "errorCount": 0,
+        "errors": []
+      },
+      {
+        "course": "04:CLOUD-04",
+        "block": 8,
+        "errorCount": 0,
+        "errors": []
+      },
+      {
+        "course": "04:CLOUD-04",
+        "block": 9,
+        "errorCount": 0,
+        "errors": []
+      },
+      {
+        "course": "04:CLOUD-07",
+        "block": 1,
+        "errorCount": 0,
+        "errors": []
+      }
+    ]
+  },
+  "additionalChecks": [
+    {
+      "kind": "offline kubectl kustomize; no context/server called",
+      "exitCode": 0,
+      "stderr": "",
+      "kinds": [
+        "ServiceAccount",
+        "ConfigMap",
+        "Service",
+        "Deployment"
+      ],
+      "manifestSha256": "85c62bfcfa9800b263823e68c55d382a53b8c1fea7ab0e58da6a6f4b898d4954",
+      "embeddedNode": {
+        "kind": "node --check only",
+        "exitCode": 0,
+        "stderr": ""
+      }
+    },
+    {
+      "kind": "original conceptual Lambda handler local invocation only; no deployment",
+      "exitCode": 0,
+      "stdout": "PASS: original conceptual handler rejects non-string name safely; trims bounded string\n",
+      "stderr": "",
+      "handlerCodeSha256": "5276313774f8ff71464fb4689a81d40417893658267b6796e1007a5d685ccea8"
+    }
+  ],
+  "reviewCompletedAtUtc": "2026-11-12T05:31:03.671579+00:00",
+  "newLessons": [
+    {
+      "key": "04:CLOUD-01",
+      "path": "full-stack/virtual-systems-services/01-virtualization-basics/05-isolated-snapshot-lab.md",
+      "sha256": "6f0303f1f4fee87e6c7437793736863e0f8f020bbc9eab82cd6a9b112ea2383e",
+      "fullRead": true,
+      "concreteObject": "notes.txt draft→published→restore; host report separate",
+      "mechanismAndTerms": "Snapshot disk/settings/RAM/external boundary and full/linked clone",
+      "workedGuidedUnsolved": "Worked immutable state model; guided isolated VM; unsolved S1/S2/S3 external receipt",
+      "cleanupAndProofLimits": "UUID/path/off/network/share guard; no parent disk deletion; VM runtime pending",
+      "verdict": "accepted_for_authored_material_with_explicit_runtime_limits"
+    },
+    {
+      "key": "04:CLOUD-02",
+      "path": "full-stack/virtual-systems-services/02-cpu-memory-io/05-page-device-migration-lab.md",
+      "sha256": "d6c1ce8201a763b8c502167179aa42654007b9ef23490ea9962fdf06c25a5b1f",
+      "fullRead": true,
+      "concreteObject": "16913 address→page4/offset529→GPA37393/HPA123409",
+      "mechanismAndTerms": "Both permission levels; VM exit vs normal CPU; virtio completion; dirty/copy convergence",
+      "workedGuidedUnsolved": "Worked address/rate assertions; guided completion-loss trace; unsolved page boundary and6round case",
+      "cleanupAndProofLimits": "Pure numeric model; actual CPU/IOMMU/migration not measured",
+      "verdict": "accepted_for_authored_material_with_explicit_runtime_limits"
+    },
+    {
+      "key": "04:CLOUD-04",
+      "path": "full-stack/virtual-systems-services/04-orchestration-kubernetes/05-namespace-fault-rollout-lab.md",
+      "sha256": "35fa16f055ac3d0e1ddb89691c70a129e7842df53aa465f4c7c5e10d8197e6a4",
+      "fullRead": true,
+      "concreteObject": "two HTTP Pods and ready traffic via Service",
+      "mechanismAndTerms": "ConfigMap/nonroot/resources/probes/EndpointSlice/rollout rollback",
+      "workedGuidedUnsolved": "Worked YAML and bad-image/undo; guided readiness/selector/OOM; unsolved dual Pending+selector fault",
+      "cleanupAndProofLimits": "Verified disposable context and GUID namespace helper; PVC retention guard; no cluster runtime",
+      "verdict": "accepted_for_authored_material_with_explicit_runtime_limits"
+    },
+    {
+      "key": "04:CLOUD-05",
+      "path": "full-stack/virtual-systems-services/05-network-storage-virt/05-network-storage-contract-lab.md",
+      "sha256": "c953cc483b275b232c3d0d1a8e6d4f094e12a165d6a5400035e80edda12edbde",
+      "fullRead": true,
+      "concreteObject": "catalog request→DNS/route/NAT/filter/listener/TLS; ABCDEF byte/file/object values",
+      "mechanismAndTerms": "Failure evidence bounds; storage update/delete/client-recreate/backup contracts",
+      "workedGuidedUnsolved": "Worked synthetic path and storage fixtures; actual local HTTP200/404; unsolved stale version/workload",
+      "cleanupAndProofLimits": "Loopback ephemeral port/finally close; no network config or NAS/SAN benchmark claims",
+      "verdict": "accepted_for_authored_material_with_explicit_runtime_limits"
+    },
+    {
+      "key": "04:CLOUD-06",
+      "path": "full-stack/virtual-systems-services/06-cloud-models/05-responsibility-cost-lab.md",
+      "sha256": "98fa3ac70ddeac21ba79661add5f831a1da7dbd9335ff116f51bbda320690f69",
+      "fullRead": true,
+      "concreteObject": "2million requests/100GB/2instances workload",
+      "mechanismAndTerms": "Service-specific responsibility, denominators, common cost and wage threshold",
+      "workedGuidedUnsolved": "Worked132.80vs146.30 with24USD/h threshold; guided memo; unsolved changed instance-hours+recovery gate",
+      "cleanupAndProofLimits": "All rates explicitly synthetic; no live cost/security/restore certification",
+      "verdict": "accepted_for_authored_material_with_explicit_runtime_limits"
+    },
+    {
+      "key": "04:CLOUD-07",
+      "path": "full-stack/virtual-systems-services/07-cloud-practice/05-durable-event-iac-lab.md",
+      "sha256": "1dcb8de0a2da62e9e73de3520f48eec5c1c00ba47e7a0edfa945318fad6d31b8",
+      "fullRead": true,
+      "concreteObject": "credit42 commit then lost acknowledgement",
+      "mechanismAndTerms": "Durable transaction/idempotency payload conflict; config/state/remote boundary",
+      "workedGuidedUnsolved": "Worked separate-process SQLite/backup; guided FK and backup-point task; unsolved tenant/user/request reservation+IaC mismatch",
+      "cleanupAndProofLimits": "New nonexistent run dir; parameterized SQL; local-only terraform_data/reviewed plan/destroy; Terraform live pending",
+      "verdict": "accepted_for_authored_material_with_explicit_runtime_limits"
+    },
+    {
+      "key": "04:CLOUD-08",
+      "path": "full-stack/virtual-systems-services/08-security-performance-review/05-security-load-recovery-dossier.md",
+      "sha256": "ec56a1b58c0c61deeb68f21a2d14a748d69d329d6dcf9f87acf346847b3af59a",
+      "fullRead": true,
+      "concreteObject": "reader/editor notes service, overload503 and corrupt own file",
+      "mechanismAndTerms": "Request permission before effect; actual elapsed attempt timing; success/error load; fresh restore acceptance",
+      "workedGuidedUnsolved": "Worked deny/load/restore/lost confirmed id3; guided code trace; unsolved mixed writers/wrong backup/incident",
+      "cleanupAndProofLimits": "Fresh dir/loopback/random capability/no token logs/finally close; GET-only/file/production identity limits explicit",
+      "verdict": "accepted_for_authored_material_with_explicit_runtime_limits"
+    }
+  ],
+  "originalDiffs": [
+    {
+      "path": "full-stack/virtual-systems-services/01-virtualization-basics/01-vm-and-hypervisor.md",
+      "backupPath": ".obsidian/library-audit/content-first-2026-11-11/before/full-stack/virtual-systems-services/01-virtualization-basics/01-vm-and-hypervisor.md",
+      "beforeSha256": "b7587be7efb93055b8d3b62aa56e723dec2c359501dddfddb893cad25d2507c3",
+      "afterSha256": "d23ac66b3f9650204fb04f4690b976058e1f6b43758af5b3794d7d13dee0cfba",
+      "diffReviewedFresh": true,
+      "changed": true,
+      "reviewScope": "All unified diff hunks plus their visible surrounding context; not a full re-audit of every unchanged paragraph",
+      "assessment": "Changes align original explanations, next-lesson navigation and mastery claims with finite lab requirements",
+      "repairReasons": [
+        "Remove absolute isolation/security guarantees",
+        "Remove unsafe sandbox guarantee",
+        "Align isolation summary",
+        "Add fresh source and finite lab bridge"
+      ]
+    },
+    {
+      "path": "full-stack/virtual-systems-services/01-virtualization-basics/03-virtualization-types.md",
+      "backupPath": ".obsidian/library-audit/content-first-2026-11-11/before/full-stack/virtual-systems-services/01-virtualization-basics/03-virtualization-types.md",
+      "beforeSha256": "78c455c9b246430b0834493dbfb73f72fb1d0e47b424b75168f472452e96ca22",
+      "afterSha256": "cd716afb3721476289be671ee1069d197b96572c749d536df0893d8eaebdfe1f",
+      "diffReviewedFresh": true,
+      "changed": true,
+      "reviewScope": "All unified diff hunks plus their visible surrounding context; not a full re-audit of every unchanged paragraph",
+      "assessment": "Changes align original explanations, next-lesson navigation and mastery claims with finite lab requirements",
+      "repairReasons": [
+        "Qualify guest compatibility",
+        "Separate full interface from historical implementation",
+        "Remove full=obsolete implication",
+        "Qualify PV speed",
+        "Repair contradictory summary",
+        "Align PV summary",
+        "Fresh mechanism source bridge",
+        "Align remaining full/PV/hardware body diagrams and compatibility/performance bullets"
+      ]
+    },
+    {
+      "path": "full-stack/virtual-systems-services/02-cpu-memory-io/04-live-migration.md",
+      "backupPath": ".obsidian/library-audit/content-first-2026-11-11/before/full-stack/virtual-systems-services/02-cpu-memory-io/04-live-migration.md",
+      "beforeSha256": "50c920b7d530c100955762eb9044616a5994f9d667c7f640687d976be5c57471",
+      "afterSha256": "60df349f00565cae58ee108d28af882adc84da3427bed6cac78ab50d38fb8312",
+      "diffReviewedFresh": true,
+      "changed": true,
+      "reviewScope": "All unified diff hunks plus their visible surrounding context; not a full re-audit of every unchanged paragraph",
+      "assessment": "Changes align original explanations, next-lesson navigation and mastery claims with finite lab requirements",
+      "repairReasons": [
+        "Remove zero-downtime diagram contradiction",
+        "Explain actual state handoff",
+        "Guard migration cleanup",
+        "Replace unobserved completion/mastery with required assessment navigation"
+      ]
+    },
+    {
+      "path": "full-stack/virtual-systems-services/05-network-storage-virt/04-san-nas.md",
+      "backupPath": ".obsidian/library-audit/content-first-2026-11-11/before/full-stack/virtual-systems-services/05-network-storage-virt/04-san-nas.md",
+      "beforeSha256": "3928b4c46d9530ad9cb7be3946b498b588c21a30df8d7a0d27b9af0fe74878de",
+      "afterSha256": "eaec194fc2c93d497c279f239c83ed228bf72bdaadd2f13761ccc130f0a6f06e",
+      "diffReviewedFresh": true,
+      "changed": true,
+      "reviewScope": "All unified diff hunks plus their visible surrounding context; not a full re-audit of every unchanged paragraph",
+      "assessment": "Changes align original explanations, next-lesson navigation and mastery claims with finite lab requirements",
+      "repairReasons": [
+        "Qualify DAS sharing",
+        "Remove universal NAS speed ranking",
+        "Remove universal SAN speed ranking",
+        "Remove comparative universal claim",
+        "Align comparison table",
+        "Align memory cue",
+        "Remove infinite scaling claim",
+        "Align summary",
+        "Repair assessment",
+        "Replace unobserved completion/mastery with required assessment navigation",
+        "Align direct-attachment example with host-provided sharing boundary"
+      ]
+    },
+    {
+      "path": "full-stack/virtual-systems-services/06-cloud-models/01-what-is-cloud.md",
+      "backupPath": ".obsidian/library-audit/content-first-2026-11-11/before/full-stack/virtual-systems-services/06-cloud-models/01-what-is-cloud.md",
+      "beforeSha256": "90bea56263b09ec1a31be9b4ba627e0c55d4b5f0a9a2cf584f11ee5b2257dcd0",
+      "afterSha256": "9aca9e3c3d2b23c0cb97c2e55337adeb76fa961fe293a66482a87c4b47c1eb93",
+      "diffReviewedFresh": true,
+      "changed": true,
+      "reviewScope": "All unified diff hunks plus their visible surrounding context; not a full re-audit of every unchanged paragraph",
+      "assessment": "Changes align original explanations, next-lesson navigation and mastery claims with finite lab requirements",
+      "repairReasons": [
+        "Align NIST scope",
+        "Repair broad network access",
+        "Align repeated summaries",
+        "Align cloud definition summary",
+        "Separate measurement from billing",
+        "Align measured service shorthand",
+        "Qualify self-service",
+        "Fresh NIST/responsibility and finite worked case"
+      ]
+    },
+    {
+      "path": "full-stack/virtual-systems-services/06-cloud-models/03-deployment-models.md",
+      "backupPath": ".obsidian/library-audit/content-first-2026-11-11/before/full-stack/virtual-systems-services/06-cloud-models/03-deployment-models.md",
+      "beforeSha256": "4c178276bde20d6e6d3d33423d88d91b97abcc79fc519e7397e9ed17cb06f516",
+      "afterSha256": "64337f2d818ace3d2c537fc8a4ddf6d677fc65b0ea6fff934869f076513ab922",
+      "diffReviewedFresh": true,
+      "changed": true,
+      "reviewScope": "All unified diff hunks plus their visible surrounding context; not a full re-audit of every unchanged paragraph",
+      "assessment": "Changes align original explanations, next-lesson navigation and mastery claims with finite lab requirements",
+      "repairReasons": [
+        "Remove infinite public capacity",
+        "Clarify service-specific responsibility",
+        "Remove complete-control shorthand",
+        "Remove automatic private security/compliance",
+        "Correct hybrid general scope",
+        "Align hybrid summary",
+        "Fresh NIST/responsibility and finite worked case"
+      ]
+    },
+    {
+      "path": "full-stack/virtual-systems-services/06-cloud-models/02-service-models.md",
+      "backupPath": ".obsidian/library-audit/content-first-2026-11-11/before/full-stack/virtual-systems-services/06-cloud-models/02-service-models.md",
+      "beforeSha256": "59d0f3735acf9c6a533e4adac7b260f653465f8418904ac75cce8f4e0fe9219f",
+      "afterSha256": "af391a2946b3edc7b8d2806f4c47732ec85ffdc911dd9d70872c18033a888d5b",
+      "diffReviewedFresh": true,
+      "changed": true,
+      "reviewScope": "All unified diff hunks plus their visible surrounding context; not a full re-audit of every unchanged paragraph",
+      "assessment": "Changes align original explanations, next-lesson navigation and mastery claims with finite lab requirements",
+      "repairReasons": [
+        "Fresh NIST/responsibility and finite worked case",
+        "Clarify matrix abstraction"
+      ]
+    },
+    {
+      "path": "full-stack/virtual-systems-services/07-cloud-practice/03-serverless.md",
+      "backupPath": ".obsidian/library-audit/content-first-2026-11-11/before/full-stack/virtual-systems-services/07-cloud-practice/03-serverless.md",
+      "beforeSha256": "0da73bc4c2fbda616f5652a9e85c6902ee5a24996ff8b0b0a1b05e2800903513",
+      "afterSha256": "ee5f0465cfa742725175877c008b559999d3e31223385c67cf8383925e981e17",
+      "diffReviewedFresh": true,
+      "changed": true,
+      "reviewScope": "All unified diff hunks plus their visible surrounding context; not a full re-audit of every unchanged paragraph",
+      "assessment": "Changes align original explanations, next-lesson navigation and mastery claims with finite lab requirements",
+      "repairReasons": [
+        "Label hello handler boundary",
+        "Bridge conceptual hello to durable practice"
+      ]
+    },
+    {
+      "path": "full-stack/virtual-systems-services/01-virtualization-basics/04-vm-lifecycle.md",
+      "backupPath": ".obsidian/library-audit/content-first-2026-11-11/before/full-stack/virtual-systems-services/01-virtualization-basics/04-vm-lifecycle.md",
+      "beforeSha256": "83add935567ba672f4d38c1ac7f39e1a3333ce392c1da298050627145e3eeb0d",
+      "afterSha256": "aca6ff905b013fe2e5a130b67a118c6d7a236f3080f8a3271d4ecd5c778139b9",
+      "diffReviewedFresh": true,
+      "changed": true,
+      "reviewScope": "All unified diff hunks plus their visible surrounding context; not a full re-audit of every unchanged paragraph",
+      "assessment": "Changes align original explanations, next-lesson navigation and mastery claims with finite lab requirements",
+      "repairReasons": [
+        "Replace unobserved completion/mastery with required assessment navigation"
+      ]
+    },
+    {
+      "path": "full-stack/virtual-systems-services/01-virtualization-basics/README.md",
+      "backupPath": ".obsidian/library-audit/content-first-2026-11-11/before/full-stack/virtual-systems-services/01-virtualization-basics/README.md",
+      "beforeSha256": "9a1d655cff8eda143a450b3e75125cadb1f397cbe60a8e124a2b3878b10def9c",
+      "afterSha256": "2b5dedad7cbc401c2d9ed1d4979fe01e0ef882cbadf8c7cfe421594e892ab595",
+      "diffReviewedFresh": true,
+      "changed": true,
+      "reviewScope": "All unified diff hunks plus their visible surrounding context; not a full re-audit of every unchanged paragraph",
+      "assessment": "Changes align original explanations, next-lesson navigation and mastery claims with finite lab requirements",
+      "repairReasons": [
+        "Add full required lesson and content-first evidence outcomes"
+      ]
+    },
+    {
+      "path": "full-stack/virtual-systems-services/02-cpu-memory-io/README.md",
+      "backupPath": ".obsidian/library-audit/content-first-2026-11-11/before/full-stack/virtual-systems-services/02-cpu-memory-io/README.md",
+      "beforeSha256": "deffc922f4dbef0032ccb631dae2ed4dcc10aa047e25fa2afb406b2800866394",
+      "afterSha256": "eefea53bc165348db12127af54a85834abf92a52e8093675926b3eab356c9291",
+      "diffReviewedFresh": true,
+      "changed": true,
+      "reviewScope": "All unified diff hunks plus their visible surrounding context; not a full re-audit of every unchanged paragraph",
+      "assessment": "Changes align original explanations, next-lesson navigation and mastery claims with finite lab requirements",
+      "repairReasons": [
+        "Add full required lesson and content-first evidence outcomes"
+      ]
+    },
+    {
+      "path": "full-stack/virtual-systems-services/04-orchestration-kubernetes/04-scaling-config.md",
+      "backupPath": ".obsidian/library-audit/content-first-2026-11-11/before/full-stack/virtual-systems-services/04-orchestration-kubernetes/04-scaling-config.md",
+      "beforeSha256": "5d51466a7f72edb2865c1f9f0da3f26caf293a307c9206d94a17ae098bd7868e",
+      "afterSha256": "0105265ef5d93c5895aeefa4eee83623838fed79997c8cd8a8946007772b4b69",
+      "diffReviewedFresh": true,
+      "changed": true,
+      "reviewScope": "All unified diff hunks plus their visible surrounding context; not a full re-audit of every unchanged paragraph",
+      "assessment": "Changes align original explanations, next-lesson navigation and mastery claims with finite lab requirements",
+      "repairReasons": [
+        "Replace unobserved completion/mastery with required assessment navigation"
+      ]
+    },
+    {
+      "path": "full-stack/virtual-systems-services/04-orchestration-kubernetes/README.md",
+      "backupPath": ".obsidian/library-audit/content-first-2026-11-11/before/full-stack/virtual-systems-services/04-orchestration-kubernetes/README.md",
+      "beforeSha256": "700e5c00190925f5ad0cd6d1f93fe3b0d22e3a17d663e3b2bbe85ee727bfae3d",
+      "afterSha256": "e754007c29e5581b5db0237aa9be0eb27b666e2959648a834b7d21f09263d6e6",
+      "diffReviewedFresh": true,
+      "changed": true,
+      "reviewScope": "All unified diff hunks plus their visible surrounding context; not a full re-audit of every unchanged paragraph",
+      "assessment": "Changes align original explanations, next-lesson navigation and mastery claims with finite lab requirements",
+      "repairReasons": [
+        "Add full required lesson and content-first evidence outcomes"
+      ]
+    },
+    {
+      "path": "full-stack/virtual-systems-services/05-network-storage-virt/README.md",
+      "backupPath": ".obsidian/library-audit/content-first-2026-11-11/before/full-stack/virtual-systems-services/05-network-storage-virt/README.md",
+      "beforeSha256": "4b39698644fb2c1b916e611554a3b993d59f18e5f314aeadcc6b194c071328cd",
+      "afterSha256": "bd4e0dbf7c13607f2e7ebb13dbedab95ee150c6c5ecb25cc3e3bb406e0f892d3",
+      "diffReviewedFresh": true,
+      "changed": true,
+      "reviewScope": "All unified diff hunks plus their visible surrounding context; not a full re-audit of every unchanged paragraph",
+      "assessment": "Changes align original explanations, next-lesson navigation and mastery claims with finite lab requirements",
+      "repairReasons": [
+        "Add full required lesson and content-first evidence outcomes"
+      ]
+    },
+    {
+      "path": "full-stack/virtual-systems-services/06-cloud-models/04-cloud-economics.md",
+      "backupPath": ".obsidian/library-audit/content-first-2026-11-11/before/full-stack/virtual-systems-services/06-cloud-models/04-cloud-economics.md",
+      "beforeSha256": "3252ec091e04d2b096a8010169f911fc3591f0230377dd38a9555656e6bdb040",
+      "afterSha256": "c6d7a88011354e1bdcc1efb25d6c7f085ecd0ec8d8bacfd50540ab0bd057db2f",
+      "diffReviewedFresh": true,
+      "changed": true,
+      "reviewScope": "All unified diff hunks plus their visible surrounding context; not a full re-audit of every unchanged paragraph",
+      "assessment": "Changes align original explanations, next-lesson navigation and mastery claims with finite lab requirements",
+      "repairReasons": [
+        "Replace unobserved completion/mastery with required assessment navigation"
+      ]
+    },
+    {
+      "path": "full-stack/virtual-systems-services/06-cloud-models/README.md",
+      "backupPath": ".obsidian/library-audit/content-first-2026-11-11/before/full-stack/virtual-systems-services/06-cloud-models/README.md",
+      "beforeSha256": "f285565358c89cdfe5df4455b0e5dbf9450b49bdfc076c5102253c07d381f0e7",
+      "afterSha256": "7f23395e44826aafd8b3fd8d5da1f364fd8d21aa49d91df0a2899e85a04c7a67",
+      "diffReviewedFresh": true,
+      "changed": true,
+      "reviewScope": "All unified diff hunks plus their visible surrounding context; not a full re-audit of every unchanged paragraph",
+      "assessment": "Changes align original explanations, next-lesson navigation and mastery claims with finite lab requirements",
+      "repairReasons": [
+        "Add full required lesson and content-first evidence outcomes"
+      ]
+    },
+    {
+      "path": "full-stack/virtual-systems-services/07-cloud-practice/04-iac.md",
+      "backupPath": ".obsidian/library-audit/content-first-2026-11-11/before/full-stack/virtual-systems-services/07-cloud-practice/04-iac.md",
+      "beforeSha256": "750f8cc03020fc06aece7b07ced4d0e864b37a5de2f32d71e0098960e9a475df",
+      "afterSha256": "1b46bbd9ec7aabc11abb559e7f8c310c5984e5d121f8bbdd0454a34867bf82c7",
+      "diffReviewedFresh": true,
+      "changed": true,
+      "reviewScope": "All unified diff hunks plus their visible surrounding context; not a full re-audit of every unchanged paragraph",
+      "assessment": "Changes align original explanations, next-lesson navigation and mastery claims with finite lab requirements",
+      "repairReasons": [
+        "Replace unobserved completion/mastery with required assessment navigation"
+      ]
+    },
+    {
+      "path": "full-stack/virtual-systems-services/07-cloud-practice/README.md",
+      "backupPath": ".obsidian/library-audit/content-first-2026-11-11/before/full-stack/virtual-systems-services/07-cloud-practice/README.md",
+      "beforeSha256": "babdee28115237ddba15e83c1dd803d05fa769f8e2513d02d887f11c80c89ebc",
+      "afterSha256": "e9aaa75e39bddfd32eb8c674cf4294223499379bfda904183cb39ff7a7c75d3b",
+      "diffReviewedFresh": true,
+      "changed": true,
+      "reviewScope": "All unified diff hunks plus their visible surrounding context; not a full re-audit of every unchanged paragraph",
+      "assessment": "Changes align original explanations, next-lesson navigation and mastery claims with finite lab requirements",
+      "repairReasons": [
+        "Add full required lesson and content-first evidence outcomes"
+      ]
+    },
+    {
+      "path": "full-stack/virtual-systems-services/08-security-performance-review/04-exam-prep.md",
+      "backupPath": ".obsidian/library-audit/content-first-2026-11-11/before/full-stack/virtual-systems-services/08-security-performance-review/04-exam-prep.md",
+      "beforeSha256": "3b01397703abb7355937ddf0133c0c5a0d7612953b9ab2d765cfe8b7fef92140",
+      "afterSha256": "1be9c31dd5174e6660dc4eb3144d0734892a937ea534371558fc843e6fcb51c6",
+      "diffReviewedFresh": true,
+      "changed": true,
+      "reviewScope": "All unified diff hunks plus their visible surrounding context; not a full re-audit of every unchanged paragraph",
+      "assessment": "Changes align original explanations, next-lesson navigation and mastery claims with finite lab requirements",
+      "repairReasons": [
+        "Replace unobserved completion/mastery with required assessment navigation"
+      ]
+    },
+    {
+      "path": "full-stack/virtual-systems-services/08-security-performance-review/README.md",
+      "backupPath": ".obsidian/library-audit/content-first-2026-11-11/before/full-stack/virtual-systems-services/08-security-performance-review/README.md",
+      "beforeSha256": "3ae47f809da701da8233176537cc9456e9f24a3640050b7924861be663b3bcf5",
+      "afterSha256": "525e2560fb6aa5c02e1a45c24fc1ab6937caf55fc7c5508c77f4af53271c38f4",
+      "diffReviewedFresh": true,
+      "changed": true,
+      "reviewScope": "All unified diff hunks plus their visible surrounding context; not a full re-audit of every unchanged paragraph",
+      "assessment": "Changes align original explanations, next-lesson navigation and mastery claims with finite lab requirements",
+      "repairReasons": [
+        "Add full required lesson and content-first evidence outcomes"
+      ]
+    }
+  ],
+  "openFindings": [],
+  "scopeCounts": {
+    "newLessonsFullRead": 7,
+    "originalDiffsReviewed": 20,
+    "officialSourcePagesOpened": 23,
+    "exactSnippetReplayJobs": 7
+  },
+  "assessment": "No unresolved high/critical or material correctness finding in the bounded reviewed changes. Authored material accepted; live competencies remain pending where not executed."
+}

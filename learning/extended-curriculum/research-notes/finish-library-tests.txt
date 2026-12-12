@@ -1,0 +1,180 @@
+
+> course-library-dashboard-core@1.0.0 test
+> node --test --experimental-test-coverage --test-coverage-include=progress-core.js --test-coverage-include=dashboard-*.js --test-coverage-include=reading-*.js --test-coverage-include=reader-*.js --test-coverage-include=library-discovery.js --test-coverage-lines=80 --test-coverage-branches=80 --test-coverage-functions=80 tests/*.test.cjs
+
+✔ topic, course, status and Unicode search filters compose without changing sources (6.6592ms)
+✔ Tasks line validates dates, recurrence, title and known source paths (3.6727ms)
+✔ task append preserves canonical JSON and existing prose and fails closed on broken markers (2.1148ms)
+✔ projection is derived from canonical records, time and explicit local calendar dates (1.541ms)
+✔ empty task region accepts the first task while malformed region boundaries are rejected (1.0241ms)
+✔ titles cannot inject links, task metadata, control characters or HTML (1.3211ms)
+✔ calendar bars aggregate by calendar date without mutating sessions (0.8283ms)
+✔ task links use the catalog ID even when the original lesson heading contains Markdown syntax (916.3486ms)
+✔ today and all queries are fixed to the canonical file and keep real Tasks controls (3.5087ms)
+✔ QA queries use an escaped, exact fixture path and reject alternate scopes and modes (1.1458ms)
+✔ the current MarkdownRenderer API receives app, query, host, source path and a loaded child (200.5613ms)
+✔ parent unloading releases the embedded host and a late renderer cannot reattach it (24.9462ms)
+✔ asynchronous and synchronous failures are visible plain text without HTML execution (43.8219ms)
+✔ disposed renderers suppress later failures and invalid inputs allocate no child (18.6724ms)
+✔ the Mongolian hint waits for rendering and follows native task-list DOM updates (39.2414ms)
+✔ a native plugin alert suppresses the empty hint until its error is removed (18.7752ms)
+✔ the observer disconnects when its component unloads and late resolution starts no observer (34.694ms)
+✔ reading entry navigation writes only convenience state then opens the fixed reader note (5.5483ms)
+✔ discovery receives latest reading state, course callbacks and safe native source navigation (174.3392ms)
+✔ an existing reader tab is revealed without replacing a dashboard with unsaved drafts (0.9388ms)
+✔ duplicate note tabs reuse the last matching view so a newly loaded library is preferred (0.458ms)
+✔ each course has an exact bookmarkable entrance path and unsafe components are rejected (0.9823ms)
+✔ reading read/open failures remain visible to the caller without resetting any file (0.6278ms)
+✔ Dataview loader uses only the fixed local modules and exact canonical/QA paths (190.2979ms)
+✔ loader errors produce safe visible text, without interpreting injected HTML or writing data (30.0194ms)
+✔ an empty learner record yields an aligned calendar without invented activity (22.505ms)
+✔ recorded minutes aggregate by real day and future dates stay out of monitoring (30.7851ms)
+✔ course progress uses explicit learning states and keeps the active course first (3.2596ms)
+✔ recent sessions show newest same-day records first and return at most eight (2.9514ms)
+✔ calendar calculations cross leap days and year boundaries without timezone conversion (2.2059ms)
+✔ streak may end yesterday, while gaps and future-only sessions yield zero (2.53ms)
+✔ frozen inputs remain unchanged, empty catalogs and no active selection remain usable (2.4109ms)
+✔ invalid canonical state, catalog references and calendar dates fail through core validation (0.95ms)
+✔ library extensions give a newcomer a course entrance and a personal desk without learner writes (500.2094ms)
+✔ a broken personal reading file leaves canonical tracking available and reports the error (179.7457ms)
+✔ an older failed reading refresh cannot disable the newest successful reading interface (422.5246ms)
+✔ committing learner progress rereads personal notes changed while the save was busy (248.9601ms)
+✔ initial dashboard separates prepared material from learning and opens actual sources (191.1441ms)
+✔ filters compose and selecting another lesson changes only current selection (237.5983ms)
+✔ recording controls appear before the catalog and preserve the chosen disclosure state (325.0034ms)
+✔ a local day rollover updates due reviews and current dates while preserving drafts (147.4872ms)
+✔ catalog pages preserve every entry and filter resets page (207.7607ms)
+✔ record evidence guard, date validation and successful proof write remain atomic (272.0898ms)
+✔ recorded time does not certify learning, shows history and rejects invalid or future sessions (185.5356ms)
+✔ due review selection keeps review pending until an explicit date edit (208.2435ms)
+✔ Tasks form rejects injection and recurrence without due date, then appends only a scoped task (105.7746ms)
+✔ text and links cannot execute markup, unsafe catalog paths are rejected (80.6176ms)
+✔ QA writes only fixture and skips real catalog cache; other write paths are forbidden (152.5488ms)
+✔ read, malformed-state, missing-file and write failures are visible without silent reset (79.9831ms)
+✔ projection failure reports canonical success, source errors are visible and refresh uses latest file (175.3894ms)
+✔ empty catalog stays usable and refresh errors preserve existing file (74.3467ms)
+✔ record edits preserve concurrent untouched fields and refuse conflicting changes (121.0233ms)
+✔ an older asynchronous refresh cannot replace a newly committed record (110.1403ms)
+✔ cache repair reads canonical progress and never creates learner evidence (304.5164ms)
+✔ filtering, selecting and saving another form preserve unsaved per-lesson drafts (271.7201ms)
+✔ refresh preserves drafts with their original conflict baseline until explicit clear (203.9809ms)
+✔ another window committing during cache projection is read after the successful save (85.7807ms)
+✔ workspace tabs keep browsing separate from today and preserve unsaved work (130.2953ms)
+✔ embedded Tasks uses one scoped renderer and disposes it on mode change, refresh and close (82.9382ms)
+✔ monitoring widgets show actual recorded activity and course navigation stays read only (99.1785ms)
+✔ a pending save temporarily locks editable controls and releases them after commit (114.5423ms)
+✔ every extended plan unit has exactly one real source and dashboard/Bases entry (590.7589ms)
+✔ each extended course has a real overview, entrance, support package and matching manifest (66.1599ms)
+✔ extended reading states still parse canonical learner data without manufacturing records (12.2476ms)
+✔ overview registry covers every existing shelf/course once and cites real source files (154.108ms)
+✔ first visit gives three clear starting choices without inventing reading activity (248.3148ms)
+✔ welcome resumes the selected reading entry and genuine saved next step (41.5214ms)
+✔ course overview shows source-grounded introduction and ordered reading route (232.9844ms)
+✔ course selection keeps shelf identity, notifies routing and supports initial selection (113.2179ms)
+✔ empty personal desk explains exactly what can be saved (19.0629ms)
+✔ desk shows saved lessons separately from notes, question and next step without fabricating progress (47.6331ms)
+✔ personal text and catalogue strings are displayed as text rather than executable HTML (17.5591ms)
+✔ callback rejection is visible and disposed controls cannot start navigation (29.9183ms)
+✔ invalid registry, reading state and unsafe source paths fail closed visibly (53.76ms)
+✔ empty catalogue/course registry gives a safe empty library view (9.8974ms)
+✔ duplicate and mismatched course keys are rejected before creating navigation (38.4541ms)
+✔ reading core validation/getter is used when injected and absent callbacks remain harmless (34.0981ms)
+✔ source links retain native vault-relative targets without a custom source opener (22.3644ms)
+✔ empty tracking state chooses the requested LC first without inventing learning (6.3054ms)
+✔ catalog rejects duplicate, dangerous and malformed IDs (0.8666ms)
+✔ untracked legacy document initializes read-only and round-trips without losing bytes (2.4171ms)
+✔ replacement preserves exact prefix and suffix, including mixed line endings and Mongolian (0.6995ms)
+✔ user text containing reserved markers cannot break the next read or rewrite (2.0773ms)
+✔ markers, malformed JSON and unknown schemas fail closed on read and write (1.8188ms)
+✔ record editing is immutable, preserves other records and has lazy defaults (2.3224ms)
+✔ independent and retained require an evidence reference, while reading is not mastery (3.2549ms)
+✔ patch boundaries reject unknown keys, prototype payloads, wrong types and invalid calendar dates (1.4224ms)
+✔ hidden unknown keys and symbols cannot be silently lost during persistence (0.5229ms)
+✔ sessions validate input, append immutably and do not promote a status (1.7777ms)
+✔ summaries separate material readiness, learning and actual time; weeks use local ISO days (20.6554ms)
+✔ persisted state validates all references, full shapes and collisions before rendering (1.289ms)
+✔ Monday calendar boundary works over a year change and due ties stay in catalog order (0.8162ms)
+✔ reader loader confines QA writing and supplies native reading, course and explicit study actions (187.3412ms)
+✔ a broken reader loader exposes plain text and allocates no learner records (19.0742ms)
+✔ reader renderer keeps native Markdown context and component ownership (190.3432ms)
+✔ pending reader render can be disposed and late output stays detached (22.8374ms)
+✔ native parent unload and renderer failure release only their own host (47.4201ms)
+✔ invalid paths and missing native dependencies fail before allocating a component (13.7294ms)
+✔ Dataview bridge uses its public renderValue and installed Component base (19.168ms)
+✔ rendered lesson checkboxes stay read-only, including asynchronously inserted tasks (35.8295ms)
+✔ reader opens exact original source without writing and keeps same-course navigation (178.8513ms)
+✔ table of contents, explicit saved position and reload restore a meaningful heading (53.6121ms)
+✔ reading preferences and saved list persist without clearing a note draft (44.3003ms)
+✔ private reflection saves text safely and merges untouched concurrent fields (32.3012ms)
+✔ same-field concurrent edits fail closed and leave the local draft visible (30.4269ms)
+✔ drafts survive refresh and next/previous lesson navigation (80.4974ms)
+✔ save locks editable fields until completion and failure preserves the draft (57.2678ms)
+✔ home/course callbacks and fallback source links report errors safely (30.6487ms)
+✔ invalid state, missing source and rendering errors never reset data (37.1516ms)
+✔ stale asynchronous source rendering cannot replace a newer navigation and disposes late children (33.4482ms)
+✔ external changes refresh an idle reader, preserve dirty fields and stop after disposal (28.1478ms)
+✔ a saved selection wins the fallback and explicit study action passes only the lesson ID (16.4745ms)
+✔ missing saved headings and a document without headings provide visible recovery (30.3658ms)
+✔ duplicate headings remain selectable and bookmarks use an explicit choice despite viewport movement (22.933ms)
+✔ empty catalog and unsafe sources fail safely without data creation (50.458ms)
+✔ no-change save avoids writes and callback failures remain plain visible errors (53.331ms)
+✔ small reading panes fold reading controls and reveal bookmark actions through a labelled disclosure (59.7183ms)
+✔ an already-open reader follows the first creation of private reading state (23.5463ms)
+✔ desktop disclosure defaults use pane width and preserve the reader choice across refresh and navigation (55.8501ms)
+✔ TOC selection stays the bookmark choice after returning to the top controls (26.2574ms)
+✔ notes shortcut opens a folded mobile desk and brings its editable note into focus (31.7989ms)
+✔ preferences and bookmarks start quiet and preserve explicit disclosure choices (92.9325ms)
+✔ an exact duplicate source title is hidden but its TOC and saved heading scroll to the interface title (33.8416ms)
+✔ different source H1 headings remain visible and only normalized exact titles are suppressed (35.0284ms)
+✔ reading state starts empty with comfortable preferences and no learner evidence (4.3967ms)
+✔ catalog rejects duplicates, sparse rows, hostile IDs and inherited IDs (2.0952ms)
+✔ selection, note editing and preferences are immutable and independently scoped (1.4288ms)
+✔ text, date, shape and preference boundaries reject malformed data (1.9845ms)
+✔ persisted state requires full known shapes and rejects hidden accessors (1.7212ms)
+✔ missing region stays read-only until serialization and preserves BOM/newlines (1.4163ms)
+✔ replacement protects exact prefix and suffix and reserved marker text round-trips (3.4503ms)
+✔ corrupt, duplicated, misplaced and partial markers fail closed for reads and writes (1.4076ms)
+✔ reading an absent file returns empty state without creating files or learner evidence (7.8027ms)
+✔ production updates create only exact private folder/file and use newest atomic content (3.8516ms)
+✔ QA option is strictly boolean and always writes only the dedicated QA fixture (1.4689ms)
+✔ parallel updates and multiple stores merge using the newest vault.process document (3.2951ms)
+✔ file and folder creation races preserve concurrent notes instead of overwriting them (1.1611ms)
+✔ external updates immediately before process are retained and serialized surroundings stay exact (1.2382ms)
+✔ malformed content, async transitions, invalid output and storage errors fail without resets (2.486ms)
+✔ file/folder collisions and missing API dependencies are rejected before writes (0.813ms)
+✔ dashboard view cancels before its asynchronous initialization finishes (127.0622ms)
+✔ reader view cancels before its asynchronous initialization finishes (14.9395ms)
+✔ discover view cancels before its asynchronous initialization finishes (7.8005ms)
+ℹ tests 143
+ℹ suites 0
+ℹ pass 143
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 7807.755
+ℹ start of coverage report
+ℹ ------------------------------------------------------------------------
+ℹ file                    | line % | branch % | funcs % | uncovered lines
+ℹ ------------------------------------------------------------------------
+ℹ dashboard-data.js       | 100.00 |   100.00 |  100.00 | 
+ℹ dashboard-embed.js      |  88.89 |   100.00 |   92.31 | 87-97
+ℹ dashboard-library.js    |  97.47 |    97.30 |   90.00 | 6-7
+ℹ dashboard-monitoring.js | 100.00 |   100.00 |  100.00 | 
+ℹ dashboard-ui.js         |  99.59 |    90.38 |   95.58 | 52-53 239
+ℹ dashboard-widgets.js    | 100.00 |    93.10 |  100.00 | 
+ℹ library-discovery.js    | 100.00 |    91.25 |   98.33 | 
+ℹ progress-core.js        | 100.00 |    98.75 |  100.00 | 
+ℹ reader-render.js        | 100.00 |   100.00 |  100.00 | 
+ℹ reader-ui.js            | 100.00 |    89.45 |   98.63 | 
+ℹ reading-core.js         | 100.00 |    99.19 |  100.00 | 
+ℹ reading-store.js        | 100.00 |    96.15 |  100.00 | 
+ℹ ------------------------------------------------------------------------
+ℹ all files               |  99.36 |    94.46 |   97.65 | 
+ℹ ------------------------------------------------------------------------
+ℹ end of coverage report
+npm notice
+npm notice New minor version of npm available! 11.8.0 -> 11.21.2
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.21.2
+npm notice To update run: npm install -g npm@11.21.2
+npm notice

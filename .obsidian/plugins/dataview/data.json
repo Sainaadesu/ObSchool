@@ -1,0 +1,6 @@
+{
+  "enableDataviewJs": true,
+  "enableInlineDataviewJs": false,
+  "refreshEnabled": false,
+  "refreshInterval": 2500
+}

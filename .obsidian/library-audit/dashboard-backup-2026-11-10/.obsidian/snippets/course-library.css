@@ -1,0 +1,61 @@
+/* Vault-local presentation. Source lesson content is untouched. */
+body {
+  --font-text: "Segoe UI", sans-serif;
+  --h1-size: 2.15em;
+  --h2-size: 1.4em;
+}
+.library-home, .library-shelf { --file-line-width: 900px; }
+.library-home .markdown-preview-sizer,
+.library-shelf .markdown-preview-sizer { padding-bottom: 64px; }
+.library-home h1 {
+  font-weight: 700;
+  letter-spacing: -.035em;
+  margin-bottom: .4em;
+  color: var(--text-normal);
+}
+.library-home h1 + p { color: var(--text-accent); font-size: 1.15em; }
+.library-home h2, .library-shelf h2 {
+  border-bottom: 1px solid var(--background-modifier-border);
+  padding-bottom: .45em;
+  margin-top: 1.9em;
+}
+.library-home .callout[data-callout="book"] {
+  --callout-color: 184, 153, 96;
+  --callout-icon: lucide-book-open;
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+  border-left: 3px solid var(--text-accent);
+  border-radius: 9px;
+  padding: 16px 20px;
+  margin-block: 14px;
+}
+.library-home .callout[data-callout="book"] .callout-title {
+  font-size: .85em;
+  letter-spacing: .025em;
+  color: var(--text-muted);
+}
+.library-home .callout[data-callout="book"] .callout-content > p:first-child {
+  font-size: 1.18em;
+  font-weight: 600;
+  margin-top: 8px;
+}
+.library-home .callout[data-callout="book"] .callout-content > p:last-child {
+  color: var(--text-muted);
+  margin-bottom: 0;
+}
+.library-home a.internal-link, .library-shelf a.internal-link { text-decoration: none; }
+.library-home a.internal-link:hover, .library-shelf a.internal-link:hover {
+  text-decoration: underline;
+}
+.library-shelf li { padding-block: 3px; }
+.library-home table { width: 100%; }
+/* Hide only generated dependency/build folders in the file explorer. */
+.nav-folder:has(> .nav-folder-title:is(
+  [data-path$="/node_modules"], [data-path$="/venv"],
+  [data-path$="/dist"], [data-path$="/build"],
+  [data-path$="/__pycache__"]
+)) { display: none; }
+@media (max-width: 650px) {
+  .library-home { --h1-size: 1.8em; }
+  .library-home .callout[data-callout="book"] { padding: 12px 14px; }
+}

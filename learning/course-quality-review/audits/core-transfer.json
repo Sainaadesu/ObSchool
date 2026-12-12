@@ -1,0 +1,1072 @@
+{
+  "scope": {
+    "shelf": "01",
+    "courseCount": 18,
+    "lessonCount": 52,
+    "reviewed": "C00–C13/A01–A04",
+    "excluded": "Shelf05 LC/CP/LS/ST/FL/TC is audited by root after scope reassignment.",
+    "date": "2026-11-11",
+    "mode": "audit_only_no_lesson_changes"
+  },
+  "courseReviews": [
+    {
+      "key": "C00",
+      "title": "Одоогийн чадвар ба хэрэгцээ",
+      "finding": "deliberate_scope",
+      "priority": "none",
+      "confidence": "high",
+      "currentGoalDepth": "Эхлэх зураглал; програмчлал, файл, Git, SQL, хувь, англи шаардлагын найман жижиг ажлаар мэддэг/мэдэхгүйг ялгах. Хичээл заах бүрэн курс биш.",
+      "evidence": [
+        {
+          "path": "learning/lessons/C00/C00-01.md",
+          "line": 5,
+          "claim": "Оношлогооны үр дүн ба prerequisite байхгүйг заана."
+        },
+        {
+          "path": "learning/lessons/C00/CHECKPOINT.md",
+          "line": 13,
+          "claim": "Мэдэхгүй Python/SQL/Git нь эхлэхийг хориглох шалтгаан биш."
+        }
+      ],
+      "gaps": [],
+      "proposedAdditions": [],
+      "expectedOutcomes": [
+        "Бодит оролдлогын зураг, тусламжийн хэмжээ, эхний нөхөх нэгжийг сонгох."
+      ],
+      "notes": "Оношлогоог бүрэн програмчлалын курс болгох шаардлагагүй; бүрэн шийдлээр урьдчилан нөхөх нь оношлогоог эвдэнэ.",
+      "weeklyHoursCause": "not_supported",
+      "timeConstraints": {
+        "historicalEstimate": "2–4",
+        "ceilingEvidence": "No hard lesson-time ceiling found; estimates/session suggestions may expand with demonstrated need.",
+        "weeklyPacing": "ROADMAP-ийн цаг нь зохиогчийн баримжаа; AI_GUIDE:24 нэгж/суултын дээд хязгаар биш гэж тодруулдаг. 10 цаг/долоо хоног агуулгыг хассан шалтгаан болох баримт олдоогүй."
+      }
+    },
+    {
+      "key": "C01",
+      "title": "Компьютер, файл, хэрэгсэл, Git",
+      "finding": "no_time_cap_evidence",
+      "priority": "none",
+      "confidence": "high",
+      "currentGoalDepth": "Файл/зам/UTF-8, program/process, CPU/RAM/disk, shell arguments/env/PATH/exit, venv, Git save/stage/commit/branch/restore/ignore/README.",
+      "evidence": [
+        {
+          "path": "learning/lessons/C01/C01-01.md",
+          "line": 6,
+          "claim": "Түр ба хадгалсан өгөгдлийг ялгаж UTF-8 унших үр дүн."
+        },
+        {
+          "path": "learning/lessons/C01/C01-02.md",
+          "line": 5,
+          "claim": "Өмнөх файл/замын ойлголтоос команд руу холбоно."
+        },
+        {
+          "path": "learning/lessons/C01/C01-03.md",
+          "line": 5,
+          "claim": "Өмнөх terminal/current directory суурьтай холбосон."
+        }
+      ],
+      "gaps": [],
+      "proposedAdditions": [],
+      "expectedOutcomes": [
+        "Өөрийн шинэ хавтаснаас script ажиллуулах, cwd/interpreter/exit-ийг ялгах.",
+        "Өөрийн өөрчлөлтийг diff/commit-аар хянаж аюулгүй restore тайлбарлах."
+      ],
+      "notes": "Бодит объект→оролт→үйлдэл→гаралт, тайлбарласан команд, хүлээлт/алдаа, өөр домэйны ажил бий. Git collaboration-ийн өргөн хүрээ C13-д; энэ модульд бүгдийг давхар нэмэх шаардлагагүй.",
+      "weeklyHoursCause": "not_supported",
+      "timeConstraints": {
+        "historicalEstimate": "16–24",
+        "ceilingEvidence": "No hard lesson-time ceiling found; estimates/session suggestions may expand with demonstrated need.",
+        "weeklyPacing": "ROADMAP-ийн цаг нь зохиогчийн баримжаа; AI_GUIDE:24 нэгж/суултын дээд хязгаар биш гэж тодруулдаг. 10 цаг/долоо хоног агуулгыг хассан шалтгаан болох баримт олдоогүй."
+      }
+    },
+    {
+      "key": "C02",
+      "title": "Python ба програмчлал",
+      "finding": "deliberate_scope",
+      "priority": "none",
+      "confidence": "high",
+      "currentGoalDepth": "Procedural Python, collections/reference/copy, module/CSV/JSON, parse/validation/exception, debugger/pytest/TDD/CLI/log. W1 нь өөрөө бүтээх файл боловсруулагч.",
+      "evidence": [
+        {
+          "path": "learning/lessons/C02/C02-01.md",
+          "line": 7,
+          "claim": "4–6 суултын санал; нийт40–60цагт дадлага орно, бүх Python-ийг цээжлүүлэх зорилгогүй."
+        },
+        {
+          "path": "learning/lessons/C02/C02-02.md",
+          "line": 6,
+          "claim": "Collection/copy/module/file/exception/boundary гэсэн хүрээ."
+        },
+        {
+          "path": "learning/lessons/C02/CHECKPOINT.md",
+          "line": 9,
+          "claim": "CSV талбарын гэрээ, бодит өдөр ба minutes1–120 бүхий W1."
+        }
+      ],
+      "gaps": [],
+      "proposedAdditions": [],
+      "expectedOutcomes": [
+        "Өөр домэйны validated CSV→тайлан CLI бүтээх.",
+        "Normal/boundary/invalid тест, debugger trace, RED→GREEN ба давтан ажиллахын үр дүнг тайлбарлах."
+      ],
+      "notes": "Class/OOP, decorator, generator, async бүгдийг энд заавал оруулах нь W1-ийн зорилгоос давна. C08-01 model/class/Annotated/decorator-ийг хэрэгтэй цэгт нь тайлбарладаг. Гурван ID=гурван богино лекц гэж тайлбарлахгүй.",
+      "weeklyHoursCause": "not_supported",
+      "timeConstraints": {
+        "historicalEstimate": "40–60",
+        "ceilingEvidence": "No hard lesson-time ceiling found; estimates/session suggestions may expand with demonstrated need.",
+        "weeklyPacing": "ROADMAP-ийн цаг нь зохиогчийн баримжаа; AI_GUIDE:24 нэгж/суултын дээд хязгаар биш гэж тодруулдаг. 10 цаг/долоо хоног агуулгыг хассан шалтгаан болох баримт олдоогүй."
+      }
+    },
+    {
+      "key": "C03",
+      "title": "Алгоритм, өгөгдлийн бүтэц, математик сэтгэлгээ",
+      "finding": "deliberate_scope",
+      "priority": "none",
+      "confidence": "high",
+      "currentGoalDepth": "Тооллого/олонлог/predicate/invariant/Big O; search/sort/stack/queue/hash/recursion; tree/graph/BFS/DFS/dependency ба хэмжилт.",
+      "evidence": [
+        {
+          "path": "learning/lessons/C03/C03-01.md",
+          "line": 6,
+          "claim": "Логик/олонлог/function/invariant/хувь/өсөлтийг тооллогоор байгуулах."
+        },
+        {
+          "path": "learning/lessons/C03/C03-02.md",
+          "line": 6,
+          "claim": "Хайлт ба бүтцийн сонголтын өртөг."
+        },
+        {
+          "path": "learning/lessons/C03/C03-03.md",
+          "line": 6,
+          "claim": "Графын зөв байдал ба ижил оролтын timing-ийг тусад нь шалгах."
+        }
+      ],
+      "gaps": [],
+      "proposedAdditions": [],
+      "expectedOutcomes": [
+        "W1 duplicate хоёр аргын утга/хугацаа/санах ойг харьцуулах.",
+        "Invariant, search prerequisite, graph cycle, recursion termination-ийг өөр оролтод хэрэглэх."
+      ],
+      "notes": "Binary-search байрлал/утга, tree/general graph, immutable copy-ийн O(V²) өртөг хүртэл ил тайлбарлагдсан. DP, balanced trees, weighted shortest paths, formal discrete mathematics-ийн бүтэн курс нь энэ модулийн амлалт биш; тусдаа өргөтгөсөн чиглэлтэй давхардуулахгүй.",
+      "weeklyHoursCause": "not_supported",
+      "timeConstraints": {
+        "historicalEstimate": "32–48",
+        "ceilingEvidence": "No hard lesson-time ceiling found; estimates/session suggestions may expand with demonstrated need.",
+        "weeklyPacing": "ROADMAP-ийн цаг нь зохиогчийн баримжаа; AI_GUIDE:24 нэгж/суултын дээд хязгаар биш гэж тодруулдаг. 10 цаг/долоо хоног агуулгыг хассан шалтгаан болох баримт олдоогүй."
+      }
+    },
+    {
+      "key": "C04",
+      "title": "OS, сүлжээ, HTTP, оношлогоо",
+      "finding": "deliberate_scope",
+      "priority": "none",
+      "confidence": "high",
+      "currentGoalDepth": "Process/thread/resource/permission/blocking/concurrency, IP/port/DNS/TCP/TLS/HTTP, бодит loopback fixture ба failure tree.",
+      "evidence": [
+        {
+          "path": "learning/lessons/C04/C04-01.md",
+          "line": 6,
+          "claim": "Нөөц/I/O/concurrency/cleanup-ийн эхний үр дүн."
+        },
+        {
+          "path": "learning/lessons/C04/C04-02.md",
+          "line": 6,
+          "claim": "Сүлжээний шат ба HTTP зурвасын ялгаа."
+        },
+        {
+          "path": "learning/lessons/C04/C04-03.md",
+          "line": 6,
+          "claim": "Connection/timeout/HTTP/invalid-data-ийг ялгах."
+        }
+      ],
+      "gaps": [],
+      "proposedAdditions": [],
+      "expectedOutcomes": [
+        "Өөрийн local fixture-ийн200/404/timeout/invalidJSON ба process/port/log-оор эхний эвдэрсэн шатыг тогтоох."
+      ],
+      "notes": "DNS/TLS/ACL-г runtime шалгаагүй нь агуулга хассан нотолгоо биш; жишээний хүрээг зөв ялгасан. Packet internals, virtual memory, routing/subnet-ийн бүтэн курсийг энд механикаар нэмэхгүй.",
+      "weeklyHoursCause": "not_supported",
+      "timeConstraints": {
+        "historicalEstimate": "24–36",
+        "ceilingEvidence": "No hard lesson-time ceiling found; estimates/session suggestions may expand with demonstrated need.",
+        "weeklyPacing": "ROADMAP-ийн цаг нь зохиогчийн баримжаа; AI_GUIDE:24 нэгж/суултын дээд хязгаар биш гэж тодруулдаг. 10 цаг/долоо хоног агуулгыг хассан шалтгаан болох баримт олдоогүй."
+      }
+    },
+    {
+      "key": "C05",
+      "title": "SQL ба найдвартай өгөгдөл",
+      "finding": "no_time_cap_evidence",
+      "priority": "none",
+      "confidence": "high",
+      "currentGoalDepth": "Table/key/type/NULL/SELECT/JOIN/aggregate; relationship/normalization/constraints/transaction/isolation; binding/index/EXPLAIN/migration/backup/restore.",
+      "evidence": [
+        {
+          "path": "learning/lessons/C05/C05-01.md",
+          "line": 6,
+          "claim": "SELECT/JOIN/aggregate ба өгөгдлийн суурь."
+        },
+        {
+          "path": "learning/lessons/C05/C05-02.md",
+          "line": 6,
+          "claim": "Constraint ба atomicity/concurrency ялгах."
+        },
+        {
+          "path": "learning/lessons/C05/C05-03.md",
+          "line": 6,
+          "claim": "Аюулгүй query, plan, migration, тусдаа restore."
+        }
+      ],
+      "gaps": [],
+      "proposedAdditions": [],
+      "expectedOutcomes": [
+        "W2 schema/constraints/тайланг эх CSV-тэй тулгах.",
+        "Parameterized SQL, rollback, additive migration ба шинэ target restore-ийг бодитоор нотлох."
+      ],
+      "notes": "NULL/CHECK/NOTNULL, LEFT JOIN count, ON_ERROR_STOP, sequence/cache/restore хүртэл заасан. CTE/window function бол хэрэгцээнд сонгох нэмэлт; одоогийн checkpoint-д шаардаагүйг omission гэж тооцохгүй. Хоёр connection concurrency-ийн гүүрийг A01-д нөхөх нь зөв.",
+      "weeklyHoursCause": "not_supported",
+      "timeConstraints": {
+        "historicalEstimate": "28–42",
+        "ceilingEvidence": "No hard lesson-time ceiling found; estimates/session suggestions may expand with demonstrated need.",
+        "weeklyPacing": "ROADMAP-ийн цаг нь зохиогчийн баримжаа; AI_GUIDE:24 нэгж/суултын дээд хязгаар биш гэж тодруулдаг. 10 цаг/долоо хоног агуулгыг хассан шалтгаан болох баримт олдоогүй."
+      }
+    },
+    {
+      "key": "C06",
+      "title": "Өгөгдөл шинжлэх, статистик",
+      "finding": "instructional_gap",
+      "priority": "P2",
+      "confidence": "high",
+      "currentGoalDepth": "pandas quality/filter/merge/group/timezone, descriptive/conditional statistics ба bias; reproducible тайлан/график/license/leakage.",
+      "evidence": [
+        {
+          "path": "learning/lessons/C06/C06-03.md",
+          "line": 40,
+          "claim": "Экспортлох тайланд стандарт plotting tool сонгож Монгол үсэг/label/өнгө шалга гэж шаардсан боловч tool хэрэглэх механизмыг заагаагүй."
+        },
+        {
+          "path": "learning/lessons/C06/CHECKPOINT.md",
+          "line": 12,
+          "claim": "Хоёр тохирох графиктай тайлан зайлшгүй."
+        },
+        {
+          "path": "learning/lessons/C06/C06-03.md",
+          "line": 39,
+          "claim": "Text bar бол механизмын зураг; publication graph гэж нэрлээгүй."
+        }
+      ],
+      "gaps": [
+        "Текст bar-аас экспортлох Figure/Axes/label/save алхамд хүрэх ажилласан тайлбарт гүүр алга; хоёр график хийхийг бие даалтад шууд шилжүүлсэн."
+      ],
+      "proposedAdditions": [
+        {
+          "title": "Хүснэгтээс хоёр тайлбартай график файл гаргах",
+          "required": true,
+          "topics": [
+            "Нэг aggregate хүснэгтийн мөр/багана→Figure/Axes объект; bar ба histogram эсвэл time-series line-ийн сонголт.",
+            "Нэр/нэгж/n/missing тайлбар, legend, zero baseline ба category/time ялгаа.",
+            "Нэг plotting хэрэгслээр savefig, PNG/SVG/PDF-ийн сонголт, Монгол фонт/overflow-ийг нүдээр шалгах.",
+            "Өөр өгөгдлийн guided export→өөрийн шийдээгүй хоёр график; source/script/output-ийн дахин гаргах холбоо."
+          ],
+          "outcome": "Хоёр зөв нэр/нэгжтэй графикийг эх өгөгдлөөс script-ээр дахин гаргаж, дүрслэл/агрегацийн шийдвэрээ тайлбарлах.",
+          "sourceIds": [
+            "matplotlib"
+          ]
+        }
+      ],
+      "expectedOutcomes": [
+        "SQL/pandas reconciliation ба тодорхой бус байдлын хязгаартай, хоёр экспортлосон графиктай тайлан."
+      ],
+      "notes": "Энэ нь шинэ өргөн статистикийн курс нэмэх санал биш. Mean/median/хуваарь/P(A|B)/bias/leakage-ийн одоогийн тайлбарууд тодорхой. Гүүр байхгүйг10цагтай холбох шууд шалтгаан олдоогүй.",
+      "weeklyHoursCause": "not_supported",
+      "timeConstraints": {
+        "historicalEstimate": "24–36",
+        "ceilingEvidence": "No hard lesson-time ceiling found; estimates/session suggestions may expand with demonstrated need.",
+        "weeklyPacing": "ROADMAP-ийн цаг нь зохиогчийн баримжаа; AI_GUIDE:24 нэгж/суултын дээд хязгаар биш гэж тодруулдаг. 10 цаг/долоо хоног агуулгыг хассан шалтгаан болох баримт олдоогүй."
+      }
+    },
+    {
+      "key": "C07",
+      "title": "Вебийн нөхөлт, JavaScript/TypeScript",
+      "finding": "instructional_gap",
+      "priority": "P2",
+      "confidence": "medium_high",
+      "currentGoalDepth": "Өмнөх вебийн тодорхой чадвар батлагдсан нөхцөлд accessible form/CSS, DOM/fetch/states, JS differences, TS unknown/runtime validation.",
+      "evidence": [
+        {
+          "path": ".obsidian/library-audit/content-first-2026-11-11/before/ROADMAP.md",
+          "line": 156,
+          "claim": "24–36цагийн тооцоо нь HTML/CSS/JS суурь бодитоор батлагдах нөхцөлтэй; батлагдахгүй бол нөхөлт нэмнэ."
+        },
+        {
+          "path": "learning/lessons/C07/C07-01.md",
+          "line": 27,
+          "claim": "HTML утга/CSS байрлалыг ялгах хэсэг хэдхэн box-sizing/width/media/overflow шинжээр шууд эхэлдэг."
+        },
+        {
+          "path": "learning/lessons/C07/C07-02.md",
+          "line": 39,
+          "claim": "Нэг том DOM/event/async snippet нь arrow/spread/callback syntax-ийг ашигладаг."
+        }
+      ],
+      "gaps": [
+        "Суурь батлагдаагүй тохиолдолд аль чадварыг, ямар дарааллаар нөхөх нь core material-д тодорхой биш. CSS selector/cascade/specificity/box model/layout-ийг тогтоох гүүр шаардлагатай суралцагчид богино summary хангалтгүй.",
+        "JS-ээс өмнө Python сурсан боловч өмнөх JS чадвар батлагдаагүй хүнд callback/arrow/destructuring/spread/module/Promise-ийн зарим syntax-н гүүр нөхцөлтэй хэрэгтэй."
+      ],
+      "proposedAdditions": [
+        {
+          "title": "Батлагдаагүй вебийн суурийг нөхөх салаа",
+          "required": "conditional_on_diagnostic",
+          "topics": [
+            "Тусдаа богино HTML semantic structure/links/forms шалгалт; CSS selector→declaration→cascade/inheritance→box model гэсэн харагдах before/after.",
+            "Нэг form/layout дээр normal flow, flex/grid-ээс зорилгод хэрэгтэй нэг арга, relative sizing/overflow/responsive/focus/DevTools.",
+            "JS value/function/callback/arrow/object/array/copy/module-ийг нэг DOM event дээр мөрдөх; Promise→await→error гэсэн дараалал.",
+            "Чадвар тус бүрийг existing full-stack1/MDN-ийн яг хэсэгт map хийж дахин бүхэл хуучин курс шаардахгүй; эзэмшсэн чадварыг алгасах нотолгоо."
+          ],
+          "outcome": "Өөрийн шинэ form/layout/fetch-ийг snippet-ийн ойлгоогүй мөргүйгээр бүтээх; баталсан суурийг давтаж ачаалахгүй.",
+          "sourceIds": [
+            "mdn_css"
+          ]
+        }
+      ],
+      "expectedOutcomes": [
+        "Keyboard/responsive form ба validation/states-тэй JS/TS boundary."
+      ],
+      "notes": "Энэ нь24–36цагт хүчээр багтаахыг хориглосон одоогийн дүрмийг бодитоор хэрэгжүүлэх нөхөлт. Өмнөх бүх суралцагчид заавал шинээр HTML/CSS курс нэмэх санал биш.",
+      "weeklyHoursCause": "not_supported",
+      "timeConstraints": {
+        "historicalEstimate": "24–36 нөхцөлтэй",
+        "ceilingEvidence": "No hard lesson-time ceiling found; estimates/session suggestions may expand with demonstrated need.",
+        "weeklyPacing": "ROADMAP-ийн цаг нь зохиогчийн баримжаа; AI_GUIDE:24 нэгж/суултын дээд хязгаар биш гэж тодруулдаг. 10 цаг/долоо хоног агуулгыг хассан шалтгаан болох баримт олдоогүй."
+      }
+    },
+    {
+      "key": "C08",
+      "title": "Python API ба PostgreSQL",
+      "finding": "instructional_gap",
+      "priority": "P1",
+      "confidence": "high",
+      "currentGoalDepth": "FastAPI strict models/dependency/ASGI, Psycopg pool/transaction/idempotency, Argon2/JWT/auth lifecycle; өөрийн W3 CRUD/auth.",
+      "evidence": [
+        {
+          "path": "learning/lessons/C08/C08-03.md",
+          "line": 30,
+          "claim": "Login rate limit, HTTPS ба request бүрийн DB эрх W3-ийн зайлшгүй хэсэг."
+        },
+        {
+          "path": "learning/lessons/C08/C08-03.md",
+          "line": 88,
+          "claim": "Жишээ нь token primitives, бүрэн password login/database/rate limit биш."
+        },
+        {
+          "path": "learning/examples/bridge_demo/README.md",
+          "line": 51,
+          "claim": "Нэгтгэсэн жишээ нь operator opaque session; password account/login биш."
+        },
+        {
+          "path": "learning/lessons/C08/C08-03.md",
+          "line": 114,
+          "claim": "Өөрийн login, current-user, PostgreSQL revocation, owner CRUD-г холбох шаардлага."
+        }
+      ],
+      "gaps": [
+        "Token/password helper ба өөрийн password login/DB identity lifecycle-ийн хооронд тайлбарласан бага integration байхгүй.",
+        "Opaque-session bridge нь persistence/revoke/owner-ийг аль хэдийн харуулдаг ч password verify→generic error→login throttling→JWT issuance→durable jti/revoke гэсэн сонгосон W3 замыг орлохгүй."
+      ],
+      "proposedAdditions": [
+        {
+          "title": "Хоёр зохиомол password account-ийн нэвтрэлтээс DB session хүртэл",
+          "required": true,
+          "topics": [
+            "Account fixture/schema ба Argon2 verify; password/username шалгах boundary, generic error ба secret-free startup.",
+            "Login attempt counter/window/backoff-ийн нэг bounded бодлого, account/IP ялгаа, denial-of-service tradeoff ба clock-оор шалгах кейс.",
+            "JWT issuance→current_user→owner query→durable revoked jti/expiry cleanup; restart дараах revoke кейс.",
+            "C10 secure_api ба bridge_demo-г дахин бичихгүйгээр ялгааг мөрдөх guided trace; W3-оос өөр domain-ийн жижиг login жишээ, шийдээгүй transfer."
+          ],
+          "outcome": "Login/expiry/logout/replay/restart/throttle ба хоёр хэрэглэгчийн deny тестийг өөрийн W3-д учиртай холбох.",
+          "sourceIds": [
+            "owasp_auth"
+          ]
+        }
+      ],
+      "expectedOutcomes": [
+        "Own create/read/update, strict input, durable auth lifecycle, no-auth/other-owner/forged-owner/rollback хамгаалалт."
+      ],
+      "notes": "Raw crypto хийх, OAuth provider олонтоо нэмэх санал биш. Bridge_demo-ийн байгаа нэгтгэсэн DB/browser урсгалыг хасаж тооцоогүй. Одоогийн live verification-ийн дутуу хүрээ нь өөрөө teaching gap-ийн шалтгаан биш.",
+      "weeklyHoursCause": "not_supported",
+      "timeConstraints": {
+        "historicalEstimate": "28–42",
+        "ceilingEvidence": "No hard lesson-time ceiling found; estimates/session suggestions may expand with demonstrated need.",
+        "weeklyPacing": "ROADMAP-ийн цаг нь зохиогчийн баримжаа; AI_GUIDE:24 нэгж/суултын дээд хязгаар биш гэж тодруулдаг. 10 цаг/долоо хоног агуулгыг хассан шалтгаан болох баримт олдоогүй."
+      }
+    },
+    {
+      "key": "C09",
+      "title": "React ба системийн холбоо",
+      "finding": "instructional_gap",
+      "priority": "P2",
+      "confidence": "medium_high",
+      "currentGoalDepth": "State/props/controlled form, stale-response cleanup, hash navigation/CORS, component/browser tests ба хоёр account-ийн W3.",
+      "evidence": [
+        {
+          "path": "learning/lessons/C09/C09-02.md",
+          "line": 60,
+          "claim": "Hash navigation нь хамгийн жижиг жишээ; nested/auth/detail router бүрэн биш."
+        },
+        {
+          "path": "learning/lessons/C09/C09-02.md",
+          "line": 62,
+          "claim": "Бодит W3-ийн detail id/404/back/refresh-ийг сонгосон router-ийн эхээр тусад нь шийдэхийг шилжүүлсэн."
+        },
+        {
+          "path": "learning/lessons/C09/CHECKPOINT.md",
+          "line": 10,
+          "claim": "Route/URL/refresh-ийн хадгалалт ба хэрэглэгч солих boundary шаардана."
+        },
+        {
+          "path": "learning/examples/bridge_demo/README.md",
+          "line": 3,
+          "claim": "Existing bridge нь React/API/DB persistence-ийг харуулдаг."
+        }
+      ],
+      "gaps": [
+        "Hash demo→URL parameter/detail route/back-forward/direct refresh→auth change ба хуучин data clear гэсэн нэг холбоотой guided route байхгүй; шаардлага нь бие даалтад гардаг."
+      ],
+      "proposedAdditions": [
+        {
+          "title": "URL ба хэрэглэгчийн төлөвтэй list/detail урсгал",
+          "required": true,
+          "topics": [
+            "Нэг maintained routing арга сонгож path/query parameter→parse→load→404/401/error→UI-г мөрдөх; framework-үүдийг давхар шаардахгүй.",
+            "Back/forward/direct URL/refresh ба route source-of-truth; filter state-ийг URL-тай холбох.",
+            "User өөрчлөгдөхөд old data/cache/late response арилгах ба login/logout boundary; server permission-ийг client guard-аар орлуулахгүй.",
+            "Guided small two-route жишээ→өөрийн W3 шийдээгүй route; component ба real-server tests-ийн ялгаа."
+          ],
+          "outcome": "Deep link ба хэрэглэгч солиход зөв UI state, data leakage-гүй route урсгал.",
+          "sourceIds": [
+            "react_patterns"
+          ]
+        }
+      ],
+      "expectedOutcomes": [
+        "React→FastAPI→PostgreSQL урсгал, persistence, two-user/refresh/stale-response/keyboard evidence."
+      ],
+      "notes": "Existing teacher bridge байхад 'full-stack жишээ огт алга' гэж дүгнээгүй. Next.js/SSR/RSC/TanStack Query-г автоматаар нэмэх санал биш; богино URL/auth гүүр хангалттай.",
+      "weeklyHoursCause": "not_supported",
+      "timeConstraints": {
+        "historicalEstimate": "24–36",
+        "ceilingEvidence": "No hard lesson-time ceiling found; estimates/session suggestions may expand with demonstrated need.",
+        "weeklyPacing": "ROADMAP-ийн цаг нь зохиогчийн баримжаа; AI_GUIDE:24 нэгж/суултын дээд хязгаар биш гэж тодруулдаг. 10 цаг/долоо хоног агуулгыг хассан шалтгаан болох баримт олдоогүй."
+      }
+    },
+    {
+      "key": "C10",
+      "title": "Найдвартай код, тест, эрх, security",
+      "finding": "no_time_cap_evidence",
+      "priority": "none",
+      "confidence": "high",
+      "currentGoalDepth": "Unit/integration/E2E/isolation/coverage, concrete auth/permission fixture, threat model, safe sinks/SQL/CSRF/secret/dependency, schema/API compatibility/refactor/review.",
+      "evidence": [
+        {
+          "path": "learning/lessons/C10/C10-01.md",
+          "line": 74,
+          "claim": "Coverage нь correctness/mandatory cases-ийг орлохгүйг тайлбарласан хэсэг."
+        },
+        {
+          "path": "learning/lessons/C10/C10-02.md",
+          "line": 24,
+          "claim": "HTTPBearer/current_user/permission-г бодит ASGI request дээр холбосон."
+        },
+        {
+          "path": "learning/lessons/C10/C10-03.md",
+          "line": 58,
+          "claim": "API/schema-ийн өөрчлөлтийг хуучин client/өгөгдөлтэй холбодог."
+        }
+      ],
+      "gaps": [],
+      "proposedAdditions": [],
+      "expectedOutcomes": [
+        "W3-ийн бодит bug RED→GREEN/refactor, scope-той coverage ба mandatory security/data-integrity matrix."
+      ],
+      "notes": "C08-ийн password-login гүүр, C11-ийн CI гүүрийг энд давхар шинэ module болгохгүй. Бүх web security-г нэг course-д бүтэн мэргэшил болгох нь одоогийн нийт замын зориудын хилээс давна.",
+      "weeklyHoursCause": "not_supported",
+      "timeConstraints": {
+        "historicalEstimate": "24–36",
+        "ceilingEvidence": "No hard lesson-time ceiling found; estimates/session suggestions may expand with demonstrated need.",
+        "weeklyPacing": "ROADMAP-ийн цаг нь зохиогчийн баримжаа; AI_GUIDE:24 нэгж/суултын дээд хязгаар биш гэж тодруулдаг. 10 цаг/долоо хоног агуулгыг хассан шалтгаан болох баримт олдоогүй."
+      }
+    },
+    {
+      "key": "C11",
+      "title": "Linux, deploy, CI, арчилгаа",
+      "finding": "instructional_gap",
+      "priority": "P1",
+      "confidence": "high",
+      "currentGoalDepth": "Health/process/env/log/network/TLS/proxy; image/Compose/CI; backup/restore/migration/rollback/runbook.",
+      "evidence": [
+        {
+          "path": "learning/lessons/C11/C11-01.md",
+          "line": 59,
+          "claim": "Linux хэсэг нь read-only process/socket/service/log командууд; анхны service unit байгуулах гүүр биш."
+        },
+        {
+          "path": "learning/lessons/C11/C11-02.md",
+          "line": 50,
+          "claim": "Compose web нь DB-тэй холбогдоогүй fixture."
+        },
+        {
+          "path": "learning/lessons/C11/C11-02.md",
+          "line": 75,
+          "claim": "CI sample-ийн real-DB test URL/service байхгүй тул skip; W3 DB gate-г өөрөө нэмнэ."
+        },
+        {
+          "path": "learning/lessons/C11/CHECKPOINT.md",
+          "line": 10,
+          "claim": "Өөрийн image/container/volume-ийг дахин ажиллуулж, CI урсгал бүтээх зайлшгүй ажил."
+        }
+      ],
+      "gaps": [
+        "Read-only Linux commands-аас өөрийн service-ийг анх үүсгэх user/path/env/unit/start/stop/log lifecycle руу очих scaffold дутуу.",
+        "Compose-ийн салангид health+DB зураг нь өөрийн FastAPI pool/DB hostname/secrets/migration/readiness/volume-ийг холбоход давах хэрэгтэй алхмуудыг заахгүй.",
+        "Python-only DB-skip CI sample-аас actual temporary PostgreSQL+frontend/browser gate рүү шилжүүлэх ажилласан гүүр дутуу."
+      ],
+      "proposedAdditions": [
+        {
+          "title": "Нэг локал Linux service-ийг эхлүүлж оношлох",
+          "required": true,
+          "topics": [
+            "Тусгаарласан Linux орчны prerequisite шалгах; Bash cwd/pipe/exit/env ба ownership/permission-ийг бодит output-оор унших.",
+            "Нэг minimal service unit, executable/cwd/user/env file, daemon reload/start/status/stop/restart/journal; дутуу config ба wrong-user кейс.",
+            "Зөвхөн өөрийн process/service-д bounded failure→log→restore; системийн нийт өөрчлөлтийг багасгах."
+          ],
+          "outcome": "Өөрийн service-ийн асалт/алдаа/сэргэлтийг unit/config/log-оор тайлбарлах.",
+          "sourceIds": [
+            "systemd"
+          ]
+        },
+        {
+          "title": "FastAPI+PostgreSQL Compose ба DB оролцсон CI",
+          "required": true,
+          "topics": [
+            "Health fixture-ээс бодит app database service-name/port/limited-role/secret/migration/pool/readiness-д холбох.",
+            "Rebuild/recreate ба persistence/volume; data volume-г устгахгүй тусдаа restore; startup/dependency failure.",
+            "Fresh CI runner-д PostgreSQL service health/schema, required DB test no-skip gate, frontend npm ci/typecheck/test/build ба bounded E2E.",
+            "Hosted run-гүй local rehearsal-г зөв шошголох; public publish шаардахгүй; one failed test prevents release."
+          ],
+          "outcome": "Өөрийн app/DB-ийг дахин байгуулж, DB integration skip болоогүй автомат шалгалт ба restore-г нотлох.",
+          "sourceIds": [
+            "github_pg"
+          ]
+        }
+      ],
+      "expectedOutcomes": [
+        "W3-ыг локал production-тэй төстэй орчинд ажиллуулах, зогсоогоод сэргээх, бодит CI/rehearsal ба тусдаа restore evidence."
+      ],
+      "notes": "Docker engine/hosted CI өмнө ажиллаагүй нь энэ finding-ийн дан шалтгаан биш; тайлбар ба шаардлагын хоорондох concrete construction steps дутууг заасан. Public TLS/cloud шинэ mandatory prerequisite болгохгүй.",
+      "weeklyHoursCause": "not_supported",
+      "timeConstraints": {
+        "historicalEstimate": "24–36",
+        "ceilingEvidence": "No hard lesson-time ceiling found; estimates/session suggestions may expand with demonstrated need.",
+        "weeklyPacing": "ROADMAP-ийн цаг нь зохиогчийн баримжаа; AI_GUIDE:24 нэгж/суултын дээд хязгаар биш гэж тодруулдаг. 10 цаг/долоо хоног агуулгыг хассан шалтгаан болох баримт олдоогүй."
+      }
+    },
+    {
+      "key": "C12",
+      "title": "AI интеграц ба үнэлгээ",
+      "finding": "deliberate_scope",
+      "priority": "none",
+      "confidence": "high",
+      "currentGoalDepth": "LLM/token/context/privacy/source/injection, offline schema/adapter/deadline/retry/budget гэрээ, human-reviewed cases/baseline/candidate/abstain/cost evaluation.",
+      "evidence": [
+        {
+          "path": "learning/lessons/C12/C12-02.md",
+          "line": 7,
+          "claim": "Код офлайн; төлбөртэй хүсэлт шаардахгүй гэсэн зориудын хил."
+        },
+        {
+          "path": "learning/lessons/C12/C12-02.md",
+          "line": 68,
+          "claim": "Нэг provider руу шилжүүлэх сонголт/privacy/budget/version/schema алхам тодорхой."
+        },
+        {
+          "path": "learning/lessons/C12/CHECKPOINT.md",
+          "line": 12,
+          "claim": "API/LLM үлдээхгүй шийдвэрийг baseline/харьцуулалтаар зөвшөөрдөг."
+        }
+      ],
+      "gaps": [],
+      "proposedAdditions": [],
+      "expectedOutcomes": [
+        "Human-reviewed frozen cases, contract tests, baseline/candidate comparison ба AI үлдээх/татгалзах үндэслэл."
+      ],
+      "notes": "Live adapter/deadline/provider SDK-г гүйцэд хэрэгжүүлээгүй нь ил тод, spend/provider сонголтын gate-тэй; 10цагийн omission гэж нэрлэхгүй. User live integration сонговол credentialгүй mocked transport хүртэл concrete adapter материал бэлтгэх хэрэгтэй боловч энэ audit тухайн provider сонгоогүй. Модель сургах курс биш.",
+      "weeklyHoursCause": "not_supported",
+      "timeConstraints": {
+        "historicalEstimate": "24–36",
+        "ceilingEvidence": "No hard lesson-time ceiling found; estimates/session suggestions may expand with demonstrated need.",
+        "weeklyPacing": "ROADMAP-ийн цаг нь зохиогчийн баримжаа; AI_GUIDE:24 нэгж/суултын дээд хязгаар биш гэж тодруулдаг. 10 цаг/долоо хоног агуулгыг хассан шалтгаан болох баримт олдоогүй."
+      }
+    },
+    {
+      "key": "C13",
+      "title": "Бүтээгдэхүүн, хамтын ажил, бие даасан төсөл",
+      "finding": "deliberate_scope",
+      "priority": "policy_clarification",
+      "confidence": "high",
+      "currentGoalDepth": "W5 өөрийн асуудал/acceptance/scope/schema/API/UI/security/test, small vertical slice/PR/review/change, clean run/restore/defense/evidence.",
+      "evidence": [
+        {
+          "path": "learning/lessons/C13/C13-01.md",
+          "line": 6,
+          "claim": "40–60цагт багтах W5 гэсэн explicit project envelope."
+        },
+        {
+          "path": "learning/lessons/C13/C13-01.md",
+          "line": 62,
+          "claim": "Хугацаа хүрэхгүй бол feature тоог бууруулах, integrity-г хадгалах."
+        },
+        {
+          "path": ".obsidian/library-audit/content-first-2026-11-11/before/ROADMAP.md",
+          "line": 204,
+          "claim": "Эхний W5 төлбөр/upload/realtime chat-гүй нэг гол domain rule."
+        }
+      ],
+      "gaps": [],
+      "proposedAdditions": [],
+      "expectedOutcomes": [
+        "Нэг хэрэгцээтэй жижиг өөрийн бүтээгдэхүүнийг mandatory cases/README/runbook/restore/new requirement-тай хамгаалах."
+      ],
+      "notes": "Энэ нь цаг project scope-д шууд нөлөөлсөн баримт мөн. Гэхдээ10цаг/долоо хоногоос болж core curriculum concept хассан гэдэг causality нотлоогүй. Нэг bounded capstone бол deliberate instructional design. Content-first шинэчлэлд40–60г зорилтот амлалт бус хуучин estimate гэж тэмдэглэж, ойлголт/чанарыг тайрах заавар болгохгүй; payments/upload/chat-ийг W5-д хүчээр чихэх шаардлагагүй.",
+      "weeklyHoursCause": "plausible_not_proven",
+      "timeConstraints": {
+        "historicalEstimate": "40–60 project envelope",
+        "ceilingEvidence": "Project envelope directly shapes feature scope; no evidence ties this specifically to weekly10h.",
+        "weeklyPacing": "ROADMAP-ийн цаг нь зохиогчийн баримжаа; AI_GUIDE:24 нэгж/суултын дээд хязгаар биш гэж тодруулдаг. 10 цаг/долоо хоног агуулгыг хассан шалтгаан болох баримт олдоогүй."
+      }
+    },
+    {
+      "key": "A01",
+      "title": "Системийн загвар, concurrency, performance",
+      "finding": "instructional_gap",
+      "priority": "P1",
+      "confidence": "high",
+      "currentGoalDepth": "Modular/data boundaries, concurrency/isolation/locks/idempotency, profiling/query/cache freshness/tenant correctness.",
+      "evidence": [
+        {
+          "path": "learning/lessons/A01/A01-02.md",
+          "line": 90,
+          "claim": "Runnable demo нь DB/transaction/thread lock-гүй deterministic simulation."
+        },
+        {
+          "path": "learning/lessons/A01/A01-02.md",
+          "line": 95,
+          "claim": "Хоёр connection ба barrier-тэй бодит DB сорилыг үгээр төлөвлөсөн."
+        },
+        {
+          "path": "learning/lessons/A01/CHECKPOINT.md",
+          "line": 10,
+          "claim": "Бодит хоёр DB connection/equivalent race test шаардана."
+        },
+        {
+          "path": "learning/lessons/A01/A01-03.md",
+          "line": 6,
+          "claim": "Profile/query/before-after/cache correctness-ийн зорилго."
+        }
+      ],
+      "gaps": [
+        "Deterministic schedule→бодит two-connection interleaving/barrier/transaction-abort retry руу шилжих нэг worked laboratory дутуу. Barrier, worker failure propagation, timeouts/cleanup/retry бүх transaction-ийг хамрахыг гаднаас бие даан холбох шаардлагатай."
+      ],
+      "proposedAdditions": [
+        {
+          "title": "PostgreSQL хоёр session-ий race ба retry-г мөрдөх",
+          "required": true,
+          "topics": [
+            "Тусдаа шинэ fixture schema/capacity1; хоёр session-ийн зориудын read-read-write-write race; confirmed count+remaining+receipt invariant.",
+            "Bounded barrier/timeouts/worker exceptions/cleanup; transaction boundary-г synchronization цэгтэй холбох.",
+            "Conditional UPDATE эсвэл row lock-оос нэг strategy; atomic receipt/payload conflict; isolation сонголт ба SQLSTATE serialization/deadlock retry зөвхөн бүх transaction.",
+            "Commit-before/after-response failure ялгаа; independent өөр нөөцийн ажил; simulation/runtime evidence-г тусад нь хадгалах."
+          ],
+          "outcome": "Яг нэг confirmed, нэг receipt/нөлөө, bounded retry ба rollback-ийн бодит DB trace-г өөрийн үгээр хамгаалах.",
+          "sourceIds": [
+            "pg_isolation"
+          ]
+        }
+      ],
+      "expectedOutcomes": [
+        "Бодит concurrency correctness ба хэмжсэн bottleneck before/after; cache сонговол freshness/tenant invariants."
+      ],
+      "notes": "Кэш сервер, microservices, queue-г нэрээр нь нэмэхгүй. Байгаа A01 концепцийн тайлбар зөв; runnable scope ба mandatory demonstration-ийн хоорондох гүүрийг л нөхнө.",
+      "weeklyHoursCause": "not_supported",
+      "timeConstraints": {
+        "historicalEstimate": "40–60",
+        "ceilingEvidence": "No hard lesson-time ceiling found; estimates/session suggestions may expand with demonstrated need.",
+        "weeklyPacing": "ROADMAP-ийн цаг нь зохиогчийн баримжаа; AI_GUIDE:24 нэгж/суултын дээд хязгаар биш гэж тодруулдаг. 10 цаг/долоо хоног агуулгыг хассан шалтгаан болох баримт олдоогүй."
+      }
+    },
+    {
+      "key": "A02",
+      "title": "Өгөгдлийн урсгал, тасалдал, чанар",
+      "finding": "deliberate_scope",
+      "priority": "none",
+      "confidence": "medium_high",
+      "currentGoalDepth": "CSV/API extraction contract→staging→target/reject, source/business identity, bounded batch replay/checkpoint/fingerprint/schema evolution, quality metrics/restore.",
+      "evidence": [
+        {
+          "path": "learning/lessons/A02/A02-01.md",
+          "line": 7,
+          "claim": "Executable нь CSV/SQLite; remote API/PostgreSQL биш."
+        },
+        {
+          "path": "learning/lessons/A02/A02-02.md",
+          "line": 7,
+          "claim": "Whole-batch replay ба stream runner-ийг ялгасан."
+        },
+        {
+          "path": "learning/lessons/A02/CHECKPOINT.md",
+          "line": 11,
+          "claim": "Chunk/transaction boundary ба v1→v2 шийдвэр; demo-г persisted resume гэж нэрлэхгүй."
+        }
+      ],
+      "gaps": [],
+      "proposedAdditions": [],
+      "expectedOutcomes": [
+        "Нэг файл эсвэл API source-ийн өөрийн pipeline, replay/rollback/source drift, schema migration, reconciliation/restore evidence."
+      ],
+      "notes": "Checkpoint файл ЭСВЭЛ API, bounded batch ЭСВЭЛ хэрэгцээтэй chunk-ийг зөвшөөрдөг. Сая мөр/queue/lease/COPY/real-API бүх хувилбарыг заавал нэмж болохгүй. Durable chunk/API pagination сонгосон төслийн шаардлага гарвал source-stable cursor+atomic checkpoint+lease гүүрийг тусгайлан бэлтгэнэ; энэ нь одоогийн бүх суралцагчид compulsory omission биш.",
+      "weeklyHoursCause": "not_supported",
+      "timeConstraints": {
+        "historicalEstimate": "32–48",
+        "ceilingEvidence": "No hard lesson-time ceiling found; estimates/session suggestions may expand with demonstrated need.",
+        "weeklyPacing": "ROADMAP-ийн цаг нь зохиогчийн баримжаа; AI_GUIDE:24 нэгж/суултын дээд хязгаар биш гэж тодруулдаг. 10 цаг/долоо хоног агуулгыг хассан шалтгаан болох баримт олдоогүй."
+      }
+    },
+    {
+      "key": "A03",
+      "title": "Эхтэй retrieval/AI ба шударга үнэлгээ",
+      "finding": "deliberate_scope",
+      "priority": "none",
+      "confidence": "high",
+      "currentGoalDepth": "Keyword/extractive baseline, full-text/RAG hypothesis, provenance/ACL/injection/cache/log boundary, dev/heldout/regression, retrieval/grounding/correctness/abstain/access/latency/cost.",
+      "evidence": [
+        {
+          "path": "learning/lessons/A03/A03-01.md",
+          "line": 6,
+          "claim": "RAG хэрэгтэй эсэхийг энгийн baseline-тай харьцуулах."
+        },
+        {
+          "path": "learning/lessons/A03/A03-01.md",
+          "line": 7,
+          "claim": "Vector DB/embedding/agent framework суулгах автомат шаардлагагүй."
+        },
+        {
+          "path": "learning/lessons/A03/A03-03.md",
+          "line": 31,
+          "claim": "Split-ийн зорилго шинэ question эсвэл document/version гэдгээс хамаарна."
+        },
+        {
+          "path": "learning/lessons/A03/CHECKPOINT.md",
+          "line": 13,
+          "claim": "Baseline хангалттай бол prototype+comparison-тай declineAI зөвшөөрдөг."
+        }
+      ],
+      "gaps": [],
+      "proposedAdditions": [],
+      "expectedOutcomes": [
+        "Human-reviewed split/eval protocol, permission/provenance tests, bounded prototype ба AI үлдээх/decline шийдвэр."
+      ],
+      "notes": "Live generative RAG/embedding/vector DB хийгдээгүйг ил тод ялгасан. Бүх тохиолдолд embedding/reranker/agent нэмэх нь content-first чанар биш. Бодит generative path сонговол claim/source semantic rubric ба access-revocation/index-update lab-ийг тухайн source/provider-тэй гүнзгийрүүлэх боловч одоогийн extractive path нь сурах зорилгыг хангаж болно.",
+      "weeklyHoursCause": "not_supported",
+      "timeConstraints": {
+        "historicalEstimate": "40–60",
+        "ceilingEvidence": "No hard lesson-time ceiling found; estimates/session suggestions may expand with demonstrated need.",
+        "weeklyPacing": "ROADMAP-ийн цаг нь зохиогчийн баримжаа; AI_GUIDE:24 нэгж/суултын дээд хязгаар биш гэж тодруулдаг. 10 цаг/долоо хоног агуулгыг хассан шалтгаан болох баримт олдоогүй."
+      }
+    },
+    {
+      "key": "A04",
+      "title": "Ахисан бие даасан систем — W6",
+      "finding": "instructional_gap",
+      "priority": "P1",
+      "confidence": "high",
+      "currentGoalDepth": "Advanced capstone design/implementation/CI/release, data+retrieval decision, actual bounded load/failure/restore, unseen change and defense.",
+      "evidence": [
+        {
+          "path": "learning/lessons/A04/A04-01.md",
+          "line": 34,
+          "claim": "60–90цагт багтахгүй бол feature бууруулах explicit project envelope."
+        },
+        {
+          "path": "learning/lessons/A04/A04-03.md",
+          "line": 34,
+          "claim": "Synthetic durations нь HTTP/DB хэмжилт биш."
+        },
+        {
+          "path": "learning/lessons/A04/A04-03.md",
+          "line": 48,
+          "claim": "Бодит load contract нь arrival model/concurrency/error/timeout-ийг шаардана."
+        },
+        {
+          "path": "learning/lessons/A04/A04-03.md",
+          "line": 131,
+          "claim": "Actual load command/config/raw results ба failure/restore шаардана."
+        }
+      ],
+      "gaps": [
+        "Өмнөх модульд actual HTTP load generator/measurement harness заагаагүй атлаа W6-д бодит load command/config/raw result шаардана. Percentile synthetic арифметик→тайм-аут/response mix/arrival model-той loopback load руу шилжих worked scaffold алга."
+      ],
+      "proposedAdditions": [
+        {
+          "title": "Бодит loopback ачаалал ба failure хэмжих гүүр",
+          "required": true,
+          "topics": [
+            "Нэг local synthetic service дээр bounded target guard/concurrency/duration/stop/cleanup-тай runner; шинэ олон monitoring хэрэгсэл шаардахгүй.",
+            "Request бүр elapsed/status/business result/timeout; completed-latency p50/p95 ба errors/throughput, dataset/runtime/commit/config raw results.",
+            "Closed-worker vs arrival-rate model-ийн ялгааг нэг удаашруулсан endpoint-оор харьцуулж coordinated omission-ийн хязгаарыг нэрлэх.",
+            "Ачаалал дунд data invariant/permission/replay-г шалгах; нэг bottleneck before/after; failure-stop→recovery→restore/replay correctness.",
+            "Багшийн өөр domain жишээ→өөрийн W6-ийн шийдээгүй load/incident work; template PASS-г evidence гэж үзэхгүй."
+          ],
+          "outcome": "Хэмжсэн latency/throughput/errors ба DB correctness бүхий raw тайлан, bounded failure/recovery trace.",
+          "sourceIds": [
+            "k6_model"
+          ]
+        }
+      ],
+      "expectedOutcomes": [
+        "W6-ийн actual load/correctness/failure/restore, new requirement, design/evidence defense."
+      ],
+      "notes": "60–90г curriculum ceiling болгохгүй. Bounded capstone хадгалж хугацааг үр дүнгийн дараа estimate болгоно; бүх senior/distributed systems scope руу автоматаар тэлэхгүй. Live cloud/API/public publish нь энэ гүүрийн prerequisite биш.",
+      "weeklyHoursCause": "plausible_not_proven",
+      "timeConstraints": {
+        "historicalEstimate": "60–90 project envelope",
+        "ceilingEvidence": "Project envelope directly shapes feature scope; no evidence ties this specifically to weekly10h.",
+        "weeklyPacing": "ROADMAP-ийн цаг нь зохиогчийн баримжаа; AI_GUIDE:24 нэгж/суултын дээд хязгаар биш гэж тодруулдаг. 10 цаг/долоо хоног агуулгыг хассан шалтгаан болох баримт олдоогүй."
+      }
+    }
+  ],
+  "crossCourseConclusion": {
+    "directWeeklyTimeCapEvidence": false,
+    "projectEnvelopeEvidence": [
+      "C13:40–60",
+      "A04:60–90"
+    ],
+    "fixedThreeUnits": "AI_GUIDE:24 mentions3units/module but explicitly says no session upper bound. A fixed ID structure can bias authoring; no evidence it caused a specific omission.",
+    "necessaryBridgeCourses": [
+      "C06",
+      "C07",
+      "C08",
+      "C09",
+      "C11",
+      "A01",
+      "A04"
+    ],
+    "interpretation": "7курсийн bridge хэрэгтэй. Үүнийг10цагийн уршиг гэж батлаагүй; actual teaching→mandatory independent outcome-ийн зөрүүгээр сонгосон. Бусад11курсийг хиймлээр томруулахгүй."
+  },
+  "freshSources": [
+    {
+      "id": "matplotlib",
+      "url": "https://matplotlib.org/stable/users/explain/quick_start.html",
+      "checked": "2026-11-11",
+      "parts": [
+        "A simple example",
+        "Parts of a Figure",
+        "Axes"
+      ],
+      "claim": "Figure/Axes/labels гэсэн concrete interface нь export гүүрийг боловсруулах албан ёсны суурь; шинэ tool-ийн өргөн курс шаарддаггүй."
+    },
+    {
+      "id": "mdn_css",
+      "url": "https://developer.mozilla.org/en-US/curriculum/core/css-fundamentals/",
+      "checked": "2026-11-11",
+      "parts": [
+        "Basic CSS syntax",
+        "Selectors",
+        "The box model",
+        "Handling conflicts in CSS"
+      ],
+      "claim": "CSS-ийн суурь mechanics нь зөвхөн width/media-query-ээс өргөн; хэрэгтэй нөхөлтийг оношлогоогоор сонгоно."
+    },
+    {
+      "id": "owasp_auth",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html",
+      "checked": "2026-11-11",
+      "parts": [
+        "Authentication and Error Messages",
+        "Login Throttling",
+        "Account Lockout"
+      ],
+      "claim": "Login response ба automated attack control нь password verify-ээс өөр boundary; account/IP/window/lockout-ийн usability/DoS нөхцөлтэй."
+    },
+    {
+      "id": "react_patterns",
+      "url": "https://react.dev/learn/build-a-react-app-from-scratch",
+      "checked": "2026-11-11",
+      "parts": [
+        "Step2: Build Common Application Patterns",
+        "Routing",
+        "Data Fetching"
+      ],
+      "claim": "Build tool нь routing/data fetching-ийг бүрэн шийдэхгүй; list/detail URL гүүр хэрэгтэй байж болох ч framework бүрийг давхар нэмэх шаардлагагүй."
+    },
+    {
+      "id": "systemd",
+      "url": "https://raw.githubusercontent.com/systemd/systemd/main/man/systemd.service.xml",
+      "checked": "2026-11-11",
+      "parts": [
+        "Description",
+        "[Unit]/[Service]/[Install]",
+        "Type=/ExecStart="
+      ],
+      "claim": "Service unit process lifecycle/config-г encode хийдэг; status команд нь анхны unit байгуулахыг орлохгүй.",
+      "accessNote": "freedesktop hosted latest/devel pages timed out; primary systemd repository manual XML successfully opened."
+    },
+    {
+      "id": "github_pg",
+      "url": "https://docs.github.com/en/actions/tutorials/use-containerized-services/create-postgresql-service-containers",
+      "checked": "2026-11-11",
+      "parts": [
+        "Prerequisites",
+        "Running jobs in containers",
+        "Running jobs directly on runner machine"
+      ],
+      "claim": "PostgreSQL service health ба runner/container network-ийн concrete жишээ нь DB test skip-гүй CI гүүрийг дэмжинэ."
+    },
+    {
+      "id": "pg_isolation",
+      "url": "https://www.postgresql.org/docs/current/transaction-iso.html",
+      "checked": "2026-11-11",
+      "parts": [
+        "13.2.1 Read Committed",
+        "13.2.3 Serializable"
+      ],
+      "claim": "ConcurrentUPDATE шинэ committed row-г хүлээх/дахин шалгах, snapshot/isolation ба whole-transaction retry-ийн ялгааг lab-д мөрдөнө; энэ audit runtime батлаагүй."
+    },
+    {
+      "id": "k6_model",
+      "url": "https://grafana.com/docs/k6/latest/using-k6/scenarios/concepts/open-vs-closed/",
+      "checked": "2026-11-11",
+      "parts": [
+        "Closed Model",
+        "Drawbacks of using closed model",
+        "Open Model"
+      ],
+      "claim": "Closed-worker arrival rate нь response удаашрахад буурч болно; load хэмжилтийн model-ийг тайланд нэрлэх хэрэгтэй.",
+      "note": "k6 заавал суулгах санал биш; source нь хэмжилтийн сонголтын үндэслэл."
+    }
+  ],
+  "verificationScope": {
+    "filesRead": [
+      "AGENTS.md",
+      "Library/AI_WORKSPACE_GUIDE.md",
+      "AI_GUIDE.md",
+      "ROADMAP.md",
+      "learning/BUILD_STATUS.md",
+      "Library/System/catalog.json",
+      "learning/lessons/C00/C00-01.md",
+      "learning/lessons/C01/C01-01.md",
+      "learning/lessons/C01/C01-02.md",
+      "learning/lessons/C01/C01-03.md",
+      "learning/lessons/C02/C02-01.md",
+      "learning/lessons/C02/C02-02.md",
+      "learning/lessons/C02/C02-03.md",
+      "learning/lessons/C03/C03-01.md",
+      "learning/lessons/C03/C03-02.md",
+      "learning/lessons/C03/C03-03.md",
+      "learning/lessons/C04/C04-01.md",
+      "learning/lessons/C04/C04-02.md",
+      "learning/lessons/C04/C04-03.md",
+      "learning/lessons/C05/C05-01.md",
+      "learning/lessons/C05/C05-02.md",
+      "learning/lessons/C05/C05-03.md",
+      "learning/lessons/C06/C06-01.md",
+      "learning/lessons/C06/C06-02.md",
+      "learning/lessons/C06/C06-03.md",
+      "learning/lessons/C07/C07-01.md",
+      "learning/lessons/C07/C07-02.md",
+      "learning/lessons/C07/C07-03.md",
+      "learning/lessons/C08/C08-01.md",
+      "learning/lessons/C08/C08-02.md",
+      "learning/lessons/C08/C08-03.md",
+      "learning/lessons/C09/C09-01.md",
+      "learning/lessons/C09/C09-02.md",
+      "learning/lessons/C09/C09-03.md",
+      "learning/lessons/C10/C10-01.md",
+      "learning/lessons/C10/C10-02.md",
+      "learning/lessons/C10/C10-03.md",
+      "learning/lessons/C11/C11-01.md",
+      "learning/lessons/C11/C11-02.md",
+      "learning/lessons/C11/C11-03.md",
+      "learning/lessons/C12/C12-01.md",
+      "learning/lessons/C12/C12-02.md",
+      "learning/lessons/C12/C12-03.md",
+      "learning/lessons/C13/C13-01.md",
+      "learning/lessons/C13/C13-02.md",
+      "learning/lessons/C13/C13-03.md",
+      "learning/lessons/A01/A01-01.md",
+      "learning/lessons/A01/A01-02.md",
+      "learning/lessons/A01/A01-03.md",
+      "learning/lessons/A02/A02-01.md",
+      "learning/lessons/A02/A02-02.md",
+      "learning/lessons/A02/A02-03.md",
+      "learning/lessons/A03/A03-01.md",
+      "learning/lessons/A03/A03-02.md",
+      "learning/lessons/A03/A03-03.md",
+      "learning/lessons/A04/A04-01.md",
+      "learning/lessons/A04/A04-02.md",
+      "learning/lessons/A04/A04-03.md",
+      "learning/lessons/C00/CHECKPOINT.md",
+      "learning/lessons/C01/CHECKPOINT.md",
+      "learning/lessons/C02/CHECKPOINT.md",
+      "learning/lessons/C03/CHECKPOINT.md",
+      "learning/lessons/C04/CHECKPOINT.md",
+      "learning/lessons/C05/CHECKPOINT.md",
+      "learning/lessons/C06/CHECKPOINT.md",
+      "learning/lessons/C07/CHECKPOINT.md",
+      "learning/lessons/C08/CHECKPOINT.md",
+      "learning/lessons/C09/CHECKPOINT.md",
+      "learning/lessons/C10/CHECKPOINT.md",
+      "learning/lessons/C11/CHECKPOINT.md",
+      "learning/lessons/C12/CHECKPOINT.md",
+      "learning/lessons/C13/CHECKPOINT.md",
+      "learning/lessons/A01/CHECKPOINT.md",
+      "learning/lessons/A02/CHECKPOINT.md",
+      "learning/lessons/A03/CHECKPOINT.md",
+      "learning/lessons/A04/CHECKPOINT.md",
+      "learning/lessons/C00/SESSIONS.md",
+      "learning/lessons/C01/SESSIONS.md",
+      "learning/lessons/C02/SESSIONS.md",
+      "learning/lessons/C03/SESSIONS.md",
+      "learning/lessons/C04/SESSIONS.md",
+      "learning/lessons/C05/SESSIONS.md",
+      "learning/lessons/C06/SESSIONS.md",
+      "learning/lessons/C07/SESSIONS.md",
+      "learning/lessons/C08/SESSIONS.md",
+      "learning/lessons/C09/SESSIONS.md",
+      "learning/lessons/C10/SESSIONS.md",
+      "learning/lessons/C11/SESSIONS.md",
+      "learning/lessons/C12/SESSIONS.md",
+      "learning/lessons/C13/SESSIONS.md",
+      "learning/lessons/A01/SESSIONS.md",
+      "learning/lessons/A02/SESSIONS.md",
+      "learning/lessons/A03/SESSIONS.md",
+      "learning/lessons/A04/SESSIONS.md",
+      "learning/examples/bridge_demo/README.md",
+      "learning/examples/C11/README.md",
+      "learning/examples/C07/README.md",
+      "learning/examples/C06/README.md"
+    ],
+    "readDepth": "All52lesson files' substantive explanations, displayed code, guided/independent work, and18checkpoint bodies inspected in batches. Overlong tool output was followed by focused reads for central omitted C02/C04/C06/C12/C13/A04 ranges. SESSIONS: all time-policy introductions searched; full C07 and relevant C08/C11/A01 table rows inspected; not all18session files were read word for word. README/C06 and catalog were targeted sections, not full.",
+    "limitations": [
+      "No learner attempt, actual learning duration or retention observed; no causal inference from short length alone.",
+      "All executable source repositories were not re-read beyond lesson code blocks and the selected README files; no tests/installs/runtime/browser/DB commands run.",
+      "Few overlong batch outputs truncated repeated scaffolding/source metadata; full word-for-word byte coverage of every boilerplate line is not claimed.",
+      "Fresh primary pages support conceptual relevance and implementation prerequisites, not a claim that an extra fixed number of hours/units is scientifically required.",
+      "No new lessons, masterdocs, catalog, progress or memory writes made; only this audit pair."
+    ]
+  },
+  "auditSnapshot": {
+    "stage": "Audit findings refer to pre-policy core content. Root updated ROADMAP/AI_GUIDE during audit.",
+    "beforeRootDocs": ".obsidian/library-audit/content-first-2026-11-11/before",
+    "policyUpdate": "Root reported content-first paragraph and removed ROADMAP W5-fit cap. Original52lesson files unchanged at audit time; lesson C13/A04 cap wording still counted as historical/material inconsistency to reconcile.",
+    "scopeOfWrites": "Only core-transfer.json and core-transfer.md."
+  }
+}
+

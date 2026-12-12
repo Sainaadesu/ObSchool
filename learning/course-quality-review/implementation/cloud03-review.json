@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-12",
+  "reviewer": "cloud03_final_review independent of lesson author",
+  "scope": {
+    "fullLesson": "full-stack/virtual-systems-services/03-containers-docker/06-persistence-recovery-lab.md",
+    "changedHunks": [
+      "full-stack/virtual-systems-services/03-containers-docker/05-docker-compose.md",
+      "full-stack/virtual-systems-services/03-containers-docker/README.md"
+    ],
+    "baselineRoot": ".obsidian/library-audit/content-first-2026-11-11/before",
+    "excluded": ["other eight CLOUD modules", "catalog totals", "Obsidian native UI", "whole curriculum audit"]
+  },
+  "sourceFiles": [
+    {"path":"full-stack/virtual-systems-services/03-containers-docker/06-persistence-recovery-lab.md","sha256":"64DA8F38F72123C8AE9836925E65C6FDA2AF0BED83AE1472567C57F0156A8297","reviewed":"full lesson sections 1-9, all code/tables/exercises/sessions/criteria; focused re-read of final source/target mount inspection addition"},
+    {"path":"full-stack/virtual-systems-services/03-containers-docker/05-docker-compose.md","sha256":"76FF8BC6E369E6EC174A4976DA638873FBF3ECA1A8A81C08FCCF8D81C90A462C","baselineSha256":"AA06498983DA1F79D9CA403438B0E7B2FB004CCB8982FDA27A47E13599BD4ECE","reviewed":"all changed hunks plus surrounding context"},
+    {"path":"full-stack/virtual-systems-services/03-containers-docker/README.md","sha256":"ECC694332649006FDFE6FCB7BE24E219D614EB87B1F7D68377F4EF0AFCA31A43","baselineSha256":"9DDF88279142047C1FA59E284B77B368211936FCC8A3B92A406E57A7F3F97462","reviewed":"all changed hunks plus surrounding context"}
+  ],
+  "findings": [],
+  "conclusion": "No material issue found in this finite document review. Technical and pedagogical review passed; Docker runtime remains unverified.",
+  "checks": {
+    "pg18ParentVolumeAndPgdata": "pass",
+    "containerRecreateVersusVolume": "pass",
+    "freshRestoreTargetContentConstraintsIdentity": "pass",
+    "secretFilesAndCommandQuotingReview": "pass",
+    "scopedProjectCleanupNoMainDatabase": "pass",
+    "workedGuidedUnsolvedHintsSessionsCriteria": "pass",
+    "honestDaemonUnavailableBoundary": "pass"
+  },
+  "observations": [
+    {
+      "severity": "informational",
+      "material": false,
+      "status": "resolved",
+      "path": "full-stack/virtual-systems-services/03-containers-docker/06-persistence-recovery-lab.md",
+      "lines": [175, 176, 182, 203, 207, 208, 209],
+      "text": "Root incorporated optional mount-evidence clarity: after recreate and before restore, print the actual container mounts and check inspect exit status. Prose explicitly requires the same source volume Name/destination across recreate and a different target volume Name with the same PG18 destination. Focused final reread passed; both parsers reran on all 10 final fences."
+    }
+  ],
+  "primarySourcesOpened": [
+    {"url":"https://hub.docker.com/_/postgres","checkedOn":"2026-11-12","sections":["PGDATA","POSTGRES_USER","Docker Secrets","Initialization scripts"],"supports":"PG18 parent mount/versioned PGDATA, initialization-only variables, lab admin superuser, POSTGRES_PASSWORD_FILE"},
+    {"url":"https://docs.docker.com/reference/cli/docker/compose/up/","checkedOn":"2026-11-12","sections":["Description","Options"],"supports":"mounted-volume preservation, force-recreate, pull never, wait and wait-timeout"},
+    {"url":"https://docs.docker.com/reference/cli/docker/compose/down/","checkedOn":"2026-11-12","sections":["Description","Options"],"supports":"default removal scope and explicit volumes deletion switch"},
+    {"url":"https://docs.docker.com/reference/cli/docker/compose/cp/","checkedOn":"2026-11-12","sections":["Usage","Description"],"supports":"service container to local file and inverse copy"},
+    {"url":"https://docs.docker.com/compose/how-tos/use-secrets/","checkedOn":"2026-11-12","sections":["Use secrets"],"supports":"explicit service access and run/secrets file mount"},
+    {"url":"https://www.postgresql.org/docs/18/backup-dump.html","checkedOn":"2026-11-12","sections":["SQL Dump","Restoring the Dump"],"supports":"consistent snapshot and non-text archive restore boundary"},
+    {"url":"https://www.postgresql.org/docs/18/app-pgdump.html","checkedOn":"2026-11-12","sections":["Description","Options"],"supports":"single database scope, custom format, file output and ownership/ACL omission","note":"Accessible to this reviewer now; author's earlier fetch failure is correctly attributed in lesson."},
+    {"url":"https://www.postgresql.org/docs/18/app-pgrestore.html","checkedOn":"2026-11-12","sections":["Description","Warning","Options"],"supports":"archive listing/restore, sequence values, exit-on-error, atomic transaction, owner/ACL options, trusted archive boundary"}
+  ],
+  "actualStaticReplay": [
+    {"check":"PowerShell AST","version":"7.6.10","fencedBlocks":10,"parseErrors":0,"commandsExecuted":false},
+    {"check":"Windows PowerShell AST","version":"5.1.22621.6133","invocation":"powershell.exe -NoProfile -EncodedCommand <parser script>","fencedBlocks":10,"parseErrors":0,"commandsExecuted":false},
+    {"check":"Compose config","version":"v5.5.1","command":"docker compose --project-name cloud03-review-static --file <temporary fixture>/compose.yaml config --quiet","exitCode":0,"fixture":"lab YAML with synthetic all-zero image digest and synthetic secret placeholder","imagePulled":false,"containersStarted":false,"fixtureRemoved":true,"cleanupAbsoluteScopeValidated":true},
+    {"check":"Docker daemon availability","command":"docker version","exitCode":1,"clientVersion":"29.8.2","context":"desktop-linux","serverAvailable":false,"error":"npipe dockerDesktopLinuxEngine: The system cannot find the file specified."}
+  ],
+  "runtimeBounds": {
+    "dockerRuntimeVerified": false,
+    "reason": "Docker Desktop Linux Engine named pipe unavailable",
+    "notExecuted": ["image pull", "container creation", "PostgreSQL initialization", "recreate persistence", "pg_dump", "pg_restore", "constraint/identity SQL", "negative-case SQL", "lesson cleanup commands"],
+    "requiredNextEvidence": ["source/target mounts and PGDATA", "different recreated container ID", "exact persisted content", "archive and hash", "fresh target restore result", "constraint/identity and negative case", "backup-point boundary"],
+    "staticChecksDoNotProveRuntime": true
+  },
+  "mutations": {
+    "reviewArtifactsOnly": ["learning/course-quality-review/implementation/cloud03-review.md", "learning/course-quality-review/implementation/cloud03-review.json"],
+    "temporaryFixtureRemoved": true,
+    "sourceEdits": false,
+    "learnerProgressEdits": false,
+    "personalReadingEdits": false,
+    "catalogEdits": false,
+    "obsidianSettingsEdits": false
+  }
+}

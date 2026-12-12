@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-12",
+  "reviewer": "root, independent of A01 author",
+  "scope": [
+    "Full A01-04 lesson and README, booking_db.py/lab_scenarios.py, fixture schema and DB integration assertions",
+    "Isolated QA identity/cleanup guard locations and runtime report"
+  ],
+  "primarySourcesOpened": [
+    "https://www.postgresql.org/docs/18/mvcc-serialization-failure-handling.html",
+    "https://www.postgresql.org/docs/18/sql-insert.html",
+    "https://www.psycopg.org/psycopg3/docs/basic/transactions.html#transaction-contexts"
+  ],
+  "findings": [],
+  "conclusion": "No material issue found. Conditional update + unique scoped receipt are in one transaction; retries only full callback/new connection for 40001/40P01, commit uncertainty and external side-effect boundaries explicit. Worked scenario and different unsolved two-resource task separated.",
+  "verification": "Root reran unit suite successfully; reviewed current author actual14-test PG18.6 run and source coverage. Root did not rerun fresh cluster.",
+  "integration": "Root SESSIONS/checkpoint/catalog pending; root learner state untouched"
+}

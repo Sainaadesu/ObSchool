@@ -1,0 +1,222 @@
+{
+  "schemaVersion": 1,
+  "course": "ECON",
+  "preparedDate": "2026-11-12",
+  "lessonCount": 8,
+  "lessons": [
+    {
+      "id": "ECON-01",
+      "title": "Хомсдол, боломжийн өртөг, загвар ба институц",
+      "path": "lessons/ECON-01.md",
+      "sources": [
+        {
+          "name": "OpenStax Principles of Economics 3e",
+          "url": "https://openstax.org/books/principles-economics-3e/pages/2-1-how-individuals-make-choices-based-on-their-budget-constraint",
+          "section": "2.1, budget constraint ба opportunity cost",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "reported_full_text_pedagogical_review_with_scoped_closure",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-14",
+      "independentReviewScope": "Prior workers reported NEG/ECON16 and MEDIA/PRIV/PHYS/SLEEP32 full body reads. Current closure reread10 named worked/input repairs and checked48 metadata/links; not a fresh full48 scientific audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-full-b.md"
+    },
+    {
+      "id": "ECON-02",
+      "title": "Эрэлт, нийлүүлэлт, үнэ, тэнцвэрийн загвар",
+      "path": "lessons/ECON-02.md",
+      "sources": [
+        {
+          "name": "OpenStax Principles of Economics 3e",
+          "url": "https://openstax.org/books/principles-economics-3e/pages/3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services",
+          "section": "3.1, demand/supply, price/quantity, equilibrium",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "reported_full_text_pedagogical_review_with_scoped_closure",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-14",
+      "independentReviewScope": "Prior workers reported NEG/ECON16 and MEDIA/PRIV/PHYS/SLEEP32 full body reads. Current closure reread10 named worked/input repairs and checked48 metadata/links; not a fresh full48 scientific audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-full-b.md"
+    },
+    {
+      "id": "ECON-03",
+      "title": "Зардал, бүтээмж, урамшуулал, өрсөлдөөн",
+      "path": "lessons/ECON-03.md",
+      "sources": [
+        {
+          "name": "OpenStax Principles of Economics 3e",
+          "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
+          "section": "7.3, fixed/variable/marginal/average costs",
+          "checkedDate": "2026-11-12"
+        },
+        {
+          "name": "OpenStax Principles of Economics 3e",
+          "url": "https://openstax.org/books/principles-economics-3e/pages/7-2-production-in-the-short-run",
+          "section": "7.2, total/marginal product ба fixed inputs",
+          "checkedDate": "2026-11-12"
+        },
+        {
+          "name": "OpenStax Principles of Economics 3e",
+          "url": "https://openstax.org/books/principles-economics-3e/pages/8-1-perfect-competition-and-why-it-matters",
+          "section": "8.1, price-taking assumptions ба competition",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "reported_full_text_pedagogical_review_with_scoped_closure",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-14",
+      "independentReviewScope": "Prior workers reported NEG/ECON16 and MEDIA/PRIV/PHYS/SLEEP32 full body reads. Current closure reread10 named worked/input repairs and checked48 metadata/links; not a fresh full48 scientific audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-full-b.md"
+    },
+    {
+      "id": "ECON-04",
+      "title": "Зах зээлийн доголдол ба бодлогын солилцоо",
+      "path": "lessons/ECON-04.md",
+      "sources": [
+        {
+          "name": "OpenStax Principles of Economics 3e",
+          "url": "https://openstax.org/books/principles-economics-3e/pages/12-1-the-economics-of-pollution",
+          "section": "12.1, negative externality ба private/social costs",
+          "checkedDate": "2026-11-12"
+        },
+        {
+          "name": "OpenStax Principles of Economics 3e",
+          "url": "https://openstax.org/books/principles-economics-3e/pages/13-3-public-goods",
+          "section": "13.3, non-rival/non-excludable ба free rider",
+          "checkedDate": "2026-11-12"
+        },
+        {
+          "name": "OpenStax Principles of Economics 3e",
+          "url": "https://openstax.org/books/principles-economics-3e/pages/16-1-the-problem-of-imperfect-information-and-asymmetric-information",
+          "section": "16.1, asymmetric information",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "reported_full_text_pedagogical_review_with_scoped_closure",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-14",
+      "independentReviewScope": "Prior workers reported NEG/ECON16 and MEDIA/PRIV/PHYS/SLEEP32 full body reads. Current closure reread10 named worked/input repairs and checked48 metadata/links; not a fresh full48 scientific audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-full-b.md"
+    },
+    {
+      "id": "ECON-05",
+      "title": "Орлого, үйлдвэрлэл, үнэ, ажилгүйдлийг хэмжих",
+      "path": "lessons/ECON-05.md",
+      "sources": [
+        {
+          "name": "OpenStax Principles of Economics 3e",
+          "url": "https://openstax.org/books/principles-economics-3e/pages/19-1-measuring-the-size-of-the-economy-gross-domestic-product",
+          "section": "19.1, final production, GDP",
+          "checkedDate": "2026-11-12"
+        },
+        {
+          "name": "OpenStax Principles of Economics 3e",
+          "url": "https://openstax.org/books/principles-economics-3e/pages/19-2-adjusting-nominal-values-to-real-values",
+          "section": "19.2, nominal ба real GDP",
+          "checkedDate": "2026-11-12"
+        },
+        {
+          "name": "OpenStax Principles of Economics 3e",
+          "url": "https://openstax.org/books/principles-economics-3e/pages/21-1-how-economists-define-and-compute-unemployment-rate",
+          "section": "21.1, labor force ба unemployment",
+          "checkedDate": "2026-11-12"
+        },
+        {
+          "name": "OpenStax Principles of Economics 3e",
+          "url": "https://openstax.org/books/principles-economics-3e/pages/22-1-tracking-inflation",
+          "section": "22.1, price index ба inflation",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "reported_full_text_pedagogical_review_with_scoped_closure",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-14",
+      "independentReviewScope": "Prior workers reported NEG/ECON16 and MEDIA/PRIV/PHYS/SLEEP32 full body reads. Current closure reread10 named worked/input repairs and checked48 metadata/links; not a fresh full48 scientific audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-full-b.md"
+    },
+    {
+      "id": "ECON-06",
+      "title": "Мөнгө, банк, зээл, хүү, нийт эрэлт",
+      "path": "lessons/ECON-06.md",
+      "sources": [
+        {
+          "name": "OpenStax Principles of Economics 3e",
+          "url": "https://openstax.org/books/principles-economics-3e/pages/27-1-defining-money-by-its-functions",
+          "section": "27.1, functions of money",
+          "checkedDate": "2026-11-12"
+        },
+        {
+          "name": "OpenStax Principles of Economics 3e",
+          "url": "https://openstax.org/books/principles-economics-3e/pages/28-4-monetary-policy-and-economic-outcomes",
+          "section": "28.4, interest rate ба aggregate demand",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "reported_full_text_pedagogical_review_with_scoped_closure",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-14",
+      "independentReviewScope": "Prior workers reported NEG/ECON16 and MEDIA/PRIV/PHYS/SLEEP32 full body reads. Current closure reread10 named worked/input repairs and checked48 metadata/links; not a fresh full48 scientific audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-full-b.md"
+    },
+    {
+      "id": "ECON-07",
+      "title": "Өсөлт, тэгш бус байдал, худалдаа, макро бодлого",
+      "path": "lessons/ECON-07.md",
+      "sources": [
+        {
+          "name": "OpenStax Principles of Economics 3e",
+          "url": "https://openstax.org/books/principles-economics-3e/pages/20-1-the-relatively-recent-arrival-of-economic-growth",
+          "section": "20.1, economic growth ба institutions",
+          "checkedDate": "2026-11-12"
+        },
+        {
+          "name": "OpenStax Principles of Economics 3e",
+          "url": "https://openstax.org/books/principles-economics-3e/pages/33-1-absolute-and-comparative-advantage",
+          "section": "33.1, opportunity costs ба comparative advantage",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "reported_full_text_pedagogical_review_with_scoped_closure",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-14",
+      "independentReviewScope": "Prior workers reported NEG/ECON16 and MEDIA/PRIV/PHYS/SLEEP32 full body reads. Current closure reread10 named worked/input repairs and checked48 metadata/links; not a fresh full48 scientific audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-full-b.md"
+    },
+    {
+      "id": "ECON-08",
+      "title": "Нэгдсэн тайлбар ба хамгаалалт",
+      "path": "lessons/ECON-08.md",
+      "sources": [
+        {
+          "name": "OpenStax Principles of Economics 3e",
+          "url": "https://openstax.org/books/principles-economics-3e/pages/3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services",
+          "section": "3.1, demand/supply, price/quantity, equilibrium",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "reported_full_text_pedagogical_review_with_scoped_closure",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-14",
+      "independentReviewScope": "Prior workers reported NEG/ECON16 and MEDIA/PRIV/PHYS/SLEEP32 full body reads. Current closure reread10 named worked/input repairs and checked48 metadata/links; not a fresh full48 scientific audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-full-b.md"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "checked_at": "2026-11-14T10:40:37",
+  "scope": "SDL",
+  "lesson_count": 8,
+  "markdown_count": 14,
+  "local_markdown_links": 83,
+  "title_ids_match_plan": true,
+  "lessons": [
+    {
+      "id": "SDL-01",
+      "bytes": 8890,
+      "lines": 65,
+      "sha256": "eea98c3d25c7e30ee38f885e09f03a2d94bb92dd5069e136aa5f3b412c120d91"
+    },
+    {
+      "id": "SDL-02",
+      "bytes": 8562,
+      "lines": 68,
+      "sha256": "3ae97450946fd410f9364653c400d3536b3377add3b0a25e7f386f66acae88bb"
+    },
+    {
+      "id": "SDL-03",
+      "bytes": 8500,
+      "lines": 56,
+      "sha256": "16638b9bcc473656ae91814207df2bb9466105e03a0f0ad0cbb322df1566e824"
+    },
+    {
+      "id": "SDL-04",
+      "bytes": 8370,
+      "lines": 58,
+      "sha256": "79c14eeef86c5291be29e2619176af69d8136021375aa6c133964b03317ffbca"
+    },
+    {
+      "id": "SDL-05",
+      "bytes": 7765,
+      "lines": 54,
+      "sha256": "767081b2fde5271719aaa6ad6fb8ec005ead951d395e970fe9042a36796f6a4d"
+    },
+    {
+      "id": "SDL-06",
+      "bytes": 7472,
+      "lines": 53,
+      "sha256": "e49ab6eec37bb568fe616d8dc8418cc32aae661e62a302b38c1406a41f8ee1db"
+    },
+    {
+      "id": "SDL-07",
+      "bytes": 8146,
+      "lines": 62,
+      "sha256": "c413d90dd1361bdf812176670629d27f75a607439063f399146c9821de5c2974"
+    },
+    {
+      "id": "SDL-08",
+      "bytes": 8656,
+      "lines": 56,
+      "sha256": "c54dbae58d4af6506ce98d0b0ec9219ff82c5310747f8e6ad38d3295dabefee0"
+    }
+  ],
+  "errors": [],
+  "limits": [
+    "Static files and author self-review only",
+    "No learner performance or retention",
+    "No native Obsidian UI",
+    "Cross-author content review coordinated by root",
+    "Manually traced fictional examples; no pseudocode runtime claim"
+  ]
+}

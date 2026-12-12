@@ -1,0 +1,59 @@
+[
+  {
+    "name": "tests",
+    "command": [
+      "C:\\Users\\sotgo\\full-stack\\learning\\course-quality-review\\.qa-venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "-m",
+      "coverage",
+      "run",
+      "--branch",
+      "--data-file=C:\\Users\\sotgo\\full-stack\\learning\\extended-curriculum\\research-notes\\.coverage-cs",
+      "--source=C:\\Users\\sotgo\\full-stack\\learning\\extended-curriculum\\courses\\COMP\\examples,C:\\Users\\sotgo\\full-stack\\learning\\extended-curriculum\\courses\\PLT\\examples,C:\\Users\\sotgo\\full-stack\\learning\\extended-curriculum\\courses\\DIST\\examples,C:\\Users\\sotgo\\full-stack\\learning\\extended-curriculum\\courses\\INFO\\examples,C:\\Users\\sotgo\\full-stack\\learning\\extended-curriculum\\courses\\PAR\\examples,C:\\Users\\sotgo\\full-stack\\learning\\extended-curriculum\\courses\\ARCH\\examples,C:\\Users\\sotgo\\full-stack\\learning\\extended-curriculum\\courses\\REV\\examples",
+      "C:\\Users\\sotgo\\full-stack\\learning\\extended-curriculum\\research-notes\\build-cs-run-tests.py"
+    ],
+    "exitCode": 0
+  },
+  {
+    "name": "demos",
+    "command": [
+      "C:\\Users\\sotgo\\full-stack\\learning\\course-quality-review\\.qa-venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "C:\\Users\\sotgo\\full-stack\\learning\\extended-curriculum\\research-notes\\build-cs-runtime-demos.py"
+    ],
+    "exitCode": 0
+  },
+  {
+    "name": "benchmark",
+    "command": [
+      "C:\\Users\\sotgo\\full-stack\\learning\\course-quality-review\\.qa-venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "-m",
+      "coverage",
+      "run",
+      "--append",
+      "--branch",
+      "--data-file=C:\\Users\\sotgo\\full-stack\\learning\\extended-curriculum\\research-notes\\.coverage-cs",
+      "--source=C:\\Users\\sotgo\\full-stack\\learning\\extended-curriculum\\courses\\COMP\\examples,C:\\Users\\sotgo\\full-stack\\learning\\extended-curriculum\\courses\\PLT\\examples,C:\\Users\\sotgo\\full-stack\\learning\\extended-curriculum\\courses\\DIST\\examples,C:\\Users\\sotgo\\full-stack\\learning\\extended-curriculum\\courses\\INFO\\examples,C:\\Users\\sotgo\\full-stack\\learning\\extended-curriculum\\courses\\PAR\\examples,C:\\Users\\sotgo\\full-stack\\learning\\extended-curriculum\\courses\\ARCH\\examples,C:\\Users\\sotgo\\full-stack\\learning\\extended-curriculum\\courses\\REV\\examples",
+      "C:\\Users\\sotgo\\full-stack\\learning\\extended-curriculum\\courses\\PAR\\examples\\benchmark.py"
+    ],
+    "exitCode": 0
+  },
+  {
+    "name": "coverage",
+    "command": [
+      "C:\\Users\\sotgo\\full-stack\\learning\\course-quality-review\\.qa-venv\\Scripts\\python.exe",
+      "-m",
+      "coverage",
+      "json",
+      "--data-file=C:\\Users\\sotgo\\full-stack\\learning\\extended-curriculum\\research-notes\\.coverage-cs",
+      "--omit=*/test_*.py",
+      "-o",
+      "C:\\Users\\sotgo\\full-stack\\learning\\extended-curriculum\\research-notes\\build-cs-coverage.json"
+    ],
+    "exitCode": 0
+  }
+]

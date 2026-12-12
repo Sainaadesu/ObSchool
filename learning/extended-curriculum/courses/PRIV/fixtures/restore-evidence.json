@@ -1,0 +1,12 @@
+{
+  "date": "2026-11-12",
+  "scope": "manual local synthetic overwrite propagation and separate-copy restore",
+  "fixturePath": "C:\\Users\\sotgo\\AppData\\Local\\Temp\\course-privacy-demo-b1d153d915bd48358ef885665527ad77",
+  "originalHash": "A6992ECE23795E9058D208CC5BB9DBB838801EFD7AEF26DF8B625BC493906DC4",
+  "afterOverwriteABytes": 0,
+  "afterPropagationBBytes": 0,
+  "restoredHash": "A6992ECE23795E9058D208CC5BB9DBB838801EFD7AEF26DF8B625BC493906DC4",
+  "restoredMatches": true,
+  "cloudOrSyncClientTested": false,
+  "learnerOrProductionDataChanged": false
+}

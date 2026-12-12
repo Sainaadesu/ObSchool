@@ -1,0 +1,72 @@
+{
+  "viewport": {
+    "height": 1000,
+    "width": 1440
+  },
+  "headless": true,
+  "steps": [
+    {
+      "action": "goto",
+      "url": "http://127.0.0.1:8897"
+    },
+    {
+      "action": "waitForSelector",
+      "selector": "[data-testid=\"current-source\"]"
+    },
+    {
+      "action": "click",
+      "selector": "[data-testid=\"entry-editor\"] > summary"
+    },
+    {
+      "selector": "[data-testid=\"session-minutes\"]",
+      "value": "35",
+      "action": "fill"
+    },
+    {
+      "selector": "[data-testid=\"session-notes\"]",
+      "value": "Тусгаарласан браузерын шалгалт",
+      "action": "fill"
+    },
+    {
+      "action": "click",
+      "selector": "[data-testid=\"session-save\"]"
+    },
+    {
+      "action": "waitForSelector",
+      "selector": "[data-testid=\"metric-week-minutes\"]:has-text(\"35\")"
+    },
+    {
+      "action": "waitForSelector",
+      "selector": "[data-testid=\"metric-started\"]:text-is(\"0\")",
+      "state": "attached"
+    },
+    {
+      "action": "click",
+      "selector": "[data-testid=\"form-tab-task\"]"
+    },
+    {
+      "selector": "[data-testid=\"task-title\"]",
+      "value": "Жишээг давтах",
+      "action": "fill"
+    },
+    {
+      "selector": "[data-testid=\"task-due\"]",
+      "value": "2026-11-10",
+      "action": "fill"
+    },
+    {
+      "action": "click",
+      "selector": "[data-testid=\"task-save\"]"
+    },
+    {
+      "action": "waitForSelector",
+      "selector": "[data-testid=\"notice\"]:has-text(\"Ажил нэмэгдлээ\")"
+    },
+    {
+      "fullPage": false,
+      "path": "output/playwright/ui-redesign-forms.png",
+      "action": "screenshot"
+    }
+  ],
+  "browser": "chromium"
+}

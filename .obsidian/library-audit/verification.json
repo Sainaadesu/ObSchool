@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-09",
+  "existing_files_compared": 7649,
+  "existing_markdown_compared": 410,
+  "changed_or_missing_originals": [],
+  "new_links_checked": 471,
+  "broken_new_links": [],
+  "lesson_and_module_notes": 349,
+  "notes_missing_from_shelves": [],
+  "obsidian_runtime": {
+    "version": "1.15.0",
+    "vault_path": "C:\\Users\\sotgo\\full-stack",
+    "home_rendered": true,
+    "shelves_rendered": [
+      "01 Үндсэн ур чадвар",
+      "02 Өмнөх веб курс",
+      "03 Веб лавлах",
+      "04 Виртуал систем ба cloud"
+    ],
+    "original_notes_rendered": [
+      "learning/lessons/C00/C00-01.md",
+      "full-stack1/course/lessons/D00.md",
+      "full-stack/00-setup-foundations/01-how-the-web-works.md",
+      "full-stack/virtual-systems-services/00-introduction/01-what-is-virtualization.md"
+    ],
+    "css_and_bookmarks_visible": true
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-09",
+  "scope": "truth_cases_and_teacher_arithmetic_and_input_feasibility",
+  "conditional_cases": 4,
+  "modus_ponens_and_tollens": "passed",
+  "invalid_converse_countermodel": "passed",
+  "LC04_teacher_proportions": "passed",
+  "survey_cards": 24,
+  "independent_answer_key_published": false,
+  "learner_assessed": false,
+  "final_review_date": "2026-11-10",
+  "LC02_teacher_book_cards": 5,
+  "LC02_extra_matching_card_preserves_counterexample": "passed",
+  "LC08_teacher_memo_whitespace_words": 150
+}

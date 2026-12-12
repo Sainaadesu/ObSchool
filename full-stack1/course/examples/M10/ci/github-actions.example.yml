@@ -1,0 +1,66 @@
+name: M10 example checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        shell: bash
+        working-directory: course/examples/M10
+    env:
+      M10_TEST_DATABASE_URL: postgresql://course_student@127.0.0.1:55437/fullstack_m10_test
+    services:
+      postgres:
+        image: postgres:18
+        env:
+          POSTGRES_USER: course_admin
+          POSTGRES_DB: postgres
+          POSTGRES_HOST_AUTH_METHOD: trust
+        ports:
+          - "127.0.0.1:55437:5432"
+        options: >-
+          --health-cmd "pg_isready -U course_admin -d postgres"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24.13.1
+          cache: npm
+          cache-dependency-path: |
+            course/examples/M09/package-lock.json
+            course/examples/M10/package-lock.json
+      - name: Clean dependency installs
+        run: |
+          npm ci --ignore-scripts
+          npm ci --ignore-scripts --prefix ../M09
+      - name: Lint and typecheck
+        run: |
+          npm run lint
+          npm run typecheck
+      - name: Unit and component coverage
+        run: npm run test:coverage
+      - name: Prepare exclusive CI database
+        run: node scripts/prepare-db.mjs --ci-service
+      - name: Real DB API tests
+        run: npm run test:api
+      - name: Build
+        run: npm run build
+      - name: Install test browser
+        run: npx playwright install --with-deps chromium
+      - name: Real API and DB browser flow
+        run: npm run test:e2e
+      - name: Preserve diagnostic artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: m10-test-evidence
+          path: |
+            course/examples/M10/coverage
+            course/examples/M10/playwright-report
+            course/examples/M10/test-results
+          retention-days: 3

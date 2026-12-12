@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 1,
+  "course": "PRIV",
+  "preparedDate": "2026-11-12",
+  "lessonCount": 8,
+  "lessons": [
+    {
+      "id": "PRIV-01",
+      "title": "Ямар мэдээлэл, хэнээс, ямар үр дагавартай хамгаалах вэ?",
+      "path": "lessons/PRIV-01.md",
+      "sources": [
+        {
+          "name": "EFF Surveillance Self-Defense",
+          "url": "https://ssd.eff.org/module/your-security-plan",
+          "section": "Your Security Plan: assets, adversaries, consequences, effort",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "reported_full_text_pedagogical_review_with_scoped_closure",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-14",
+      "independentReviewScope": "Prior workers reported NEG/ECON16 and MEDIA/PRIV/PHYS/SLEEP32 full body reads. Current closure reread10 named worked/input repairs and checked48 metadata/links; not a fresh full48 scientific audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-full-b.md"
+    },
+    {
+      "id": "PRIV-02",
+      "title": "Данс, нууц үг, олон хүчин зүйл, recovery",
+      "path": "lessons/PRIV-02.md",
+      "sources": [
+        {
+          "name": "EFF Surveillance Self-Defense",
+          "url": "https://ssd.eff.org/module/creating-strong-passwords",
+          "section": "Password reuse, password manager ба single point of failure",
+          "checkedDate": "2026-11-12"
+        },
+        {
+          "name": "EFF Surveillance Self-Defense",
+          "url": "https://ssd.eff.org/module/how-enable-two-factor-authentication",
+          "section": "How does 2FA work online; factors ба methods",
+          "checkedDate": "2026-11-12"
+        },
+        {
+          "name": "NIST SP800-63B-4",
+          "url": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+          "section": "Authenticator types, phishing resistance; Appendix B syncable authenticators",
+          "scope": "Албан удирдамжийн сонгосон HTML тайлбар нээгдсэн. АНУ-ын authentication guideline нь бүх хэрэглэгч/үйлчилгээний хууль эсвэл certification биш; тодорхой данс тохируулаагүй.",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "reported_full_text_pedagogical_review_with_scoped_closure",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-14",
+      "independentReviewScope": "Prior workers reported NEG/ECON16 and MEDIA/PRIV/PHYS/SLEEP32 full body reads. Current closure reread10 named worked/input repairs and checked48 metadata/links; not a fresh full48 scientific audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-full-b.md"
+    },
+    {
+      "id": "PRIV-03",
+      "title": "Төхөөрөмж, update, lock, шифрлэлт, алдагдал",
+      "path": "lessons/PRIV-03.md",
+      "sources": [
+        {
+          "name": "EFF Surveillance Self-Defense",
+          "url": "https://ssd.eff.org/module/keeping-your-data-safe",
+          "section": "Encrypt Your Data; device loss ба access",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "reported_full_text_pedagogical_review_with_scoped_closure",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-14",
+      "independentReviewScope": "Prior workers reported NEG/ECON16 and MEDIA/PRIV/PHYS/SLEEP32 full body reads. Current closure reread10 named worked/input repairs and checked48 metadata/links; not a fresh full48 scientific audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-full-b.md"
+    },
+    {
+      "id": "PRIV-04",
+      "title": "Хуваалцах, аппын зөвшөөрөл, tracking, дижитал мөр",
+      "path": "lessons/PRIV-04.md",
+      "sources": [
+        {
+          "name": "W3C Privacy Principles",
+          "url": "https://www.w3.org/TR/privacy-principles/",
+          "section": "Data minimization, information flows, user agent duties",
+          "scope": "Сонгосон зарчмын HTML тайлбар нээгдсэн; Монголын хүчинтэй хуулийн заалт гэж нэрлээгүй.",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "reported_full_text_pedagogical_review_with_scoped_closure",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-14",
+      "independentReviewScope": "Prior workers reported NEG/ECON16 and MEDIA/PRIV/PHYS/SLEEP32 full body reads. Current closure reread10 named worked/input repairs and checked48 metadata/links; not a fresh full48 scientific audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-full-b.md"
+    },
+    {
+      "id": "PRIV-05",
+      "title": "Cloud, sync, backup, export, restore",
+      "path": "lessons/PRIV-05.md",
+      "sources": [
+        {
+          "name": "Microsoft Support — File History",
+          "url": "https://support.microsoft.com/en-us/windows/experience/backup-recovery/backup-and-restore-with-file-history",
+          "section": "Backup and restore with File History; restore copies",
+          "scope": "Албан HTML хуудас нээгдсэн; хэрэглэгчийн File History эсвэл cloud sync тохируулаагүй. Багшийн demo нь бүтээгдэхүүнээс тусдаа локал copy.",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "reported_full_text_pedagogical_review_with_scoped_closure",
+      "runtimeLimits": "2026-11-12 PowerShell-ээр system temp дахь зөвхөн synthetic файлд overwrite→manual propagation→separate-copy restore хийсэн. A/B=0байт; restored SHA-256 эхтэй таарсан. fixtures/restore-evidence.json бодит гаралт; cloud/sync клиент, File History, Obsidian restore ажиллуулаагүй.",
+      "independentReviewDate": "2026-11-14",
+      "independentReviewScope": "Prior workers reported NEG/ECON16 and MEDIA/PRIV/PHYS/SLEEP32 full body reads. Current closure reread10 named worked/input repairs and checked48 metadata/links; not a fresh full48 scientific audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-full-b.md"
+    },
+    {
+      "id": "PRIV-06",
+      "title": "Мессеж, phishing, хуваалцах холбоос, AI үйлчилгээ",
+      "path": "lessons/PRIV-06.md",
+      "sources": [
+        {
+          "name": "EFF Surveillance Self-Defense",
+          "url": "https://ssd.eff.org/module/how-avoid-phishing-attacks",
+          "section": "Phishing messages, requested actions, checking links",
+          "checkedDate": "2026-11-12"
+        },
+        {
+          "name": "EFF Surveillance Self-Defense",
+          "url": "https://ssd.eff.org/module/what-should-i-know-about-encryption",
+          "section": "Encryption, keys, in-transit ба end-to-end concepts",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "reported_full_text_pedagogical_review_with_scoped_closure",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-14",
+      "independentReviewScope": "Prior workers reported NEG/ECON16 and MEDIA/PRIV/PHYS/SLEEP32 full body reads. Current closure reread10 named worked/input repairs and checked48 metadata/links; not a fresh full48 scientific audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-full-b.md"
+    },
+    {
+      "id": "PRIV-07",
+      "title": "Мэдээллийн мөчлөг, устгал, зөрчил гарвал хийх ажил",
+      "path": "lessons/PRIV-07.md",
+      "sources": [
+        {
+          "name": "W3C Privacy Principles",
+          "url": "https://www.w3.org/TR/privacy-principles/",
+          "section": "Data minimization, information flows, user agent duties",
+          "scope": "Сонгосон зарчмын HTML тайлбар нээгдсэн; Монголын хүчинтэй хуулийн заалт гэж нэрлээгүй.",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "reported_full_text_pedagogical_review_with_scoped_closure",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-14",
+      "independentReviewScope": "Prior workers reported NEG/ECON16 and MEDIA/PRIV/PHYS/SLEEP32 full body reads. Current closure reread10 named worked/input repairs and checked48 metadata/links; not a fresh full48 scientific audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-full-b.md"
+    },
+    {
+      "id": "PRIV-08",
+      "title": "Нэгдсэн хамгаалалтын төлөвлөгөө ба сорил",
+      "path": "lessons/PRIV-08.md",
+      "sources": [
+        {
+          "name": "EFF Surveillance Self-Defense",
+          "url": "https://ssd.eff.org/module/choosing-your-tools",
+          "section": "Security is a process, not a purchase; matching tools to threats",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "reported_full_text_pedagogical_review_with_scoped_closure",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-14",
+      "independentReviewScope": "Prior workers reported NEG/ECON16 and MEDIA/PRIV/PHYS/SLEEP32 full body reads. Current closure reread10 named worked/input repairs and checked48 metadata/links; not a fresh full48 scientific audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-full-b.md"
+    }
+  ]
+}

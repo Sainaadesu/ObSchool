@@ -1,0 +1,578 @@
+{
+  "date": "2026-11-12",
+  "status": "implemented_reviewed_local_checks_passed",
+  "scope": "Таван нотлогдсон WEB01/02/05/12/13 агуулгын засвар.10цагийн шалтгаан гэж нэрлээгүй; шинэ stack/курс/каталог/progress нэмээгүй.",
+  "changes": [
+    {
+      "key": "03:WEB01",
+      "path": "full-stack/01-javascript-core/02-operators-control-flow.md",
+      "topic": "Truthy/falsy-ийн зөв хүрээ",
+      "beforeSha256": "44f60ba265c408fa82738f29e02e5507e2d39db68e97690c6f623d818084084f",
+      "afterSha256": "6333a29c572cdfba9599bb1f12e8ed7d94aaed02ef4a66b21aeef67de3efe073",
+      "backupPath": ".obsidian/library-audit/content-first-2026-11-11/before/full-stack/01-javascript-core/02-operators-control-flow.md",
+      "beforeLines": 255,
+      "afterLines": 259,
+      "repair": "0n/-0 болон legacy exception-ийг зөв хүрээнд тайлбарласан; Boolean хувиргалт, бизнес input validation ялгааг concrete0/\"0\" жишээнээс байгуулсан.",
+      "workedExample": "Минут0 хүчинтэй тэмдэглэл, хоосон array/object truthy гэсэн өөр жишээ.",
+      "unsolvedChangedCase": "Зайтай нэр/0минут/0n/null гэсэн шийдээгүй өөр кейс.",
+      "verificationBoundary": "MDN-ээр document.all-ийг тулгасан; browser exception-ийг ажиллуулаагүй.",
+      "locations": [
+        {
+          "line": 5,
+          "heading": "## 🎯 Зорилго"
+        },
+        {
+          "line": 13,
+          "heading": "## 1. Операторууд"
+        },
+        {
+          "line": 15,
+          "heading": "### Арифметик операторууд"
+        },
+        {
+          "line": 28,
+          "heading": "### Оноох операторууд"
+        },
+        {
+          "line": 38,
+          "heading": "### Харьцуулах операторууд (boolean буцаана)"
+        },
+        {
+          "line": 51,
+          "heading": "### Логик операторууд"
+        },
+        {
+          "line": 77,
+          "heading": "## 2. Truthy ба Falsy"
+        },
+        {
+          "line": 104,
+          "heading": "## 3. Нөхцөл — `if / else if / else`"
+        },
+        {
+          "line": 123,
+          "heading": "### Ternary оператор — богино `if/else`"
+        },
+        {
+          "line": 139,
+          "heading": "## 4. `switch` — олон тохиолдол"
+        },
+        {
+          "line": 166,
+          "heading": "## 5. Давталт (Loops)"
+        },
+        {
+          "line": 170,
+          "heading": "### `for` давталт"
+        },
+        {
+          "line": 184,
+          "heading": "### `while` давталт"
+        },
+        {
+          "line": 199,
+          "heading": "### `for...of` — массивын элемент дамжих (хамгийн ашигтай)"
+        },
+        {
+          "line": 212,
+          "heading": "### `for...in` — объектын түлхүүр дамжих"
+        },
+        {
+          "line": 224,
+          "heading": "### `break` ба `continue`"
+        },
+        {
+          "line": 236,
+          "heading": "## 📝 Дүгнэлт"
+        },
+        {
+          "line": 247,
+          "heading": "## ✅ Дасгал"
+        },
+        {
+          "line": 255,
+          "heading": "Бэлтгэлийн шалгалт, 2026-11-12: Node v24.13.1 дээр дээрх Boolean жишээ болон `-0`, `null`, `undefined`, `NaN`-ийн хүлээлтийг assertions-аар шалгасан. `document.all`-ийн browser exception-ийг MDN-ээс тулгасан; browser-д ажиллуулаагүй. Бие даасан кейсийг суралцагч хийсэн гэж тооцохгүй."
+        }
+      ]
+    },
+    {
+      "key": "03:WEB02",
+      "path": "full-stack/02-async-javascript/06-fetch-api.md",
+      "topic": "HTTP response/body/cancellation зааг",
+      "beforeSha256": "fdf4fd32e9181b2250003982326e34d3ba823e5598f24fe368d0dfa5d6c1d597",
+      "afterSha256": "dfa50d51a2f2cdbb17ccf163bae254381f72e07863e6cd0481449fad60642f02",
+      "backupPath": ".obsidian/library-audit/content-first-2026-11-11/before/full-stack/02-async-javascript/06-fetch-api.md",
+      "beforeLines": 224,
+      "afterLines": 274,
+      "repair": "204/HEAD parse алгасдаг, body өгөгдсөн эсэхийг truthiness-ээс салгасан helper; HTTP404/JSONparse/abort ялгах тайлбар.",
+      "workedExample": "Synthetic Response JSON/204/malformed ба pre-abort жишээ; abort нь server rollback биш гэдгийг тайлбарласан.",
+      "unsolvedChangedCase": "Зураг устгал204, жагсаалтJSON, previewHTML ба cancel гэсэн шинэ fixture даалгавар.",
+      "verificationBoundary": "Loopback HTTP fixture-ээр actual Markdown helper-ийг шалгасан; browserCORS/React/realInternetAPI шалгаагүй.",
+      "locations": [
+        {
+          "line": 5,
+          "heading": "## 🎯 Зорилго"
+        },
+        {
+          "line": 14,
+          "heading": "## 1. `fetch` гэж юу вэ?"
+        },
+        {
+          "line": 31,
+          "heading": "## 2. Хоёр шатлалт боловсруулалт"
+        },
+        {
+          "line": 48,
+          "heading": "## 3. GET хүсэлт — өгөгдөл татах (анхдагч)"
+        },
+        {
+          "line": 66,
+          "heading": "## 4. HTTP статусыг шалгах — ЧУХАЛ алдаа"
+        },
+        {
+          "line": 96,
+          "heading": "## 5. POST хүсэлт — өгөгдөл илгээх"
+        },
+        {
+          "line": 128,
+          "heading": "## 6. PUT ба DELETE"
+        },
+        {
+          "line": 148,
+          "heading": "## 7. Бүрэн жишээ — дахин ашиглаж болох функц"
+        },
+        {
+          "line": 187,
+          "heading": "### Сүлжээ шаардахгүй өөр ажилласан жишээ"
+        },
+        {
+          "line": 203,
+          "heading": "### Хүсэлт цуцлахад юу өөрчлөгдөх вэ?"
+        },
+        {
+          "line": 233,
+          "heading": "## 📝 Дүгнэлт"
+        },
+        {
+          "line": 245,
+          "heading": "## ✅ Дасгал"
+        },
+        {
+          "line": 256,
+          "heading": "Бэлтгэлийн бодит шалгалт, 2026-11-12: Node v24.13.1 дээр энэ helper-ийг Markdown-аас уншиж, loopback mock HTTP серверийн JSON/204/404/malformed JSON/HEAD/цуцлалтын кейсүүдээр assertions ажиллуулсан. Browser CORS, React UI, бодит internet API болон суралцагчийн бие даасан ажлыг шалгаагүй."
+        },
+        {
+          "line": 260,
+          "heading": "## 🎉 Модуль 02 дууслаа!"
+        }
+      ]
+    },
+    {
+      "key": "03:WEB05",
+      "path": "full-stack/05-databases-mongodb/07-indexing-performance.md",
+      "topic": "Index selectivity ба executionStats",
+      "beforeSha256": "1b89d93e8c674f6496613ceea5a791d678a7cc864544c9a216a42187ea67e480",
+      "afterSha256": "8c9904aa04c3aa2ec3a13e20fb396a5822360c928dea78b5c23da71fea2e7827",
+      "backupPath": ".obsidian/library-audit/content-first-2026-11-11/before/full-stack/05-databases-mongodb/07-indexing-performance.md",
+      "beforeLines": 149,
+      "afterLines": 190,
+      "repair": "Boolean index хэрэггүй/IXSCAN=хурдан/COLLSCAN=удаан/тогтмол20алхам гэсэн абсолют дүрмүүдийг нөхцөл/хэмжилтээр сольсон.",
+      "workedExample": "20хүний19:1 dataset; fresh local collection, forced scan/index ба unhinted planner comparison-ийн ажиллуулах загвар.",
+      "unsolvedChangedCase": "30ажлын15:15 ба ownerId+done шинэ query-д хэмжилтийн төлөвлөгөө.",
+      "verificationBoundary": "Dataset-ийн19/1 арифметик Node-д батлагдсан; MongoDB/explain/planner/runtime хугацаа ажиллуулаагүй.",
+      "locations": [
+        {
+          "line": 5,
+          "heading": "## 🎯 Зорилго"
+        },
+        {
+          "line": 13,
+          "heading": "## 1. Асуудал — индексгүй хайлт удаан"
+        },
+        {
+          "line": 21,
+          "heading": "## 2. Index гэж юу вэ?"
+        },
+        {
+          "line": 36,
+          "heading": "## 3. Index үүсгэх"
+        },
+        {
+          "line": 38,
+          "heading": "### Mongoose schema-д"
+        },
+        {
+          "line": 59,
+          "heading": "### Compound index (олон талбар)"
+        },
+        {
+          "line": 72,
+          "heading": "## 4. Ямар талбарт index хийх вэ?"
+        },
+        {
+          "line": 82,
+          "heading": "## 5. Index-ийн зардал (trade-off)"
+        },
+        {
+          "line": 95,
+          "heading": "## 6. Query гүйцэтгэлийг шинжлэх — `explain`"
+        },
+        {
+          "line": 116,
+          "heading": "### Ажилласан загвар: хоёр query-г нэг өгөгдөл дээр харьцуулах"
+        },
+        {
+          "line": 152,
+          "heading": "## 7. Performance-ийн ерөнхий зөвлөмж"
+        },
+        {
+          "line": 166,
+          "heading": "## 📝 Дүгнэлт"
+        },
+        {
+          "line": 178,
+          "heading": "## ✅ Дасгал"
+        },
+        {
+          "line": 186,
+          "heading": "Бэлтгэлийн шалгалт, 2026-11-12: 20 баримтын fixture-ийн 19/1 тоог Node v24.13.1 дээр assertions-аар шалгасан. MongoDB/mongosh server энэ засварт ажиллуулаагүй; дээрх explain гаралт, хугацаа, planner-ийн сонголт **local DB дээр шалгах үлдсэн хүрээ**. Албан ёсны эхийн selectivity/executionStats тайлбарыг одоо нээж тулгасан; зохиомол DB хэмжилт тайлагнаагүй."
+        }
+      ]
+    },
+    {
+      "key": "03:WEB12",
+      "path": "full-stack/12-websockets-realtime/08-scaling-production.md",
+      "topic": "Reconnect ба history recovery",
+      "beforeSha256": "de9d6a9ce18effea0dbbf19bfce8461618f3135766d643154963fbbb4f6693f6",
+      "afterSha256": "21a566d77a8d805f15cef105d6c3da80807e0ab823835fb837411f1c9637741b",
+      "backupPath": ".obsidian/library-audit/content-first-2026-11-11/before/full-stack/12-websockets-realtime/08-scaling-production.md",
+      "beforeLines": 235,
+      "afterLines": 295,
+      "repair": "Fresh connection ба optional state recovery, delivery/order, stableid merge, max-seen ба confirmedcursor, history/live race-ийн хилийг тайлбарласан.",
+      "workedExample": "101/102/103 timeline; live103→history102/103→replay; input өөрчлөхгүй merge.",
+      "unsolvedChangedCase": "201–204, хоёр history page, давтагдсан page ба timeout-ийн шийдээгүй кейс.",
+      "verificationBoundary": "Pure merge Node-д батлагдсан; Socket.IO/DB/хоёрbrowser/authorization/runtime recovery батлаагүй.",
+      "locations": [
+        {
+          "line": 5,
+          "heading": "## 🎯 Зорилго"
+        },
+        {
+          "line": 14,
+          "heading": "## 1. Reconnection — холболт тасрах"
+        },
+        {
+          "line": 36,
+          "heading": "### Reconnect дараах төлөв сэргээх"
+        },
+        {
+          "line": 50,
+          "heading": "### Нэмэлт тайлбар: «холбогдлоо» гэдэг нь «бүх мессеж байна» гэсэн үг үү?"
+        },
+        {
+          "line": 63,
+          "heading": "### Түүх нөхөх жижиг гэрээ ба давхар мессеж"
+        },
+        {
+          "line": 93,
+          "heading": "### Өөрийн хоёр client-ээр шалгах ажил"
+        },
+        {
+          "line": 106,
+          "heading": "Бэлтгэлийн шалгалт, 2026-11-12: Node v24.13.1 дээр дээрх merge жишээний out-of-order/replay/empty/input-өөрчлөгдөөгүй нөхцөлийг assertions-аар шалгасан. Энэ нь Socket.IO transport, DB commit order, хоёр browser client, room authorization, recovery/adapter-ийн runtime шалгалт биш; тэдгээр нь өөрийн app дээр шалгах үлдсэн хүрээ."
+        },
+        {
+          "line": 110,
+          "heading": "## 2. Олон серверийн асуудал"
+        },
+        {
+          "line": 129,
+          "heading": "## 3. Шийдэл — Redis adapter"
+        },
+        {
+          "line": 164,
+          "heading": "## 4. Sticky sessions (load balancer)"
+        },
+        {
+          "line": 172,
+          "heading": "## 5. Гүйцэтгэлийн зөвлөмж"
+        },
+        {
+          "line": 184,
+          "heading": "## 6. Аюулгүй байдал (Module 07-06 сэргээлт)"
+        },
+        {
+          "line": 227,
+          "heading": "## 7. Deploy хийх (Module 10-07 сэргээлт)"
+        },
+        {
+          "line": 241,
+          "heading": "## 8. Хэзээ юу хэрэгтэй вэ? (дүгнэлт)"
+        },
+        {
+          "line": 253,
+          "heading": "## 📝 Дүгнэлт"
+        },
+        {
+          "line": 266,
+          "heading": "## ✅ Дасгал"
+        },
+        {
+          "line": 278,
+          "heading": "## 🎉 Модуль 12 дууслаа!"
+        }
+      ]
+    },
+    {
+      "key": "03:WEB13",
+      "path": "full-stack/13-graphql/06-advanced-graphql.md",
+      "topic": "GraphQL operation/transport/cache",
+      "beforeSha256": "ab2cbee08507839d57a54e074b57200facc52dfa0dcdd242731819f58adbb49b",
+      "afterSha256": "4d24b11d595642eeaca8e58293b3828fd5a0e580c28ac67ffa43ee147252e508",
+      "backupPath": ".obsidian/library-audit/content-first-2026-11-11/before/full-stack/13-graphql/06-advanced-graphql.md",
+      "beforeLines": 230,
+      "afterLines": 259,
+      "repair": "Query HTTPGET/POST, mutationPOST, subscription implementation-definedWS/SSE; operation ба protocol-ийг ялгасан.",
+      "workedExample": "Publicbook queryURL round-trip; personalizedfield нэмэхэд sharedcache эрсдэл; HTTP/CDN ба Apollo cache-ийн өөр давхарга.",
+      "unsolvedChangedCase": "Publicevent/private ticket/SSE stream ба POST-onlyclient гэсэн шинэ шийдвэрийн хүснэгт.",
+      "verificationBoundary": "URL round-trip Node-д батлагдсан; GraphQL schema execution/WS/SSE/CDN/auth runtime шалгаагүй.",
+      "locations": [
+        {
+          "line": 5,
+          "heading": "## 🎯 Зорилго"
+        },
+        {
+          "line": 14,
+          "heading": "## 1. Subscriptions — real-time GraphQL"
+        },
+        {
+          "line": 54,
+          "heading": "## 2. N+1 асуудал — гүйцэтгэлийн занга"
+        },
+        {
+          "line": 85,
+          "heading": "## 3. Шийдэл — DataLoader"
+        },
+        {
+          "line": 136,
+          "heading": "## 4. GraphQL-ийн бусад анхаарах зүйлс"
+        },
+        {
+          "line": 138,
+          "heading": "### Query нийлмэлжих (хамгаалалт)"
+        },
+        {
+          "line": 158,
+          "heading": "### Caching нийлмэл"
+        },
+        {
+          "line": 177,
+          "heading": "### File upload"
+        },
+        {
+          "line": 183,
+          "heading": "## 5. REST vs GraphQL — эцсийн шийдвэр"
+        },
+        {
+          "line": 187,
+          "heading": "### GraphQL сонго хэрэв:"
+        },
+        {
+          "line": 193,
+          "heading": "### REST сонго хэрэв:"
+        },
+        {
+          "line": 204,
+          "heading": "## 6. Хоёуланг хослуулах"
+        },
+        {
+          "line": 214,
+          "heading": "## 📝 Дүгнэлт"
+        },
+        {
+          "line": 227,
+          "heading": "## ✅ Дасгал"
+        },
+        {
+          "line": 240,
+          "heading": "Бэлтгэлийн шалгалт, 2026-11-12: Node v24.13.1 дээр URL document/variables round-trip болон өөр `id`-тай URL тусдаа болохыг assertions-аар шалгасан. Энэ нь GraphQL schema/resolver execution, SSE/WS client, бодит HTTP/CDN cache эсвэл auth policy-г runtime-аар баталсан шалгалт биш. Тэдгээрийг сонгосон implementation дээр тусад нь нотолно."
+        },
+        {
+          "line": 244,
+          "heading": "## 🎉 Модуль 13 дууслаа!"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Falsy",
+      "section": "Complete list;0n/-0/document.all",
+      "opened": "2026-11-12",
+      "primary": true
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch",
+      "section": "Canceling a request;status handling",
+      "opened": "2026-11-12",
+      "primary": true
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Response/json",
+      "section": "Exceptions;JSON result",
+      "opened": "2026-11-12",
+      "primary": true
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/204",
+      "section": "No content after successfulDELETE",
+      "opened": "2026-11-12",
+      "primary": true
+    },
+    {
+      "url": "https://www.mongodb.com/docs/manual/tutorial/create-queries-that-ensure-selectivity/",
+      "section": "Selectivity with many common values",
+      "opened": "2026-11-12",
+      "primary": true
+    },
+    {
+      "url": "https://www.mongodb.com/docs/manual/tutorial/analyze-query-plan/",
+      "section": "executionStats;query with/withoutindex",
+      "opened": "2026-11-12",
+      "primary": true
+    },
+    {
+      "url": "https://socket.io/docs/v4/delivery-guarantees/",
+      "section": "Ordering vs arrival;atmostonce;server-to-clientoffset",
+      "opened": "2026-11-12",
+      "primary": true
+    },
+    {
+      "url": "https://socket.io/docs/v4/connection-state-recovery/",
+      "section": "Recovery not always successful;explicit configuration",
+      "opened": "2026-11-12",
+      "primary": true
+    },
+    {
+      "url": "https://graphql.org/learn/subscriptions/",
+      "section": "Transport-independent;WebSocket/SSE",
+      "opened": "2026-11-12",
+      "primary": true
+    },
+    {
+      "url": "https://graphql.org/learn/serving-over-http/",
+      "section": "Methods;GETquery/POSTmutation;cache/persisteddocuments",
+      "opened": "2026-11-12",
+      "primary": true
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching",
+      "section": "Private/shared caches;personalizedresponse",
+      "opened": "2026-11-12",
+      "primary": true
+    },
+    {
+      "url": "https://socket.io/docs/v4/connection-state-recovery/#skipmiddlewares-option",
+      "section": "Successfulrecovery may skipmiddleware; blockedusercaution",
+      "opened": "2026-11-12",
+      "primary": true
+    }
+  ],
+  "verification": {
+    "runtime": "Node v24.13.1",
+    "kind": "One-off assertions of actual Markdown snippets;loopback mockHTTPfixture. No new production helper/test package or install.",
+    "command": "$verification = (Get-Content -LiteralPath \"learning/course-quality-review/implementation/web-fixes.json\" -Raw | ConvertFrom-Json).verification.nodeScript\n$verification | node --input-type=commonjs -",
+    "nodeScript": "const fs = require('node:fs');\nconst vm = require('node:vm');\nconst http = require('node:http');\nconst assert = require('node:assert/strict');\nconst read = (path) => fs.readFileSync(path, 'utf8');\nconst blocks = (text) => [...text.matchAll(/```(?:javascript|js)\\r?\\n([\\s\\S]*?)```/g)].map((m) => m[1]);\nconst block = (text, marker) => blocks(text).find((code) => code.includes(marker));\nconst path = 'full-stack/02-async-javascript/06-fetch-api.md';\nconst sandbox = {fetch,Response,URL,AbortController,console:{log(){}}};\nconst code = block(read(path),'async function readJsonResponse').split('// Хэрэглээ:')[0];\nconst helper = vm.runInNewContext(code+'\\n({apiRequest,readJsonResponse})',sandbox);\nconst oldCode = block(read('.obsidian/library-audit/content-first-2026-11-11/before/'+path),'async function apiRequest').split('// Хэрэглээ:')[0];\nconst old = vm.runInNewContext(oldCode+'\\n({apiRequest})',sandbox);\nlet receivedSlow;\nconst slowReceived = new Promise((resolve) => {receivedSlow=resolve;});\nconst requests = [];\nconst server = http.createServer(async (req,res) => {\n  let body=''; for await(const chunk of req) body+=chunk;\n  requests.push({path:req.url,method:req.method,body,type:req.headers['content-type']});\n  if(req.url==='/slow'){receivedSlow();return;}\n  if(req.url==='/headers-only'){res.writeHead(200,{'Content-Type':'application/json'});res.flushHeaders();res.write('{');return;}\n  if(req.url==='/empty'){res.writeHead(204);res.end();return;}\n  if(req.url==='/missing'){res.writeHead(404,{'Content-Type':'text/html'});res.end('<p>missing</p>');return;}\n  if(req.url==='/invalid'){res.writeHead(200,{'Content-Type':'application/json'});res.end('{broken');return;}\n  if(req.url==='/empty-json'){res.writeHead(200,{'Content-Type':'application/json'});res.end();return;}\n  res.writeHead(200,{'Content-Type':'application/json'});\n  res.end(req.url==='/echo'?body:JSON.stringify({id:7,title:'HTTP давтах'}));\n});\n(async()=>{\n  await new Promise((resolve)=>server.listen(0,'127.0.0.1',resolve));\n  const base=`http://127.0.0.1:${server.address().port}`;\n  try{\n    await assert.rejects(old.apiRequest(base+'/empty','DELETE'),e=>e.name==='SyntaxError');\n    console.log('BASELINE FAIL REPRODUCED: old 204 DELETE helper rejects SyntaxError');\n    assert.equal((await helper.apiRequest(base+'/json')).title,'HTTP давтах');\n    assert.equal(await helper.apiRequest(base+'/empty','DELETE'),null);\n    assert.equal(await helper.apiRequest(base+'/json','HEAD'),null);\n    await assert.rejects(helper.apiRequest(base+'/missing'),e=>e.message==='HTTP 404');\n    await assert.rejects(helper.apiRequest(base+'/invalid'),e=>e.name==='SyntaxError');\n    await assert.rejects(helper.apiRequest(base+'/empty-json'),e=>e.name==='SyntaxError');\n    for(const value of [false,0,null]) assert.equal(await helper.apiRequest(base+'/echo','POST',value),value);\n    const frozen=Object.freeze({title:'Текст'});\n    assert.equal((await helper.apiRequest(base+'/echo','POST',frozen)).title,'Текст');\n    assert.equal(frozen.title,'Текст');\n    assert.equal(requests.find(r=>r.path==='/json'&&r.method==='GET').type,undefined);\n    assert.equal(requests.find(r=>r.path==='/echo').type,'application/json');\n    const count=requests.length; const cancelled=new AbortController();cancelled.abort();\n    await assert.rejects(helper.apiRequest(base+'/json','GET',undefined,{signal:cancelled.signal}),e=>e.name==='AbortError');\n    assert.equal(requests.length,count);\n    const inflight=new AbortController();\n    const aborted=assert.rejects(helper.apiRequest(base+'/slow','GET',undefined,{signal:inflight.signal}),e=>e.name==='AbortError');\n    await slowReceived;inflight.abort();await aborted;\n    const bodyController=new AbortController();\n    const response=await fetch(base+'/headers-only',{signal:bodyController.signal});\n    const reading=assert.rejects(helper.readJsonResponse(response),e=>e.name==='AbortError');\n    bodyController.abort();await reading;\n    await assert.rejects(helper.apiRequest('unsupported:preview'),e=>e.name==='TypeError');\n    const truthy=read('full-stack/01-javascript-core/02-operators-control-flow.md').split('## 2. Truthy ба Falsy')[1].split('## 3.')[0];\n    const outputs=[];\n    for(const snippet of blocks(truthy))vm.runInNewContext(snippet,{console:{log:v=>outputs.push(v)}});\n    assert.deepEqual(outputs,[false,true,false,false,true,true,true]);\n    for(const value of [false,0,-0,0n,'',null,undefined,NaN])assert.equal(Boolean(value),false);\n    const mongo=block(read('full-stack/05-databases-mongodb/07-indexing-performance.md'),'const demoUsers');\n    const fixtureCode=mongo.match(/const demoUsers = [\\s\\S]*?\\n\\}\\)\\);/)[0];\n    const users=vm.runInNewContext(fixtureCode+'\\ndemoUsers');\n    assert.equal(users.length,20);assert.equal(users.filter(u=>u.isActive).length,19);assert.equal(users.filter(u=>!u.isActive).length,1);\n    const socket=block(read('full-stack/12-websockets-realtime/08-scaling-production.md'),'function mergeMessages');\n    const merge=vm.runInNewContext(socket.split('const first =')[0]+'\\nmergeMessages');\n    const first=Object.freeze({id:'m101',sequence:101,text:'Эхэлье'});\n    const second=Object.freeze({id:'m102',sequence:102,text:'Уншлаа'});\n    const third=Object.freeze({id:'m103',sequence:103,text:'Асуулт'});\n    const current=Object.freeze([first]);const incoming=Object.freeze([third]);\n    const partial=merge(current,incoming);assert.equal(JSON.stringify(partial.map(m=>m.sequence)),'[101,103]');\n    const recovered=merge(partial,Object.freeze([second,third]));\n    assert.equal(JSON.stringify(recovered.map(m=>m.sequence)),'[101,102,103]');\n    assert.equal(merge(recovered,[second,third]).length,3);assert.equal(merge([],[]).length,0);\n    assert.equal(current.length,1);assert.equal(incoming.length,1);assert.notEqual(partial,current);assert.equal(first.sequence,101);\n    const graphql=block(read('full-stack/13-graphql/06-advanced-graphql.md'),'const endpoint =');\n    const built=vm.runInNewContext(graphql+'\\n({endpoint,document})',{URL,console:{log(){}}});\n    assert.equal(built.endpoint.searchParams.get('query'),built.document);\n    assert.deepEqual(JSON.parse(built.endpoint.searchParams.get('variables')),{id:'book-7'});\n    const changed=new URL(built.endpoint);changed.searchParams.set('variables',JSON.stringify({id:'book-8'}));\n    assert.notEqual(changed.href,built.endpoint.href);assert.equal(JSON.parse(built.endpoint.searchParams.get('variables')).id,'book-7');\n    const literalOutputs=[];\n    const responseFixture=block(read(path),'const jsonReply =');\n    const abortFixture=block(read(path),'const controller = new AbortController');\n    await vm.runInNewContext('(async()=>{'+code+'\\n'+responseFixture+'\\n'+abortFixture+'\\n})()',{\n      fetch,Response,AbortController,console:{log:v=>literalOutputs.push(v)}\n    });\n    assert.deepEqual(literalOutputs,['HTTP давтах',null,'SyntaxError','Хүлээлтийг цуцалсан']);\n    const literalMerge=[];vm.runInNewContext(socket,{console:{log:v=>literalMerge.push(v)}});\n    assert.equal(JSON.stringify(literalMerge),'[[101,102,103],3]');\n    console.log('PASS: actual Markdown helper via loopback HTTP: JSON, 204, HEAD, 404 HTML, malformed/empty JSON, false/0/null POST, immutable input, headers, pre/inflight/body abort, bad scheme');\n    console.log('PASS: truthiness snippets; dataset 20=19+1; out-of-order/replayed/empty immutable merge; GraphQL URL round-trip/separate IDs');\n    console.log('LIMIT: no MongoDB, Socket.IO browser/server, GraphQL schema execution, CDN, or learner mastery claim');\n  }finally{server.closeAllConnections();await new Promise(resolve=>server.close(resolve));}\n})().catch(error=>{console.error(error);process.exitCode=1;});\n",
+    "result": "PASS_replayed_from_report_Node_v24.13.1",
+    "baselineFailure": "Backup helper for204DELETE rejectsSyntaxError; current helper returnsnull. Baseline was reproduced during verification; no claim of chronological pre-editTDD.",
+    "checks": [
+      "JSON200/204DELETE/HEAD",
+      "404HTMLstatus not masked byJSONparse",
+      "200malformedJSON and200emptyJSON rejectSyntaxError",
+      "false/0/null request bodies;immutableobjectinput",
+      "Content-Type onlywhenbodyprovided",
+      "pre-abort noHTTPrequest;inflightabort;body-readabort;badscheme",
+      "actualBoolean snippets andextra falsy cases",
+      "fixture20=19active+1inactive;notDBexecution",
+      "out-of-order/duplicate/empty/input-immutablemessage merge",
+      "GraphQLdocument/variables URLroundtrip;separateIDURLs",
+      "Literal worked Response/pre-abort/replay code blocks produce documented outputs"
+    ],
+    "structuralChecks": [
+      "All5H1/H2headings andpaths retained",
+      "Markdownfences balanced;localrelative links resolve",
+      "All5beforehashes matchrootbaselinebackups beforeedits"
+    ],
+    "replayCorrection": "First replay exposed CRLF-sensitive code-fence extraction in the report harness after Windows newline normalization. Made extraction accept LF/CRLF; teaching code was unchanged.",
+    "output": [
+      "BASELINE FAIL REPRODUCED: old 204 DELETE helper rejects SyntaxError",
+      "PASS: actual Markdown helper via loopback HTTP: JSON, 204, HEAD, 404 HTML, malformed/empty JSON, false/0/null POST, immutable input, headers, pre/inflight/body abort, bad scheme",
+      "PASS: truthiness snippets; dataset20=19+1; out-of-order/replayed/empty immutable merge; GraphQL URL round-trip/separateIDs",
+      "PASS: literal syntheticResponse/pre-abort/replay worked blocks documentedoutputs",
+      "LIMIT: no MongoDB,Socket.IO browser/server,GraphQL execution,CDN orlearner mastery claim"
+    ],
+    "fullCurriculumValidator": {
+      "command": "node full-stack/scripts/validate-curriculum.mjs",
+      "observedResult": "FAIL_12_out_of_scope_cloud03_findings",
+      "details": "Onlyvirtual-systems-services/03-containers-docker/06-persistence-recovery-lab.md:9PowerShellcommand-substitution falsepositives aslinks,3expectedheadings. Rootowns sharedvalidator fix. No5websource failure reported.",
+      "currentStatusQualification": "Historical observed run; root/cloud agentmayfix subsequently. Do not claimrepositorywidepassfromthisreport."
+    }
+  },
+  "review": {
+    "selfPedagogicalAudit": "Concreteobject→input/process/output→reason→term;workedcase distinctfrom unsolvedchangedcase;failureconditions andverificationlimits besideaffectedexamples.",
+    "independent": "audit_extended_cloud_time read full5lessonbodies+report, replayed embeddedNode scriptPASS. OneMEDIUM CSR/auth wording found and fixed; reviewer rereadparagraph34 and confirmedresolved. No otherCRITICAL/HIGH/MEDIUM findings reported.",
+    "remainingContentTodo": [],
+    "strongerRuntimeClaimsRequire": [
+      "MongoDB/mongosh executionStats on isolatedlocalDB",
+      "TwoSocket.IOclients with actualhistory/live overlap,pagefailure androompermissionrevoke",
+      "ChosenGraphQLserver/client GET/POST,SSE/WS,auth andcachepolicy integration",
+      "BrowserCORS anddocument.all exception ifclaimingbrowserruntime"
+    ],
+    "findings": [
+      {
+        "severity": "MEDIUM",
+        "path": "full-stack/12-websockets-realtime/08-scaling-production.md",
+        "line": 34,
+        "issue": "Unconditionalreconnectauthclaim conflictedwith optionalCSR skipMiddlewares behavior.",
+        "resolution": "Explicitfreshconnection vs successfulrecovery; skipMiddlewares:true exception, falsepolicy andexpiry/revocation/roomchecks. Freshofficialsourceverified2026-11-12.",
+        "status": "resolved_confirmed_by_independent_reviewer"
+      }
+    ]
+  },
+  "auditBoundary": "Originalweb audit28records remains targeted; remaining189lesson interiorranges not reread/exhaustively certified. Onlythese5affectedfullbodies reopened; reportdoesnotupgradeallcoursecoverage.",
+  "additionalReadOnlyReviews": {
+    "A04": {
+      "date": "2026-11-12",
+      "scope": [
+        "learning/examples/A04/quality-bridge/load_lab.py",
+        "learning/examples/A04/quality-bridge/test_load_lab.py",
+        "learning/examples/A04/quality-bridge/README.md",
+        "learning/lessons/A04/A04-04.md"
+      ],
+      "status": "two_findings_resolved_verified",
+      "originalFindings": [
+        {
+          "severity": "P2",
+          "issue": "HTTPError closes before errorbody drain, while earlier lesson described everyduration as bodycompletion.",
+          "resolution": "Currentlesson18/README22 andrunlimits131 explicitly distinguish successbodycompletion from HTTPstatusfailuredetection.",
+          "status": "resolved"
+        },
+        {
+          "severity": "P3",
+          "issue": "userinfo isrejected butquerytokens allowed; rawtargetecho contradictedprivacyclaim.",
+          "resolution": "load_lab.py124-125 reportsoriginonly; test121-127 asserts syntheticpath/query absent; lesson26/30 andREADME16 qualifyURL/credentialhandling.",
+          "status": "resolved"
+        }
+      ],
+      "commands": [
+        "C:\\Python314\\python.exe -B -X utf8 -m unittest discover -s learning/examples/A04/quality-bridge -p test_*.py",
+        "Oneoff -B Python assertion with owned demo_server: synthetic privatepath/query; JSON target originonly; failure-detection limit present."
+      ],
+      "observedResults": [
+        "16 unittest PASS independently;3.679seconds",
+        "PASS: report target origin-only; synthetic path/query absent; failure-detection timing limit explicit."
+      ],
+      "limits": "Read-onlyreview. NoA04sourcefiles edited; coverageandmeasured-demo regenerationownedbyroot, notindependentlyregeneratedhere. Originalfull4files read; fixesrereadtargetedcurrentlines."
+    }
+  }
+}

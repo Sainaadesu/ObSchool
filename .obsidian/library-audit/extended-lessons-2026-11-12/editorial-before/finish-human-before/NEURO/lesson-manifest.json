@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "course": "NEURO",
+  "preparedDate": "2026-11-12",
+  "lessonCount": 8,
+  "lessons": [
+    {
+      "id": "NEURO-01",
+      "title": "Эсээс мэдрэлийн систем хүртэл",
+      "path": "lessons/NEURO-01.md",
+      "sources": [
+        {
+          "name": "OpenStax Psychology 2e — Cells of the Nervous System",
+          "url": "https://openstax.org/books/psychology-2e/pages/3-2-cells-of-the-nervous-system",
+          "section": "3.2, neuron ба glia-ийн тайлбар; neuron anatomy",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending_parent_review",
+      "runtimeLimits": "document_only_no_human_experiment"
+    },
+    {
+      "id": "NEURO-02",
+      "title": "Мембран ба цахилгаан дохио",
+      "path": "lessons/NEURO-02.md",
+      "sources": [
+        {
+          "name": "UTHealth Neuroscience Online",
+          "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter01.html",
+          "section": "1.1–1.4, action potential ба stimulus intensity; 2026-08-17 revision",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending_parent_review",
+      "runtimeLimits": "20 ба 50 Hz гэсэн тооцоог гараар мөрдсөн; биологийн бичлэг, симулятор ажиллуулаагүй."
+    },
+    {
+      "id": "NEURO-03",
+      "title": "Синапс ба нейротрансмиттер",
+      "path": "lessons/NEURO-03.md",
+      "sources": [
+        {
+          "name": "UTHealth Neuroscience Online",
+          "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter04.html",
+          "section": "4.1–4.3, neuromuscular junction; revised 2026-09-01",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending_parent_review",
+      "runtimeLimits": "document_only_no_human_experiment"
+    },
+    {
+      "id": "NEURO-04",
+      "title": "Мэдрэхүй ба хөдөлгөөний хэлхээ",
+      "path": "lessons/NEURO-04.md",
+      "sources": [
+        {
+          "name": "UTHealth Neuroscience Online — Somatosensory Systems",
+          "url": "https://nba.uth.tmc.edu/neuroscience/m/s2/chapter02.html",
+          "section": "Chapter 2, somatosensory information ба sensory pathways-ийн оршил",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending_parent_review",
+      "runtimeLimits": "document_only_no_human_experiment"
+    },
+    {
+      "id": "NEURO-05",
+      "title": "Суралцах, ой, уян өөрчлөлт",
+      "path": "lessons/NEURO-05.md",
+      "sources": [
+        {
+          "name": "UTHealth Neuroscience Online — Learning and Memory",
+          "url": "https://nba.uth.tmc.edu/neuroscience/m/s4/chapter07.html",
+          "section": "Chapter 7, memory types ба synaptic change; reviewed 2026-07-06",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending_parent_review",
+      "runtimeLimits": "document_only_no_human_experiment"
+    },
+    {
+      "id": "NEURO-06",
+      "title": "Тархийг судлах арга",
+      "path": "lessons/NEURO-06.md",
+      "sources": [
+        {
+          "name": "OpenStax Psychology 2e — The Brain and Spinal Cord",
+          "url": "https://openstax.org/books/psychology-2e/pages/3-4-the-brain-and-spinal-cord",
+          "section": "Brain imaging techniques: EEG, MRI/fMRI, PET-ийн тайлбар",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending_parent_review",
+      "runtimeLimits": "document_only_no_human_experiment"
+    },
+    {
+      "id": "NEURO-07",
+      "title": "Тархины тухай мэдэгдэл шалгах",
+      "path": "lessons/NEURO-07.md",
+      "sources": [
+        {
+          "name": "OpenStax Psychology 2e — The Brain and Spinal Cord",
+          "url": "https://openstax.org/books/psychology-2e/pages/3-4-the-brain-and-spinal-cord",
+          "section": "Hemispheres, lateralization, brain areas-ийн тайлбар",
+          "scope": "Талжилт ба тархины хамтын ажиллагааны сонгосон тайлбар нээгдсэн; зохиомол зар бодит судалгаа биш.",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending_parent_review",
+      "runtimeLimits": "document_only_no_human_experiment"
+    },
+    {
+      "id": "NEURO-08",
+      "title": "Нэгдсэн бүтээл ба хамгаалалт",
+      "path": "lessons/NEURO-08.md",
+      "sources": [
+        {
+          "name": "UTHealth Neuroscience Online — Resting Potentials and Action Potentials",
+          "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter01.html",
+          "section": "Chapter 1 introduction: wiring ба cell properties гэсэн тайлбарын хоёр түвшин",
+          "scope": "Оршлын хоёр түвшний хүрээг нээж тулгасан; нэгдсэн кейс ба үнэлгээ шинээр зохиосон. Нарийн механизмын эхүүд өмнөх нэгжид тусдаа бий.",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending_parent_review",
+      "runtimeLimits": "document_only_no_human_experiment"
+    }
+  ]
+}

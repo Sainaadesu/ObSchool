@@ -1,0 +1,12 @@
+.qa/
+**/.venv/
+**/node_modules/
+**/__pycache__/
+**/.pytest_cache/
+**/.vite/
+**/dist/
+**/.coverage*
+**/htmlcov/
+**/test-results/
+**/playwright-report/
+**/.env

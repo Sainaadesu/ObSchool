@@ -1,0 +1,9 @@
+[
+  {"code":"SYS","title":"Системийн сэтгэлгээ","group":"thinking","units":8,"minHours":16,"maxHours":24,"prerequisites":["Энгийн хүснэгт, хувь, графикийг хэрэгтэй үед нөхнө; код шаардахгүй"],"path":"courses/SYS/PLAN.md"},
+  {"code":"DEC","title":"Шийдвэр гаргалтын онол","group":"thinking","units":8,"minHours":16,"maxHours":24,"prerequisites":["Хувь, weighted average, нөхцөлт магадлалыг нэгжүүдэд нөхнө"],"path":"courses/DEC/PLAN.md"},
+  {"code":"GAME","title":"Тоглоомын онол","group":"thinking","units":8,"minHours":24,"maxHours":40,"prerequisites":["Хүснэгт, сөрөг тоо, магадлал/хүлээгдэж буй утга; DEC01–03-ийн чадвар"],"path":"courses/GAME/PLAN.md"},
+  {"code":"CAUS","title":"Шалтгаант холбооны шинжилгээ","group":"thinking","units":10,"minHours":30,"maxHours":50,"prerequisites":["ST/C06: measurement, sample, probability; estimator-ийн өмнө статистикийн нөхөлт"],"path":"courses/CAUS/PLAN.md"},
+  {"code":"PROB","title":"Асуудал шийдвэрлэх арга зүй","group":"thinking","units":8,"minHours":16,"maxHours":24,"prerequisites":["Богино эх уншиж хүснэгт хөтлөх; кодгүй эхэлж болно"],"path":"courses/PROB/PLAN.md"},
+  {"code":"MENT","title":"Сэтгэлгээний загваруудыг нөхцөлтэй хэрэглэх","group":"thinking","units":8,"minHours":16,"maxHours":24,"prerequisites":["Жишээ, таамаглал, дүгнэлтийн холбоо; хэрэгтэй хэсгийг дотроос нөхнө"],"path":"courses/MENT/PLAN.md"},
+  {"code":"AIWEB","title":"AI-тай хамт чанартай веб программ бүтээх","group":"ai-web","units":16,"minHours":64,"maxHours":96,"prerequisites":["01–04 кодгүй; 05–12 Git/programming/SQL/HTTP/API/UI/tests; 13–16 deploy/restore; optional LLM feature C12"],"path":"courses/AIWEB/PLAN.md"}
+]

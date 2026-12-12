@@ -1,0 +1,110 @@
+{
+  "runId": "native-dashboard-ui-2026-11-11-3",
+  "status": "passed",
+  "startedAt": "2026-11-10T23:53:25.449Z",
+  "scope": "Actual dashboard DOM events, native vault API and rendered Tasks checkbox; QA fixture only",
+  "plugins": {
+    "dataview": "0.5.68",
+    "obsidian-tasks-plugin": "8.6.0",
+    "homepage": "4.6.0"
+  },
+  "dataviewAutoRefresh": false,
+  "checks": [
+    {
+      "name": "initial material and mastery separated",
+      "passed": true,
+      "at": "2026-11-10T23:53:25.451Z"
+    },
+    {
+      "name": "today opens with catalog separated",
+      "passed": true,
+      "at": "2026-11-10T23:53:25.451Z"
+    },
+    {
+      "name": "search and course filters compose",
+      "passed": true,
+      "at": "2026-11-10T23:53:25.566Z"
+    },
+    {
+      "name": "selection writes no learner evidence",
+      "passed": true,
+      "at": "2026-11-10T23:53:25.701Z"
+    },
+    {
+      "name": "choosing a lesson returns to today",
+      "passed": true,
+      "at": "2026-11-10T23:53:25.701Z"
+    },
+    {
+      "name": "independent without evidence rejected",
+      "passed": true,
+      "at": "2026-11-10T23:53:26.139Z"
+    },
+    {
+      "name": "dated review appears",
+      "passed": true,
+      "at": "2026-11-10T23:53:26.251Z"
+    },
+    {
+      "name": "time persists without certifying mastery",
+      "passed": true,
+      "at": "2026-11-10T23:53:26.546Z"
+    },
+    {
+      "name": "monitoring calendar shows the recorded study day",
+      "passed": true,
+      "at": "2026-11-10T23:53:26.649Z"
+    },
+    {
+      "name": "evidence-backed result updates mastery and started counts",
+      "passed": true,
+      "at": "2026-11-10T23:53:26.858Z"
+    },
+    {
+      "name": "learning status filter selects the recorded lesson",
+      "passed": true,
+      "at": "2026-11-10T23:53:26.967Z"
+    },
+    {
+      "name": "native catalog metadata projection is indexed",
+      "passed": true,
+      "at": "2026-11-10T23:53:27.074Z",
+      "values": {
+        "learning_status": "Өөрөө хийж баталсан",
+        "review_date": "2026-11-11",
+        "study_minutes": 35,
+        "progress_projection": true
+      }
+    },
+    {
+      "name": "native Tasks query rendered",
+      "passed": true,
+      "at": "2026-11-10T23:53:27.293Z"
+    },
+    {
+      "name": "checkbox writes completed source task",
+      "passed": true,
+      "at": "2026-11-10T23:53:27.401Z"
+    },
+    {
+      "name": "weekly recurrence creates exactly one next task",
+      "passed": true,
+      "at": "2026-11-10T23:53:27.402Z",
+      "firstDue": "2026-11-11",
+      "nextDue": "2026-11-18"
+    },
+    {
+      "name": "Tasks completion preserves learning status",
+      "passed": true,
+      "at": "2026-11-10T23:53:27.403Z"
+    },
+    {
+      "name": "embedded all mode shows the next recurring task",
+      "passed": true,
+      "at": "2026-11-10T23:53:27.406Z"
+    }
+  ],
+  "fixtureRestored": true,
+  "rootProgressUnchanged": true,
+  "finishedAt": "2026-11-10T23:53:27.429Z"
+}

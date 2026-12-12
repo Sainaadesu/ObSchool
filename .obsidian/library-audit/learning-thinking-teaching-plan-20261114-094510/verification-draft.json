@@ -1,0 +1,38 @@
+{
+  "date": "2026-11-14",
+  "scope": "Plan unit inventory, file/anchor routes, source-card inventory, hour arithmetic and protected-state hashes; not native Obsidian or full-lesson/runtime QA",
+  "planFiles": 5,
+  "plannedUnitCounts": {
+    "AIP": 18,
+    "SDL": 8,
+    "READ": 8,
+    "THINK": 8,
+    "WORK": 8,
+    "TEACH": 12,
+    "EXPL": 8,
+    "SPEAK": 10
+  },
+  "generalPlannedUnits": 62,
+  "standaloneAIPlannedUnits": 18,
+  "uniquePlannedIds": 80,
+  "localLinks": 83,
+  "localAnchors": 31,
+  "checkedSourceCards": 14,
+  "generalHourSum": [
+    198,
+    318
+  ],
+  "aiHourSum": [
+    60,
+    96
+  ],
+  "catalogEntries": 629,
+  "newPlansInRuntimeCatalog": 0,
+  "protectedRecordsUnchanged": {
+    "PROGRESS.md": true,
+    "Library/Personal/READING.md": true,
+    "Library/System/catalog.json": true,
+    "Library/System/course-overviews.json": true
+  },
+  "errors": []
+}

@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "course": "PHYS",
+  "preparedDate": "2026-11-12",
+  "lessonCount": 8,
+  "lessons": [
+    {
+      "id": "PHYS-01",
+      "title": "Биеийн бүтэц, үйл ажиллагаа; эс, эд, эрхтэн, тогтолцоо",
+      "path": "lessons/PHYS-01.md",
+      "sources": [
+        {
+          "name": "OpenStax Anatomy and Physiology 2e",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-2-structural-organization-of-the-human-body",
+          "section": "1.2, cells/tissues/organs/organ systems",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "structural_metadata_review_completed",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewScope": "PLAN/title/H1/frontmatter/source metadata/local links; not an independent full-text factual audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-review.md"
+    },
+    {
+      "id": "PHYS-02",
+      "title": "Эсийн орчин, мембран, тээвэр, энергийн үндэс",
+      "path": "lessons/PHYS-02.md",
+      "sources": [
+        {
+          "name": "OpenStax Anatomy and Physiology 2e",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-1-the-cell-membrane",
+          "section": "3.1, membrane, diffusion, osmosis, active/passive transport",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "structural_metadata_review_completed",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewScope": "PLAN/title/H1/frontmatter/source metadata/local links; focused full lesson read, not full primary-research replication",
+      "independentReviewEvidence": "../../research-notes/finish-human-review.md"
+    },
+    {
+      "id": "PHYS-03",
+      "title": "Homeostasis: мэдрэх, зохицуулах, хариулах",
+      "path": "lessons/PHYS-03.md",
+      "sources": [
+        {
+          "name": "OpenStax Anatomy and Physiology 2e",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-5-homeostasis",
+          "section": "1.5, negative/positive feedback ба receptor/control/effector",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "structural_metadata_review_completed",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewScope": "PLAN/title/H1/frontmatter/source metadata/local links; not an independent full-text factual audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-review.md"
+    },
+    {
+      "id": "PHYS-04",
+      "title": "Мэдрэлийн ба дотоод шүүрлийн зохицуулалт",
+      "path": "lessons/PHYS-04.md",
+      "sources": [
+        {
+          "name": "OpenStax Anatomy and Physiology 2e",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-1-an-overview-of-the-endocrine-system",
+          "section": "17.1, neural/endocrine communication",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "structural_metadata_review_completed",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewScope": "PLAN/title/H1/frontmatter/source metadata/local links; not an independent full-text factual audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-review.md"
+    },
+    {
+      "id": "PHYS-05",
+      "title": "Цусны эргэлт, амьсгал, бодисын солилцооны холбоо",
+      "path": "lessons/PHYS-05.md",
+      "sources": [
+        {
+          "name": "OpenStax Anatomy and Physiology 2e",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange",
+          "section": "22.4, ventilation/perfusion; alveolar/tissue gas exchange",
+          "checkedDate": "2026-11-12"
+        },
+        {
+          "name": "OpenStax Anatomy and Physiology 2e",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-2-blood-flow-blood-pressure-and-resistance",
+          "section": "20.2, blood flow, pressure, resistance",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "structural_metadata_review_completed",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewScope": "PLAN/title/H1/frontmatter/source metadata/local links; not an independent full-text factual audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-review.md"
+    },
+    {
+      "id": "PHYS-06",
+      "title": "Хоол боловсруулах, шимэгдэх, элэг, бөөр, шингэний тэнцвэр",
+      "path": "lessons/PHYS-06.md",
+      "sources": [
+        {
+          "name": "OpenStax Anatomy and Physiology 2e",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look",
+          "section": "23.7, mechanical/chemical digestion ба absorption",
+          "checkedDate": "2026-11-12"
+        },
+        {
+          "name": "OpenStax Anatomy and Physiology 2e",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation",
+          "section": "25.5, filtration/reabsorption/secretion",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "structural_metadata_review_completed",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewScope": "PLAN/title/H1/frontmatter/source metadata/local links; not an independent full-text factual audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-review.md"
+    },
+    {
+      "id": "PHYS-07",
+      "title": "Хөдөлгөөн, хамгаалалт, дархлаа, тогтолцооны харилцан нөлөө",
+      "path": "lessons/PHYS-07.md",
+      "sources": [
+        {
+          "name": "OpenStax Anatomy and Physiology 2e",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation",
+          "section": "10.3, neural signal/calcium/ATP ба contraction",
+          "checkedDate": "2026-11-12"
+        },
+        {
+          "name": "OpenStax Anatomy and Physiology 2e",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-2-barrier-defenses-and-the-innate-immune-response",
+          "section": "21.2, barriers, innate/adaptive responses",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "structural_metadata_review_completed",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewScope": "PLAN/title/H1/frontmatter/source metadata/local links; not an independent full-text factual audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-review.md"
+    },
+    {
+      "id": "PHYS-08",
+      "title": "Нэгдсэн механизм ба эрүүл мэндийн мэдээний хязгаар",
+      "path": "lessons/PHYS-08.md",
+      "sources": [
+        {
+          "name": "OpenStax Anatomy and Physiology 2e",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-5-homeostasis",
+          "section": "1.5, negative/positive feedback ба receptor/control/effector",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "structural_metadata_review_completed",
+      "runtimeLimits": "document_only_no_human_experiment",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewScope": "PLAN/title/H1/frontmatter/source metadata/local links; not an independent full-text factual audit",
+      "independentReviewEvidence": "../../research-notes/finish-human-review.md"
+    }
+  ]
+}

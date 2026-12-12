@@ -1,0 +1,512 @@
+{
+  "schemaVersion": 1,
+  "course": "AIWEB",
+  "preparedDate": "2026-11-12",
+  "lessonCount": 16,
+  "entries": [
+    {
+      "id": "AIWEB-01",
+      "title": "Асуудал, хэрэглэгч, ажлын хил",
+      "path": "lessons/AIWEB-01.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "url": "https://www.w3.org/WAI/planning/involving-users/",
+          "name": "W3C — Involving Users",
+          "checkedDate": "2026-11-12",
+          "section": "Яг хэрэглэсэн хэсэг ба access/runtime хязгаар нь хичээлийн Эх хэсэгт."
+        },
+        {
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html",
+          "name": "OWASP — Threat Modeling",
+          "checkedDate": "2026-11-12",
+          "section": "Яг хэрэглэсэн хэсэг ба access/runtime хязгаар нь хичээлийн Эх хэсэгт."
+        }
+      ],
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending",
+      "plannedArtifact": "Product brief, хийх/хойшлуулах ажил, эрсдэлийн эхний зураг",
+      "runtimeLimits": "Fresh existing teacher fixtures tested; new learner book app, AT, public/paid deploy, Docker/Linux/hosted CI not executed."
+    },
+    {
+      "id": "AIWEB-02",
+      "title": "Хэрэглэгчийн судалгаа ба урсгал",
+      "path": "lessons/AIWEB-02.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "url": "https://www.w3.org/WAI/planning/involving-users/",
+          "name": "W3C — Involving Users",
+          "checkedDate": "2026-11-12",
+          "section": "Яг хэрэглэсэн хэсэг ба access/runtime хязгаар нь хичээлийн Эх хэсэгт."
+        },
+        {
+          "url": "https://www.w3.org/WAI/curricula/designer-modules/information-design/",
+          "name": "Information Design",
+          "checkedDate": "2026-11-12",
+          "section": "Яг хэрэглэсэн хэсэг ба access/runtime хязгаар нь хичээлийн Эх хэсэгт."
+        }
+      ],
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending",
+      "plannedArtifact": "User flow, саадын тэмдэглэл, өөрчилсөн зураг; бодит/хийсвэр туршилт ялгаатай",
+      "runtimeLimits": "Fresh existing teacher fixtures tested; new learner book app, AT, public/paid deploy, Docker/Linux/hosted CI not executed."
+    },
+    {
+      "id": "AIWEB-03",
+      "title": "Шалгаж болох шаардлага",
+      "path": "lessons/AIWEB-03.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "url": "https://www.w3.org/TR/WCAG22/",
+          "name": "WCAG2.2",
+          "checkedDate": "2026-11-12",
+          "section": "Яг хэрэглэсэн хэсэг ба access/runtime хязгаар нь хичээлийн Эх хэсэгт."
+        },
+        {
+          "url": "https://www.w3.org/WAI/test-evaluate/",
+          "name": "W3C evaluation overview",
+          "checkedDate": "2026-11-12",
+          "section": "Яг хэрэглэсэн хэсэг ба access/runtime хязгаар нь хичээлийн Эх хэсэгт."
+        },
+        {
+          "url": "https://sre.google/workbook/implementing-slos/",
+          "name": "Google SRE — Implementing SLOs",
+          "checkedDate": "2026-11-12",
+          "section": "Яг хэрэглэсэн хэсэг ба access/runtime хязгаар нь хичээлийн Эх хэсэгт."
+        }
+      ],
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending",
+      "plannedArtifact": "Хэрэглэгчийн үйлдэл → хүлээх үр дүн → шалгах арга гэсэн matrix",
+      "runtimeLimits": "Fresh existing teacher fixtures tested; new learner book app, AT, public/paid deploy, Docker/Linux/hosted CI not executed."
+    },
+    {
+      "id": "AIWEB-04",
+      "title": "Өгөгдөл, архитектур, хил",
+      "path": "lessons/AIWEB-04.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html",
+          "name": "OWASP Threat Modeling",
+          "checkedDate": "2026-11-12",
+          "section": "Яг хэрэглэсэн хэсэг ба access/runtime хязгаар нь хичээлийн Эх хэсэгт."
+        },
+        {
+          "url": "https://www.postgresql.org/docs/18/ddl-constraints.html",
+          "name": "PostgreSQL18 Constraints",
+          "checkedDate": "2026-11-12",
+          "section": "Яг хэрэглэсэн хэсэг ба access/runtime хязгаар нь хичээлийн Эх хэсэгт."
+        },
+        {
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html",
+          "name": "OWASP Authorization",
+          "checkedDate": "2026-11-12",
+          "section": "Яг хэрэглэсэн хэсэг ба access/runtime хязгаар нь хичээлийн Эх хэсэгт."
+        }
+      ],
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending",
+      "plannedArtifact": "Schema, data-flow, trust boundary, шийдвэрийн товч тайлбар",
+      "runtimeLimits": "Fresh existing teacher fixtures tested; new learner book app, AT, public/paid deploy, Docker/Linux/hosted CI not executed."
+    },
+    {
+      "id": "AIWEB-05",
+      "title": "AI-д ажлыг өгөх гэрээ",
+      "path": "lessons/AIWEB-05.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "url": "https://csrc.nist.gov/pubs/sp/800/218/final",
+          "name": "NIST SSDF1.1",
+          "checkedDate": "2026-11-12",
+          "section": "Яг хэрэглэсэн хэсэг ба access/runtime хязгаар нь хичээлийн Эх хэсэгт."
+        },
+        {
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html",
+          "name": "OWASP Threat Modeling",
+          "checkedDate": "2026-11-12",
+          "section": "Яг хэрэглэсэн хэсэг ба access/runtime хязгаар нь хичээлийн Эх хэсэгт."
+        }
+      ],
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending",
+      "plannedArtifact": "AI task brief, бодит diff, source/version check, хүн шалгах тэмдэглэл",
+      "runtimeLimits": "Fresh existing teacher fixtures tested; new learner book app, AT, public/paid deploy, Docker/Linux/hosted CI not executed."
+    },
+    {
+      "id": "AIWEB-06",
+      "title": "Эхний бүтэн урсгал",
+      "path": "lessons/AIWEB-06.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "url": "https://fastapi.tiangolo.com/tutorial/testing/",
+          "name": "FastAPI Testing",
+          "checkedDate": "2026-11-12",
+          "section": "Яг хэрэглэсэн хэсэг ба access/runtime хязгаар нь хичээлийн Эх хэсэгт."
+        },
+        {
+          "url": "https://fastapi.tiangolo.com/reference/testclient/",
+          "name": "TestClient reference",
+          "checkedDate": "2026-11-12",
+          "section": "Яг хэрэглэсэн хэсэг ба access/runtime хязгаар нь хичээлийн Эх хэсэгт."
+        },
+        {
+          "url": "https://www.postgresql.org/docs/18/tutorial-transactions.html",
+          "name": "PostgreSQL18 Transactions",
+          "checkedDate": "2026-11-12",
+          "section": "Яг хэрэглэсэн хэсэг ба access/runtime хязгаар нь хичээлийн Эх хэсэгт."
+        }
+      ],
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending",
+      "plannedArtifact": "Нэг end-to-end үйлдэл, RED/GREEN нотолгоо, commit/diff тайлбар",
+      "runtimeLimits": "Fresh existing teacher fixtures tested; new learner book app, AT, public/paid deploy, Docker/Linux/hosted CI not executed."
+    },
+    {
+      "id": "AIWEB-07",
+      "title": "Найдвартай өгөгдөл",
+      "path": "lessons/AIWEB-07.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "url": "https://www.postgresql.org/docs/18/ddl-constraints.html",
+          "name": "PostgreSQL18 Constraints",
+          "checkedDate": "2026-11-12",
+          "section": "Яг хэрэглэсэн хэсэг ба access/runtime хязгаар нь хичээлийн Эх хэсэгт."
+        },
+        {
+          "url": "https://www.postgresql.org/docs/18/tutorial-transactions.html",
+          "name": "Transactions",
+          "checkedDate": "2026-11-12",
+          "section": "Яг хэрэглэсэн хэсэг ба access/runtime хязгаар нь хичээлийн Эх хэсэгт."
+        },
+        {
+          "url": "https://www.postgresql.org/docs/18/transaction-iso.html",
+          "name": "Transaction Isolation",
+          "checkedDate": "2026-11-12",
+          "section": "Яг хэрэглэсэн хэсэг ба access/runtime хязгаар нь хичээлийн Эх хэсэгт."
+        }
+      ],
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending",
+      "plannedArtifact": "Constraint, parameterized query, rollback/өгөгдөл хадгалалтын тест",
+      "runtimeLimits": "Fresh existing teacher fixtures tested; new learner book app, AT, public/paid deploy, Docker/Linux/hosted CI not executed."
+    },
+    {
+      "id": "AIWEB-08",
+      "title": "Нэвтрэх ба эрх",
+      "path": "lessons/AIWEB-08.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html",
+          "name": "OWASP Authorization",
+          "checkedDate": "2026-11-12",
+          "section": "Яг хэрэглэсэн хэсэг ба access/runtime хязгаар нь хичээлийн Эх хэсэгт."
+        },
+        {
+          "url": "https://raw.githubusercontent.com/OWASP/ASVS/v5.0.0/5.0/en/0x17-V8-Authorization.md",
+          "name": "ASVS5.0.0 V8",
+          "checkedDate": "2026-11-12",
+          "section": "Яг хэрэглэсэн хэсэг ба access/runtime хязгаар нь хичээлийн Эх хэсэгт."
+        },
+        {
+          "url": "https://raw.githubusercontent.com/OWASP/ASVS/v5.0.0/5.0/en/0x15-V6-Authentication.md",
+          "name": "V6 Authentication",
+          "checkedDate": "2026-11-12",
+          "section": "Яг хэрэглэсэн хэсэг ба access/runtime хязгаар нь хичээлийн Эх хэсэгт."
+        }
+      ],
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending",
+      "plannedArtifact": "Эрхийн matrix, request бүрийн deny/allow тест, session lifecycle",
+      "runtimeLimits": "Fresh existing teacher fixtures tested; new learner book app, AT, public/paid deploy, Docker/Linux/hosted CI not executed."
+    },
+    {
+      "id": "AIWEB-09",
+      "title": "Аюулгүй хөгжүүлэлт",
+      "path": "lessons/AIWEB-09.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html",
+          "name": "OWASP Input Validation",
+          "checkedDate": "2026-11-12",
+          "section": "Яг хэрэглэсэн хэсэг ба access/runtime хязгаар нь хичээлийн Эх хэсэгт."
+        },
+        {
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html",
+          "name": "XSS Prevention",
+          "checkedDate": "2026-11-12",
+          "section": "Яг хэрэглэсэн хэсэг ба access/runtime хязгаар нь хичээлийн Эх хэсэгт."
+        },
+        {
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html",
+          "name": "CSRF Prevention",
+          "checkedDate": "2026-11-12",
+          "section": "Яг хэрэглэсэн хэсэг ба access/runtime хязгаар нь хичээлийн Эх хэсэгт."
+        },
+        {
+          "url": "https://raw.githubusercontent.com/OWASP/ASVS/v5.0.0/5.0/en/0x13-V4-API-and-Web-Service.md",
+          "name": "ASVS V4",
+          "checkedDate": "2026-11-12",
+          "section": "Яг хэрэглэсэн хэсэг ба access/runtime хязгаар нь хичээлийн Эх хэсэгт."
+        }
+      ],
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending",
+      "plannedArtifact": "Сонгосон ASVS requirement → код → test → үлдсэн эрсдэлийн холбоос",
+      "runtimeLimits": "Fresh existing teacher fixtures tested; new learner book app, AT, public/paid deploy, Docker/Linux/hosted CI not executed."
+    },
+    {
+      "id": "AIWEB-10",
+      "title": "Хүртээмж",
+      "path": "lessons/AIWEB-10.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "url": "https://www.w3.org/WAI/tutorials/forms/labels/",
+          "name": "Labels",
+          "checkedDate": "2026-11-12",
+          "section": "Яг хэрэглэсэн хэсэг ба access/runtime хязгаар нь хичээлийн Эх хэсэгт."
+        },
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/keyboard.html",
+          "name": "Keyboard2.1.1",
+          "checkedDate": "2026-11-12",
+          "section": "Яг хэрэглэсэн хэсэг ба access/runtime хязгаар нь хичээлийн Эх хэсэгт."
+        },
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/focus-not-obscured-minimum.html",
+          "name": "Focus2.4.11",
+          "checkedDate": "2026-11-12",
+          "section": "Яг хэрэглэсэн хэсэг ба access/runtime хязгаар нь хичээлийн Эх хэсэгт."
+        },
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+          "name": "Contrast1.4.3",
+          "checkedDate": "2026-11-12",
+          "section": "Яг хэрэглэсэн хэсэг ба access/runtime хязгаар нь хичээлийн Эх хэсэгт."
+        },
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/reflow.html",
+          "name": "Reflow1.4.10",
+          "checkedDate": "2026-11-12",
+          "section": "Яг хэрэглэсэн хэсэг ба access/runtime хязгаар нь хичээлийн Эх хэсэгт."
+        },
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/error-identification.html",
+          "name": "Error3.3.1",
+          "checkedDate": "2026-11-12",
+          "section": "Яг хэрэглэсэн хэсэг ба access/runtime хязгаар нь хичээлийн Эх хэсэгт."
+        },
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html",
+          "name": "Status4.1.3",
+          "checkedDate": "2026-11-12",
+          "section": "Яг хэрэглэсэн хэсэг ба access/runtime хязгаар нь хичээлийн Эх хэсэгт."
+        },
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/accessible-authentication-minimum.html",
+          "name": "Auth3.3.8",
+          "checkedDate": "2026-11-12",
+          "section": "Яг хэрэглэсэн хэсэг ба access/runtime хязгаар нь хичээлийн Эх хэсэгт."
+        }
+      ],
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending",
+      "plannedArtifact": "WCAG 2.2 AA-д сонгосон шаардлагын automated + гар/assistive technology шалгалтын тайлан",
+      "runtimeLimits": "Fresh existing teacher fixtures tested; new learner book app, AT, public/paid deploy, Docker/Linux/hosted CI not executed."
+    },
+    {
+      "id": "AIWEB-11",
+      "title": "Чанартай UI, агуулга",
+      "path": "lessons/AIWEB-11.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "url": "https://www.w3.org/WAI/curricula/designer-modules/visual-design/",
+          "name": "Visual Design",
+          "checkedDate": "2026-11-12",
+          "section": "Яг хэрэглэсэн хэсэг ба access/runtime хязгаар нь хичээлийн Эх хэсэгт."
+        },
+        {
+          "url": "https://www.w3.org/WAI/curricula/designer-modules/information-design/",
+          "name": "Information Design",
+          "checkedDate": "2026-11-12",
+          "section": "Яг хэрэглэсэн хэсэг ба access/runtime хязгаар нь хичээлийн Эх хэсэгт."
+        },
+        {
+          "url": "https://www.w3.org/WAI/curricula/designer-modules/interaction-design/",
+          "name": "Interaction Design",
+          "checkedDate": "2026-11-12",
+          "section": "Яг хэрэглэсэн хэсэг ба access/runtime хязгаар нь хичээлийн Эх хэсэгт."
+        },
+        {
+          "url": "https://www.w3.org/WAI/tutorials/page-structure/headings/",
+          "name": "Headings",
+          "checkedDate": "2026-11-12",
+          "section": "Яг хэрэглэсэн хэсэг ба access/runtime хязгаар нь хичээлийн Эх хэсэгт."
+        },
+        {
+          "url": "https://www.w3.org/WAI/tutorials/forms/notifications/",
+          "name": "Form Notifications",
+          "checkedDate": "2026-11-12",
+          "section": "Яг хэрэглэсэн хэсэг ба access/runtime хязгаар нь хичээлийн Эх хэсэгт."
+        },
+        {
+          "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascading_variables/Using_custom_properties",
+          "name": "Custom properties",
+          "checkedDate": "2026-11-12",
+          "section": "Яг хэрэглэсэн хэсэг ба access/runtime хязгаар нь хичээлийн Эх хэсэгт."
+        },
+        {
+          "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/length",
+          "name": "CSS length",
+          "checkedDate": "2026-11-12",
+          "section": "Яг хэрэглэсэн хэсэг ба access/runtime хязгаар нь хичээлийн Эх хэсэгт."
+        }
+      ],
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending",
+      "plannedArtifact": "Design tokens, responsive дэлгэцүүд, Монгол текст/урт өгөгдлийн кейс",
+      "runtimeLimits": "Fresh existing teacher fixtures tested; new learner book app, AT, public/paid deploy, Docker/Linux/hosted CI not executed."
+    },
+    {
+      "id": "AIWEB-12",
+      "title": "Тест ба AI-ийн ажлыг хянах",
+      "path": "lessons/AIWEB-12.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "url": "https://fastapi.tiangolo.com/tutorial/testing/",
+          "name": "FastAPI Testing",
+          "checkedDate": "2026-11-12",
+          "section": "Яг хэрэглэсэн хэсэг ба access/runtime хязгаар нь хичээлийн Эх хэсэгт."
+        },
+        {
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html",
+          "name": "OWASP Authorization",
+          "checkedDate": "2026-11-12",
+          "section": "Яг хэрэглэсэн хэсэг ба access/runtime хязгаар нь хичээлийн Эх хэсэгт."
+        },
+        {
+          "url": "https://www.w3.org/WAI/test-evaluate/",
+          "name": "W3C evaluation",
+          "checkedDate": "2026-11-12",
+          "section": "Яг хэрэглэсэн хэсэг ба access/runtime хязгаар нь хичээлийн Эх хэсэгт."
+        }
+      ],
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending",
+      "plannedArtifact": "Unit/integration/E2E, хоёр хэрэглэгчийн эрх, boundary ба negative кейс, coverage-ийн ил хүрээ",
+      "runtimeLimits": "Fresh existing teacher fixtures tested; new learner book app, AT, public/paid deploy, Docker/Linux/hosted CI not executed."
+    },
+    {
+      "id": "AIWEB-13",
+      "title": "Алдаа, давхар үйлдэл, гүйцэтгэл",
+      "path": "lessons/AIWEB-13.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "url": "https://www.postgresql.org/docs/18/transaction-iso.html",
+          "name": "PostgreSQL18 Isolation",
+          "checkedDate": "2026-11-12",
+          "section": "Яг хэрэглэсэн хэсэг ба access/runtime хязгаар нь хичээлийн Эх хэсэгт."
+        },
+        {
+          "url": "https://sre.google/workbook/implementing-slos/",
+          "name": "Google SRE — Implementing SLOs",
+          "checkedDate": "2026-11-12",
+          "section": "Яг хэрэглэсэн хэсэг ба access/runtime хязгаар нь хичээлийн Эх хэсэгт."
+        }
+      ],
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending",
+      "plannedArtifact": "Timeout/retry/idempotency-ийн тохирох бодлого, data-integrity тест, хэмжсэн latency",
+      "runtimeLimits": "Fresh existing teacher fixtures tested; new learner book app, AT, public/paid deploy, Docker/Linux/hosted CI not executed."
+    },
+    {
+      "id": "AIWEB-14",
+      "title": "Ажиллуулах орчин ба release",
+      "path": "lessons/AIWEB-14.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "url": "https://csrc.nist.gov/pubs/sp/800/218/final",
+          "name": "NIST SSDF1.1",
+          "checkedDate": "2026-11-12",
+          "section": "Яг хэрэглэсэн хэсэг ба access/runtime хязгаар нь хичээлийн Эх хэсэгт."
+        },
+        {
+          "url": "https://www.postgresql.org/docs/18/backup-dump.html",
+          "name": "PostgreSQL18 SQL Dump",
+          "checkedDate": "2026-11-12",
+          "section": "Яг хэрэглэсэн хэсэг ба access/runtime хязгаар нь хичээлийн Эх хэсэгт."
+        }
+      ],
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending",
+      "plannedArtifact": "Давтагдах runbook, staging evidence; public/paid ажиллагааны тусдаа шийдвэр",
+      "runtimeLimits": "Fresh existing teacher fixtures tested; new learner book app, AT, public/paid deploy, Docker/Linux/hosted CI not executed."
+    },
+    {
+      "id": "AIWEB-15",
+      "title": "Хяналт, backup, сэргээх",
+      "path": "lessons/AIWEB-15.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "url": "https://sre.google/workbook/implementing-slos/",
+          "name": "Google SRE — Implementing SLOs",
+          "checkedDate": "2026-11-12",
+          "section": "Яг хэрэглэсэн хэсэг ба access/runtime хязгаар нь хичээлийн Эх хэсэгт."
+        },
+        {
+          "url": "https://www.postgresql.org/docs/18/backup-dump.html",
+          "name": "PostgreSQL18 SQL Dump",
+          "checkedDate": "2026-11-12",
+          "section": "Яг хэрэглэсэн хэсэг ба access/runtime хязгаар нь хичээлийн Эх хэсэгт."
+        }
+      ],
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending",
+      "plannedArtifact": "SLI/SLO-ийн хүрээ, RPO/RTO зорилт, хэмжсэн restore, incident/update төлөв",
+      "runtimeLimits": "Fresh existing teacher fixtures tested; new learner book app, AT, public/paid deploy, Docker/Linux/hosted CI not executed."
+    },
+    {
+      "id": "AIWEB-16",
+      "title": "Нэгдсэн бүтээл, өөрчилсөн шаардлага",
+      "path": "lessons/AIWEB-16.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "url": "https://www.w3.org/WAI/test-evaluate/",
+          "name": "W3C evaluation",
+          "checkedDate": "2026-11-12",
+          "section": "Яг хэрэглэсэн хэсэг ба access/runtime хязгаар нь хичээлийн Эх хэсэгт."
+        },
+        {
+          "url": "https://asvs.owasp.org/",
+          "name": "ASVS5.0.0",
+          "checkedDate": "2026-11-12",
+          "section": "Яг хэрэглэсэн хэсэг ба access/runtime хязгаар нь хичээлийн Эх хэсэгт."
+        },
+        {
+          "url": "https://sre.google/workbook/implementing-slos/",
+          "name": "Google SRE SLOs",
+          "checkedDate": "2026-11-12",
+          "section": "Яг хэрэглэсэн хэсэг ба access/runtime хязгаар нь хичээлийн Эх хэсэгт."
+        }
+      ],
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending",
+      "plannedArtifact": "Source, design, tests, threat/a11y/reliability тайлан, handoff, бодит тусламжийн бүртгэл",
+      "runtimeLimits": "Fresh existing teacher fixtures tested; new learner book app, AT, public/paid deploy, Docker/Linux/hosted CI not executed."
+    }
+  ]
+}

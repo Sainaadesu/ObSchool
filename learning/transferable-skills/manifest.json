@@ -1,0 +1,679 @@
+{
+  "schema_version": 1,
+  "updated": "2026-11-10",
+  "scope": "full_course_materials",
+  "unit_count": 48,
+  "learner_progress_authority": "../../PROGRESS.md",
+  "hours": {
+    "per_unit": [
+      2,
+      3
+    ],
+    "orientation": [
+      1,
+      2
+    ],
+    "capstone": [
+      8,
+      12
+    ],
+    "total": [
+      105,
+      158
+    ],
+    "with_20_percent_reserve_rounded_up": [
+      126,
+      190
+    ]
+  },
+  "courses": [
+    {
+      "id": "LC",
+      "title": "Логик, шүүмжлэлт сэтгэлгээ",
+      "plan": "LC/PLAN.md",
+      "sources": "LC/SOURCES.md",
+      "hours": [
+        16,
+        24
+      ],
+      "material_status": "material_ready",
+      "units": [
+        {
+          "id": "LC-01",
+          "title": "Мэдэгдэл, үндэслэл, дүгнэлтийг салгах",
+          "hours": [
+            2,
+            3
+          ],
+          "material_status": "material_ready",
+          "lesson_path": "LC/lessons/LC-01.md",
+          "lesson_exists": true
+        },
+        {
+          "id": "LC-02",
+          "title": "Хэрэв, бүх, зарим — нөхцөл ба эсрэг тохиолдол",
+          "hours": [
+            2,
+            3
+          ],
+          "material_status": "material_ready",
+          "lesson_path": "LC/lessons/LC-02.md",
+          "lesson_exists": true
+        },
+        {
+          "id": "LC-03",
+          "title": "Дедукц — бүтэц хүчинтэй юу, үндэслэл үнэн үү?",
+          "hours": [
+            2,
+            3
+          ],
+          "material_status": "material_ready",
+          "lesson_path": "LC/lessons/LC-03.md",
+          "lesson_exists": true
+        },
+        {
+          "id": "LC-04",
+          "title": "Индукц — ажиглалтаас хэр өргөн дүгнэж болох вэ?",
+          "hours": [
+            2,
+            3
+          ],
+          "material_status": "material_ready",
+          "lesson_path": "LC/lessons/LC-04.md",
+          "lesson_exists": true
+        },
+        {
+          "id": "LC-05",
+          "title": "Абдукц — хамгийн боломжтой тайлбар ба өрсөлдөгч хувилбар",
+          "hours": [
+            2,
+            3
+          ],
+          "material_status": "material_ready",
+          "lesson_path": "LC/lessons/LC-05.md",
+          "lesson_exists": true
+        },
+        {
+          "id": "LC-06",
+          "title": "Логикийн алдаа — нэрлэхээс илүү засах",
+          "hours": [
+            2,
+            3
+          ],
+          "material_status": "material_ready",
+          "lesson_path": "LC/lessons/LC-06.md",
+          "lesson_exists": true
+        },
+        {
+          "id": "LC-07",
+          "title": "Юуг мэдэж байна, юунд итгэж байна?",
+          "hours": [
+            2,
+            3
+          ],
+          "material_status": "material_ready",
+          "lesson_path": "LC/lessons/LC-07.md",
+          "lesson_exists": true
+        },
+        {
+          "id": "LC-08",
+          "title": "Нэгдсэн бүтээл — шийдвэрийн үндэслэлийн шалгалт",
+          "hours": [
+            2,
+            3
+          ],
+          "material_status": "material_ready",
+          "lesson_path": "LC/lessons/LC-08.md",
+          "lesson_exists": true
+        }
+      ],
+      "sessions": "LC/SESSIONS.md",
+      "checkpoint": "LC/CHECKPOINT.md",
+      "examples": "LC/examples/README.md",
+      "author_review": "LC/AUTHOR_REVIEW.md",
+      "reviewed_by": "final_lc_st_review",
+      "reviewed_date": "2026-11-10"
+    },
+    {
+      "id": "CP",
+      "title": "Танин мэдэхүйн сэтгэл судлал",
+      "plan": "CP/PLAN.md",
+      "sources": "CP/SOURCES.md",
+      "hours": [
+        16,
+        24
+      ],
+      "material_status": "material_ready",
+      "units": [
+        {
+          "id": "CP-01",
+          "title": "Үйлдлээс танин мэдэхүйн үйл явцыг ялгах",
+          "hours": [
+            2,
+            3
+          ],
+          "material_status": "material_ready",
+          "lesson_path": "CP/lessons/CP-01.md",
+          "lesson_exists": true
+        },
+        {
+          "id": "CP-02",
+          "title": "Анхаарлын сонголт, хуваарилалт ба ажил солих",
+          "hours": [
+            2,
+            3
+          ],
+          "material_status": "material_ready",
+          "lesson_path": "CP/lessons/CP-02.md",
+          "lesson_exists": true
+        },
+        {
+          "id": "CP-03",
+          "title": "Мэдрэх оролт, хүртэх утга ба хүлээлт",
+          "hours": [
+            2,
+            3
+          ],
+          "material_status": "material_ready",
+          "lesson_path": "CP/lessons/CP-03.md",
+          "lesson_exists": true
+        },
+        {
+          "id": "CP-04",
+          "title": "Ой: тогтоох, түр барих, хадгалах, сэргээх",
+          "hours": [
+            2,
+            3
+          ],
+          "material_status": "material_ready",
+          "lesson_path": "CP/lessons/CP-04.md",
+          "lesson_exists": true
+        },
+        {
+          "id": "CP-05",
+          "title": "Дурсамжийг дахин бүтээх, мартах ба эхийг андуурах",
+          "hours": [
+            2,
+            3
+          ],
+          "material_status": "material_ready",
+          "lesson_path": "CP/lessons/CP-05.md",
+          "lesson_exists": true
+        },
+        {
+          "id": "CP-06",
+          "title": "Шийдвэрийн арга, товчилсон дүрэм ба танин мэдэхүйн хазайлт",
+          "hours": [
+            2,
+            3
+          ],
+          "material_status": "material_ready",
+          "lesson_path": "CP/lessons/CP-06.md",
+          "lesson_exists": true
+        },
+        {
+          "id": "CP-07",
+          "title": "Өөрийн ойлголтыг ажиглах ба тааруулж үнэлэх",
+          "hours": [
+            2,
+            3
+          ],
+          "material_status": "material_ready",
+          "lesson_path": "CP/lessons/CP-07.md",
+          "lesson_exists": true
+        },
+        {
+          "id": "CP-08",
+          "title": "Танин мэдэхүйн кейсийн бие даасан аудит",
+          "hours": [
+            2,
+            3
+          ],
+          "material_status": "material_ready",
+          "lesson_path": "CP/lessons/CP-08.md",
+          "lesson_exists": true
+        }
+      ],
+      "sessions": "CP/SESSIONS.md",
+      "checkpoint": "CP/CHECKPOINT.md",
+      "examples": "CP/examples/README.md",
+      "author_review": "CP/AUTHOR_REVIEW.md",
+      "reviewed_by": "lc_st_author",
+      "reviewed_date": "2026-11-09"
+    },
+    {
+      "id": "LS",
+      "title": "Үр дүнтэй суралцах шинжлэх ухаан",
+      "plan": "LS/PLAN.md",
+      "sources": "LS/SOURCES.md",
+      "hours": [
+        16,
+        24
+      ],
+      "material_status": "material_ready",
+      "units": [
+        {
+          "id": "LS-01",
+          "title": "Сурах зорилго, эхний нотолгоо ба аргын тухай амлалтыг ялгах",
+          "hours": [
+            2,
+            3
+          ],
+          "material_status": "material_ready",
+          "lesson_path": "LS/lessons/LS-01.md",
+          "lesson_exists": true
+        },
+        {
+          "id": "LS-02",
+          "title": "Active recall: сэргээх оролдлого ба feedback",
+          "hours": [
+            2,
+            3
+          ],
+          "material_status": "material_ready",
+          "lesson_path": "LS/lessons/LS-02.md",
+          "lesson_exists": true
+        },
+        {
+          "id": "LS-03",
+          "title": "Spaced repetition: хугацааны зай ба дахин сурах шийдвэр",
+          "hours": [
+            2,
+            3
+          ],
+          "material_status": "material_ready",
+          "lesson_path": "LS/lessons/LS-03.md",
+          "lesson_exists": true
+        },
+        {
+          "id": "LS-04",
+          "title": "Cognitive load: ойлгоход хэрэгтэй ачаалал ба илүүдлийг ялгах",
+          "hours": [
+            2,
+            3
+          ],
+          "material_status": "material_ready",
+          "lesson_path": "LS/lessons/LS-04.md",
+          "lesson_exists": true
+        },
+        {
+          "id": "LS-05",
+          "title": "Interleaving ба хэрэгтэй хүндрэл",
+          "hours": [
+            2,
+            3
+          ],
+          "material_status": "material_ready",
+          "lesson_path": "LS/lessons/LS-05.md",
+          "lesson_exists": true
+        },
+        {
+          "id": "LS-06",
+          "title": "Зорилтот дасгал, чанартай feedback ба засварлах цикл",
+          "hours": [
+            2,
+            3
+          ],
+          "material_status": "material_ready",
+          "lesson_path": "LS/lessons/LS-06.md",
+          "lesson_exists": true
+        },
+        {
+          "id": "LS-07",
+          "title": "Transfer: ижил санааг өөр нөхцөлд хэрэглэх",
+          "hours": [
+            2,
+            3
+          ],
+          "material_status": "material_ready",
+          "lesson_path": "LS/lessons/LS-07.md",
+          "lesson_exists": true
+        },
+        {
+          "id": "LS-08",
+          "title": "Өөрийн хоёр долоо хоногийн сурах систем",
+          "hours": [
+            2,
+            3
+          ],
+          "material_status": "material_ready",
+          "lesson_path": "LS/lessons/LS-08.md",
+          "lesson_exists": true
+        }
+      ],
+      "sessions": "LS/SESSIONS.md",
+      "checkpoint": "LS/CHECKPOINT.md",
+      "examples": "LS/examples/README.md",
+      "author_review": "LS/AUTHOR_REVIEW.md",
+      "reviewed_by": "lc_st_author",
+      "reviewed_date": "2026-11-09"
+    },
+    {
+      "id": "ST",
+      "title": "Шинжлэх ухаанч сэтгэлгээ",
+      "plan": "ST/PLAN.md",
+      "sources": "ST/SOURCES.md",
+      "hours": [
+        16,
+        24
+      ],
+      "material_status": "material_ready",
+      "units": [
+        {
+          "id": "ST-01",
+          "title": "Асуулт, ажиглалт, таамаг ба таамагласан үр дүн",
+          "hours": [
+            2,
+            3
+          ],
+          "material_status": "material_ready",
+          "lesson_path": "ST/lessons/ST-01.md",
+          "lesson_exists": true
+        },
+        {
+          "id": "ST-02",
+          "title": "Юуг, яаж хэмжсэн бэ?",
+          "hours": [
+            2,
+            3
+          ],
+          "material_status": "material_ready",
+          "lesson_path": "ST/lessons/ST-02.md",
+          "lesson_exists": true
+        },
+        {
+          "id": "ST-03",
+          "title": "Няцааж болох таамаг ба ялгах шалгалт",
+          "hours": [
+            2,
+            3
+          ],
+          "material_status": "material_ready",
+          "lesson_path": "ST/lessons/ST-03.md",
+          "lesson_exists": true
+        },
+        {
+          "id": "ST-04",
+          "title": "Хамт өөрчлөгдөх ба шалтгаан болох",
+          "hours": [
+            2,
+            3
+          ],
+          "material_status": "material_ready",
+          "lesson_path": "ST/lessons/ST-04.md",
+          "lesson_exists": true
+        },
+        {
+          "id": "ST-05",
+          "title": "Харьцуулалт, санамсаргүй хуваарилалт ба ёс зүй",
+          "hours": [
+            2,
+            3
+          ],
+          "material_status": "material_ready",
+          "lesson_path": "ST/lessons/ST-05.md",
+          "lesson_exists": true
+        },
+        {
+          "id": "ST-06",
+          "title": "Нөлөөний хэмжээ, тодорхой бус байдал ба p-value",
+          "hours": [
+            2,
+            3
+          ],
+          "material_status": "material_ready",
+          "lesson_path": "ST/lessons/ST-06.md",
+          "lesson_exists": true
+        },
+        {
+          "id": "ST-07",
+          "title": "Нэг судалгаанаас нийт нотолгоо руу",
+          "hours": [
+            2,
+            3
+          ],
+          "material_status": "material_ready",
+          "lesson_path": "ST/lessons/ST-07.md",
+          "lesson_exists": true
+        },
+        {
+          "id": "ST-08",
+          "title": "Нэгдсэн бүтээл — судалгааны жижиг dossier",
+          "hours": [
+            2,
+            3
+          ],
+          "material_status": "material_ready",
+          "lesson_path": "ST/lessons/ST-08.md",
+          "lesson_exists": true
+        }
+      ],
+      "sessions": "ST/SESSIONS.md",
+      "checkpoint": "ST/CHECKPOINT.md",
+      "examples": "ST/examples/README.md",
+      "author_review": "ST/AUTHOR_REVIEW.md",
+      "reviewed_by": "final_lc_st_review",
+      "reviewed_date": "2026-11-10"
+    },
+    {
+      "id": "FL",
+      "title": "Санхүүгийн суурь мэдлэг",
+      "plan": "FL/PLAN.md",
+      "sources": "FL/SOURCES.md",
+      "hours": [
+        16,
+        24
+      ],
+      "material_status": "material_ready",
+      "units": [
+        {
+          "id": "FL-01",
+          "title": "Мөнгөний урсгал, зорилго ба төсөв",
+          "hours": [
+            2,
+            3
+          ],
+          "material_status": "material_ready",
+          "lesson_path": "FL/lessons/FL-01.md",
+          "lesson_exists": true
+        },
+        {
+          "id": "FL-02",
+          "title": "Инфляц ба худалдан авах чадвар",
+          "hours": [
+            2,
+            3
+          ],
+          "material_status": "material_ready",
+          "lesson_path": "FL/lessons/FL-02.md",
+          "lesson_exists": true
+        },
+        {
+          "id": "FL-03",
+          "title": "Энгийн ба нийлмэл хүү, хугацаа ба шимтгэл",
+          "hours": [
+            2,
+            3
+          ],
+          "material_status": "material_ready",
+          "lesson_path": "FL/lessons/FL-03.md",
+          "lesson_exists": true
+        },
+        {
+          "id": "FL-04",
+          "title": "Зээл, өр, нийт төлөх дүн ба гэрээний асуулт",
+          "hours": [
+            2,
+            3
+          ],
+          "material_status": "material_ready",
+          "lesson_path": "FL/lessons/FL-04.md",
+          "lesson_exists": true
+        },
+        {
+          "id": "FL-05",
+          "title": "Гэнэтийн зардал, хөрвөх чадвар ба даатгал",
+          "hours": [
+            2,
+            3
+          ],
+          "material_status": "material_ready",
+          "lesson_path": "FL/lessons/FL-05.md",
+          "lesson_exists": true
+        },
+        {
+          "id": "FL-06",
+          "title": "Хөрөнгө оруулалтын суурь ба олон эрсдэл",
+          "hours": [
+            2,
+            3
+          ],
+          "material_status": "material_ready",
+          "lesson_path": "FL/lessons/FL-06.md",
+          "lesson_exists": true
+        },
+        {
+          "id": "FL-07",
+          "title": "Санхүүгийн шийдвэрийн алдаа ба залилангийн дохио",
+          "hours": [
+            2,
+            3
+          ],
+          "material_status": "material_ready",
+          "lesson_path": "FL/lessons/FL-07.md",
+          "lesson_exists": true
+        },
+        {
+          "id": "FL-08",
+          "title": "Нэгдсэн санхүүгийн кейс ба өөрчлөгдсөн нөхцөл",
+          "hours": [
+            2,
+            3
+          ],
+          "material_status": "material_ready",
+          "lesson_path": "FL/lessons/FL-08.md",
+          "lesson_exists": true
+        }
+      ],
+      "sessions": "FL/SESSIONS.md",
+      "checkpoint": "FL/CHECKPOINT.md",
+      "examples": "FL/examples/README.md",
+      "author_review": "FL/AUTHOR_REVIEW.md",
+      "reviewed_by": "cp_ls_author",
+      "reviewed_date": "2026-11-09"
+    },
+    {
+      "id": "TC",
+      "title": "Техникийн англи хэл, харилцаа",
+      "plan": "TC/PLAN.md",
+      "sources": "TC/SOURCES.md",
+      "hours": [
+        16,
+        24
+      ],
+      "material_status": "material_ready",
+      "units": [
+        {
+          "id": "TC-01",
+          "title": "Техникийн эхийг зорилготой унших",
+          "hours": [
+            2,
+            3
+          ],
+          "material_status": "material_ready",
+          "lesson_path": "TC/lessons/TC-01.md",
+          "lesson_exists": true
+        },
+        {
+          "id": "TC-02",
+          "title": "Өгүүлбэрийн үйлдэл, нөхцөл ба шаардлагыг зөв унших",
+          "hours": [
+            2,
+            3
+          ],
+          "material_status": "material_ready",
+          "lesson_path": "TC/lessons/TC-02.md",
+          "lesson_exists": true
+        },
+        {
+          "id": "TC-03",
+          "title": "Баримтын хувилбар, жишээ ба нэр томьёог тулгах",
+          "hours": [
+            2,
+            3
+          ],
+          "material_status": "material_ready",
+          "lesson_path": "TC/lessons/TC-03.md",
+          "lesson_exists": true
+        },
+        {
+          "id": "TC-04",
+          "title": "Ойлголтыг уншигчдаа тааруулж тайлбарлах",
+          "hours": [
+            2,
+            3
+          ],
+          "material_status": "material_ready",
+          "lesson_path": "TC/lessons/TC-04.md",
+          "lesson_exists": true
+        },
+        {
+          "id": "TC-05",
+          "title": "Нарийн асуулт, алдааны тайлан ба давтан гаргах алхам",
+          "hours": [
+            2,
+            3
+          ],
+          "material_status": "material_ready",
+          "lesson_path": "TC/lessons/TC-05.md",
+          "lesson_exists": true
+        },
+        {
+          "id": "TC-06",
+          "title": "README, ажиллагааны заавар ба тайлбарт баримт",
+          "hours": [
+            2,
+            3
+          ],
+          "material_status": "material_ready",
+          "lesson_path": "TC/lessons/TC-06.md",
+          "lesson_exists": true
+        },
+        {
+          "id": "TC-07",
+          "title": "Тайлан, ажлын харилцаа, сонсох ба тодруулах",
+          "hours": [
+            2,
+            3
+          ],
+          "material_status": "material_ready",
+          "lesson_path": "TC/lessons/TC-07.md",
+          "lesson_exists": true
+        },
+        {
+          "id": "TC-08",
+          "title": "Нэгдсэн уншлага, баримт ба харилцааны багц",
+          "hours": [
+            2,
+            3
+          ],
+          "material_status": "material_ready",
+          "lesson_path": "TC/lessons/TC-08.md",
+          "lesson_exists": true
+        }
+      ],
+      "sessions": "TC/SESSIONS.md",
+      "checkpoint": "TC/CHECKPOINT.md",
+      "examples": "TC/examples/README.md",
+      "author_review": "TC/AUTHOR_REVIEW.md",
+      "reviewed_by": "cp_ls_author",
+      "reviewed_date": "2026-11-09"
+    }
+  ],
+  "orientation_path": "ORIENTATION.md",
+  "capstone_path": "CAPSTONE.md",
+  "source_checks_period": [
+    "2026-11-09",
+    "2026-11-10"
+  ]
+}

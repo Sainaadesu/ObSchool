@@ -1,0 +1,90 @@
+{
+  "date": "2026-11-12",
+  "reviewer": "a01_pg_transactions",
+  "mode": "read_only_review",
+  "filesReadFully": [
+    "learning/tools/verify_course.py",
+    "learning/tools/test_verify_course.py",
+    "full-stack/scripts/markdown-code.mjs",
+    "full-stack/scripts/markdown-code.test.mjs",
+    "full-stack/scripts/validate-curriculum.mjs",
+    "full-stack/scripts/validate-curriculum.test.mjs"
+  ],
+  "findings": [
+    {
+      "id": "T1",
+      "severity": "MEDIUM",
+      "status": "closed_after_root_fix_and_independent_recheck",
+      "path": "full-stack/scripts/markdown-code.mjs",
+      "lines": "25-42",
+      "claim": "Inline masking wrongly hides real prose links after escaped opening ticks and across blank paragraph boundary",
+      "reproduced": true,
+      "examples": [
+        "literal \\` and [real](missing.md) then \\`",
+        "literal `unmatched\n\n[real](missing.md) and `later"
+      ],
+      "requiredFix": "Respect escaped opening tick and paragraph/block boundaries; helper and CLI regressions"
+    },
+    {
+      "id": "T2",
+      "severity": "LOW",
+      "status": "closed_after_root_fix_and_independent_recheck",
+      "path": "learning/tools/verify_course.py",
+      "line": 50,
+      "claim": "5000-digit valid-shaped supplemental suffix triggers uncaught int conversion ValueError",
+      "reproduced": true,
+      "requiredFix": "Nonconverting positive sequence check or diagnostic conversion-error handling without lesson-count ceiling"
+    }
+  ],
+  "checks": [
+    {
+      "command": "learning/course-quality-review/.qa-venv/Scripts/python.exe -X utf8 -m unittest discover -s learning/tools -p test_verify_course.py",
+      "tests": 19,
+      "exit": 0
+    },
+    {
+      "command": "node --test full-stack/scripts/markdown-code.test.mjs full-stack/scripts/validate-curriculum.test.mjs",
+      "tests": 9,
+      "exit": 0
+    }
+  ],
+  "positiveChecks": [
+    "52-unit baseline remains mandatory plus explicit supplement union",
+    "Manifest malformed/duplicate/baseline/unknown-module supplements rejected",
+    "QA dependency tree excluded without dropping genuine lessons",
+    "Forbidden patterns scan original Markdown, code included",
+    "CLI original missing-link line preserved"
+  ],
+  "hashes": {
+    "learning/tools/verify_course.py": "776643a8dfd926f94830093defb999d5767979e3399627098fc506e5808c6991",
+    "learning/tools/test_verify_course.py": "fed9ca8d7a1e3db60f9c63860d7dc0ee242bab124ce6ea38e12165ed0aa5954a",
+    "full-stack/scripts/markdown-code.mjs": "9f9de4c2bdc67a28d34823a583791d8ced3cad127fade4416600c4c9dd5da6f8",
+    "full-stack/scripts/markdown-code.test.mjs": "f8476b14d01f7aa2186791c114def28ce406948584177c7410aa53bca9683110",
+    "full-stack/scripts/validate-curriculum.mjs": "4af0489e1d26af226a0d97d9d8b1e45244b0c19f9215f7d528abd57b8bbe8d20",
+    "full-stack/scripts/validate-curriculum.test.mjs": "070fa3759744152261169597a3ba4c6f5444d880348249c054072f99005ed1e8"
+  },
+  "codeEdits": false,
+  "coverageRemeasured": false,
+  "fullCourseStructurePassClaimed": false,
+  "closure": "T1/T2 closed; no remaining HIGH/MEDIUM issue in changed scope",
+  "closureChecks": [
+    {
+      "command": "node --test full-stack/scripts/markdown-code.test.mjs full-stack/scripts/validate-curriculum.test.mjs",
+      "tests": 12,
+      "exit": 0
+    },
+    {
+      "command": "learning/course-quality-review/.qa-venv/Scripts/python.exe -X utf8 -m unittest discover -s learning/tools -p test_verify_course.py",
+      "tests": 20,
+      "exit": 0
+    }
+  ],
+  "closureHashes": {
+    "learning/tools/verify_course.py": "ce1aee88e87fb0961f589e8a3203007b4fb7ab461ff477503d1f2db3fe955d1f",
+    "learning/tools/test_verify_course.py": "e4f7cfd9f15315096a4a418d9860d60e5ee8eda7b8fe415e03c1a21ce1336a87",
+    "full-stack/scripts/markdown-code.mjs": "70856e104d5e678ad42f8761a933e82407c3f6b7852a87f422b45ab5e02595d8",
+    "full-stack/scripts/markdown-code.test.mjs": "c0da9bd141d541130d223c37881cc97b7b6b5b723f0764fd3d9778639aad3587",
+    "full-stack/scripts/validate-curriculum.mjs": "4af0489e1d26af226a0d97d9d8b1e45244b0c19f9215f7d528abd57b8bbe8d20",
+    "full-stack/scripts/validate-curriculum.test.mjs": "69d41aa7798a438681e85136870a5956d9bdeb57721fe6e02349a3c6eecd4b58"
+  }
+}

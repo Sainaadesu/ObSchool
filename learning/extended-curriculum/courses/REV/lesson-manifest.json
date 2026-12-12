@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "course": "REV",
+  "preparedOn": "2026-11-12",
+  "lessonCount": 8,
+  "lessons": [
+    {
+      "id": "REV-01",
+      "unitId": "REV-01",
+      "title": "Bytes, encoding, offsets, hypothesis",
+      "path": "learning/extended-curriculum/courses/REV/lessons/REV-01.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "Python3.14 struct",
+          "url": "https://docs.python.org/3.14/library/struct.html",
+          "section": "Byte Order,Size,and Alignment;unpack_from;error",
+          "scope": "explicit endian/boundary contract; native alignment default-ийг ялгасан"
+        },
+        {
+          "title": "Python3.14 Unicode HOWTO",
+          "url": "https://docs.python.org/3.14/howto/unicode.html",
+          "section": "Definitions;Encodings;Python’s Unicode Support",
+          "scope": "codepoint/byte/UTF8-ийн ялгаа; display/font audit биш"
+        }
+      ],
+      "runtimeScope": "2026-11-13-нд өөрийн version/length/UTF-8 format-ийн read-only parser, malformed/bounds/invalid UTF-8/trailing byte болон partial/coalesced frame-ийн тестийг бодитоор ажиллуулав. Ө/Ү/О/У кодлолын ялгаа шалгасан; font rendering QA биш. Native C эх ба compile/debug/inspection protocol бэлэн; actual native build, debugger, Ghidra UI acceptance хүлээгдэнэ.",
+      "plannedArtifact": "Byte map, endian/encoding таамаглал, ялгах дараагийн туршилт",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "REV-02",
+      "unitId": "REV-02",
+      "title": "File layout ба parser",
+      "path": "learning/extended-curriculum/courses/REV/lessons/REV-02.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "Python3.14 struct",
+          "url": "https://docs.python.org/3.14/library/struct.html",
+          "section": "Byte Order,Size,and Alignment;unpack_from;error",
+          "scope": "explicit endian/boundary contract; native alignment default-ийг ялгасан"
+        },
+        {
+          "title": "Python3.14 Unicode HOWTO",
+          "url": "https://docs.python.org/3.14/howto/unicode.html",
+          "section": "Definitions;Encodings;Python’s Unicode Support",
+          "scope": "codepoint/byte/UTF8-ийн ялгаа; display/font audit биш"
+        }
+      ],
+      "runtimeScope": "2026-11-13-нд өөрийн version/length/UTF-8 format-ийн read-only parser, malformed/bounds/invalid UTF-8/trailing byte болон partial/coalesced frame-ийн тестийг бодитоор ажиллуулав. Ө/Ү/О/У кодлолын ялгаа шалгасан; font rendering QA биш. Native C эх ба compile/debug/inspection protocol бэлэн; actual native build, debugger, Ghidra UI acceptance хүлээгдэнэ.",
+      "plannedArtifact": "Хязгаар шалгадаг read-only parser, malformed/overflow/UTF-8 тест",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "REV-03",
+      "unitId": "REV-03",
+      "title": "Executable format, section, import/symbol",
+      "path": "learning/extended-curriculum/courses/REV/lessons/REV-03.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "Microsoft PE Format",
+          "url": "https://learn.microsoft.com/en-us/windows/win32/debug/pe-format",
+          "section": "General Concepts;MS-DOS Stub;Signature;COFF File Header;Section Table",
+          "scope": "file offset/RVA/VA ба header layout;format-ийн бүх хувилбарын complete parser биш"
+        }
+      ],
+      "runtimeScope": "2026-11-13-нд өөрийн version/length/UTF-8 format-ийн read-only parser, malformed/bounds/invalid UTF-8/trailing byte болон partial/coalesced frame-ийн тестийг бодитоор ажиллуулав. Ө/Ү/О/У кодлолын ялгаа шалгасан; font rendering QA биш. Native C эх ба compile/debug/inspection protocol бэлэн; actual native build, debugger, Ghidra UI acceptance хүлээгдэнэ.",
+      "plannedArtifact": "Header field map; file offset, RVA, VA-г жишээгээр ялгах",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "REV-04",
+      "unitId": "REV-04",
+      "title": "Instruction, register, stack, calling convention",
+      "path": "learning/extended-curriculum/courses/REV/lessons/REV-04.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "Microsoft x64 Calling Convention",
+          "url": "https://learn.microsoft.com/en-us/cpp/build/x64-calling-convention?view=msvc-170",
+          "section": "Calling convention defaults;Parameter passing;Return values",
+          "scope": "Windows x64 integer argument/return registers,shadow space;өөрABI-д шилжүүлэхгүй"
+        },
+        {
+          "title": "Ghidra Introduction Student Guide",
+          "url": "https://ghidra.re/ghidra_docs/GhidraClass/Beginner/Introduction_to_Ghidra_Student_Guide.html",
+          "section": "Listing;Decompiler;Symbol Table;Function Graph",
+          "scope": "address/bytes/instruction/function interface;Ghidra native UI ажиллуулаагүй"
+        }
+      ],
+      "runtimeScope": "2026-11-13-нд өөрийн version/length/UTF-8 format-ийн read-only parser, malformed/bounds/invalid UTF-8/trailing byte болон partial/coalesced frame-ийн тестийг бодитоор ажиллуулав. Ө/Ү/О/У кодлолын ялгаа шалгасан; font rendering QA биш. Native C эх ба compile/debug/inspection protocol бэлэн; actual native build, debugger, Ghidra UI acceptance хүлээгдэнэ.",
+      "plannedArtifact": "Input→register/memory→return trace, architecture/ABI assumption",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "REV-05",
+      "unitId": "REV-05",
+      "title": "Control flow ба decompiler",
+      "path": "learning/extended-curriculum/courses/REV/lessons/REV-05.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "Microsoft PE Format",
+          "url": "https://learn.microsoft.com/en-us/windows/win32/debug/pe-format",
+          "section": "General Concepts;MS-DOS Stub;Signature;COFF File Header;Section Table",
+          "scope": "file offset/RVA/VA ба header layout;format-ийн бүх хувилбарын complete parser биш"
+        },
+        {
+          "title": "Microsoft x64 Calling Convention",
+          "url": "https://learn.microsoft.com/en-us/cpp/build/x64-calling-convention?view=msvc-170",
+          "section": "Calling convention defaults;Parameter passing;Return values",
+          "scope": "Windows x64 integer argument/return registers,shadow space;өөрABI-д шилжүүлэхгүй"
+        },
+        {
+          "title": "Ghidra Introduction Student Guide",
+          "url": "https://ghidra.re/ghidra_docs/GhidraClass/Beginner/Introduction_to_Ghidra_Student_Guide.html",
+          "section": "Listing;Decompiler;Symbol Table;Function Graph",
+          "scope": "address/bytes/instruction/function interface;Ghidra native UI ажиллуулаагүй"
+        }
+      ],
+      "runtimeScope": "2026-11-13-нд өөрийн version/length/UTF-8 format-ийн read-only parser, malformed/bounds/invalid UTF-8/trailing byte болон partial/coalesced frame-ийн тестийг бодитоор ажиллуулав. Ө/Ү/О/У кодлолын ялгаа шалгасан; font rendering QA биш. Native C эх ба compile/debug/inspection protocol бэлэн; actual native build, debugger, Ghidra UI acceptance хүлээгдэнэ.",
+      "plannedArtifact": "Function graph, source-той тулгасан таамаглал, буруу inference-ийн нэг кейс",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "REV-06",
+      "unitId": "REV-06",
+      "title": "Dynamic observation ба optimized code",
+      "path": "learning/extended-curriculum/courses/REV/lessons/REV-06.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "Microsoft x64 Calling Convention",
+          "url": "https://learn.microsoft.com/en-us/cpp/build/x64-calling-convention?view=msvc-170",
+          "section": "Calling convention defaults;Parameter passing;Return values",
+          "scope": "Windows x64 integer argument/return registers,shadow space;өөрABI-д шилжүүлэхгүй"
+        },
+        {
+          "title": "Ghidra Introduction Student Guide",
+          "url": "https://ghidra.re/ghidra_docs/GhidraClass/Beginner/Introduction_to_Ghidra_Student_Guide.html",
+          "section": "Listing;Decompiler;Symbol Table;Function Graph",
+          "scope": "address/bytes/instruction/function interface;Ghidra native UI ажиллуулаагүй"
+        }
+      ],
+      "runtimeScope": "2026-11-13-нд өөрийн version/length/UTF-8 format-ийн read-only parser, malformed/bounds/invalid UTF-8/trailing byte болон partial/coalesced frame-ийн тестийг бодитоор ажиллуулав. Ө/Ү/О/У кодлолын ялгаа шалгасан; font rendering QA биш. Native C эх ба compile/debug/inspection protocol бэлэн; actual native build, debugger, Ghidra UI acceptance хүлээгдэнэ.",
+      "plannedArtifact": "Static таамаглалын runtime шалгалт, compiler optimization-ийн алдагдсан source detail",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "REV-07",
+      "unitId": "REV-07",
+      "title": "Local protocol ба differential analysis",
+      "path": "learning/extended-curriculum/courses/REV/lessons/REV-07.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "Python3.14 struct",
+          "url": "https://docs.python.org/3.14/library/struct.html",
+          "section": "Byte Order,Size,and Alignment;unpack_from;error",
+          "scope": "explicit endian/boundary contract; native alignment default-ийг ялгасан"
+        }
+      ],
+      "runtimeScope": "2026-11-13-нд өөрийн version/length/UTF-8 format-ийн read-only parser, malformed/bounds/invalid UTF-8/trailing byte болон partial/coalesced frame-ийн тестийг бодитоор ажиллуулав. Ө/Ү/О/У кодлолын ялгаа шалгасан; font rendering QA биш. Native C эх ба compile/debug/inspection protocol бэлэн; actual native build, debugger, Ghidra UI acceptance хүлээгдэнэ.",
+      "plannedArtifact": "Framing/state-ийн жижиг spec, parser, invalid/truncated message-ийн тест",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "REV-08",
+      "unitId": "REV-08",
+      "title": "Шинжилгээний бүтээл ба хамгаалалт",
+      "path": "learning/extended-curriculum/courses/REV/lessons/REV-08.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "Python3.14 struct",
+          "url": "https://docs.python.org/3.14/library/struct.html",
+          "section": "Byte Order,Size,and Alignment;unpack_from;error",
+          "scope": "explicit endian/boundary contract; native alignment default-ийг ялгасан"
+        },
+        {
+          "title": "Python3.14 Unicode HOWTO",
+          "url": "https://docs.python.org/3.14/howto/unicode.html",
+          "section": "Definitions;Encodings;Python’s Unicode Support",
+          "scope": "codepoint/byte/UTF8-ийн ялгаа; display/font audit биш"
+        },
+        {
+          "title": "Microsoft PE Format",
+          "url": "https://learn.microsoft.com/en-us/windows/win32/debug/pe-format",
+          "section": "General Concepts;MS-DOS Stub;Signature;COFF File Header;Section Table",
+          "scope": "file offset/RVA/VA ба header layout;format-ийн бүх хувилбарын complete parser биш"
+        },
+        {
+          "title": "Microsoft x64 Calling Convention",
+          "url": "https://learn.microsoft.com/en-us/cpp/build/x64-calling-convention?view=msvc-170",
+          "section": "Calling convention defaults;Parameter passing;Return values",
+          "scope": "Windows x64 integer argument/return registers,shadow space;өөрABI-д шилжүүлэхгүй"
+        },
+        {
+          "title": "Ghidra Introduction Student Guide",
+          "url": "https://ghidra.re/ghidra_docs/GhidraClass/Beginner/Introduction_to_Ghidra_Student_Guide.html",
+          "section": "Listing;Decompiler;Symbol Table;Function Graph",
+          "scope": "address/bytes/instruction/function interface;Ghidra native UI ажиллуулаагүй"
+        }
+      ],
+      "runtimeScope": "2026-11-13-нд өөрийн version/length/UTF-8 format-ийн read-only parser, malformed/bounds/invalid UTF-8/trailing byte болон partial/coalesced frame-ийн тестийг бодитоор ажиллуулав. Ө/Ү/О/У кодлолын ялгаа шалгасан; font rendering QA биш. Native C эх ба compile/debug/inspection protocol бэлэн; actual native build, debugger, Ghidra UI acceptance хүлээгдэнэ.",
+      "plannedArtifact": "Баримттай тайлан, read-only tool, шинэ кейс, дараах давтлага",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    }
+  ],
+  "learnerProgressChanged": false,
+  "reviewedOn": "2026-11-13",
+  "verificationReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+}

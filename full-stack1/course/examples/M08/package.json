@@ -1,0 +1,33 @@
+{
+  "name": "sainaa-m08-integration-example",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 4180",
+    "api": "node api/start.mjs",
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck && vite build",
+    "test": "node --test test/config.test.mjs test/query-state.test.mjs test/api.test.mjs test/migration.test.mjs",
+    "test:url": "node --test test/query-state.test.mjs",
+    "verify": "npm run typecheck && npm test && npm run build",
+    "test:browser": "node test/browser.mjs",
+    "test:browser:url": "node test/browser-url.mjs"
+  },
+  "dependencies": {
+    "express": "5.3.0",
+    "express-rate-limit": "8.7.2",
+    "pg": "8.16.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-router": "8.5.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.1.2",
+    "playwright": "1.58.2",
+    "typescript": "6.0.3",
+    "vite": "8.3.5"
+  }
+}

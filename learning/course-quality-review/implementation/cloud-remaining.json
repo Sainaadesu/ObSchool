@@ -1,0 +1,1835 @@
+{
+  "scope": "Seven remaining required cloud repairs: CLOUD-01,02,04,05,06,07,08. CLOUD-03 and the optional 34-course/43-course audits remain separately reported.",
+  "date": "2026-11-12",
+  "status": "completed_with_explicit_runtime_limits",
+  "courses": [
+    {
+      "key": "04:CLOUD-01",
+      "lessonPath": "full-stack/virtual-systems-services/01-virtualization-basics/05-isolated-snapshot-lab.md",
+      "status": "completed_authored_material_with_explicit_runtime_limits",
+      "requiredAcceptance": [
+        {
+          "topic": "isolation boundaries and full/PV/hardware summary",
+          "status": "authored_with_explanation_worked_example_transfer_task_and_evidence_rubric"
+        },
+        {
+          "topic": "create/snapshot/change/restore lifecycle",
+          "status": "authored_with_explanation_worked_example_transfer_task_and_evidence_rubric"
+        },
+        {
+          "topic": "disk/settings/RAM/external state and full/linked clone dependency",
+          "status": "authored_with_explanation_worked_example_transfer_task_and_evidence_rubric"
+        }
+      ],
+      "sourceFilesChanged": [
+        "full-stack/virtual-systems-services/01-virtualization-basics/01-vm-and-hypervisor.md",
+        "full-stack/virtual-systems-services/01-virtualization-basics/03-virtualization-types.md",
+        "full-stack/virtual-systems-services/01-virtualization-basics/04-vm-lifecycle.md",
+        "full-stack/virtual-systems-services/01-virtualization-basics/README.md"
+      ],
+      "runtimeBoundary": "Actual hypervisor/VM/RAM/disk chain/clone not run",
+      "verifiedScope": "Node snapshot/restore/clone dependency teaching model",
+      "materialSha256": "6f0303f1f4fee87e6c7437793736863e0f8f020bbc9eab82cd6a9b112ea2383e",
+      "sourceVerification": {
+        "checkedDate": "2026-11-12",
+        "primarySources": [
+          {
+            "section": "Oracle 7.2 Working with VMs — Taking/Restoring/Deleting Snapshots, Snapshot Contents",
+            "url": "https://docs.oracle.com/en/virtualization/virtualbox/7.2/user/working-with-vms.html"
+          },
+          {
+            "section": "Oracle 7.1 VBoxManage — snapshot",
+            "url": "https://docs.oracle.com/en/virtualization/virtualbox/7.1/user/vboxmanage.html"
+          },
+          {
+            "section": "Oracle networking — Not attached, internal, host-only",
+            "url": "https://docs.oracle.com/en/virtualization/virtualbox/7.1/user/networkingdetails.html"
+          }
+        ],
+        "boundary": "Relevant documented sections only; invented models/rates/faults are labeled. Independent refreshed representative primary sections covering all7; exact refreshed list in independentFreshChecks/cloud-review.json. Sources do not prove live runtime.",
+        "independentFreshChecks": [
+          {
+            "date": "2026-11-12",
+            "courses": [
+              "01"
+            ],
+            "url": "https://docs.oracle.com/en/virtualization/virtualbox/7.2/user/working-with-vms.html",
+            "section": "Taking/Restoring/Deleting Snapshots; Snapshot Contents",
+            "access": "opened_and_relevant_text_read",
+            "checked": "Settings/disks/memory and alternate snapshot tree; normal disk mode caveat"
+          },
+          {
+            "date": "2026-11-12",
+            "courses": [
+              "01"
+            ],
+            "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-125.pdf",
+            "section": "3.1 Guest OS Isolation, printed3-1–3-2",
+            "access": "opened_and_relevant_text_read",
+            "checked": "Isolation reduces direct interference; shared hypervisor escape/share attack risks remain; historical2011 source not product security guarantee"
+          },
+          {
+            "date": "2026-11-12",
+            "courses": [
+              "01",
+              "02",
+              "05"
+            ],
+            "url": "https://docs.oracle.com/en/virtualization/virtualbox/7.1/user/networkingdetails.html",
+            "section": "Virtual Networking Hardware; Introduction to Networking Modes",
+            "access": "opened_and_relevant_text_read",
+            "checked": "Special virtio interface/driver; Not attached, NAT, internal and host-only boundaries"
+          }
+        ]
+      },
+      "independentReview": "accepted_for_authored_material_with_explicit_runtime_limits"
+    },
+    {
+      "key": "04:CLOUD-02",
+      "lessonPath": "full-stack/virtual-systems-services/02-cpu-memory-io/05-page-device-migration-lab.md",
+      "status": "completed_authored_material_with_explicit_runtime_limits",
+      "requiredAcceptance": [
+        {
+          "topic": "numeric GVA/GPA/HPA offset/permissions including faults",
+          "status": "authored_with_explanation_worked_example_transfer_task_and_evidence_rubric"
+        },
+        {
+          "topic": "normal CPU, VM-exit and PV device completion trace",
+          "status": "authored_with_explanation_worked_example_transfer_task_and_evidence_rubric"
+        },
+        {
+          "topic": "copy/dirty rate convergence, pause and abort decision",
+          "status": "authored_with_explanation_worked_example_transfer_task_and_evidence_rubric"
+        }
+      ],
+      "sourceFilesChanged": [
+        "full-stack/virtual-systems-services/02-cpu-memory-io/04-live-migration.md",
+        "full-stack/virtual-systems-services/02-cpu-memory-io/README.md"
+      ],
+      "runtimeBoundary": "Actual KVM/CPU counter/IOMMU/device migration not run",
+      "verifiedScope": "Node address permissions, absent mappings, converging/non-converging pre-copy fixtures",
+      "materialSha256": "d6c1ce8201a763b8c502167179aa42654007b9ef23490ea9962fdf06c25a5b1f",
+      "sourceVerification": {
+        "checkedDate": "2026-11-12",
+        "primarySources": [
+          {
+            "section": "Linux KVM API — KVM_RUN, exits, memory regions, dirty log",
+            "url": "https://docs.kernel.org/virt/kvm/api.html"
+          },
+          {
+            "section": "QEMU Migration framework — guest/device state, iterative migration",
+            "url": "https://www.qemu.org/docs/master/devel/migration/main.html"
+          },
+          {
+            "section": "Oracle virtio networking",
+            "url": "https://docs.oracle.com/en/virtualization/virtualbox/7.1/user/networkingdetails.html"
+          }
+        ],
+        "boundary": "Relevant documented sections only; invented models/rates/faults are labeled. Independent refreshed representative primary sections covering all7; exact refreshed list in independentFreshChecks/cloud-review.json. Sources do not prove live runtime.",
+        "independentFreshChecks": [
+          {
+            "date": "2026-11-12",
+            "courses": [
+              "01",
+              "02",
+              "05"
+            ],
+            "url": "https://docs.oracle.com/en/virtualization/virtualbox/7.1/user/networkingdetails.html",
+            "section": "Virtual Networking Hardware; Introduction to Networking Modes",
+            "access": "opened_and_relevant_text_read",
+            "checked": "Special virtio interface/driver; Not attached, NAT, internal and host-only boundaries"
+          },
+          {
+            "date": "2026-11-12",
+            "courses": [
+              "02"
+            ],
+            "url": "https://docs.kernel.org/virt/kvm/api.html",
+            "section": "5. kvm_run structure; KVM_EXIT_IO/MMIO and completion note",
+            "access": "opened_and_relevant_text_read",
+            "checked": "Execution return reasons and I/O completion boundary; API does not validate synthetic address/rate benchmark"
+          },
+          {
+            "date": "2026-11-12",
+            "courses": [
+              "02"
+            ],
+            "url": "https://www.qemu.org/docs/master/devel/migration/main.html",
+            "section": "Migration framework; Saving device state; Iterative device migration",
+            "access": "opened_and_relevant_text_read",
+            "checked": "Guest runs during iterative transfer; final state pause and device state matter"
+          }
+        ]
+      },
+      "independentReview": "accepted_for_authored_material_with_explicit_runtime_limits"
+    },
+    {
+      "key": "04:CLOUD-04",
+      "lessonPath": "full-stack/virtual-systems-services/04-orchestration-kubernetes/05-namespace-fault-rollout-lab.md",
+      "status": "completed_authored_material_with_explicit_runtime_limits",
+      "requiredAcceptance": [
+        {
+          "topic": "namespace image config resources probes Service",
+          "status": "authored_with_explanation_worked_example_transfer_task_and_evidence_rubric"
+        },
+        {
+          "topic": "image selector readiness OOM Pending diagnosis",
+          "status": "authored_with_explanation_worked_example_transfer_task_and_evidence_rubric"
+        },
+        {
+          "topic": "failed rollout undo; least privilege Secret/PVC boundaries",
+          "status": "authored_with_explanation_worked_example_transfer_task_and_evidence_rubric"
+        }
+      ],
+      "sourceFilesChanged": [
+        "full-stack/virtual-systems-services/04-orchestration-kubernetes/04-scaling-config.md",
+        "full-stack/virtual-systems-services/04-orchestration-kubernetes/README.md"
+      ],
+      "runtimeBoundary": "No cluster contexts; API admission, scheduling, image startup, probes, rollout, RBAC, PVC not run",
+      "verifiedScope": "Offline kustomize 4 resource kinds; embedded Node syntax and mocked ready/live/root; PowerShell AST",
+      "materialSha256": "35fa16f055ac3d0e1ddb89691c70a129e7842df53aa465f4c7c5e10d8197e6a4",
+      "sourceVerification": {
+        "checkedDate": "2026-11-12",
+        "primarySources": [
+          {
+            "section": "Kubernetes probes",
+            "url": "https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/"
+          },
+          {
+            "section": "Deployments — rollout/status/undo",
+            "url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+          },
+          {
+            "section": "Services",
+            "url": "https://kubernetes.io/docs/concepts/services-networking/service/"
+          },
+          {
+            "section": "RBAC",
+            "url": "https://kubernetes.io/docs/reference/access-authn-authz/rbac/"
+          },
+          {
+            "section": "PV reclaim policy",
+            "url": "https://kubernetes.io/docs/concepts/storage/persistent-volumes/"
+          },
+          {
+            "section": "declarative configuration — apply-ийн өөрчлөлт тооцох хил",
+            "url": "https://kubernetes.io/docs/tasks/manage-kubernetes-objects/declarative-config/"
+          },
+          {
+            "section": "kubectl patch — merge patch",
+            "url": "https://kubernetes.io/docs/tasks/manage-kubernetes-objects/update-api-object-kubectl-patch/"
+          },
+          {
+            "section": "Node official image-ийн24-alpine tag",
+            "url": "https://hub.docker.com/_/node"
+          }
+        ],
+        "boundary": "Relevant documented sections only; invented models/rates/faults are labeled. Independent refreshed representative primary sections covering all7; exact refreshed list in independentFreshChecks/cloud-review.json. Sources do not prove live runtime.",
+        "independentFreshChecks": [
+          {
+            "date": "2026-11-12",
+            "courses": [
+              "04"
+            ],
+            "url": "https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/",
+            "section": "Readiness/liveness TCP example; startup dependencies",
+            "access": "opened_and_relevant_text_read",
+            "checked": "Readiness removes ready traffic, liveness failure restarts; not interchangeable"
+          },
+          {
+            "date": "2026-11-12",
+            "courses": [
+              "04"
+            ],
+            "url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+            "section": "Failed Deployment/ProgressDeadlineExceeded",
+            "access": "opened_and_relevant_text_read",
+            "checked": "Progress deadline reports condition; no automatic rollback"
+          },
+          {
+            "date": "2026-11-12",
+            "courses": [
+              "04"
+            ],
+            "url": "https://kubernetes.io/docs/tasks/manage-kubernetes-objects/declarative-config/",
+            "section": "Merge patch calculation; primitive/map field tables",
+            "access": "opened_and_relevant_text_read",
+            "checked": "Apply removal depends on last-applied; explicit null removal avoids hidden nodeSelector retained by apply"
+          },
+          {
+            "date": "2026-11-12",
+            "courses": [
+              "04",
+              "08"
+            ],
+            "url": "https://kubernetes.io/docs/tasks/configure-pod-container/security-context/",
+            "section": "Security Context settings",
+            "access": "opened_and_relevant_text_read",
+            "checked": "readOnlyRootFilesystem and privilege escalation boundaries; actual admission/runtime not tested"
+          }
+        ]
+      },
+      "independentReview": "accepted_for_authored_material_with_explicit_runtime_limits"
+    },
+    {
+      "key": "04:CLOUD-05",
+      "lessonPath": "full-stack/virtual-systems-services/05-network-storage-virt/05-network-storage-contract-lab.md",
+      "status": "completed_authored_material_with_explicit_runtime_limits",
+      "requiredAcceptance": [
+        {
+          "topic": "DNS route NAT filter listener normal/failure trace",
+          "status": "authored_with_explanation_worked_example_transfer_task_and_evidence_rubric"
+        },
+        {
+          "topic": "block/file/object update/delete/persistence/backup contracts",
+          "status": "authored_with_explanation_worked_example_transfer_task_and_evidence_rubric"
+        },
+        {
+          "topic": "workload/permission/recovery choice; no universal NAS/SAN ranking",
+          "status": "authored_with_explanation_worked_example_transfer_task_and_evidence_rubric"
+        }
+      ],
+      "sourceFilesChanged": [
+        "full-stack/virtual-systems-services/05-network-storage-virt/04-san-nas.md",
+        "full-stack/virtual-systems-services/05-network-storage-virt/README.md"
+      ],
+      "runtimeBoundary": "No DNS server-query proof, real NAT/firewall/NAS/SAN/provider storage test",
+      "verifiedScope": "Node request/storage contract models plus actual 127.0.0.1 HTTP 200/404 and OS localhost name resolution",
+      "materialSha256": "c953cc483b275b232c3d0d1a8e6d4f094e12a165d6a5400035e80edda12edbde",
+      "sourceVerification": {
+        "checkedDate": "2026-11-12",
+        "primarySources": [
+          {
+            "section": "Oracle Virtual Networking — NAT/internal/host-only",
+            "url": "https://docs.oracle.com/en/virtualization/virtualbox/7.1/user/networkingdetails.html"
+          },
+          {
+            "section": "EBS block volume/lifecycle",
+            "url": "https://docs.aws.amazon.com/ebs/latest/userguide/ebs-volumes.html"
+          },
+          {
+            "section": "EFS NFS/file service",
+            "url": "https://docs.aws.amazon.com/efs/latest/ug/whatisefs.html"
+          },
+          {
+            "section": "S3 object overview",
+            "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html"
+          },
+          {
+            "section": "Node HTTP",
+            "url": "https://nodejs.org/api/http.html"
+          },
+          {
+            "section": "Node24 DNS — dnsPromises.lookup/implementation considerations",
+            "url": "https://nodejs.org/docs/latest-v24.x/api/dns.html"
+          }
+        ],
+        "boundary": "Relevant documented sections only; invented models/rates/faults are labeled. Independent refreshed representative primary sections covering all7; exact refreshed list in independentFreshChecks/cloud-review.json. Sources do not prove live runtime.",
+        "independentFreshChecks": [
+          {
+            "date": "2026-11-12",
+            "courses": [
+              "01",
+              "02",
+              "05"
+            ],
+            "url": "https://docs.oracle.com/en/virtualization/virtualbox/7.1/user/networkingdetails.html",
+            "section": "Virtual Networking Hardware; Introduction to Networking Modes",
+            "access": "opened_and_relevant_text_read",
+            "checked": "Special virtio interface/driver; Not attached, NAT, internal and host-only boundaries"
+          },
+          {
+            "date": "2026-11-12",
+            "courses": [
+              "05"
+            ],
+            "url": "https://docs.aws.amazon.com/ebs/latest/userguide/ebs-volumes.html",
+            "section": "Amazon EBS volumes",
+            "access": "opened_and_relevant_text_read",
+            "checked": "Block interface; persistence independent of EC2 running life; AZ/attachment constraints"
+          },
+          {
+            "date": "2026-11-12",
+            "courses": [
+              "05"
+            ],
+            "url": "https://docs.aws.amazon.com/efs/latest/ug/whatisefs.html",
+            "section": "What is Amazon EFS?",
+            "access": "opened_and_relevant_text_read",
+            "checked": "NFSv4 file service; this is not universal NAS speed comparison"
+          },
+          {
+            "date": "2026-11-12",
+            "courses": [
+              "05"
+            ],
+            "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html",
+            "section": "What is Amazon S3?; How Amazon S3 works",
+            "access": "opened_and_relevant_text_read",
+            "checked": "Object storage distinction; no live account/permission test inferred"
+          },
+          {
+            "date": "2026-11-12",
+            "courses": [
+              "05"
+            ],
+            "url": "https://nodejs.org/docs/latest-v24.x/api/dns.html",
+            "section": "Implementation considerations: dns.lookup versus dns.resolve",
+            "access": "opened_and_relevant_text_read",
+            "checked": "OS resolver may use hosts/config; lookup localhost is not proof of network DNS query"
+          },
+          {
+            "date": "2026-11-12",
+            "courses": [
+              "05",
+              "08"
+            ],
+            "url": "https://nodejs.org/docs/latest-v24.x/api/http.html",
+            "section": "server.close and server.closeAllConnections",
+            "access": "opened_and_relevant_text_read",
+            "checked": "Lifecycle functions exist for bounded local listeners; live production service not certified"
+          }
+        ]
+      },
+      "independentReview": "accepted_for_authored_material_with_explicit_runtime_limits"
+    },
+    {
+      "key": "04:CLOUD-06",
+      "lessonPath": "full-stack/virtual-systems-services/06-cloud-models/05-responsibility-cost-lab.md",
+      "status": "completed_authored_material_with_explicit_runtime_limits",
+      "requiredAcceptance": [
+        {
+          "topic": "NIST and service-specific responsibility counterexamples",
+          "status": "authored_with_explanation_worked_example_transfer_task_and_evidence_rubric"
+        },
+        {
+          "topic": "synthetic compute storage request network log support cost",
+          "status": "authored_with_explanation_worked_example_transfer_task_and_evidence_rubric"
+        },
+        {
+          "topic": "two alternatives TCO sensitivity threshold and security/recovery owner",
+          "status": "authored_with_explanation_worked_example_transfer_task_and_evidence_rubric"
+        }
+      ],
+      "sourceFilesChanged": [
+        "full-stack/virtual-systems-services/06-cloud-models/01-what-is-cloud.md",
+        "full-stack/virtual-systems-services/06-cloud-models/03-deployment-models.md",
+        "full-stack/virtual-systems-services/06-cloud-models/02-service-models.md",
+        "full-stack/virtual-systems-services/06-cloud-models/04-cloud-economics.md",
+        "full-stack/virtual-systems-services/06-cloud-models/README.md"
+      ],
+      "runtimeBoundary": "No current provider pricing/bill, cloud deployment or restore test",
+      "verifiedScope": "Node synthetic unit cost, transfer sensitivity and labor threshold calculation",
+      "materialSha256": "98fa3ac70ddeac21ba79661add5f831a1da7dbd9335ff116f51bbda320690f69",
+      "sourceVerification": {
+        "checkedDate": "2026-11-12",
+        "primarySources": [
+          {
+            "section": "NIST SP800-145, тодорхойлолт/5 шинж/service/deployment models, printed pp2–3",
+            "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-145.pdf"
+          },
+          {
+            "section": "AWS shared responsibility — service-ээс хамаарах customer/provider boundary",
+            "url": "https://aws.amazon.com/compliance/shared-responsibility-model/"
+          }
+        ],
+        "boundary": "Relevant documented sections only; invented models/rates/faults are labeled. Independent refreshed representative primary sections covering all7; exact refreshed list in independentFreshChecks/cloud-review.json. Sources do not prove live runtime.",
+        "independentFreshChecks": [
+          {
+            "date": "2026-11-12",
+            "courses": [
+              "06"
+            ],
+            "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-145.pdf",
+            "section": "2. Definition, printedpp2–3 (PDFpages6–7)",
+            "access": "opened_and_relevant_text_read",
+            "checked": "Network access, pooling, elasticity, metering; service/deployment taxonomy not security certification"
+          },
+          {
+            "date": "2026-11-12",
+            "courses": [
+              "06",
+              "08"
+            ],
+            "url": "https://aws.amazon.com/compliance/shared-responsibility-model/",
+            "section": "Customer responsibility; EC2 vs abstracted services",
+            "access": "opened_and_relevant_text_read",
+            "checked": "Guest OS responsibility differs by service; data/IAM/customer controls remain"
+          }
+        ]
+      },
+      "independentReview": "accepted_for_authored_material_with_explicit_runtime_limits"
+    },
+    {
+      "key": "04:CLOUD-07",
+      "lessonPath": "full-stack/virtual-systems-services/07-cloud-practice/05-durable-event-iac-lab.md",
+      "status": "completed_authored_material_with_explicit_runtime_limits",
+      "requiredAcceptance": [
+        {
+          "topic": "durable duplicate timeout partial failure idempotency",
+          "status": "authored_with_explanation_worked_example_transfer_task_and_evidence_rubric"
+        },
+        {
+          "topic": "IaC validate reviewed plan state drift replacement backup cleanup",
+          "status": "authored_with_explanation_worked_example_transfer_task_and_evidence_rubric"
+        },
+        {
+          "topic": "local/mock/live gate identity quota budget verified cleanup",
+          "status": "authored_with_explanation_worked_example_transfer_task_and_evidence_rubric"
+        }
+      ],
+      "sourceFilesChanged": [
+        "full-stack/virtual-systems-services/07-cloud-practice/03-serverless.md",
+        "full-stack/virtual-systems-services/07-cloud-practice/04-iac.md",
+        "full-stack/virtual-systems-services/07-cloud-practice/README.md"
+      ],
+      "runtimeBoundary": "No Terraform CLI, cloud queue/IAM/DLQ or remote backend runtime",
+      "verifiedScope": "Exact Python/SQLite separate-process retry, before/after commit, conflicting payload, invalid types, FK and fresh backup content",
+      "materialSha256": "1dcb8de0a2da62e9e73de3520f48eec5c1c00ba47e7a0edfa945318fad6d31b8",
+      "sourceVerification": {
+        "checkedDate": "2026-11-12",
+        "primarySources": [
+          {
+            "section": "AWS Lambda async error/retry",
+            "url": "https://docs.aws.amazon.com/lambda/latest/dg/invocation-async-error-handling.html"
+          },
+          {
+            "section": "Python3.14 sqlite3 transaction/backup",
+            "url": "https://docs.python.org/3.14/library/sqlite3.html"
+          },
+          {
+            "section": "SQLite transactions",
+            "url": "https://www.sqlite.org/lang_transaction.html"
+          },
+          {
+            "section": "Terraform state",
+            "url": "https://developer.hashicorp.com/terraform/language/state"
+          },
+          {
+            "section": "plan",
+            "url": "https://developer.hashicorp.com/terraform/cli/commands/plan"
+          },
+          {
+            "section": "validate",
+            "url": "https://developer.hashicorp.com/terraform/cli/commands/validate"
+          },
+          {
+            "section": "terraform_data",
+            "url": "https://developer.hashicorp.com/terraform/language/resources/terraform-data"
+          },
+          {
+            "section": "sensitive data",
+            "url": "https://developer.hashicorp.com/terraform/language/manage-sensitive-data"
+          }
+        ],
+        "boundary": "Relevant documented sections only; invented models/rates/faults are labeled. Independent refreshed representative primary sections covering all7; exact refreshed list in independentFreshChecks/cloud-review.json. Sources do not prove live runtime.",
+        "independentFreshChecks": [
+          {
+            "date": "2026-11-12",
+            "courses": [
+              "07"
+            ],
+            "url": "https://docs.aws.amazon.com/lambda/latest/dg/invocation-async-error-handling.html",
+            "section": "How Lambda handles errors/retries with asynchronous invocation",
+            "access": "opened_and_relevant_text_read",
+            "checked": "Duplicate events possible even without function error; invocation-mode specific"
+          },
+          {
+            "date": "2026-11-12",
+            "courses": [
+              "07"
+            ],
+            "url": "https://docs.python.org/3.14/library/sqlite3.html",
+            "section": "Connection.backup; transaction control",
+            "access": "opened_and_relevant_text_read",
+            "checked": "Consistent backup API to another connection; actual local evidence separate"
+          },
+          {
+            "date": "2026-11-12",
+            "courses": [
+              "07"
+            ],
+            "url": "https://www.sqlite.org/lang_transaction.html",
+            "section": "2.2 DEFERRED, IMMEDIATE, EXCLUSIVE",
+            "access": "opened_and_relevant_text_read",
+            "checked": "BEGIN IMMEDIATE begins write transaction; BUSY possible with another writer"
+          },
+          {
+            "date": "2026-11-12",
+            "courses": [
+              "07"
+            ],
+            "url": "https://developer.hashicorp.com/terraform/language/state",
+            "section": "State purpose; remote object bindings",
+            "access": "opened_and_relevant_text_read",
+            "checked": "State mapping is not the resource/data itself"
+          },
+          {
+            "date": "2026-11-12",
+            "courses": [
+              "07"
+            ],
+            "url": "https://developer.hashicorp.com/terraform/cli/commands/plan",
+            "section": "-out=FILENAME and saved plan sensitivity",
+            "access": "opened_and_relevant_text_read",
+            "checked": "Saved plan drives apply; cleartext sensitive values may remain in plan artifact"
+          },
+          {
+            "date": "2026-11-12",
+            "courses": [
+              "07"
+            ],
+            "url": "https://developer.hashicorp.com/terraform/language/resources/terraform-data",
+            "section": "Arguments: input/triggers_replace",
+            "access": "opened_and_relevant_text_read",
+            "checked": "Input stored in state; triggers_replace change causes replacement; code contains no provider/provisioner"
+          }
+        ]
+      },
+      "independentReview": "accepted_for_authored_material_with_explicit_runtime_limits"
+    },
+    {
+      "key": "04:CLOUD-08",
+      "lessonPath": "full-stack/virtual-systems-services/08-security-performance-review/05-security-load-recovery-dossier.md",
+      "status": "completed_authored_material_with_explicit_runtime_limits",
+      "requiredAcceptance": [
+        {
+          "topic": "least privilege deny secret/log/image review incident tabletop",
+          "status": "authored_with_explanation_worked_example_transfer_task_and_evidence_rubric"
+        },
+        {
+          "topic": "baseline vs changed load latency throughput errors saturation",
+          "status": "authored_with_explanation_worked_example_transfer_task_and_evidence_rubric"
+        },
+        {
+          "topic": "novel fault recovery RPO RTO SLO cost dossier; mastery wording",
+          "status": "authored_with_explanation_worked_example_transfer_task_and_evidence_rubric"
+        }
+      ],
+      "sourceFilesChanged": [
+        "full-stack/virtual-systems-services/08-security-performance-review/04-exam-prep.md",
+        "full-stack/virtual-systems-services/08-security-performance-review/README.md"
+      ],
+      "runtimeBoundary": "No image scan, cloud/container/VM benchmark, production identity/recovery",
+      "verifiedScope": "Actual local HTTP 401/403/400/201/503, allowed GET, bounded load, measured early transport error, fresh file restore/hash/content and log token absence",
+      "materialSha256": "ec56a1b58c0c61deeb68f21a2d14a748d69d329d6dcf9f87acf346847b3af59a",
+      "sourceVerification": {
+        "checkedDate": "2026-11-12",
+        "primarySources": [
+          {
+            "section": "Google SRE — Monitoring Distributed Systems, four golden signals/tail latency",
+            "url": "https://sre.google/sre-book/monitoring-distributed-systems/"
+          },
+          {
+            "section": "Node24 HTTP server lifecycle",
+            "url": "https://nodejs.org/docs/latest-v24.x/api/http.html"
+          },
+          {
+            "section": "AWS shared responsibility",
+            "url": "https://aws.amazon.com/compliance/shared-responsibility-model/"
+          },
+          {
+            "section": "Kubernetes security context",
+            "url": "https://kubernetes.io/docs/tasks/configure-pod-container/security-context/"
+          }
+        ],
+        "boundary": "Relevant documented sections only; invented models/rates/faults are labeled. Independent refreshed representative primary sections covering all7; exact refreshed list in independentFreshChecks/cloud-review.json. Sources do not prove live runtime.",
+        "independentFreshChecks": [
+          {
+            "date": "2026-11-12",
+            "courses": [
+              "04",
+              "08"
+            ],
+            "url": "https://kubernetes.io/docs/tasks/configure-pod-container/security-context/",
+            "section": "Security Context settings",
+            "access": "opened_and_relevant_text_read",
+            "checked": "readOnlyRootFilesystem and privilege escalation boundaries; actual admission/runtime not tested"
+          },
+          {
+            "date": "2026-11-12",
+            "courses": [
+              "06",
+              "08"
+            ],
+            "url": "https://aws.amazon.com/compliance/shared-responsibility-model/",
+            "section": "Customer responsibility; EC2 vs abstracted services",
+            "access": "opened_and_relevant_text_read",
+            "checked": "Guest OS responsibility differs by service; data/IAM/customer controls remain"
+          },
+          {
+            "date": "2026-11-12",
+            "courses": [
+              "08"
+            ],
+            "url": "https://sre.google/sre-book/monitoring-distributed-systems/",
+            "section": "Four Golden Signals; tail latency",
+            "access": "opened_and_relevant_text_read",
+            "checked": "Success/error latency should be separated, errors and saturation count; small run not production SLO"
+          },
+          {
+            "date": "2026-11-12",
+            "courses": [
+              "05",
+              "08"
+            ],
+            "url": "https://nodejs.org/docs/latest-v24.x/api/http.html",
+            "section": "server.close and server.closeAllConnections",
+            "access": "opened_and_relevant_text_read",
+            "checked": "Lifecycle functions exist for bounded local listeners; live production service not certified"
+          }
+        ]
+      },
+      "independentReview": "accepted_for_authored_material_with_explicit_runtime_limits"
+    }
+  ],
+  "verification": {
+    "nodeFixtures": [
+      {
+        "course": "04:CLOUD-01",
+        "kind": "node",
+        "extractedFrom": "full-stack/virtual-systems-services/01-virtualization-basics/05-isolated-snapshot-lab.md",
+        "command": "node worked.mjs",
+        "exitCode": 0,
+        "stdout": "PASS: disk/settings restored; external report unchanged; clone dependency checked",
+        "stderr": "",
+        "sourceSha256": "9112fe30ac0b41a97f4df91c894ae596f33bda25e2286f95787c91d7908bfa3f"
+      },
+      {
+        "course": "04:CLOUD-02",
+        "kind": "node",
+        "extractedFrom": "full-stack/virtual-systems-services/02-cpu-memory-io/05-page-device-migration-lab.md",
+        "command": "node worked.mjs",
+        "exitCode": 0,
+        "stdout": "PASS: address, offset and both permission boundaries\nPASS: converging and non-converging pre-copy fixtures",
+        "stderr": "",
+        "sourceSha256": "5ee137703873600eb5b26a29cfb4082618e8f598b803a3f3df83f30a0226c43c"
+      },
+      {
+        "course": "04:CLOUD-05",
+        "kind": "node",
+        "extractedFrom": "full-stack/virtual-systems-services/05-network-storage-virt/05-network-storage-contract-lab.md",
+        "command": "node contracts.mjs",
+        "exitCode": 0,
+        "stdout": "PASS: distinct request boundaries\nPASS: update, denied write, delete, client recreation, fresh restore model",
+        "stderr": "",
+        "sourceSha256": "392b0ba9a7011e0cc4180e089187c52a21e81c35ce051a9bab4b27f7dc4561aa"
+      },
+      {
+        "course": "04:CLOUD-05",
+        "kind": "node",
+        "extractedFrom": "full-stack/virtual-systems-services/05-network-storage-virt/05-network-storage-contract-lab.md",
+        "command": "node loopback.mjs",
+        "exitCode": 0,
+        "stdout": "{\"addresses\":[{\"address\":\"::1\",\"family\":6},{\"address\":\"127.0.0.1\",\"family\":4}],\"result\":\"PASS: local HTTP 200/404\"}",
+        "stderr": "",
+        "sourceSha256": "58114cc79993b53f8be0fb7029055c40f8be1e3e1c7b38a028be6ae3e72dd484"
+      },
+      {
+        "course": "04:CLOUD-06",
+        "kind": "node",
+        "extractedFrom": "full-stack/virtual-systems-services/06-cloud-models/05-responsibility-cost-lab.md",
+        "command": "node worked.mjs",
+        "exitCode": 0,
+        "stdout": "PASS: unit costs, transfer sensitivity and labor threshold",
+        "stderr": "",
+        "sourceSha256": "bd722bbdc1054a17193cfb61fb438f1ae4bc202f7f367c42a05898d764b2d0b8"
+      },
+      {
+        "course": "04:CLOUD-08",
+        "kind": "node",
+        "extractedFrom": "full-stack/virtual-systems-services/08-security-performance-review/05-security-load-recovery-dossier.md",
+        "command": "node dossier.mjs NEW-TEMP-RUN",
+        "exitCode": 0,
+        "stdout": "{\n  \"baseline\": {\n    \"concurrency\": 2,\n    \"count\": 40,\n    \"errors\": 0,\n    \"elapsedSeconds\": 0.44642590000000004,\n    \"completedRps\": 89.60053616960843,\n    \"successRps\": 89.60053616960843,\n    \"successP50ms\": 18.565000000000055,\n    \"successP95ms\": 30.993199999999973,\n    \"successP99ms\": 32.70100000000002,\n    \"attempts\": [\n      {\n        \"attemptId\": 0,\n        \"status\": 200,\n        \"ms\": 28.175700000000006\n      },\n      {\n        \"attemptId\": 2,\n        \"status\": 200,\n        \"ms\": 22.527500000000003\n      },\n      {\n        \"attemptId\": 4,\n        \"status\": 200,\n        \"ms\": 23.559200000000004\n      },\n      {\n        \"attemptId\": 6,\n        \"status\": 200,\n        \"ms\": 30.989900000000006\n      },\n      {\n        \"attemptId\": 8,\n        \"status\": 200,\n        \"ms\": 30.993199999999973\n      },\n      {\n        \"attemptId\": 10,\n        \"status\": 200,\n        \"ms\": 30.523499999999956\n      },\n      {\n        \"attemptId\": 12,\n        \"status\": 200,\n        \"ms\": 16.15209999999996\n      },\n      {\n        \"attemptId\": 14,\n        \"status\": 200,\n        \"ms\": 30.31619999999998\n      },\n      {\n        \"attemptId\": 16,\n        \"status\": 200,\n        \"ms\": 17.804900000000032\n      },\n      {\n        \"attemptId\": 18,\n        \"status\": 200,\n        \"ms\": 30.225599999999986\n      },\n      {\n        \"attemptId\": 20,\n        \"status\": 200,\n        \"ms\": 30.910699999999963\n      },\n      {\n        \"attemptId\": 22,\n        \"status\": 200,\n        \"ms\": 29.00920000000002\n      },\n      {\n        \"attemptId\": 24,\n        \"status\": 200,\n        \"ms\": 16.182600000000036\n      },\n      {\n        \"attemptId\": 26,\n        \"status\": 200,\n        \"ms\": 15.18549999999999\n      },\n      {\n        \"attemptId\": 28,\n        \"status\": 200,\n        \"ms\": 16.119799999999998\n      },\n      {\n        \"attemptId\": 30,\n        \"status\": 200,\n        \"ms\": 15.19440000000003\n      },\n      {\n        \"attemptId\": 32,\n        \"status\": 200,\n        \"ms\": 15.618400000000065\n      },\n      {\n        \"attemptId\": 34,\n        \"status\": 200,\n        \"ms\": 15.526399999999967\n      },\n      {\n        \"attemptId\": 36,\n        \"status\": 200,\n        \"ms\": 16.010999999999967\n      },\n      {\n        \"attemptId\": 38,\n        \"status\": 200,\n        \"ms\": 14.91319999999996\n      },\n      {\n        \"attemptId\": 1,\n        \"status\": 200,\n        \"ms\": 28.311499999999995\n      },\n      {\n        \"attemptId\": 3,\n        \"status\": 200,\n        \"ms\": 22.501799999999974\n      },\n      {\n        \"attemptId\": 5,\n        \"status\": 200,\n        \"ms\": 23.761599999999987\n      },\n      {\n        \"attemptId\": 7,\n        \"status\": 200,\n        \"ms\": 30.831400000000002\n      },\n      {\n        \"attemptId\": 9,\n        \"status\": 200,\n        \"ms\": 31.02199999999999\n      },\n      {\n        \"attemptId\": 11,\n        \"status\": 200,\n        \"ms\": 30.116600000000005\n      },\n      {\n        \"attemptId\": 13,\n        \"status\": 200,\n        \"ms\": 16.365099999999984\n      },\n      {\n        \"attemptId\": 15,\n        \"status\": 200,\n        \"ms\": 30.006299999999953\n      },\n      {\n        \"attemptId\": 17,\n        \"status\": 200,\n        \"ms\": 18.565000000000055\n      },\n      {\n        \"attemptId\": 19,\n        \"status\": 200,\n        \"ms\": 29.691700000000026\n      },\n      {\n        \"attemptId\": 21,\n        \"status\": 200,\n        \"ms\": 32.70100000000002\n      },\n      {\n        \"attemptId\": 23,\n        \"status\": 200,\n        \"ms\": 27.146599999999978\n      },\n      {\n        \"attemptId\": 25,\n        \"status\": 200,\n        \"ms\": 16.04789999999997\n      },\n      {\n        \"attemptId\": 27,\n        \"status\": 200,\n        \"ms\": 15.025800000000004\n      },\n      {\n        \"attemptId\": 29,\n        \"status\": 200,\n        \"ms\": 16.235400000000027\n      },\n      {\n        \"attemptId\": 31,\n        \"status\": 200,\n        \"ms\": 15.055199999999957\n      },\n      {\n        \"attemptId\": 33,\n        \"status\": 200,\n        \"ms\": 15.817900000000009\n      },\n      {\n        \"attemptId\": 35,\n        \"status\": 200,\n        \"ms\": 15.527400000000057\n      },\n      {\n        \"attemptId\": 37,\n        \"status\": 200,\n        \"ms\": 16.05849999999998\n      },\n      {\n        \"attemptId\": 39,\n        \"status\": 200,\n        \"ms\": 14.559600000000046\n      }\n    ]\n  },\n  \"stressed\": {\n    \"concurrency\": 10,\n    \"count\": 40,\n    \"errors\": 26,\n    \"elapsedSeconds\": 0.06149580000000003,\n    \"completedRps\": 650.4509251038279,\n    \"successRps\": 227.65782378633978,\n    \"successP50ms\": 17.404499999999985,\n    \"successP95ms\": 22.167500000000018,\n    \"successP99ms\": 22.167500000000018,\n    \"attempts\": [\n      {\n        \"attemptId\": 0,\n        \"status\": 200,\n        \"ms\": 18.764999999999986\n      },\n      {\n        \"attemptId\": 10,\n        \"status\": 503,\n        \"ms\": 5.149000000000001\n      },\n      {\n        \"attemptId\": 20,\n        \"status\": 503,\n        \"ms\": 5.644900000000007\n      },\n      {\n        \"attemptId\": 30,\n        \"status\": 503,\n        \"ms\": 4.393399999999929\n      },\n      {\n        \"attemptId\": 1,\n        \"status\": 200,\n        \"ms\": 18.864599999999996\n      },\n      {\n        \"attemptId\": 11,\n        \"status\": 503,\n        \"ms\": 5.064700000000016\n      },\n      {\n        \"attemptId\": 21,\n        \"status\": 503,\n        \"ms\": 5.754000000000019\n      },\n      {\n        \"attemptId\": 31,\n        \"status\": 503,\n        \"ms\": 4.238399999999956\n      },\n      {\n        \"attemptId\": 2,\n        \"status\": 200,\n        \"ms\": 22.057300000000055\n      },\n      {\n        \"attemptId\": 12,\n        \"status\": 503,\n        \"ms\": 3.0101999999999407\n      },\n      {\n        \"attemptId\": 22,\n        \"status\": 200,\n        \"ms\": 19.092199999999934\n      },\n      {\n        \"attemptId\": 32,\n        \"status\": 200,\n        \"ms\": 16.694900000000075\n      },\n      {\n        \"attemptId\": 3,\n        \"status\": 200,\n        \"ms\": 22.167500000000018\n      },\n      {\n        \"attemptId\": 13,\n        \"status\": 503,\n        \"ms\": 2.9758000000000493\n      },\n      {\n        \"attemptId\": 23,\n        \"status\": 200,\n        \"ms\": 19.107200000000034\n      },\n      {\n        \"attemptId\": 33,\n        \"status\": 200,\n        \"ms\": 16.46429999999998\n      },\n      {\n        \"attemptId\": 4,\n        \"status\": 503,\n        \"ms\": 7.185799999999972\n      },\n      {\n        \"attemptId\": 14,\n        \"status\": 503,\n        \"ms\": 4.708999999999946\n      },\n      {\n        \"attemptId\": 24,\n        \"status\": 200,\n        \"ms\": 17.52260000000001\n      },\n      {\n        \"attemptId\": 34,\n        \"status\": 503,\n        \"ms\": 4.00139999999999\n      },\n      {\n        \"attemptId\": 5,\n        \"status\": 503,\n        \"ms\": 7.232300000000009\n      },\n      {\n        \"attemptId\": 15,\n        \"status\": 503,\n        \"ms\": 4.850800000000049\n      },\n      {\n        \"attemptId\": 25,\n        \"status\": 200,\n        \"ms\": 17.404499999999985\n      },\n      {\n        \"attemptId\": 35,\n        \"status\": 503,\n        \"ms\": 3.7730999999999995\n      },\n      {\n        \"attemptId\": 6,\n        \"status\": 503,\n        \"ms\": 7.1240999999999985\n      },\n      {\n        \"attemptId\": 16,\n        \"status\": 503,\n        \"ms\": 8.59170000000006\n      },\n      {\n        \"attemptId\": 26,\n        \"status\": 200,\n        \"ms\": 17.30060000000003\n      },\n      {\n        \"attemptId\": 36,\n        \"status\": 200,\n        \"ms\": 13.350000000000023\n      },\n      {\n        \"attemptId\": 7,\n        \"status\": 503,\n        \"ms\": 7.367799999999988\n      },\n      {\n        \"attemptId\": 17,\n        \"status\": 503,\n        \"ms\": 8.253600000000006\n      },\n      {\n        \"attemptId\": 27,\n        \"status\": 200,\n        \"ms\": 17.24369999999999\n      },\n      {\n        \"attemptId\": 37,\n        \"status\": 200,\n        \"ms\": 13.173399999999901\n      },\n      {\n        \"attemptId\": 8,\n        \"status\": 503,\n        \"ms\": 7.626199999999926\n      },\n      {\n        \"attemptId\": 18,\n        \"status\": 503,\n        \"ms\": 8.022399999999948\n      },\n      {\n        \"attemptId\": 28,\n        \"status\": 503,\n        \"ms\": 5.1177000000000135\n      },\n      {\n        \"attemptId\": 38,\n        \"status\": 503,\n        \"ms\": 5.9452\n      },\n      {\n        \"attemptId\": 9,\n        \"status\": 503,\n        \"ms\": 7.995999999999981\n      },\n      {\n        \"attemptId\": 19,\n        \"status\": 503,\n        \"ms\": 7.794999999999959\n      },\n      {\n        \"attemptId\": 29,\n        \"status\": 503,\n        \"ms\": 5.09089999999992\n      },\n      {\n        \"attemptId\": 39,\n        \"status\": 503,\n        \"ms\": 5.805899999999951\n      }\n    ]\n  },\n  \"earlyTransport\": {\n    \"concurrency\": 1,\n    \"count\": 1,\n    \"errors\": 1,\n    \"elapsedSeconds\": 0.005980799999999931,\n    \"completedRps\": 167.2017121455343,\n    \"successRps\": 0,\n    \"successP50ms\": null,\n    \"successP95ms\": null,\n    \"successP99ms\": null,\n    \"attempts\": [\n      {\n        \"attemptId\": 0,\n        \"status\": 0,\n        \"ms\": 5.965100000000007,\n        \"errorKind\": \"TypeError\"\n      }\n    ]\n  },\n  \"peakActive\": 4,\n  \"rejected\": 26,\n  \"recoveryMs\": 48.79870000000005,\n  \"lostConfirmedIds\": [\n    3\n  ],\n  \"result\": \"PASS: scoped security/load/fresh restore fixture\"\n}",
+        "stderr": "",
+        "sourceSha256": "6ec92ebf4823ad678467cc3e6337865733989abc823a01eb953e673b9ef85158",
+        "reason": "Independent review fixes: exact input types / observed error elapsed and raw bounded attempts"
+      }
+    ],
+    "pythonFixtures": [
+      {
+        "course": "04:CLOUD-07",
+        "kind": "python",
+        "extractedFrom": "full-stack/virtual-systems-services/07-cloud-practice/05-durable-event-iac-lab.md",
+        "command": "python event_lab.py NEW-TEMP-RUN",
+        "exitCode": 0,
+        "stdout": "PASS: separate-process retry, rollback, durable commit, conflict, FK and fresh backup content\nLab data retained at: C:\\Users\\sotgo\\AppData\\Local\\Temp\\cloud-review-fix-qa-r1520ux3\\07",
+        "stderr": "",
+        "sourceSha256": "e9bd662933bf41e7975e8c68a1b963c8f38af954131ef3385a1d72ce503c08eb",
+        "reason": "Independent review fixes: exact input types / observed error elapsed and raw bounded attempts"
+      }
+    ],
+    "staticChecks": [
+      {
+        "kind": "Kubernetes YAML via existing kubectl kustomize (offline, no API server)",
+        "exitCode": 0,
+        "resourceCount": 4,
+        "kinds": [
+          "ServiceAccount",
+          "ConfigMap",
+          "Service",
+          "Deployment"
+        ],
+        "stderr": "",
+        "limits": "Syntax/resource accumulation only; no API schema/admission/image/cluster runtime validation."
+      },
+      {
+        "kind": "Embedded ConfigMap server.cjs Node syntax",
+        "exitCode": 0,
+        "stderr": ""
+      },
+      {
+        "kind": "Embedded handler mocked readiness/live branches",
+        "exitCode": 0,
+        "stdout": "PASS: embedded handler mocked readiness boundary, no cluster/container runtime",
+        "stderr": "",
+        "limits": "HTTP and filesystem mocked; does not prove Kubernetes probe or image startup behavior."
+      },
+      {
+        "kind": "All JSON fences in new seven parse",
+        "result": "PASS"
+      },
+      {
+        "kind": "Shared curriculum validator",
+        "command": "node full-stack/scripts/validate-curriculum.mjs",
+        "result": "PASS: 190 Markdown files checked",
+        "limits": "Headings/links/reference checks, not pedagogy/runtime"
+      },
+      {
+        "date": "2026-11-12",
+        "kind": "PowerShell AST only, no commands executed",
+        "blocks": 11,
+        "errorCount": 0,
+        "details": [
+          {
+            "course": "04:CLOUD-01",
+            "block": 1,
+            "errors": []
+          },
+          {
+            "course": "04:CLOUD-04",
+            "block": 1,
+            "errors": []
+          },
+          {
+            "course": "04:CLOUD-04",
+            "block": 2,
+            "errors": []
+          },
+          {
+            "course": "04:CLOUD-04",
+            "block": 3,
+            "errors": []
+          },
+          {
+            "course": "04:CLOUD-04",
+            "block": 4,
+            "errors": []
+          },
+          {
+            "course": "04:CLOUD-04",
+            "block": 5,
+            "errors": []
+          },
+          {
+            "course": "04:CLOUD-04",
+            "block": 6,
+            "errors": []
+          },
+          {
+            "course": "04:CLOUD-04",
+            "block": 7,
+            "errors": []
+          },
+          {
+            "course": "04:CLOUD-04",
+            "block": 8,
+            "errors": []
+          },
+          {
+            "course": "04:CLOUD-04",
+            "block": 9,
+            "errors": []
+          },
+          {
+            "course": "04:CLOUD-07",
+            "block": 1,
+            "errors": []
+          }
+        ]
+      }
+    ],
+    "toolAvailability": {
+      "VBoxManage": "not found on PATH",
+      "QEMU": "not found on PATH",
+      "Terraform": "not found on PATH",
+      "kubectl": "v1.36.1 client exists; no contexts",
+      "Python": "C:/Python314/python.exe exists"
+    },
+    "limitations": [
+      "No automatic installs/enabling/global settings/paid cloud",
+      "VM, K8s cluster, Terraform CLI and cloud live operations not executed",
+      "Source authoring is not learner progress",
+      "Independent review pending"
+    ],
+    "fixtureEnvironment": {
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "node": "v24.13.1",
+      "temporaryOnly": true,
+      "cleanup": "TemporaryDirectory cleanup on exit, no learner practice modified"
+    },
+    "recordType": "historical_intermediate_verification",
+    "supersededBy": "finalVerification"
+  },
+  "checkpoint": {
+    "date": "2026-11-12",
+    "reason": "User explicitly paused goal; root instructed stop authoring/research/QA",
+    "authoredNewLessons": [
+      "full-stack/virtual-systems-services/01-virtualization-basics/05-isolated-snapshot-lab.md",
+      "full-stack/virtual-systems-services/02-cpu-memory-io/05-page-device-migration-lab.md",
+      "full-stack/virtual-systems-services/04-orchestration-kubernetes/05-namespace-fault-rollout-lab.md"
+    ],
+    "verificationPending": "New fixture execution, YAML/PowerShell static checks, local links and independent review are pending; sources were opened but runtime not executed.",
+    "originalCorrections": "No remaining-seven original source lessons or module READMEs changed yet.",
+    "unstartedModules": [
+      "04:CLOUD-05",
+      "04:CLOUD-06",
+      "04:CLOUD-07",
+      "04:CLOUD-08"
+    ],
+    "resourcesStarted": "No VM, cluster, Terraform, cloud, server, install or long-running helper started; no cleanup needed.",
+    "recordType": "historical_paused_checkpoint_superseded_by_finalVerification"
+  },
+  "resumeCheckpoint": {
+    "date": "2026-11-12",
+    "authored": 7,
+    "remaining": "Original corrections/README integration; fixture/static/source verification; independent review",
+    "initialBackup": "All35 owned originals found in content-first-2026-11-11/before",
+    "recordType": "historical_resume_checkpoint"
+  },
+  "originalChanges": [
+    {
+      "path": "full-stack/virtual-systems-services/01-virtualization-basics/01-vm-and-hypervisor.md",
+      "beforeSha256": "b7587be7efb93055b8d3b62aa56e723dec2c359501dddfddb893cad25d2507c3",
+      "afterSha256": "d23ac66b3f9650204fb04f4690b976058e1f6b43758af5b3794d7d13dee0cfba",
+      "reasons": [
+        "Remove absolute isolation/security guarantees",
+        "Remove unsafe sandbox guarantee",
+        "Align isolation summary",
+        "Add fresh source and finite lab bridge"
+      ],
+      "backupPath": ".obsidian/library-audit/content-first-2026-11-11/before/full-stack/virtual-systems-services/01-virtualization-basics/01-vm-and-hypervisor.md"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/01-virtualization-basics/03-virtualization-types.md",
+      "beforeSha256": "78c455c9b246430b0834493dbfb73f72fb1d0e47b424b75168f472452e96ca22",
+      "afterSha256": "cd716afb3721476289be671ee1069d197b96572c749d536df0893d8eaebdfe1f",
+      "reasons": [
+        "Qualify guest compatibility",
+        "Separate full interface from historical implementation",
+        "Remove full=obsolete implication",
+        "Qualify PV speed",
+        "Repair contradictory summary",
+        "Align PV summary",
+        "Fresh mechanism source bridge",
+        "Align remaining full/PV/hardware body diagrams and compatibility/performance bullets"
+      ],
+      "backupPath": ".obsidian/library-audit/content-first-2026-11-11/before/full-stack/virtual-systems-services/01-virtualization-basics/03-virtualization-types.md"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/02-cpu-memory-io/04-live-migration.md",
+      "beforeSha256": "50c920b7d530c100955762eb9044616a5994f9d667c7f640687d976be5c57471",
+      "afterSha256": "60df349f00565cae58ee108d28af882adc84da3427bed6cac78ab50d38fb8312",
+      "reasons": [
+        "Remove zero-downtime diagram contradiction",
+        "Explain actual state handoff",
+        "Guard migration cleanup",
+        "Replace unobserved completion/mastery with required assessment navigation"
+      ],
+      "backupPath": ".obsidian/library-audit/content-first-2026-11-11/before/full-stack/virtual-systems-services/02-cpu-memory-io/04-live-migration.md"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/05-network-storage-virt/04-san-nas.md",
+      "beforeSha256": "3928b4c46d9530ad9cb7be3946b498b588c21a30df8d7a0d27b9af0fe74878de",
+      "afterSha256": "eaec194fc2c93d497c279f239c83ed228bf72bdaadd2f13761ccc130f0a6f06e",
+      "reasons": [
+        "Qualify DAS sharing",
+        "Remove universal NAS speed ranking",
+        "Remove universal SAN speed ranking",
+        "Remove comparative universal claim",
+        "Align comparison table",
+        "Align memory cue",
+        "Remove infinite scaling claim",
+        "Align summary",
+        "Repair assessment",
+        "Replace unobserved completion/mastery with required assessment navigation",
+        "Align direct-attachment example with host-provided sharing boundary"
+      ],
+      "backupPath": ".obsidian/library-audit/content-first-2026-11-11/before/full-stack/virtual-systems-services/05-network-storage-virt/04-san-nas.md"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/06-cloud-models/01-what-is-cloud.md",
+      "beforeSha256": "90bea56263b09ec1a31be9b4ba627e0c55d4b5f0a9a2cf584f11ee5b2257dcd0",
+      "afterSha256": "9aca9e3c3d2b23c0cb97c2e55337adeb76fa961fe293a66482a87c4b47c1eb93",
+      "reasons": [
+        "Align NIST scope",
+        "Repair broad network access",
+        "Align repeated summaries",
+        "Align cloud definition summary",
+        "Separate measurement from billing",
+        "Align measured service shorthand",
+        "Qualify self-service",
+        "Fresh NIST/responsibility and finite worked case"
+      ],
+      "backupPath": ".obsidian/library-audit/content-first-2026-11-11/before/full-stack/virtual-systems-services/06-cloud-models/01-what-is-cloud.md"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/06-cloud-models/03-deployment-models.md",
+      "beforeSha256": "4c178276bde20d6e6d3d33423d88d91b97abcc79fc519e7397e9ed17cb06f516",
+      "afterSha256": "64337f2d818ace3d2c537fc8a4ddf6d677fc65b0ea6fff934869f076513ab922",
+      "reasons": [
+        "Remove infinite public capacity",
+        "Clarify service-specific responsibility",
+        "Remove complete-control shorthand",
+        "Remove automatic private security/compliance",
+        "Correct hybrid general scope",
+        "Align hybrid summary",
+        "Fresh NIST/responsibility and finite worked case"
+      ],
+      "backupPath": ".obsidian/library-audit/content-first-2026-11-11/before/full-stack/virtual-systems-services/06-cloud-models/03-deployment-models.md"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/06-cloud-models/02-service-models.md",
+      "beforeSha256": "59d0f3735acf9c6a533e4adac7b260f653465f8418904ac75cce8f4e0fe9219f",
+      "afterSha256": "af391a2946b3edc7b8d2806f4c47732ec85ffdc911dd9d70872c18033a888d5b",
+      "reasons": [
+        "Fresh NIST/responsibility and finite worked case",
+        "Clarify matrix abstraction"
+      ],
+      "backupPath": ".obsidian/library-audit/content-first-2026-11-11/before/full-stack/virtual-systems-services/06-cloud-models/02-service-models.md"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/07-cloud-practice/03-serverless.md",
+      "beforeSha256": "0da73bc4c2fbda616f5652a9e85c6902ee5a24996ff8b0b0a1b05e2800903513",
+      "afterSha256": "ee5f0465cfa742725175877c008b559999d3e31223385c67cf8383925e981e17",
+      "reasons": [
+        "Label hello handler boundary",
+        "Bridge conceptual hello to durable practice"
+      ],
+      "backupPath": ".obsidian/library-audit/content-first-2026-11-11/before/full-stack/virtual-systems-services/07-cloud-practice/03-serverless.md"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/01-virtualization-basics/04-vm-lifecycle.md",
+      "beforeSha256": "83add935567ba672f4d38c1ac7f39e1a3333ce392c1da298050627145e3eeb0d",
+      "afterSha256": "aca6ff905b013fe2e5a130b67a118c6d7a236f3080f8a3271d4ecd5c778139b9",
+      "reasons": [
+        "Replace unobserved completion/mastery with required assessment navigation"
+      ],
+      "backupPath": ".obsidian/library-audit/content-first-2026-11-11/before/full-stack/virtual-systems-services/01-virtualization-basics/04-vm-lifecycle.md"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/01-virtualization-basics/README.md",
+      "beforeSha256": "9a1d655cff8eda143a450b3e75125cadb1f397cbe60a8e124a2b3878b10def9c",
+      "afterSha256": "2b5dedad7cbc401c2d9ed1d4979fe01e0ef882cbadf8c7cfe421594e892ab595",
+      "reasons": [
+        "Add full required lesson and content-first evidence outcomes"
+      ],
+      "backupPath": ".obsidian/library-audit/content-first-2026-11-11/before/full-stack/virtual-systems-services/01-virtualization-basics/README.md"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/02-cpu-memory-io/README.md",
+      "beforeSha256": "deffc922f4dbef0032ccb631dae2ed4dcc10aa047e25fa2afb406b2800866394",
+      "afterSha256": "eefea53bc165348db12127af54a85834abf92a52e8093675926b3eab356c9291",
+      "reasons": [
+        "Add full required lesson and content-first evidence outcomes"
+      ],
+      "backupPath": ".obsidian/library-audit/content-first-2026-11-11/before/full-stack/virtual-systems-services/02-cpu-memory-io/README.md"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/04-orchestration-kubernetes/04-scaling-config.md",
+      "beforeSha256": "5d51466a7f72edb2865c1f9f0da3f26caf293a307c9206d94a17ae098bd7868e",
+      "afterSha256": "0105265ef5d93c5895aeefa4eee83623838fed79997c8cd8a8946007772b4b69",
+      "reasons": [
+        "Replace unobserved completion/mastery with required assessment navigation"
+      ],
+      "backupPath": ".obsidian/library-audit/content-first-2026-11-11/before/full-stack/virtual-systems-services/04-orchestration-kubernetes/04-scaling-config.md"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/04-orchestration-kubernetes/README.md",
+      "beforeSha256": "700e5c00190925f5ad0cd6d1f93fe3b0d22e3a17d663e3b2bbe85ee727bfae3d",
+      "afterSha256": "e754007c29e5581b5db0237aa9be0eb27b666e2959648a834b7d21f09263d6e6",
+      "reasons": [
+        "Add full required lesson and content-first evidence outcomes"
+      ],
+      "backupPath": ".obsidian/library-audit/content-first-2026-11-11/before/full-stack/virtual-systems-services/04-orchestration-kubernetes/README.md"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/05-network-storage-virt/README.md",
+      "beforeSha256": "4b39698644fb2c1b916e611554a3b993d59f18e5f314aeadcc6b194c071328cd",
+      "afterSha256": "bd4e0dbf7c13607f2e7ebb13dbedab95ee150c6c5ecb25cc3e3bb406e0f892d3",
+      "reasons": [
+        "Add full required lesson and content-first evidence outcomes"
+      ],
+      "backupPath": ".obsidian/library-audit/content-first-2026-11-11/before/full-stack/virtual-systems-services/05-network-storage-virt/README.md"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/06-cloud-models/04-cloud-economics.md",
+      "beforeSha256": "3252ec091e04d2b096a8010169f911fc3591f0230377dd38a9555656e6bdb040",
+      "afterSha256": "c6d7a88011354e1bdcc1efb25d6c7f085ecd0ec8d8bacfd50540ab0bd057db2f",
+      "reasons": [
+        "Replace unobserved completion/mastery with required assessment navigation"
+      ],
+      "backupPath": ".obsidian/library-audit/content-first-2026-11-11/before/full-stack/virtual-systems-services/06-cloud-models/04-cloud-economics.md"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/06-cloud-models/README.md",
+      "beforeSha256": "f285565358c89cdfe5df4455b0e5dbf9450b49bdfc076c5102253c07d381f0e7",
+      "afterSha256": "7f23395e44826aafd8b3fd8d5da1f364fd8d21aa49d91df0a2899e85a04c7a67",
+      "reasons": [
+        "Add full required lesson and content-first evidence outcomes"
+      ],
+      "backupPath": ".obsidian/library-audit/content-first-2026-11-11/before/full-stack/virtual-systems-services/06-cloud-models/README.md"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/07-cloud-practice/04-iac.md",
+      "beforeSha256": "750f8cc03020fc06aece7b07ced4d0e864b37a5de2f32d71e0098960e9a475df",
+      "afterSha256": "1b46bbd9ec7aabc11abb559e7f8c310c5984e5d121f8bbdd0454a34867bf82c7",
+      "reasons": [
+        "Replace unobserved completion/mastery with required assessment navigation"
+      ],
+      "backupPath": ".obsidian/library-audit/content-first-2026-11-11/before/full-stack/virtual-systems-services/07-cloud-practice/04-iac.md"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/07-cloud-practice/README.md",
+      "beforeSha256": "babdee28115237ddba15e83c1dd803d05fa769f8e2513d02d887f11c80c89ebc",
+      "afterSha256": "e9aaa75e39bddfd32eb8c674cf4294223499379bfda904183cb39ff7a7c75d3b",
+      "reasons": [
+        "Add full required lesson and content-first evidence outcomes"
+      ],
+      "backupPath": ".obsidian/library-audit/content-first-2026-11-11/before/full-stack/virtual-systems-services/07-cloud-practice/README.md"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/08-security-performance-review/04-exam-prep.md",
+      "beforeSha256": "3b01397703abb7355937ddf0133c0c5a0d7612953b9ab2d765cfe8b7fef92140",
+      "afterSha256": "1be9c31dd5174e6660dc4eb3144d0734892a937ea534371558fc843e6fcb51c6",
+      "reasons": [
+        "Replace unobserved completion/mastery with required assessment navigation"
+      ],
+      "backupPath": ".obsidian/library-audit/content-first-2026-11-11/before/full-stack/virtual-systems-services/08-security-performance-review/04-exam-prep.md"
+    },
+    {
+      "path": "full-stack/virtual-systems-services/08-security-performance-review/README.md",
+      "beforeSha256": "3ae47f809da701da8233176537cc9456e9f24a3640050b7924861be663b3bcf5",
+      "afterSha256": "525e2560fb6aa5c02e1a45c24fc1ab6937caf55fc7c5508c77f4af53271c38f4",
+      "reasons": [
+        "Add full required lesson and content-first evidence outcomes"
+      ],
+      "backupPath": ".obsidian/library-audit/content-first-2026-11-11/before/full-stack/virtual-systems-services/08-security-performance-review/README.md"
+    }
+  ],
+  "finalVerification": {
+    "date": "2026-11-12",
+    "checkedAtUtc": "2026-11-12T05:25:51.505354+00:00",
+    "environment": {
+      "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+      "node": "v24.13.1",
+      "VBoxManage": "not found on PATH",
+      "qemu-system-x86_64": "not found on PATH",
+      "terraform": "not found on PATH",
+      "docker": "C:\\Program Files\\Docker\\Docker\\resources\\bin\\docker.EXE",
+      "kubectl": "C:\\Program Files\\Docker\\Docker\\resources\\bin\\kubectl.EXE",
+      "kubectlContexts": {
+        "exitCode": 0,
+        "stdout": "",
+        "stderr": ""
+      }
+    },
+    "fixtures": [
+      {
+        "course": "04:CLOUD-01",
+        "extractedFrom": "full-stack/virtual-systems-services/01-virtualization-basics/05-isolated-snapshot-lab.md",
+        "codeSha256": "9112fe30ac0b41a97f4df91c894ae596f33bda25e2286f95787c91d7908bfa3f",
+        "lessonSha256": "6f0303f1f4fee87e6c7437793736863e0f8f020bbc9eab82cd6a9b112ea2383e",
+        "command": "node snapshot.mjs",
+        "exitCode": 0,
+        "stdout": "PASS: disk/settings restored; external report unchanged; clone dependency checked",
+        "stderr": ""
+      },
+      {
+        "course": "04:CLOUD-02",
+        "extractedFrom": "full-stack/virtual-systems-services/02-cpu-memory-io/05-page-device-migration-lab.md",
+        "codeSha256": "5ee137703873600eb5b26a29cfb4082618e8f598b803a3f3df83f30a0226c43c",
+        "lessonSha256": "d6c1ce8201a763b8c502167179aa42654007b9ef23490ea9962fdf06c25a5b1f",
+        "command": "node trace.mjs",
+        "exitCode": 0,
+        "stdout": "PASS: address, offset and both permission boundaries\nPASS: converging and non-converging pre-copy fixtures",
+        "stderr": ""
+      },
+      {
+        "course": "04:CLOUD-05",
+        "extractedFrom": "full-stack/virtual-systems-services/05-network-storage-virt/05-network-storage-contract-lab.md",
+        "codeSha256": "392b0ba9a7011e0cc4180e089187c52a21e81c35ce051a9bab4b27f7dc4561aa",
+        "lessonSha256": "c953cc483b275b232c3d0d1a8e6d4f094e12a165d6a5400035e80edda12edbde",
+        "command": "node contracts.mjs",
+        "exitCode": 0,
+        "stdout": "PASS: distinct request boundaries\nPASS: update, denied write, delete, client recreation, fresh restore model",
+        "stderr": "",
+        "postReplayProvenanceEdit": "Only official DNS source record added after replay; exact executed codeSha256 rechecked unchanged."
+      },
+      {
+        "course": "04:CLOUD-05",
+        "extractedFrom": "full-stack/virtual-systems-services/05-network-storage-virt/05-network-storage-contract-lab.md",
+        "codeSha256": "58114cc79993b53f8be0fb7029055c40f8be1e3e1c7b38a028be6ae3e72dd484",
+        "lessonSha256": "c953cc483b275b232c3d0d1a8e6d4f094e12a165d6a5400035e80edda12edbde",
+        "command": "node loopback.mjs",
+        "exitCode": 0,
+        "stdout": "{\"addresses\":[{\"address\":\"::1\",\"family\":6},{\"address\":\"127.0.0.1\",\"family\":4}],\"result\":\"PASS: local HTTP 200/404\"}",
+        "stderr": "",
+        "postReplayProvenanceEdit": "Only official DNS source record added after replay; exact executed codeSha256 rechecked unchanged."
+      },
+      {
+        "course": "04:CLOUD-06",
+        "extractedFrom": "full-stack/virtual-systems-services/06-cloud-models/05-responsibility-cost-lab.md",
+        "codeSha256": "bd722bbdc1054a17193cfb61fb438f1ae4bc202f7f367c42a05898d764b2d0b8",
+        "lessonSha256": "98fa3ac70ddeac21ba79661add5f831a1da7dbd9335ff116f51bbda320690f69",
+        "command": "node cost.mjs",
+        "exitCode": 0,
+        "stdout": "PASS: unit costs, transfer sensitivity and labor threshold",
+        "stderr": ""
+      },
+      {
+        "course": "04:CLOUD-07",
+        "extractedFrom": "full-stack/virtual-systems-services/07-cloud-practice/05-durable-event-iac-lab.md",
+        "codeSha256": "e9bd662933bf41e7975e8c68a1b963c8f38af954131ef3385a1d72ce503c08eb",
+        "lessonSha256": "1dcb8de0a2da62e9e73de3520f48eec5c1c00ba47e7a0edfa945318fad6d31b8",
+        "command": "python.exe event_lab.py event-run",
+        "exitCode": 0,
+        "stdout": "PASS: separate-process retry, rollback, durable commit, conflict, FK and fresh backup content\nLab data retained at: C:\\Users\\sotgo\\AppData\\Local\\Temp\\cloud-seven-current-fsyqqju1\\event-run",
+        "stderr": ""
+      },
+      {
+        "course": "04:CLOUD-08",
+        "extractedFrom": "full-stack/virtual-systems-services/08-security-performance-review/05-security-load-recovery-dossier.md",
+        "codeSha256": "6ec92ebf4823ad678467cc3e6337865733989abc823a01eb953e673b9ef85158",
+        "lessonSha256": "ec56a1b58c0c61deeb68f21a2d14a748d69d329d6dcf9f87acf346847b3af59a",
+        "command": "node dossier.mjs dossier-run",
+        "exitCode": 0,
+        "stdout": "PASS: scoped security/load/fresh restore fixture",
+        "stderr": "",
+        "metrics": {
+          "baseline": {
+            "concurrency": 2,
+            "count": 40,
+            "errors": 0,
+            "elapsedSeconds": 0.4942178,
+            "completedRps": 80.9359760008644,
+            "successRps": 80.9359760008644,
+            "successP50ms": 28.918699999999944,
+            "successP95ms": 33.75010000000003,
+            "successP99ms": 38.877899999999954,
+            "attempts": [
+              {
+                "attemptId": 0,
+                "status": 200,
+                "ms": 30.04729999999998
+              },
+              {
+                "attemptId": 2,
+                "status": 200,
+                "ms": 29.9598
+              },
+              {
+                "attemptId": 4,
+                "status": 200,
+                "ms": 32.547499999999985
+              },
+              {
+                "attemptId": 6,
+                "status": 200,
+                "ms": 30.25309999999996
+              },
+              {
+                "attemptId": 8,
+                "status": 200,
+                "ms": 29.963099999999997
+              },
+              {
+                "attemptId": 10,
+                "status": 200,
+                "ms": 31.80120000000005
+              },
+              {
+                "attemptId": 12,
+                "status": 200,
+                "ms": 17.5616
+              },
+              {
+                "attemptId": 14,
+                "status": 200,
+                "ms": 29.662599999999998
+              },
+              {
+                "attemptId": 16,
+                "status": 200,
+                "ms": 19.511799999999994
+              },
+              {
+                "attemptId": 18,
+                "status": 200,
+                "ms": 38.877899999999954
+              },
+              {
+                "attemptId": 20,
+                "status": 200,
+                "ms": 20.091099999999983
+              },
+              {
+                "attemptId": 22,
+                "status": 200,
+                "ms": 29.392200000000003
+              },
+              {
+                "attemptId": 24,
+                "status": 200,
+                "ms": 18.05019999999996
+              },
+              {
+                "attemptId": 26,
+                "status": 200,
+                "ms": 29.317800000000034
+              },
+              {
+                "attemptId": 28,
+                "status": 200,
+                "ms": 15.018699999999967
+              },
+              {
+                "attemptId": 30,
+                "status": 200,
+                "ms": 29.95990000000006
+              },
+              {
+                "attemptId": 32,
+                "status": 200,
+                "ms": 15.856500000000096
+              },
+              {
+                "attemptId": 34,
+                "status": 200,
+                "ms": 14.973100000000045
+              },
+              {
+                "attemptId": 36,
+                "status": 200,
+                "ms": 15.666900000000055
+              },
+              {
+                "attemptId": 38,
+                "status": 200,
+                "ms": 15.098700000000008
+              },
+              {
+                "attemptId": 1,
+                "status": 200,
+                "ms": 30.717099999999988
+              },
+              {
+                "attemptId": 3,
+                "status": 200,
+                "ms": 29.339099999999974
+              },
+              {
+                "attemptId": 5,
+                "status": 200,
+                "ms": 33.75010000000003
+              },
+              {
+                "attemptId": 7,
+                "status": 200,
+                "ms": 29.239000000000033
+              },
+              {
+                "attemptId": 9,
+                "status": 200,
+                "ms": 31.137
+              },
+              {
+                "attemptId": 11,
+                "status": 200,
+                "ms": 30.517899999999997
+              },
+              {
+                "attemptId": 13,
+                "status": 200,
+                "ms": 19.93180000000001
+              },
+              {
+                "attemptId": 15,
+                "status": 200,
+                "ms": 27.207899999999995
+              },
+              {
+                "attemptId": 17,
+                "status": 200,
+                "ms": 20.386400000000037
+              },
+              {
+                "attemptId": 19,
+                "status": 200,
+                "ms": 38.263900000000035
+              },
+              {
+                "attemptId": 21,
+                "status": 200,
+                "ms": 19.79570000000001
+              },
+              {
+                "attemptId": 23,
+                "status": 200,
+                "ms": 29.605099999999993
+              },
+              {
+                "attemptId": 25,
+                "status": 200,
+                "ms": 18.006999999999948
+              },
+              {
+                "attemptId": 27,
+                "status": 200,
+                "ms": 28.918699999999944
+              },
+              {
+                "attemptId": 29,
+                "status": 200,
+                "ms": 15.724000000000046
+              },
+              {
+                "attemptId": 31,
+                "status": 200,
+                "ms": 29.180099999999925
+              },
+              {
+                "attemptId": 33,
+                "status": 200,
+                "ms": 16.29740000000004
+              },
+              {
+                "attemptId": 35,
+                "status": 200,
+                "ms": 14.876499999999965
+              },
+              {
+                "attemptId": 37,
+                "status": 200,
+                "ms": 15.376500000000078
+              },
+              {
+                "attemptId": 39,
+                "status": 200,
+                "ms": 14.888999999999896
+              }
+            ]
+          },
+          "stressed": {
+            "concurrency": 10,
+            "count": 40,
+            "errors": 28,
+            "elapsedSeconds": 0.06313839999999993,
+            "completedRps": 633.5288825817577,
+            "successRps": 190.0586647745273,
+            "successP50ms": 19.74350000000004,
+            "successP95ms": 27.224500000000035,
+            "successP99ms": 27.224500000000035,
+            "attempts": [
+              {
+                "attemptId": 0,
+                "status": 200,
+                "ms": 17.673599999999965
+              },
+              {
+                "attemptId": 10,
+                "status": 503,
+                "ms": 6.655299999999897
+              },
+              {
+                "attemptId": 20,
+                "status": 503,
+                "ms": 3.9992999999999483
+              },
+              {
+                "attemptId": 30,
+                "status": 503,
+                "ms": 2.4631999999999152
+              },
+              {
+                "attemptId": 1,
+                "status": 200,
+                "ms": 22.02890000000002
+              },
+              {
+                "attemptId": 11,
+                "status": 503,
+                "ms": 4.321199999999976
+              },
+              {
+                "attemptId": 21,
+                "status": 503,
+                "ms": 2.825700000000097
+              },
+              {
+                "attemptId": 31,
+                "status": 503,
+                "ms": 2.07120000000009
+              },
+              {
+                "attemptId": 2,
+                "status": 200,
+                "ms": 22.39289999999994
+              },
+              {
+                "attemptId": 12,
+                "status": 503,
+                "ms": 4.24759999999992
+              },
+              {
+                "attemptId": 22,
+                "status": 503,
+                "ms": 2.77049999999997
+              },
+              {
+                "attemptId": 32,
+                "status": 503,
+                "ms": 2.599499999999921
+              },
+              {
+                "attemptId": 3,
+                "status": 200,
+                "ms": 22.495599999999968
+              },
+              {
+                "attemptId": 13,
+                "status": 503,
+                "ms": 4.248699999999985
+              },
+              {
+                "attemptId": 23,
+                "status": 503,
+                "ms": 2.677799999999934
+              },
+              {
+                "attemptId": 33,
+                "status": 503,
+                "ms": 2.4419000000000324
+              },
+              {
+                "attemptId": 4,
+                "status": 503,
+                "ms": 7.513700000000085
+              },
+              {
+                "attemptId": 14,
+                "status": 503,
+                "ms": 4.120400000000018
+              },
+              {
+                "attemptId": 24,
+                "status": 200,
+                "ms": 15.321500000000015
+              },
+              {
+                "attemptId": 34,
+                "status": 503,
+                "ms": 2.5336999999999534
+              },
+              {
+                "attemptId": 5,
+                "status": 503,
+                "ms": 7.723100000000045
+              },
+              {
+                "attemptId": 15,
+                "status": 503,
+                "ms": 4.099199999999996
+              },
+              {
+                "attemptId": 25,
+                "status": 503,
+                "ms": 8.074999999999932
+              },
+              {
+                "attemptId": 35,
+                "status": 503,
+                "ms": 5.040699999999902
+              },
+              {
+                "attemptId": 6,
+                "status": 503,
+                "ms": 7.834500000000048
+              },
+              {
+                "attemptId": 16,
+                "status": 503,
+                "ms": 6.399199999999951
+              },
+              {
+                "attemptId": 26,
+                "status": 200,
+                "ms": 19.74350000000004
+              },
+              {
+                "attemptId": 36,
+                "status": 200,
+                "ms": 27.224500000000035
+              },
+              {
+                "attemptId": 7,
+                "status": 503,
+                "ms": 8
+              },
+              {
+                "attemptId": 17,
+                "status": 503,
+                "ms": 6.353200000000015
+              },
+              {
+                "attemptId": 27,
+                "status": 200,
+                "ms": 19.611200000000053
+              },
+              {
+                "attemptId": 37,
+                "status": 200,
+                "ms": 27.01030000000003
+              },
+              {
+                "attemptId": 8,
+                "status": 503,
+                "ms": 8.331600000000094
+              },
+              {
+                "attemptId": 18,
+                "status": 503,
+                "ms": 6.38779999999997
+              },
+              {
+                "attemptId": 28,
+                "status": 200,
+                "ms": 19.500800000000027
+              },
+              {
+                "attemptId": 38,
+                "status": 200,
+                "ms": 26.762699999999995
+              },
+              {
+                "attemptId": 9,
+                "status": 503,
+                "ms": 8.707400000000007
+              },
+              {
+                "attemptId": 19,
+                "status": 503,
+                "ms": 6.297900000000027
+              },
+              {
+                "attemptId": 29,
+                "status": 503,
+                "ms": 6.69500000000005
+              },
+              {
+                "attemptId": 39,
+                "status": 200,
+                "ms": 13.754799999999932
+              }
+            ]
+          },
+          "earlyTransport": {
+            "concurrency": 1,
+            "count": 1,
+            "errors": 1,
+            "elapsedSeconds": 0.005429199999999923,
+            "completedRps": 184.1891991453647,
+            "successRps": 0,
+            "successP50ms": null,
+            "successP95ms": null,
+            "successP99ms": null,
+            "attempts": [
+              {
+                "attemptId": 0,
+                "status": 0,
+                "ms": 5.4138000000000375,
+                "errorKind": "TypeError"
+              }
+            ]
+          },
+          "peakActive": 4,
+          "rejected": 28,
+          "recoveryMs": 48.93150000000003,
+          "lostConfirmedIds": [
+            3
+          ],
+          "result": "PASS: scoped security/load/fresh restore fixture"
+        }
+      }
+    ],
+    "staticChecks": [
+      {
+        "kind": "kubectl offline kustomize",
+        "exitCode": 0,
+        "resourceKinds": [
+          "ServiceAccount",
+          "ConfigMap",
+          "Service",
+          "Deployment"
+        ],
+        "stderr": "",
+        "limits": "Resource accumulation only; not API schema/admission/scheduling/image/cluster validation."
+      },
+      {
+        "kind": "Embedded ConfigMap Node syntax",
+        "exitCode": 0,
+        "codeSha256": "b409ee4338d6b88b32944796152bd08aa9f91a117a4cd68631a1931435760685",
+        "stderr": ""
+      },
+      {
+        "kind": "Embedded ConfigMap handler mocked branches",
+        "exitCode": 0,
+        "stdout": "PASS: embedded ready/live/root handler mocked branches",
+        "limits": "Filesystem/HTTP mocked; no Kubernetes probe/image runtime."
+      },
+      {
+        "kind": "PowerShell AST only; no commands executed",
+        "blocks": 11,
+        "errorCount": 0,
+        "details": [
+          {
+            "course": "04:CLOUD-01",
+            "block": 1,
+            "codeSha256": "d063632d87dbf117ef55ebd058a3876e86fb73e1876b3da61c4d6086006f266a",
+            "errors": []
+          },
+          {
+            "course": "04:CLOUD-04",
+            "block": 1,
+            "codeSha256": "ad3af2a50369d28922a5f5604319c94b804d1bb68968fc99d995baabb5f0c318",
+            "errors": []
+          },
+          {
+            "course": "04:CLOUD-04",
+            "block": 2,
+            "codeSha256": "7221fbfe2c9fa57800ed327e6b65ad2c9861007f1599b8ac382c73a709620d99",
+            "errors": []
+          },
+          {
+            "course": "04:CLOUD-04",
+            "block": 3,
+            "codeSha256": "38340e2ac6152c9f2cc88ee86c4dd9b3b9f1e3f695ee0ef51ab8e6c1fe6b6e86",
+            "errors": []
+          },
+          {
+            "course": "04:CLOUD-04",
+            "block": 4,
+            "codeSha256": "224d8a27317833cd9af2a7c15f74caea8db3af1b0684865998cd037d1cb77ec6",
+            "errors": []
+          },
+          {
+            "course": "04:CLOUD-04",
+            "block": 5,
+            "codeSha256": "ccdf309ae4d6a70d4c208403361434e6432cf515a4bdd357918f82f12d139b7c",
+            "errors": []
+          },
+          {
+            "course": "04:CLOUD-04",
+            "block": 6,
+            "codeSha256": "665943e97ec8367e2d5ba83bcfc3662aad72a5c1d20704911a155251ee196081",
+            "errors": []
+          },
+          {
+            "course": "04:CLOUD-04",
+            "block": 7,
+            "codeSha256": "f5d55f6effe17fff0747e9a8d2a9ddd82143659c6fe4f77a91dc52ada604241e",
+            "errors": []
+          },
+          {
+            "course": "04:CLOUD-04",
+            "block": 8,
+            "codeSha256": "a8a7141cbf345e4e42de162005961e87aac484d2cdfcdf8ea56f04aa7afa1391",
+            "errors": []
+          },
+          {
+            "course": "04:CLOUD-04",
+            "block": 9,
+            "codeSha256": "0670938115f5454acf686169928797e19a71872ae26c4c631b4b8a089f5c6766",
+            "errors": []
+          },
+          {
+            "course": "04:CLOUD-07",
+            "block": 1,
+            "codeSha256": "9543d2c06f23b5c10e803575f5698f8ad47441cd4dd72ce8c545dfc05206a350",
+            "errors": []
+          }
+        ]
+      },
+      {
+        "kind": "JSON fences",
+        "count": 1,
+        "result": "PASS"
+      },
+      {
+        "kind": "Shared curriculum validator",
+        "command": "node full-stack/scripts/validate-curriculum.mjs",
+        "exitCode": 0,
+        "stdout": "Curriculum validation passed: 190 Markdown files checked.",
+        "stderr": "",
+        "limits": "Structural/headings/link/reference checks only."
+      }
+    ],
+    "temporaryOnly": true,
+    "cleanup": "TemporaryDirectory removed all extracted scripts, synthetic DB/files and reports after completed processes; each local HTTP server closed in finally.",
+    "currentHashCrossCheck": "PASS: independent final27 file hashes and author current7 lesson/20 original hashes match current disk; all20 original before hashes match initial backup."
+  },
+  "completionBoundary": {
+    "material": "7 full new lessons and 20 original/module README corrections authored; current local/static checks passed; independent full-read/diff/source/exact-snippet review accepted with explicit runtime limits.",
+    "learnerProgress": "No learner completion/mastery records were changed by this authoring work.",
+    "notRun": [
+      "VM lifecycle and real snapshot/clone/RAM state",
+      "KVM, CPU counters, device passthrough or live migration",
+      "Kubernetes cluster, rollout/probe/RBAC/PVC runtime",
+      "Terraform CLI or cloud resource lifecycle",
+      "Public cloud, actual image scan, provider pricing or production recovery"
+    ],
+    "resources": "No installs, VM, cluster or paid/public cloud started. Exact local fixtures ran under a temporary directory; local HTTP servers closed; temporary generated files removed."
+  },
+  "independentReview": {
+    "status": "passed_with_explicit_runtime_limits",
+    "reviewer": "cloud_final_review",
+    "knownFindingsRepaired": [
+      "Pending nodeSelector explicit removal",
+      "Reservation idempotency key versus payload conflict",
+      "Measured failure latency rather than fixed fabricated value",
+      "Python handler key/amount type guards",
+      "Scoped kubectl exec helper",
+      "Full/PV/hardware body/summary agreement",
+      "OS resolver lookup versus actual DNS query",
+      "DAS direct attachment versus host sharing"
+    ],
+    "boundary": "All7 new lessons fully read, all20 original diffs and surrounding context reviewed,23 primary source pages/sections reopened,7 exact local snippets replayed. Unchanged legacy text was not fully re-audited; no VM/K8s/Terraform/cloud live competency claim.",
+    "reportPath": "learning/course-quality-review/implementation/cloud-review.md",
+    "evidencePath": "learning/course-quality-review/implementation/cloud-review.json",
+    "evidenceSha256": "9246442460dcf421a1a1fd94d97717f0641edf13215da8105dea3013b25a6ff6",
+    "reviewCompletedAtUtc": "2026-11-12T05:31:03.671579+00:00",
+    "openFindings": [],
+    "scopeCounts": {
+      "newLessonsFullRead": 7,
+      "originalDiffsReviewed": 20,
+      "officialSourcePagesOpened": 23,
+      "exactSnippetReplayJobs": 7
+    },
+    "assessment": "No unresolved high/critical or material correctness finding in the bounded reviewed changes. Authored material accepted; live competencies remain pending where not executed."
+  },
+  "fileCounts": {
+    "newFullLessons": 7,
+    "changedOriginalLessonsAndModuleReadmes": 20
+  }
+}

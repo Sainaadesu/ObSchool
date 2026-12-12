@@ -1,0 +1,46 @@
+{
+  "date": "2026-11-12",
+  "app": "Obsidian1.15.0",
+  "vault": "full-stack",
+  "status": "passed_scoped_native_catalog_and_source_navigation",
+  "observed": [
+    {
+      "action": "Fresh separate homepage tab → Хичээлүүд → search C06-04",
+      "result": "One matching new row; courseC06, material ready, learner untracked."
+    },
+    {
+      "action": "Open exact native source learning/lessons/C06/C06-04",
+      "result": "Correct title, Mongolian prose, session link, table/code blocks; both relative PNG exports rendered and readable."
+    },
+    {
+      "action": "Open Library/Хичээлийн каталог native Bases",
+      "result": "341 results; new data parsed into native index."
+    },
+    {
+      "action": "Bases search dossier → CLOUD-08 new row → native formula lesson link",
+      "result": "Correct full-stack/virtual-systems-services/08-security-performance-review/05-security-load-recovery-dossier source and full lesson displayed."
+    },
+    {
+      "action": "Close only newly created QA tab",
+      "result": "Returned to original homepage/graph tabs; no learner forms submitted."
+    }
+  ],
+  "protectedFilesUnchanged": {
+    "PROGRESS.md": true,
+    "Library/Personal/READING.md": true
+  },
+  "learnerWritesPerformed": false,
+  "personalReadingNavigationPerformed": false,
+  "scopeLimits": [
+    "Existing custom reader/sidebar/Tasks code unchanged; current140local UI/core tests passed. This native check did not re-run every reader fixture/Tasks/Plugins mode.",
+    "Did not open production reader action because its active reading selection is personal state. Native Markdown/Bases source navigation was read-only.",
+    "Not proof of learner mastery or unexecuted VM/Linux/Docker/Terraform/hostedCI labs."
+  ],
+  "permissionIncident": {
+    "path": "learning/course-quality-review/implementation/cloud-peer-62hs0gsq",
+    "cause": "Earlier test temp folder had protected owner-only DACL, preventing actual Sotgo user Obsidian scandir.",
+    "repair": "Exact target/no-reparse guard; saved9original SDDL entries then reset only9ACLs to parent inheritance; user confirmed vault opens.",
+    "backup": ".obsidian/library-audit/content-first-2026-11-11/cloud-peer-acl-before.json",
+    "dataEdited": false
+  }
+}

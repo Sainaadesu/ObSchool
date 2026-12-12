@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-14",
+  "scope": "author static file/id/link checks; separate editorial review by another author is integrated by root",
+  "course": "WORK",
+  "markdownFiles": 14,
+  "lessons": 8,
+  "localMarkdownLinks": 83,
+  "errors": [],
+  "sha256": {
+    "BUILD_STATUS.md": "6e0252be0ffe60274086c638bc867775e51757dc09fc641b42107f22808e1f0f",
+    "CHECKPOINT.md": "53f24d01c301bcbacdcb133f9b8d8e64f16c40c4253ea017fb6a308fbcb01a6a",
+    "lessons\\WORK-01.md": "324cee86b4cbef21a8f8a90a3d7643f59a6f2635ca4a32ee10f8810fcb9baaf1",
+    "lessons\\WORK-02.md": "a86db6d6be56f8c3fb0e17ff84e5e3cb5d7d61ab7d5a2b56e2c2dfef0a5d23da",
+    "lessons\\WORK-03.md": "c3aa2095bbcbbb8cdff6e6e2144c11b2677285e8b60dc7d5890fe3c52e109c5f",
+    "lessons\\WORK-04.md": "d97d97236418aef869e22eff63fa2b1af1802eae6396ae493957f7e1c3826b1d",
+    "lessons\\WORK-05.md": "dd7d9603a8d172d2aca83b78112d274fb114fa97e4f8c2d1006e01e79880b6a3",
+    "lessons\\WORK-06.md": "56d990262b7da54656d664607c504a264ec28be97cac33515e3bdaf073db618e",
+    "lessons\\WORK-07.md": "6337e270741ca81661d74110605bf6b45227a4e17521eddc9bdadb0305735e88",
+    "lessons\\WORK-08.md": "b003b3811affffc5db0263eed56d96ffc0680a418b12e87534793846bff1010f",
+    "PLAN.md": "83a4a0d4ea8c6a55cf12a211e19a274bba1b415189b8ccd3ab31f4eed7b53412",
+    "README.md": "34ae29fe322770508bd420ba081ac84ac6ab33d5fc5d55afc911cbcfc9fa82e7",
+    "SESSIONS.md": "40892d2a7f54a37ae7446a66424623a71e8fef3c0a64597dced5c5a85c753cbb",
+    "SOURCES.md": "e17a3cd7c7587da2eea2bca3ac1fcb6254a2ef8713439191b15481b6cb7ac3d4"
+  },
+  "notVerified": [
+    "learner mastery",
+    "native Obsidian",
+    "live case runtime",
+    "delayed retention"
+  ]
+}

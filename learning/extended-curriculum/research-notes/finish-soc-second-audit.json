@@ -1,0 +1,152 @@
+{
+  "checkedDate": "2026-11-13",
+  "reviewType": "author_second_audit",
+  "independentReview": false,
+  "lessonCount": 7,
+  "fullRead": true,
+  "lessonsModified": false,
+  "globalFilesModified": false,
+  "filesRead": [
+    {
+      "id": "SOC-01",
+      "path": "courses/SOC/lessons/SOC-01.md",
+      "sha256": "45d021bbced62ab78361d43c55cd112630cb59402dfdae18d3cbb546e9e67fbf",
+      "headingsRead": 8
+    },
+    {
+      "id": "SOC-02",
+      "path": "courses/SOC/lessons/SOC-02.md",
+      "sha256": "c6cc16cbc3cd871e6cea0f4b35a7f0650a192064716cf5c307c249bf4b60e77c",
+      "headingsRead": 8
+    },
+    {
+      "id": "SOC-03",
+      "path": "courses/SOC/lessons/SOC-03.md",
+      "sha256": "eb80985c1ac62dee38d147fd2a820bd2c1c60cbd32c5ac123017e075364257ee",
+      "headingsRead": 8
+    },
+    {
+      "id": "SOC-05",
+      "path": "courses/SOC/lessons/SOC-05.md",
+      "sha256": "2ea7d219bdbf1d3261488429af0150ceccfdb420e44f2c95d8b3c60f3afbd212",
+      "headingsRead": 8
+    },
+    {
+      "id": "SOC-06",
+      "path": "courses/SOC/lessons/SOC-06.md",
+      "sha256": "bde965005b3ff2340e668e2f221dd424800d4e596aa64791ccced295970fb9a1",
+      "headingsRead": 8
+    },
+    {
+      "id": "SOC-07",
+      "path": "courses/SOC/lessons/SOC-07.md",
+      "sha256": "869d5cecec672cbe20758b72321b960c979a4b1604e50762c002028e0f928af2",
+      "headingsRead": 8
+    },
+    {
+      "id": "SOC-08",
+      "path": "courses/SOC/lessons/SOC-08.md",
+      "sha256": "d47a304c2431f17cf71f17162a043b2703d7fcb31bb8e5afd2a4ee718c97504d",
+      "headingsRead": 8
+    }
+  ],
+  "findings": [
+    {
+      "id": "SOC-A02",
+      "severity": "MEDIUM",
+      "lesson": "SOC-02",
+      "path": "courses/SOC/lessons/SOC-02.md",
+      "section": "Багшийн ажилласан жишээ",
+      "line": 32,
+      "relatedLine": 30,
+      "issue": "Previous-month60/18data silently becomes this-month interview population.",
+      "recommendation": "Keep previous-month cohort in narrowed question.",
+      "status": "open_at_read"
+    },
+    {
+      "id": "SOC-A03",
+      "severity": "MEDIUM",
+      "lesson": "SOC-03",
+      "path": "courses/SOC/lessons/SOC-03.md",
+      "section": "Кейсээс ойлголт байгуулах",
+      "line": 20,
+      "issue": "Praise is listed under the condition that norms are violated.",
+      "recommendation": "Distinguish conformity/reward from violation/warning before naming both sanctions.",
+      "status": "open_at_read"
+    },
+    {
+      "id": "SOC-A06",
+      "severity": "LOW",
+      "lesson": "SOC-06",
+      "path": "courses/SOC/lessons/SOC-06.md",
+      "section": "Багшийн ажилласан жишээ",
+      "line": 40,
+      "issue": "Work completed on time introduced as a fact without initial case giving it.",
+      "recommendation": "Mark it hypothetical or explicitly add case observation.",
+      "status": "open_at_read"
+    },
+    {
+      "id": "SOC-A08H",
+      "severity": "LOW",
+      "lesson": "SOC-08",
+      "path": "courses/SOC/lessons/SOC-08.md",
+      "section": "Багшийн ажилласан жишээ",
+      "line": 34,
+      "issue": "First notification-mechanism explanation asserted while only second explanation marked hypothetical.",
+      "recommendation": "Mark first mechanism as a hypothesis to be tested by timestamps too.",
+      "status": "open_at_read"
+    },
+    {
+      "id": "SOC-A03T",
+      "severity": "LOW",
+      "lesson": "SOC-03",
+      "path": "courses/SOC/lessons/SOC-03.md",
+      "section": "Бие даасан өөрчилсөн ажил",
+      "line": 58,
+      "issue": "Group goals and formal rules not given; task should explicitly require unknowns and alternative hypotheses.",
+      "recommendation": "Require two possible explanations and missing information instead of invented rules.",
+      "status": "open_at_read"
+    },
+    {
+      "id": "SOC-A08S",
+      "severity": "LOW",
+      "lesson": "SOC-08",
+      "path": "courses/SOC/lessons/SOC-08.md",
+      "section": "Багшийн ажилласан жишээ",
+      "line": 34,
+      "issue": "Joined labels Тайлбар1 and Тайлбар2.",
+      "recommendation": "Insert spaces before1/2.",
+      "status": "open_at_read"
+    }
+  ],
+  "severityCounts": {
+    "CRITICAL": 0,
+    "HIGH": 0,
+    "MEDIUM": 2,
+    "LOW": 4
+  },
+  "sourceReopens": [
+    {
+      "url": "https://openstax.org/books/introduction-sociology-3e/pages/3-2-elements-of-culture",
+      "section": "Values and Beliefs; positive/negative sanctions",
+      "date": "2026-11-13"
+    },
+    {
+      "url": "https://oyc.yale.edu/sociology/socy-151/lecture-18",
+      "section": "Chapter1 power/domination/legitimacy",
+      "date": "2026-11-13"
+    }
+  ],
+  "calculationChecks": {
+    "5/20": 0.25,
+    "18/60": 0.3,
+    "12/20": 0.6,
+    "6/20": 0.3,
+    "30/40": 0.75,
+    "30/60": 0.5,
+    "60-40": 20,
+    "(60-40)/40": 0.5,
+    "(0.6-0.3)*100": 30
+  },
+  "limits": "Self-audit, not independent review. Static reading and arithmetic; no learner mastery, empirical research, live UI, catalog or progress mutation."
+}

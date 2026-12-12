@@ -1,0 +1,207 @@
+{
+  "schemaVersion": 1,
+  "course": "PHSCI",
+  "preparedDate": "2026-11-12",
+  "entries": [
+    {
+      "id": "PHSCI-01",
+      "title": "Шинжлэх ухааны асуулт ба тайлбар",
+      "path": "lessons/PHSCI-01.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "SEP · Scientific Method",
+          "url": "https://plato.stanford.edu/entries/scientific-method/",
+          "section": "3 Logic of Method and Critical Responses; 5–6 Method in Practice and Discourse"
+        },
+        {
+          "name": "SEP · Models in Science",
+          "url": "https://plato.stanford.edu/entries/models-science/",
+          "section": "1 Semantics: Models and Representation; 2 Ontology; 3 Epistemology: Learning with Models"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Тайлбар–таамаг–нотолгооны зураг.",
+      "independentTask": "Зохиомол үйлчилгээний удаашралыг тайлбарлах хоёр өөр механизм ба ялгаатай таамаг гарга. Аль ажиглалт хоёулантай нийцэж, аль нь ялгахыг хэл.",
+      "editorialReviewDate": "2026-11-13",
+      "editorialReviewScope": "Full lesson body and task alignment reviewed; see course-level scoped report."
+    },
+    {
+      "id": "PHSCI-02",
+      "title": "Индукц ба баталгаажуулалт",
+      "path": "lessons/PHSCI-02.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "SEP · Scientific Method",
+          "url": "https://plato.stanford.edu/entries/scientific-method/",
+          "section": "3 Logic of Method and Critical Responses; 5–6 Method in Practice and Discourse"
+        },
+        {
+          "name": "SEP · Skepticism",
+          "url": "https://plato.stanford.edu/entries/skepticism/",
+          "section": "1 Knowledge, Justification and Skepticism; 4 Closure argument; 5 Contextualism"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Ажиглалтаас хэтрээгүй дүгнэлт ба өөр хувилбар.",
+      "independentTask": "Зохиомол сургалтын аргын 3 амжилтын кейсээс гаргасан хэт ерөнхий дүгнэлтийг зас. Нотолгооны хүрээ, эсрэг боломж, дараагийн хэрэгтэй ажиглалт, тодорхой бус хариуг бич.",
+      "editorialReviewDate": "2026-11-13",
+      "editorialReviewScope": "Full lesson body and task alignment reviewed; see course-level scoped report."
+    },
+    {
+      "id": "PHSCI-03",
+      "title": "Няцаалт ба туслах нөхцөл",
+      "path": "lessons/PHSCI-03.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "SEP · Scientific Method",
+          "url": "https://plato.stanford.edu/entries/scientific-method/",
+          "section": "3 Logic of Method and Critical Responses; 5–6 Method in Practice and Discourse"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Няцаалт гэж тооцох нөхцөл ба эргэлзээний тэмдэглэл.",
+      "independentTask": "Зохиомол таамаг биелээгүй нэг кейст онол ба туслах нөхцөлийн багц, шалгах дараалал, ямар үр дүнд онолоо засах дүрэм, үлдсэн тодорхой бус байдлыг бич.",
+      "editorialReviewDate": "2026-11-13",
+      "editorialReviewScope": "Full lesson body and task alignment reviewed; see course-level scoped report."
+    },
+    {
+      "id": "PHSCI-04",
+      "title": "Загвар, идеалчлал, тайлбар",
+      "path": "lessons/PHSCI-04.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "SEP · Models in Science",
+          "url": "https://plato.stanford.edu/entries/models-science/",
+          "section": "1 Semantics: Models and Representation; 2 Ontology; 3 Epistemology: Learning with Models"
+        },
+        {
+          "name": "MIT15.871 · Mapping Stock and Flow Structure",
+          "url": "https://ocw.mit.edu/courses/15-871-introduction-to-system-dynamics-fall-2013/b950bd7b4f565b7b19145fb16bd55c8e_MIT15_871F13_ass3.pdf",
+          "section": "Assignment3, A Identifying Stock and Flow Variables; B Mapping Networks; C Dynamics of Accumulation; D Goal-Seeking Processes (PDF text opened)"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Загварын орхисон зүйлс ба хэрэглэх хил.",
+      "independentTask": "Өөр үйлчилгээ эсвэл сурах урсгалын хялбаршуулсан загвар байгуул. Зорилго, идеалчлал, хэрэгтэй дүгнэлт, эвдэх нэг нөхцөл, шинэ хэмжүүрээ бич.",
+      "editorialReviewDate": "2026-11-13",
+      "editorialReviewScope": "Full lesson body and task alignment reviewed; see course-level scoped report."
+    },
+    {
+      "id": "PHSCI-05",
+      "title": "Онолын өөрчлөлт ба парадигм",
+      "path": "lessons/PHSCI-05.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "SEP · Thomas Kuhn",
+          "url": "https://plato.stanford.edu/entries/thomas-kuhn/",
+          "section": "2 Development of Science; 3 Paradigm; 4 Incommensurability; 7 Criticism"
+        },
+        {
+          "name": "Galileo1610 · Sidereal Messenger, Carlos1880 English translation",
+          "url": "https://www.gutenberg.org/cache/epub/46036/pg46036-images.html",
+          "section": "Title/dedication; construction of telescope; January1610 Jupiter observations and concluding argument; translator notes distinguished",
+          "recheckedDate": "2026-11-13",
+          "recheckedSection": "Discovery of Jupiter’s satellites, printed pp.45–47, Fig.1–3 and Jan.7/8/10 reports; historical observation distinguished from teacher interpretation."
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Selected Galileo historical reports checked in Carlos1880 translation; no current telescope observation or empirical reproduction. Philosophical interpretation is authored.",
+      "outcome": "Онол өөрчлөгдөх хоёр зураг ба эсэргүүцэл.",
+      "independentTask": "Нэг нарийн түүхэн өөрчлөлтийг эхээр сонгож хуримтлал ба парадигмын өөрчлөлтийн хоёр тайлбар гарга. Тус бүрийн давуу, орхисон зүйл, нэг эсэргүүцэл, дүгнэлтийн хязгаарыг бич.",
+      "editorialReviewDate": "2026-11-13",
+      "editorialReviewScope": "Full lesson body and task alignment reviewed; see course-level scoped report."
+    },
+    {
+      "id": "PHSCI-06",
+      "title": "Scientific realism ба өөр байр суурь",
+      "path": "lessons/PHSCI-06.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "SEP · Scientific Realism",
+          "url": "https://plato.stanford.edu/entries/scientific-realism/",
+          "section": "1 What is Scientific Realism; 2.1 Miracle Argument; 3.1 Underdetermination; alternatives"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Нэг хүчтэй аргумент ба эсрэг тайлбар.",
+      "independentTask": "Нэг шинжлэх ухааны тайлбарын талаар эх сонгож realism-ийн хүчтэй аргумент, эмпирик нийцлийг хангалттай гэж үзсэн эсрэг тайлбар, ялгах баримт, өөрийн хязгаарласан байр суурь гарга.",
+      "editorialReviewDate": "2026-11-13",
+      "editorialReviewScope": "Full lesson body and task alignment reviewed; see course-level scoped report."
+    },
+    {
+      "id": "PHSCI-07",
+      "title": "Объектив байдал, үнэт зүйл, олон арга",
+      "path": "lessons/PHSCI-07.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "SEP · Scientific Objectivity",
+          "url": "https://plato.stanford.edu/entries/scientific-objectivity/",
+          "section": "3 Value-Free Ideal; 4.1 Measurement; 5 Communities and Practices"
+        },
+        {
+          "name": "SEP · Scientific Method",
+          "url": "https://plato.stanford.edu/entries/scientific-method/",
+          "section": "3 Logic of Method and Critical Responses; 5–6 Method in Practice and Discourse"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Баримт ба норматив шийдвэрийн ялгаатай аудит.",
+      "independentTask": "Өөр судалгааны асуултын санхүүжилт, хэмжүүр, шийдвэрийн босгыг шинжил. Баримт/үнэт зүйл/ашиг сонирхол/олон аргын үүрэг/үлдсэн хязгаартай аудит бич.",
+      "editorialReviewDate": "2026-11-13",
+      "editorialReviewScope": "Full lesson body and task alignment reviewed; see course-level scoped report."
+    },
+    {
+      "id": "PHSCI-08",
+      "title": "Нэгдсэн бүтээл ба хамгаалалт",
+      "path": "lessons/PHSCI-08.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "SEP · Scientific Method",
+          "url": "https://plato.stanford.edu/entries/scientific-method/",
+          "section": "3 Logic of Method and Critical Responses; 5–6 Method in Practice and Discourse"
+        },
+        {
+          "name": "SEP · Models in Science",
+          "url": "https://plato.stanford.edu/entries/models-science/",
+          "section": "1 Semantics: Models and Representation; 2 Ontology; 3 Epistemology: Learning with Models"
+        },
+        {
+          "name": "SEP · Scientific Realism",
+          "url": "https://plato.stanford.edu/entries/scientific-realism/",
+          "section": "1 What is Scientific Realism; 2.1 Miracle Argument; 3.1 Underdetermination; alternatives"
+        },
+        {
+          "name": "SEP · Scientific Objectivity",
+          "url": "https://plato.stanford.edu/entries/scientific-objectivity/",
+          "section": "3 Value-Free Ideal; 4.1 Measurement; 5 Communities and Practices"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "500–800 үгтэй тайлан, туслах таамаг ба өөрчилсөн кейс.",
+      "independentTask": "«Шинэ сургалтын арга ойлголтыг сайжруулна» гэсэн зохиомол мэдэгдэлд 2 бүлэг, өмнө/дараах хэмжүүр, нэг туслах таамгийг өөрөө ил өг. Өгөгдөл нь зохиомол гэдгийг тэмдэглэ. 500–800 үгтэй тайландаа уг мэдэгдлийг үнэлэх дараах хоёр хариуг харьцуул:\n\n- **Индукцийн дэмжлэгийн хариу:** амжилттай тохиолдлуудын хүрээ, түүвэр, өөр тайлбаруудаас ямар хязгаарласан дүгнэлт дэмжигдэх вэ?\n- **Няцаах шалгалтын хариу:** ямар үр дүн нь мэдэгдэл болон түүний туслах нөхцөлийн багцтай зөрөх вэ; зөрвөл юуг бие даан шалгаж, ямар нөхцөлд мэдэгдлээ засах вэ?\n\nЭдгээрийг хоёр аргын асуулт гэж харьцуулж байгаа; «model» ба «realism» гэсэн нэрийг дангаар нь хоёр онол гэж тоолохгүй. Загварын идеалчлал эсвэл realism/эмпирик нийцлийн маргаан тухайн кейст хэрэгтэй бол нэмж болно, яагаад тохирохыг тайлбарлана. Нотолгоо, хүчтэй эсэргүүцэл, шийдвэрийн үнэт зүйлийн хил, үлдсэн асуултыг оруул. Үнэлэгч хэмжүүр эсвэл түүврийн нөхцөлийг өөрчилбөл дүгнэлтээ дахин хамгаал.",
+      "editorialReviewDate": "2026-11-13",
+      "editorialReviewScope": "Full lesson body and task alignment reviewed; see course-level scoped report."
+    }
+  ],
+  "editorialReviewDate": "2026-11-13",
+  "editorialReview": {
+    "scope": "Full substantive bodies of all eight lessons read against PLAN; examples, task inputs, provenance, reasoning and limits. Not a fresh audit of every external source.",
+    "report": "../../research-notes/finish-philosophy-review.md",
+    "verification": "../../research-notes/finish-philosophy-review.json"
+  }
+}

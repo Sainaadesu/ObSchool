@@ -1,0 +1,48 @@
+{
+  "hash": "5cea62a7",
+  "configHash": "c0bdfbc0",
+  "lockfileHash": "36f9cdb3",
+  "browserHash": "80fafe02",
+  "optimized": {
+    "react-dom": {
+      "src": "../../../../../full-stack1/course/examples/M10/node_modules/react-dom/index.js",
+      "file": "react-dom.js",
+      "fileHash": "0967d40b",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../../../../full-stack1/course/examples/M10/node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "35ac4201",
+      "needsInterop": true
+    },
+    "react": {
+      "src": "../../../../../full-stack1/course/examples/M10/node_modules/react/index.js",
+      "file": "react.js",
+      "fileHash": "c1e03fa7",
+      "needsInterop": true
+    },
+    "react/jsx-dev-runtime": {
+      "src": "../../../../../full-stack1/course/examples/M10/node_modules/react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "df65dfd2",
+      "needsInterop": true
+    },
+    "react/jsx-runtime": {
+      "src": "../../../../../full-stack1/course/examples/M10/node_modules/react/jsx-runtime.js",
+      "file": "react_jsx-runtime.js",
+      "fileHash": "c82bce39",
+      "needsInterop": true
+    }
+  },
+  "chunks": {
+    "react-DgaaEqqB": {
+      "file": "react-DgaaEqqB.js",
+      "isDynamicEntry": false
+    },
+    "react-dom-C1xM7EQr": {
+      "file": "react-dom-C1xM7EQr.js",
+      "isDynamicEntry": false
+    }
+  }
+}

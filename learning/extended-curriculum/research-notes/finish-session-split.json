@@ -1,0 +1,49 @@
+{
+  "date": "2026-11-14",
+  "courses": [
+    {
+      "course": "SYS",
+      "units": 8,
+      "rows": 32,
+      "beforeSha256": "ea00cc7861b15c3c16c13180706636321d009fa467be7fb2c2ad92cc9ec9cbfb",
+      "afterSha256": "c3605845bb518530694cf837c19004ccfd8d20bcf0f0753379beb022d9e3370f"
+    },
+    {
+      "course": "DEC",
+      "units": 8,
+      "rows": 32,
+      "beforeSha256": "099f2b02ea241a9e0237217b0885e77032248daf9672e6edd433791379eca1b1",
+      "afterSha256": "0d41215fdf56f1ccf82f818af86334f5e752828859c06e997d0fc90d835ad6e5"
+    },
+    {
+      "course": "GAME",
+      "units": 8,
+      "rows": 32,
+      "beforeSha256": "bdc4141d87629ef286f4dda571347a11c81b62825e409e3a30991e75c7b8008b",
+      "afterSha256": "f9e4355050e0be826c07355215631310e969f25696075a111a37db9dff5cbba9"
+    },
+    {
+      "course": "CAUS",
+      "units": 10,
+      "rows": 40,
+      "beforeSha256": "2cf8e203bb5610d00daf70aa00038398d0995ac126227c5985edbf4734fbc1fb",
+      "afterSha256": "134abfb3e7621e804f6b1ef8b30917505602917db46a93c613521a8d86f2b60f"
+    },
+    {
+      "course": "PROB",
+      "units": 8,
+      "rows": 32,
+      "beforeSha256": "138a7aba71274126a2f45fae03621575f1bc63267cf0cb0455362fc11cc05367",
+      "afterSha256": "9127abfd5bc3f5393928b3bc2a9cfa4051383435c402d9984cd678b73d140c0a"
+    },
+    {
+      "course": "MENT",
+      "units": 8,
+      "rows": 32,
+      "beforeSha256": "b6a242df9a03314d8780e7ed9a5ceb392b6d2c2b82d2fd69ce0ae5523fc7f4bd",
+      "afterSha256": "3a76f9137ed874212d77bd9e934077ea8efefeb4ac08b8f80063e4f56475ca4c"
+    }
+  ],
+  "totalUnits": 50,
+  "learnerRecordsWritten": false
+}

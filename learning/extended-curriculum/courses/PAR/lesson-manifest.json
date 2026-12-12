@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "course": "PAR",
+  "preparedOn": "2026-11-12",
+  "lessonCount": 8,
+  "lessons": [
+    {
+      "id": "PAR-01",
+      "unitId": "PAR-01",
+      "title": "Serial baseline, work ба span",
+      "path": "learning/extended-curriculum/courses/PAR/lessons/PAR-01.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "OpenCilk concepts",
+          "url": "https://www.opencilk.org/doc/tutorials/opencilk-concepts/",
+          "section": "Strands and knots; Work and span; Speedup and parallelism",
+          "scope": "dependency DAG, work/span-ийн текст; OpenCilk суулгаагүй"
+        }
+      ],
+      "runtimeScope": "2026-11-13-нд бодит ProcessPoolExecutor-ийн 2 worker integration, serial equality, empty/uneven partition, worker TypeError ба shutdown-ийн дараах дахин run шалгав. Serial/1/2 worker, chunk 8/32 гэсэн 15 cold benchmark run бүгд oracle-тай таарсан. Энэ нь нэг Windows CPU-ийн synthetic workload; GPU/kernel, hardware counter, бодит shared-state race stress, бүх төхөөрөмжийн scalability шалгаагүй.",
+      "plannedArtifact": "Зөв serial програм, input/output contract, хэмжих boundary",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "PAR-02",
+      "unitId": "PAR-02",
+      "title": "Data/task parallelism",
+      "path": "learning/extended-curriculum/courses/PAR/lessons/PAR-02.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "OpenCilk concepts",
+          "url": "https://www.opencilk.org/doc/tutorials/opencilk-concepts/",
+          "section": "Strands and knots; Work and span; Speedup and parallelism",
+          "scope": "dependency DAG, work/span-ийн текст; OpenCilk суулгаагүй"
+        },
+        {
+          "title": "Python3.14 concurrent.futures",
+          "url": "https://docs.python.org/3.14/library/concurrent.futures.html",
+          "section": "Executor Objects; ProcessPoolExecutor; Future.result; shutdown",
+          "scope": "process-pool, map ба exception/resource contract; суусан Python3.14.3-ыг тусад нь шалгасан"
+        }
+      ],
+      "runtimeScope": "2026-11-13-нд бодит ProcessPoolExecutor-ийн 2 worker integration, serial equality, empty/uneven partition, worker TypeError ба shutdown-ийн дараах дахин run шалгав. Serial/1/2 worker, chunk 8/32 гэсэн 15 cold benchmark run бүгд oracle-тай таарсан. Энэ нь нэг Windows CPU-ийн synthetic workload; GPU/kernel, hardware counter, бодит shared-state race stress, бүх төхөөрөмжийн scalability шалгаагүй.",
+      "plannedArtifact": "Partition/merge загвар, хоосон ба тэгш бус хэсгийн тест",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "PAR-03",
+      "unitId": "PAR-03",
+      "title": "Processes, threads, task scheduling",
+      "path": "learning/extended-curriculum/courses/PAR/lessons/PAR-03.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "Python3.14 concurrent.futures",
+          "url": "https://docs.python.org/3.14/library/concurrent.futures.html",
+          "section": "Executor Objects; ProcessPoolExecutor; Future.result; shutdown",
+          "scope": "process-pool, map ба exception/resource contract; суусан Python3.14.3-ыг тусад нь шалгасан"
+        },
+        {
+          "title": "Python3.14 threading",
+          "url": "https://docs.python.org/3.14/library/threading.html",
+          "section": "GIL and performance considerations; Lock Objects",
+          "scope": "build-specific GIL ба lock-ийн үүрэг; race-free proof биш"
+        }
+      ],
+      "runtimeScope": "2026-11-13-нд бодит ProcessPoolExecutor-ийн 2 worker integration, serial equality, empty/uneven partition, worker TypeError ба shutdown-ийн дараах дахин run шалгав. Serial/1/2 worker, chunk 8/32 гэсэн 15 cold benchmark run бүгд oracle-тай таарсан. Энэ нь нэг Windows CPU-ийн synthetic workload; GPU/kernel, hardware counter, бодит shared-state race stress, бүх төхөөрөмжийн scalability шалгаагүй.",
+      "plannedArtifact": "Тогтсон worker-той CPU lab, error/shutdown/resource handling",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "PAR-04",
+      "unitId": "PAR-04",
+      "title": "Race, lock, immutable/result merge",
+      "path": "learning/extended-curriculum/courses/PAR/lessons/PAR-04.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "Python3.14 threading",
+          "url": "https://docs.python.org/3.14/library/threading.html",
+          "section": "GIL and performance considerations; Lock Objects",
+          "scope": "build-specific GIL ба lock-ийн үүрэг; race-free proof биш"
+        }
+      ],
+      "runtimeScope": "2026-11-13-нд бодит ProcessPoolExecutor-ийн 2 worker integration, serial equality, empty/uneven partition, worker TypeError ба shutdown-ийн дараах дахин run шалгав. Serial/1/2 worker, chunk 8/32 гэсэн 15 cold benchmark run бүгд oracle-тай таарсан. Энэ нь нэг Windows CPU-ийн synthetic workload; GPU/kernel, hardware counter, бодит shared-state race stress, бүх төхөөрөмжийн scalability шалгаагүй.",
+      "plannedArtifact": "Race-ийн эсрэг жишээ, lock эсвэл тусдаа үр дүн нийлүүлэх засвар",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "PAR-05",
+      "unitId": "PAR-05",
+      "title": "Locality, memory bandwidth, granularity",
+      "path": "learning/extended-curriculum/courses/PAR/lessons/PAR-05.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "Python3.14 concurrent.futures",
+          "url": "https://docs.python.org/3.14/library/concurrent.futures.html",
+          "section": "Executor Objects; ProcessPoolExecutor; Future.result; shutdown",
+          "scope": "process-pool, map ба exception/resource contract; суусан Python3.14.3-ыг тусад нь шалгасан"
+        },
+        {
+          "title": "NVIDIA CUDA Best Practices",
+          "url": "https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html",
+          "section": "Assessing Your Application; Amdahl’s Law; Data Transfer Between Host and Device; Memory Optimizations",
+          "scope": "13.5 баримтын хэмжилт, serial fraction ба transfer өртгийн хэсэг"
+        },
+        {
+          "title": "Python3.14 time",
+          "url": "https://docs.python.org/3.14/library/time.html",
+          "section": "time.perf_counter; time.perf_counter_ns",
+          "scope": "elapsed monotonic performance counter; бодит benchmark boundary тусдаа"
+        }
+      ],
+      "runtimeScope": "2026-11-13-нд бодит ProcessPoolExecutor-ийн 2 worker integration, serial equality, empty/uneven partition, worker TypeError ба shutdown-ийн дараах дахин run шалгав. Serial/1/2 worker, chunk 8/32 гэсэн 15 cold benchmark run бүгд oracle-тай таарсан. Энэ нь нэг Windows CPU-ийн synthetic workload; GPU/kernel, hardware counter, бодит shared-state race stress, бүх төхөөрөмжийн scalability шалгаагүй.",
+      "plannedArtifact": "Chunk-size sweep, throughput/latency/overhead тайлан",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "PAR-06",
+      "unitId": "PAR-06",
+      "title": "Scalability, Amdahl, measurement",
+      "path": "learning/extended-curriculum/courses/PAR/lessons/PAR-06.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "OpenCilk concepts",
+          "url": "https://www.opencilk.org/doc/tutorials/opencilk-concepts/",
+          "section": "Strands and knots; Work and span; Speedup and parallelism",
+          "scope": "dependency DAG, work/span-ийн текст; OpenCilk суулгаагүй"
+        },
+        {
+          "title": "NVIDIA CUDA Best Practices",
+          "url": "https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html",
+          "section": "Assessing Your Application; Amdahl’s Law; Data Transfer Between Host and Device; Memory Optimizations",
+          "scope": "13.5 баримтын хэмжилт, serial fraction ба transfer өртгийн хэсэг"
+        },
+        {
+          "title": "Python3.14 time",
+          "url": "https://docs.python.org/3.14/library/time.html",
+          "section": "time.perf_counter; time.perf_counter_ns",
+          "scope": "elapsed monotonic performance counter; бодит benchmark boundary тусдаа"
+        }
+      ],
+      "runtimeScope": "2026-11-13-нд бодит ProcessPoolExecutor-ийн 2 worker integration, serial equality, empty/uneven partition, worker TypeError ба shutdown-ийн дараах дахин run шалгав. Serial/1/2 worker, chunk 8/32 гэсэн 15 cold benchmark run бүгд oracle-тай таарсан. Энэ нь нэг Windows CPU-ийн synthetic workload; GPU/kernel, hardware counter, бодит shared-state race stress, бүх төхөөрөмжийн scalability шалгаагүй.",
+      "plannedArtifact": "1/2/боломжтой worker-ийн давтагдсан benchmark, зөв baseline ба хязгаар",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "PAR-07",
+      "unitId": "PAR-07",
+      "title": "GPU model, SIMT, transfer ба branching",
+      "path": "learning/extended-curriculum/courses/PAR/lessons/PAR-07.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "NVIDIA CUDA Programming Model",
+          "url": "https://docs.nvidia.com/cuda/cuda-programming-guide/01-introduction/programming-model.html",
+          "section": "1.2.1 Heterogeneous Systems; 1.2.2 SIMT",
+          "scope": "host/device, thread/block/grid ба SIMT тайлбар; GPU kernel ажиллуулаагүй"
+        },
+        {
+          "title": "NVIDIA CUDA Best Practices",
+          "url": "https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html",
+          "section": "Assessing Your Application; Amdahl’s Law; Data Transfer Between Host and Device; Memory Optimizations",
+          "scope": "13.5 баримтын хэмжилт, serial fraction ба transfer өртгийн хэсэг"
+        }
+      ],
+      "runtimeScope": "2026-11-13-нд бодит ProcessPoolExecutor-ийн 2 worker integration, serial equality, empty/uneven partition, worker TypeError ба shutdown-ийн дараах дахин run шалгав. Serial/1/2 worker, chunk 8/32 гэсэн 15 cold benchmark run бүгд oracle-тай таарсан. Энэ нь нэг Windows CPU-ийн synthetic workload; GPU/kernel, hardware counter, бодит shared-state race stress, бүх төхөөрөмжийн scalability шалгаагүй.",
+      "plannedArtifact": "GPU-д тохирох/тохирохгүй кейсийн үндэслэл; төхөөрөмж байвал optional run-ийг тусад нь тэмдэглэх",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "PAR-08",
+      "unitId": "PAR-08",
+      "title": "Тооцооны бүтээл ба хамгаалалт",
+      "path": "learning/extended-curriculum/courses/PAR/lessons/PAR-08.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "OpenCilk concepts",
+          "url": "https://www.opencilk.org/doc/tutorials/opencilk-concepts/",
+          "section": "Strands and knots; Work and span; Speedup and parallelism",
+          "scope": "dependency DAG, work/span-ийн текст; OpenCilk суулгаагүй"
+        },
+        {
+          "title": "Python3.14 concurrent.futures",
+          "url": "https://docs.python.org/3.14/library/concurrent.futures.html",
+          "section": "Executor Objects; ProcessPoolExecutor; Future.result; shutdown",
+          "scope": "process-pool, map ба exception/resource contract; суусан Python3.14.3-ыг тусад нь шалгасан"
+        },
+        {
+          "title": "NVIDIA CUDA Best Practices",
+          "url": "https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html",
+          "section": "Assessing Your Application; Amdahl’s Law; Data Transfer Between Host and Device; Memory Optimizations",
+          "scope": "13.5 баримтын хэмжилт, serial fraction ба transfer өртгийн хэсэг"
+        },
+        {
+          "title": "Python3.14 time",
+          "url": "https://docs.python.org/3.14/library/time.html",
+          "section": "time.perf_counter; time.perf_counter_ns",
+          "scope": "elapsed monotonic performance counter; бодит benchmark boundary тусдаа"
+        }
+      ],
+      "runtimeScope": "2026-11-13-нд бодит ProcessPoolExecutor-ийн 2 worker integration, serial equality, empty/uneven partition, worker TypeError ба shutdown-ийн дараах дахин run шалгав. Serial/1/2 worker, chunk 8/32 гэсэн 15 cold benchmark run бүгд oracle-тай таарсан. Энэ нь нэг Windows CPU-ийн synthetic workload; GPU/kernel, hardware counter, бодит shared-state race stress, бүх төхөөрөмжийн scalability шалгаагүй.",
+      "plannedArtifact": "Correctness+performance report, шинэ нөхцөлийн засвар, хожмын давтлага",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    }
+  ],
+  "learnerProgressChanged": false,
+  "reviewedOn": "2026-11-13",
+  "verificationReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+}

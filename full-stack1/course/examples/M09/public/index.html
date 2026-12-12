@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="mn">
+  <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>M09 · Cookie хүсэлтийн demo</title><link rel="stylesheet" href="/styles.css"></head>
+  <body><main><h1>Cookie хүсэлтийн жижиг demo</h1>
+    <p>Session/CSRF-ийн хүсэлтийг ажиглах хэрэгсэл. Зөвхөн зохиомол бүртгэл ашиглана; бүтэн P2 UI биш.</p>
+    <p id="message" role="status">Эхэлж байна…</p>
+    <div class="columns">
+      <form id="register-form"><h2>Бүртгэл турших</h2>
+        <label for="register-email">Бүртгэх email</label><input id="register-email" name="email" type="email" autocomplete="username" required maxlength="254">
+        <label for="register-password">Шинэ demo нууц үг</label><input id="register-password" name="password" type="password" autocomplete="new-password" required minlength="15" maxlength="128">
+        <button type="submit">Бүртгэх</button>
+      </form>
+      <form id="login-form"><h2>Нэвтрэх</h2>
+        <label for="login-email">Нэвтрэх email</label><input id="login-email" name="email" type="email" autocomplete="username" required maxlength="254">
+        <label for="login-password">Demo нууц үг</label><input id="login-password" name="password" type="password" autocomplete="current-password" required maxlength="128">
+        <button type="submit">Нэвтрэх</button>
+      </form>
+    </div>
+    <section><h2>Миний demo ажлууд</h2>
+      <button id="logout" type="button" disabled>Гарах</button>
+      <form id="task-form"><label for="task-title">Ажлын нэр</label><input id="task-title" name="title" required maxlength="80">
+        <button type="submit" disabled>Ажил үүсгэх</button></form>
+      <ul id="tasks"></ul>
+    </section>
+    <p>Нууц үг солих/revoke API-ийн дадлага terminal тестэд бий. Энэ хэрэгсэл email илгээх/reset хийхгүй.</p>
+  </main><script type="module" src="/client.js"></script></body>
+</html>

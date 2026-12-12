@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 1,
+  "course": "PROB",
+  "preparedDate": "2026-11-12",
+  "entries": [
+    {
+      "id": "PROB-01",
+      "title": "Асуудлаа тодорхойлох",
+      "path": "lessons/PROB-01.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "IHI · 5 Whys",
+          "url": "https://www.ihi.org/library/tools/5-whys-finding-root-cause",
+          "section": "5 Whys: Finding the Root Cause; multiple root causes and different perspectives"
+        },
+        {
+          "name": "MIT Missing Semester · Debugging and Profiling",
+          "url": "https://missing.csail.mit.edu/2020/debugging-profiling/",
+          "section": "Debugging; Logging; Debuggers; Profiling; Resource Monitoring"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Problem statement, success criteria, scope",
+      "independentTask": "Зохиомол захиалгын системийн нэг гомдлыг баримттай шалгаж болох асуудлын өгүүлбэр болго. Хоёр өөр боломжит шалтгааныг тодорхойлолтоос тусад нь бич.",
+      "independentReview": "full_text_pedagogical_review_completed",
+      "independentReviewDate": "2026-11-14",
+      "independentReviewEvidence": "../../research-notes/finish-thinking-review.md",
+      "independentReviewScope": "All24 SYS/PROB/MENT substantive bodies read; seven findings closed after repairs; conceptual arithmetic and stated source/runtime limits, not empirical study or mastery"
+    },
+    {
+      "id": "PROB-02",
+      "title": "Мэдэх ба таахыг ялгах",
+      "path": "lessons/PROB-02.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "MIT Missing Semester · Debugging and Profiling",
+          "url": "https://missing.csail.mit.edu/2020/debugging-profiling/",
+          "section": "Debugging; Logging; Debuggers; Profiling; Resource Monitoring"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Reproduction эсвэл ажиглалтын тэмдэглэл",
+      "independentTask": "Нэг файлаас тайлангийн өдөр алга болдог зохиомол асуудалд бага өгөгдлийн fixture зохио. Аль мөр шаардлагатайг нэг нэгээр нь шалгах төлөвлөгөө, нууц мэдээлэлгүй log-ийн жишээг өг.",
+      "independentReview": "full_text_pedagogical_review_completed",
+      "independentReviewDate": "2026-11-14",
+      "independentReviewEvidence": "../../research-notes/finish-thinking-review.md",
+      "independentReviewScope": "All24 SYS/PROB/MENT substantive bodies read; seven findings closed after repairs; conceptual arithmetic and stated source/runtime limits, not empirical study or mastery"
+    },
+    {
+      "id": "PROB-03",
+      "title": "Задлах, дүрслэх",
+      "path": "lessons/PROB-03.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "MIT Missing Semester · Debugging and Profiling",
+          "url": "https://missing.csail.mit.edu/2020/debugging-profiling/",
+          "section": "Debugging; Logging; Debuggers; Profiling; Resource Monitoring"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Дэд асуудал, хамаарал, interface",
+      "independentTask": "Захиалга→төлбөрийн баталгаа→бараа бэлтгэх→хүргэлт гэсэн урсгалд дэд асуудал, хамаарал, нэг interface-ийн зөрчлийг зохио. Бодит төлбөр хийхгүйгээр шалгах synthetic өгөгдөл гарга.",
+      "independentReview": "full_text_pedagogical_review_completed",
+      "independentReviewDate": "2026-11-14",
+      "independentReviewEvidence": "../../research-notes/finish-thinking-review.md",
+      "independentReviewScope": "All24 SYS/PROB/MENT substantive bodies read; seven findings closed after repairs; conceptual arithmetic and stated source/runtime limits, not empirical study or mastery"
+    },
+    {
+      "id": "PROB-04",
+      "title": "Өрсөлдөх тайлбар",
+      "path": "lessons/PROB-04.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "IHI · 5 Whys",
+          "url": "https://www.ihi.org/library/tools/5-whys-finding-root-cause",
+          "section": "5 Whys: Finding the Root Cause; multiple root causes and different perspectives"
+        },
+        {
+          "name": "MIT Missing Semester · Debugging and Profiling",
+          "url": "https://missing.csail.mit.edu/2020/debugging-profiling/",
+          "section": "Debugging; Logging; Debuggers; Profiling; Resource Monitoring"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Hypothesis–ялгах шалгалтын хүснэгт",
+      "independentTask": "Зохиомол тайлангийн алдаанд оролтын өгөгдөл, дүрэм, харуулах формат гэсэн өрсөлдөх 3 тайлбар байгуул. Хэрэгтэй ажиглалт ба буруу гэдгийг харуулах баримтыг урьдчилан тогтоо.",
+      "independentReview": "full_text_pedagogical_review_completed",
+      "independentReviewDate": "2026-11-14",
+      "independentReviewEvidence": "../../research-notes/finish-thinking-review.md",
+      "independentReviewScope": "All24 SYS/PROB/MENT substantive bodies read; seven findings closed after repairs; conceptual arithmetic and stated source/runtime limits, not empirical study or mastery"
+    },
+    {
+      "id": "PROB-05",
+      "title": "Шалгалтаа сонгох",
+      "path": "lessons/PROB-05.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "MIT Missing Semester · Debugging and Profiling",
+          "url": "https://missing.csail.mit.edu/2020/debugging-profiling/",
+          "section": "Debugging; Logging; Debuggers; Profiling; Resource Monitoring"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Дараалал, таамагласан ба бодит үр дүнгийн талбар",
+      "independentTask": "Зохиомол давхардсан захиалгын алдаанд гурван шалгалтын дараалал гарга. Тус бүрийн өмнөх таамаг, гаралтын боломжууд, дараагийн салаа, өгөгдлийг хамгаалах нөхцөл бич.",
+      "independentReview": "full_text_pedagogical_review_completed",
+      "independentReviewDate": "2026-11-14",
+      "independentReviewEvidence": "../../research-notes/finish-thinking-review.md",
+      "independentReviewScope": "All24 SYS/PROB/MENT substantive bodies read; seven findings closed after repairs; conceptual arithmetic and stated source/runtime limits, not empirical study or mastery"
+    },
+    {
+      "id": "PROB-06",
+      "title": "Шийдлийн хувилбар",
+      "path": "lessons/PROB-06.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "MIT Missing Semester · Debugging and Profiling",
+          "url": "https://missing.csail.mit.edu/2020/debugging-profiling/",
+          "section": "Debugging; Logging; Debuggers; Profiling; Resource Monitoring"
+        },
+        {
+          "name": "SEP · Bounded Rationality",
+          "url": "https://plato.stanford.edu/entries/bounded-rationality/",
+          "section": "1.5 Descriptions, Prescriptions, and Normative Standards; 2.1 Accuracy and Effort; 2.2 Satisficing"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Сонголт, trade-off, буцаах арга",
+      "independentTask": "Тайлангийн дутуу өдрийн асуудалд workaround/суурь засвар/дахин загварчлалын 3 хувилбар гарга. Нэгийг сонгоод сонголтоо өөрчлөх баримт, backup/restore, regression-ийн хүрээг хэл.",
+      "independentReview": "full_text_pedagogical_review_completed",
+      "independentReviewDate": "2026-11-14",
+      "independentReviewEvidence": "../../research-notes/finish-thinking-review.md",
+      "independentReviewScope": "All24 SYS/PROB/MENT substantive bodies read; seven findings closed after repairs; conceptual arithmetic and stated source/runtime limits, not empirical study or mastery"
+    },
+    {
+      "id": "PROB-07",
+      "title": "Батлах ба дахин гарахаас сэргийлэх",
+      "path": "lessons/PROB-07.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "MIT Missing Semester · Debugging and Profiling",
+          "url": "https://missing.csail.mit.edu/2020/debugging-profiling/",
+          "section": "Debugging; Logging; Debuggers; Profiling; Resource Monitoring"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Regression шалгалт, шалтгааны нотолгоо",
+      "independentTask": "Зохиомол тайлангийн засварт анхны алдаа, хоёр ойролцоо кейс, нэг өгөгдлийн хязгаарын тохиолдол, өмнө/дараах нотолгооны хүснэгт, дахин гарахыг мэдэх дохио төлөвлө. Ажиллуулаагүй test-ийг ажилласан гэж бичихгүй.",
+      "independentReview": "full_text_pedagogical_review_completed",
+      "independentReviewDate": "2026-11-14",
+      "independentReviewEvidence": "../../research-notes/finish-thinking-review.md",
+      "independentReviewScope": "All24 SYS/PROB/MENT substantive bodies read; seven findings closed after repairs; conceptual arithmetic and stated source/runtime limits, not empirical study or mastery"
+    },
+    {
+      "id": "PROB-08",
+      "title": "Шинэ асуудлын бүтээл",
+      "path": "lessons/PROB-08.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "MIT Missing Semester · Debugging and Profiling",
+          "url": "https://missing.csail.mit.edu/2020/debugging-profiling/",
+          "section": "Debugging; Logging; Debuggers; Profiling; Resource Monitoring"
+        },
+        {
+          "name": "IHI · 5 Whys",
+          "url": "https://www.ihi.org/library/tools/5-whys-finding-root-cause",
+          "section": "5 Whys: Finding the Root Cause; multiple root causes and different perspectives"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Асуудал → баримт → туршилт → шийдэл → шалгалт",
+      "independentTask": "Хоёр кейсийн нэгийг сонгож **эхлэх зохиомол өгөгдлөө өөрөө байгуул**: (A) 10 өдрийн хоёр төрлийн ажиглалтаас бүрдэх 20 мөрийн эх бүртгэл ба түүнээс хоёр өдрийг орхисон алдаатай тайлан; эсвэл (B) ID, эхэлсэн/дуусах ёстой/дууссан өдөр, хүлээлтийн мөртэй 8 ажил, тэдний 3 нь хоцорсон бүртгэл. Өөрийн зохиосон баримт, үлдээсэн тодорхойгүй зүйлээ шошгол; эцсийн шалтгааныг эхлэх хүснэгтэд шууд хариу болгон бичихгүй. Асуудал, амжилтын шалгуур, хамгийн бага дахин гаргах нөхцөл/ажиглалт, 3 тайлбар, 2 ялгах шалгалт, сонголт/буцаалт, regression ба үлдсэн хязгаарын тайлан бэлтгэ. Үнэлэгч нэг баримтыг солиход өмнөх дүгнэлтээ дахин хар.",
+      "independentReview": "full_text_pedagogical_review_completed",
+      "independentReviewDate": "2026-11-14",
+      "independentReviewEvidence": "../../research-notes/finish-thinking-review.md",
+      "independentReviewScope": "All24 SYS/PROB/MENT substantive bodies read; seven findings closed after repairs; conceptual arithmetic and stated source/runtime limits, not empirical study or mastery"
+    }
+  ]
+}

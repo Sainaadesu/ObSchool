@@ -1,0 +1,18 @@
+# Deployment загвар. Бодит domain/DNS/TLS provisioning хийсэн биш.
+{$M11_DOMAIN} {
+  encode gzip
+  handle /api/* {
+    reverse_proxy 127.0.0.1:4211
+  }
+  handle /healthz {
+    reverse_proxy 127.0.0.1:4211
+  }
+  handle /readyz {
+    reverse_proxy 127.0.0.1:4211
+  }
+  handle {
+    root * /srv/frontend/dist
+    try_files {path} /index.html
+    file_server
+  }
+}

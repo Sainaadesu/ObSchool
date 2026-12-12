@@ -1,0 +1,502 @@
+{
+  "date": "2026-11-10",
+  "scope": "lesson_files_and_local_links_only",
+  "final_mode": true,
+  "courses": 6,
+  "expected_unique_unit_ids": 48,
+  "actual_lesson_files": 48,
+  "markdown_documents_checked": 100,
+  "local_file_and_heading_links_checked": 842,
+  "session_rows_checked": 144,
+  "exact_heading_endpoints_checked": 288,
+  "lesson_h2_sections_assigned": 384,
+  "protected_existing_documents_compared": 360,
+  "changed_or_missing_protected_documents": [],
+  "unit_structural_checks": [
+    {
+      "id": "LC-01",
+      "bytes": 13020,
+      "h2": 8,
+      "id_in_title": true,
+      "eight_or_more_h2_sections": true,
+      "source_url": true,
+      "source_check_date": true,
+      "practice_path": true
+    },
+    {
+      "id": "LC-02",
+      "bytes": 12797,
+      "h2": 8,
+      "id_in_title": true,
+      "eight_or_more_h2_sections": true,
+      "source_url": true,
+      "source_check_date": true,
+      "practice_path": true
+    },
+    {
+      "id": "LC-03",
+      "bytes": 10469,
+      "h2": 8,
+      "id_in_title": true,
+      "eight_or_more_h2_sections": true,
+      "source_url": true,
+      "source_check_date": true,
+      "practice_path": true
+    },
+    {
+      "id": "LC-04",
+      "bytes": 10514,
+      "h2": 8,
+      "id_in_title": true,
+      "eight_or_more_h2_sections": true,
+      "source_url": true,
+      "source_check_date": true,
+      "practice_path": true
+    },
+    {
+      "id": "LC-05",
+      "bytes": 12217,
+      "h2": 8,
+      "id_in_title": true,
+      "eight_or_more_h2_sections": true,
+      "source_url": true,
+      "source_check_date": true,
+      "practice_path": true
+    },
+    {
+      "id": "LC-06",
+      "bytes": 12132,
+      "h2": 8,
+      "id_in_title": true,
+      "eight_or_more_h2_sections": true,
+      "source_url": true,
+      "source_check_date": true,
+      "practice_path": true
+    },
+    {
+      "id": "LC-07",
+      "bytes": 11490,
+      "h2": 8,
+      "id_in_title": true,
+      "eight_or_more_h2_sections": true,
+      "source_url": true,
+      "source_check_date": true,
+      "practice_path": true
+    },
+    {
+      "id": "LC-08",
+      "bytes": 12728,
+      "h2": 8,
+      "id_in_title": true,
+      "eight_or_more_h2_sections": true,
+      "source_url": true,
+      "source_check_date": true,
+      "practice_path": true
+    },
+    {
+      "id": "CP-01",
+      "bytes": 12193,
+      "h2": 8,
+      "id_in_title": true,
+      "eight_or_more_h2_sections": true,
+      "source_url": true,
+      "source_check_date": true,
+      "practice_path": true
+    },
+    {
+      "id": "CP-02",
+      "bytes": 10764,
+      "h2": 8,
+      "id_in_title": true,
+      "eight_or_more_h2_sections": true,
+      "source_url": true,
+      "source_check_date": true,
+      "practice_path": true
+    },
+    {
+      "id": "CP-03",
+      "bytes": 10626,
+      "h2": 8,
+      "id_in_title": true,
+      "eight_or_more_h2_sections": true,
+      "source_url": true,
+      "source_check_date": true,
+      "practice_path": true
+    },
+    {
+      "id": "CP-04",
+      "bytes": 12669,
+      "h2": 8,
+      "id_in_title": true,
+      "eight_or_more_h2_sections": true,
+      "source_url": true,
+      "source_check_date": true,
+      "practice_path": true
+    },
+    {
+      "id": "CP-05",
+      "bytes": 11302,
+      "h2": 8,
+      "id_in_title": true,
+      "eight_or_more_h2_sections": true,
+      "source_url": true,
+      "source_check_date": true,
+      "practice_path": true
+    },
+    {
+      "id": "CP-06",
+      "bytes": 11544,
+      "h2": 8,
+      "id_in_title": true,
+      "eight_or_more_h2_sections": true,
+      "source_url": true,
+      "source_check_date": true,
+      "practice_path": true
+    },
+    {
+      "id": "CP-07",
+      "bytes": 11286,
+      "h2": 8,
+      "id_in_title": true,
+      "eight_or_more_h2_sections": true,
+      "source_url": true,
+      "source_check_date": true,
+      "practice_path": true
+    },
+    {
+      "id": "CP-08",
+      "bytes": 11351,
+      "h2": 8,
+      "id_in_title": true,
+      "eight_or_more_h2_sections": true,
+      "source_url": true,
+      "source_check_date": true,
+      "practice_path": true
+    },
+    {
+      "id": "LS-01",
+      "bytes": 12023,
+      "h2": 8,
+      "id_in_title": true,
+      "eight_or_more_h2_sections": true,
+      "source_url": true,
+      "source_check_date": true,
+      "practice_path": true
+    },
+    {
+      "id": "LS-02",
+      "bytes": 11792,
+      "h2": 8,
+      "id_in_title": true,
+      "eight_or_more_h2_sections": true,
+      "source_url": true,
+      "source_check_date": true,
+      "practice_path": true
+    },
+    {
+      "id": "LS-03",
+      "bytes": 11082,
+      "h2": 8,
+      "id_in_title": true,
+      "eight_or_more_h2_sections": true,
+      "source_url": true,
+      "source_check_date": true,
+      "practice_path": true
+    },
+    {
+      "id": "LS-04",
+      "bytes": 11558,
+      "h2": 8,
+      "id_in_title": true,
+      "eight_or_more_h2_sections": true,
+      "source_url": true,
+      "source_check_date": true,
+      "practice_path": true
+    },
+    {
+      "id": "LS-05",
+      "bytes": 11230,
+      "h2": 8,
+      "id_in_title": true,
+      "eight_or_more_h2_sections": true,
+      "source_url": true,
+      "source_check_date": true,
+      "practice_path": true
+    },
+    {
+      "id": "LS-06",
+      "bytes": 12646,
+      "h2": 8,
+      "id_in_title": true,
+      "eight_or_more_h2_sections": true,
+      "source_url": true,
+      "source_check_date": true,
+      "practice_path": true
+    },
+    {
+      "id": "LS-07",
+      "bytes": 11261,
+      "h2": 8,
+      "id_in_title": true,
+      "eight_or_more_h2_sections": true,
+      "source_url": true,
+      "source_check_date": true,
+      "practice_path": true
+    },
+    {
+      "id": "LS-08",
+      "bytes": 12135,
+      "h2": 8,
+      "id_in_title": true,
+      "eight_or_more_h2_sections": true,
+      "source_url": true,
+      "source_check_date": true,
+      "practice_path": true
+    },
+    {
+      "id": "ST-01",
+      "bytes": 10914,
+      "h2": 8,
+      "id_in_title": true,
+      "eight_or_more_h2_sections": true,
+      "source_url": true,
+      "source_check_date": true,
+      "practice_path": true
+    },
+    {
+      "id": "ST-02",
+      "bytes": 9989,
+      "h2": 8,
+      "id_in_title": true,
+      "eight_or_more_h2_sections": true,
+      "source_url": true,
+      "source_check_date": true,
+      "practice_path": true
+    },
+    {
+      "id": "ST-03",
+      "bytes": 10896,
+      "h2": 8,
+      "id_in_title": true,
+      "eight_or_more_h2_sections": true,
+      "source_url": true,
+      "source_check_date": true,
+      "practice_path": true
+    },
+    {
+      "id": "ST-04",
+      "bytes": 12002,
+      "h2": 8,
+      "id_in_title": true,
+      "eight_or_more_h2_sections": true,
+      "source_url": true,
+      "source_check_date": true,
+      "practice_path": true
+    },
+    {
+      "id": "ST-05",
+      "bytes": 11561,
+      "h2": 8,
+      "id_in_title": true,
+      "eight_or_more_h2_sections": true,
+      "source_url": true,
+      "source_check_date": true,
+      "practice_path": true
+    },
+    {
+      "id": "ST-06",
+      "bytes": 13900,
+      "h2": 8,
+      "id_in_title": true,
+      "eight_or_more_h2_sections": true,
+      "source_url": true,
+      "source_check_date": true,
+      "practice_path": true
+    },
+    {
+      "id": "ST-07",
+      "bytes": 10742,
+      "h2": 8,
+      "id_in_title": true,
+      "eight_or_more_h2_sections": true,
+      "source_url": true,
+      "source_check_date": true,
+      "practice_path": true
+    },
+    {
+      "id": "ST-08",
+      "bytes": 10460,
+      "h2": 8,
+      "id_in_title": true,
+      "eight_or_more_h2_sections": true,
+      "source_url": true,
+      "source_check_date": true,
+      "practice_path": true
+    },
+    {
+      "id": "FL-01",
+      "bytes": 11323,
+      "h2": 8,
+      "id_in_title": true,
+      "eight_or_more_h2_sections": true,
+      "source_url": true,
+      "source_check_date": true,
+      "practice_path": true
+    },
+    {
+      "id": "FL-02",
+      "bytes": 8747,
+      "h2": 8,
+      "id_in_title": true,
+      "eight_or_more_h2_sections": true,
+      "source_url": true,
+      "source_check_date": true,
+      "practice_path": true
+    },
+    {
+      "id": "FL-03",
+      "bytes": 9255,
+      "h2": 8,
+      "id_in_title": true,
+      "eight_or_more_h2_sections": true,
+      "source_url": true,
+      "source_check_date": true,
+      "practice_path": true
+    },
+    {
+      "id": "FL-04",
+      "bytes": 10388,
+      "h2": 8,
+      "id_in_title": true,
+      "eight_or_more_h2_sections": true,
+      "source_url": true,
+      "source_check_date": true,
+      "practice_path": true
+    },
+    {
+      "id": "FL-05",
+      "bytes": 11775,
+      "h2": 8,
+      "id_in_title": true,
+      "eight_or_more_h2_sections": true,
+      "source_url": true,
+      "source_check_date": true,
+      "practice_path": true
+    },
+    {
+      "id": "FL-06",
+      "bytes": 11807,
+      "h2": 8,
+      "id_in_title": true,
+      "eight_or_more_h2_sections": true,
+      "source_url": true,
+      "source_check_date": true,
+      "practice_path": true
+    },
+    {
+      "id": "FL-07",
+      "bytes": 15146,
+      "h2": 8,
+      "id_in_title": true,
+      "eight_or_more_h2_sections": true,
+      "source_url": true,
+      "source_check_date": true,
+      "practice_path": true
+    },
+    {
+      "id": "FL-08",
+      "bytes": 11813,
+      "h2": 8,
+      "id_in_title": true,
+      "eight_or_more_h2_sections": true,
+      "source_url": true,
+      "source_check_date": true,
+      "practice_path": true
+    },
+    {
+      "id": "TC-01",
+      "bytes": 11619,
+      "h2": 8,
+      "id_in_title": true,
+      "eight_or_more_h2_sections": true,
+      "source_url": true,
+      "source_check_date": true,
+      "practice_path": true
+    },
+    {
+      "id": "TC-02",
+      "bytes": 9911,
+      "h2": 8,
+      "id_in_title": true,
+      "eight_or_more_h2_sections": true,
+      "source_url": true,
+      "source_check_date": true,
+      "practice_path": true
+    },
+    {
+      "id": "TC-03",
+      "bytes": 10559,
+      "h2": 8,
+      "id_in_title": true,
+      "eight_or_more_h2_sections": true,
+      "source_url": true,
+      "source_check_date": true,
+      "practice_path": true
+    },
+    {
+      "id": "TC-04",
+      "bytes": 10105,
+      "h2": 8,
+      "id_in_title": true,
+      "eight_or_more_h2_sections": true,
+      "source_url": true,
+      "source_check_date": true,
+      "practice_path": true
+    },
+    {
+      "id": "TC-05",
+      "bytes": 9759,
+      "h2": 8,
+      "id_in_title": true,
+      "eight_or_more_h2_sections": true,
+      "source_url": true,
+      "source_check_date": true,
+      "practice_path": true
+    },
+    {
+      "id": "TC-06",
+      "bytes": 9370,
+      "h2": 8,
+      "id_in_title": true,
+      "eight_or_more_h2_sections": true,
+      "source_url": true,
+      "source_check_date": true,
+      "practice_path": true
+    },
+    {
+      "id": "TC-07",
+      "bytes": 10384,
+      "h2": 8,
+      "id_in_title": true,
+      "eight_or_more_h2_sections": true,
+      "source_url": true,
+      "source_check_date": true,
+      "practice_path": true
+    },
+    {
+      "id": "TC-08",
+      "bytes": 10662,
+      "h2": 8,
+      "id_in_title": true,
+      "eight_or_more_h2_sections": true,
+      "source_url": true,
+      "source_check_date": true,
+      "practice_path": true
+    }
+  ],
+  "pedagogical_quality_verified_by_this_script": false,
+  "source_claim_support_verified_by_this_script": false,
+  "learner_mastery_assessed": false,
+  "obsidian_live_visual_check": "not_performed",
+  "errors": []
+}

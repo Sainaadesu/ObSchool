@@ -1,0 +1,14 @@
+{
+  "name": "sainaa-m07-postgres-examples",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "db:start": "powershell -NoProfile -File ./setup-db.ps1",
+    "db:stop": "powershell -NoProfile -File ./stop-db.ps1",
+    "db:prepare": "node prepare.mjs",
+    "demo": "node demo.mjs",
+    "verify": "powershell -NoProfile -File ./check-pg-env.ps1 && node guard-check.mjs && node verify.mjs",
+    "measure": "node measure.mjs"
+  },
+  "dependencies": { "pg": "8.16.3" }
+}

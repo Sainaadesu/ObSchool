@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-13",
+  "app": "Obsidian",
+  "version": "1.15.1",
+  "vault": "full-stack",
+  "method": "Actual existing Windows app, @oai/sky, fresh returned window, UIA text and screenshots observed",
+  "dashboardTotalObserved": 629,
+  "dashboardSearch": {"query": "AIWEB", "matches": 16, "material": "Бэлэн", "learnerStatus": "Бүртгэлгүй"},
+  "courseOverviewObserved": {"course": "AIWEB", "orderedLessons": 16, "prerequisiteAndLimitsVisible": true},
+  "basesTotalObserved": 629,
+  "basesSearch": {"query": "AIWEB", "matches": 16},
+  "canonicalSourcesOpened": [
+    "learning/extended-curriculum/courses/AIWEB/lessons/AIWEB-01.md",
+    "learning/extended-curriculum/courses/AIWEB/lessons/AIWEB-08.md"
+  ],
+  "basesRowOpenedCanonicalSource": true,
+  "returnedToHomepage": true,
+  "qaLessonTabsClosed": true,
+  "protectedRecordHashesUnchanged": true,
+  "limits": "Representative native navigation; not all288 source opens, every view, full a11y/AT audit or learner mastery. Static/all-ID and UI/state tests provide separate evidence."
+}

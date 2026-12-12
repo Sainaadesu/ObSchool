@@ -1,0 +1,304 @@
+{
+  "date": "2026-11-12",
+  "status": "material_complete_local_runtime_verified_external_runtime_pending",
+  "materialComplete": true,
+  "learnerProgressChanged": false,
+  "productionReadyClaim": false,
+  "lessonsWritten": [
+    "C08-04",
+    "C11-04",
+    "C11-05"
+  ],
+  "exampleDirectories": [
+    "learning/examples/C08/quality-bridge",
+    "learning/examples/C11/quality-bridge"
+  ],
+  "verification": {
+    "requiredSuite": {
+      "passed": 24,
+      "skipped": 0,
+      "successfulSuite": true,
+      "groups": {
+        "authUnitAsgi": 8,
+        "authDbAndDsn": 3,
+        "operationsUnit": 6,
+        "serviceLoopback": 4,
+        "realMigration": 3
+      },
+      "realDatabaseTests": 5,
+      "postgresVersion": "18.6",
+      "pythonVersion": "3.14.3",
+      "coverageArtifact": "learning/examples/C11/quality-bridge/coverage-results.json",
+      "coverageTimestamp": "2026-11-12T13:19:18.940553",
+      "applicationSourceUnchangedAfterCoverage": true
+    },
+    "applicationCoverage": {
+      "scope": [
+        "auth_app.py",
+        "auth_domain.py",
+        "auth_service.py",
+        "auth_store.py",
+        "runtime_ops.py",
+        "service_app.py"
+      ],
+      "excludedScope": "tests, vendor, qa_cluster.py and rehearsal.py administrative QA harnesses",
+      "coveredStatements": 371,
+      "statements": 382,
+      "statementPercent": 97.12,
+      "coveredBranches": 64,
+      "branches": 70,
+      "branchPercent": 91.43,
+      "combinedPercent": 96.24,
+      "modules": {
+        "auth_app.py": {
+          "coveredStatements": 100,
+          "statements": 100,
+          "coveredBranches": 10,
+          "branches": 10,
+          "combinedPercent": 100
+        },
+        "auth_domain.py": {
+          "coveredStatements": 35,
+          "statements": 35,
+          "coveredBranches": 4,
+          "branches": 4,
+          "combinedPercent": 100
+        },
+        "auth_service.py": {
+          "coveredStatements": 37,
+          "statements": 37,
+          "coveredBranches": 6,
+          "branches": 6,
+          "combinedPercent": 100
+        },
+        "auth_store.py": {
+          "coveredStatements": 55,
+          "statements": 62,
+          "coveredBranches": 7,
+          "branches": 8,
+          "combinedPercent": 88.57
+        },
+        "runtime_ops.py": {
+          "coveredStatements": 102,
+          "statements": 105,
+          "coveredBranches": 32,
+          "branches": 36,
+          "combinedPercent": 95.04
+        },
+        "service_app.py": {
+          "coveredStatements": 42,
+          "statements": 43,
+          "coveredBranches": 5,
+          "branches": 6,
+          "combinedPercent": 95.92
+        }
+      },
+      "separateFunctionMetricClaimed": false
+    },
+    "actualChromium": {
+      "passed": true,
+      "checks": [
+        "password login",
+        "own card 200",
+        "other owner 404",
+        "logout 204",
+        "replay 401",
+        "B session 200",
+        "forwarded IP spoof remains one peer budget and 429"
+      ],
+      "scope": "browser fetch to actual Uvicorn and DB; not React DOM product flow",
+      "traceOrVideoCaptured": false
+    },
+    "leastPrivilege": {
+      "accountsCardsSelect": true,
+      "sessionsAttemptsDml": true,
+      "createDenied": true,
+      "adminSetRoleDenied": true,
+      "accountUpdateDenied": true,
+      "cardDeleteDenied": true
+    },
+    "actualDependencyFailure": {
+      "ready503": true,
+      "live200": true,
+      "recovery200": true,
+      "method": "fixture role NOLOGIN and terminate only its connections; restore LOGIN",
+      "engineRestart": false
+    },
+    "separateRestore": {
+      "passed": true,
+      "customArchive": true,
+      "newDatabase": "course_auth_bridge_restore",
+      "orderedCardRowsEqual": true,
+      "migrationVersion": 1,
+      "constraintCountAtLeast": 8,
+      "rolesAclParityClaimed": false,
+      "appFailoverClaimed": false
+    },
+    "ciArchiveBoundary": {
+      "redFailed": 10,
+      "greenPassed": 10,
+      "testFile": "learning/examples/C11/quality-bridge/test_rehearsal.py",
+      "trustedContainerSource": "job.services.db.id",
+      "checks": [
+        "GITHUB_ACTIONS true",
+        "course_bootstrap only",
+        "full 64-hex container ID",
+        "inspect exact ID postgres:18 running",
+        "dump and restore client major18",
+        "server major18 before role write",
+        "no secret value in argv",
+        "new-target restore without clean or create"
+      ],
+      "windowsInstalled18ActualVersionProbe": true,
+      "containerCommandsUnitTestedOnly": true,
+      "hostedRuntimeExecuted": false
+    },
+    "composeConfigQuiet": "passed",
+    "linuxSystemdRuntime": "not_run_Wsl_E_ACCESSDENIED",
+    "dockerRuntime": "not_run_engine_pipe_unavailable",
+    "hostedCi": "not_published_not_run",
+    "browserEnvironmentBoundary": {
+      "redFailed": 1,
+      "greenPassed": 1,
+      "removes": [
+        "COURSE_QA_ADMIN",
+        "COURSE_QA_DB_CONTAINER",
+        "COURSE_AUTH_DB_URL",
+        "DB_URL",
+        "PGPASSWORD",
+        "COURSE_AUTH_KEY",
+        "NODE_OPTIONS"
+      ],
+      "passesOnlyTwoSyntheticBrowserCredentials": true,
+      "doesNotMutateOriginal": true
+    },
+    "latestNonDbRegression": {
+      "passed": 22,
+      "groups": {
+        "qaHarness": 12,
+        "operationsUnit": 6,
+        "serviceLoopback": 4
+      },
+      "doesNotReplaceRequiredDbCoverage": true
+    },
+    "libpqRoutingBoundary": {
+      "redFailed": 1,
+      "greenPassed": 1,
+      "adminExplicitHostaddr": "127.0.0.1",
+      "archiveInheritedPgVariablesRemoved": true,
+      "archiveExplicitPgHostaddr": "127.0.0.1",
+      "badRoutingEnvInjected": [
+        "PGHOSTADDR",
+        "PGSERVICE",
+        "PGSERVICEFILE",
+        "PGOPTIONS",
+        "PGHOST"
+      ],
+      "originalEnvironmentUnchanged": true
+    }
+  },
+  "cleanup": {
+    "qaPort": 55446,
+    "apiPort": 8189,
+    "ownClustersStopped": true,
+    "ownApiStopped": true,
+    "finalPortsConnectionRefused": true,
+    "mainPostgresServiceUsed": false,
+    "bootstrapPasswordFilesRemoved": true,
+    "retainedPrivateDataIgnored": true,
+    "clusterArtifact": "learning/examples/C08/quality-bridge/qa-result.json",
+    "rehearsalArtifact": "learning/examples/C11/quality-bridge/rehearsal-result.json"
+  },
+  "review": {
+    "independentRootAuthAndLessonReviewPerformed": true,
+    "remediatedFindings": [
+      "replace broad app table DML with account/card SELECT and session/attempt DML; real negative grants tested",
+      "avoid hosted runner archive-client major assumption using trusted own service tools",
+      "remove inherited admin and DB-route metadata from browser child environment",
+      "pin admin hostaddr and remove hidden libpq archive routing/service/options environment"
+    ],
+    "finalCiDiffReview": "parent_root_reviewed_archive_shell_cid_image_version_argv; final routing fix regression passed"
+  },
+  "remainingExternalRuntimeGates": [
+    "Linux user manager path/env/journal/missing-config/permission/restore",
+    "Docker pull/build/up/recreate/volume persistence/actual secret file access",
+    "hosted CI synthetic secret plus actual required job",
+    "own W3 React DOM auth and deployment proof"
+  ],
+  "rootIntegration": "parent handles catalog/session/checkpoint/build-status; this scope did not edit root learner progress",
+  "sourceCheckDate": "2026-11-12",
+  "primarySources": [
+    {
+      "url": "https://fastapi.tiangolo.com/tutorial/security/oauth2-jwt/",
+      "sections": "Hash and verify passwords; Handle JWT tokens",
+      "adaptation": "synthetic PostgreSQL accounts and durable sessions"
+    },
+    {
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html",
+      "sections": "Authentication Responses; Login Throttling; Account Lockout",
+      "adaptation": "generic errors and atomic account/IP windows"
+    },
+    {
+      "url": "https://www.psycopg.org/psycopg3/docs/advanced/pool.html",
+      "sections": "Basic pool usage; timeout",
+      "adaptation": "bounded pool and readiness/reconnect"
+    },
+    {
+      "url": "https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html",
+      "sections": "Type; Restart",
+      "adaptation": "own user-level fixture"
+    },
+    {
+      "url": "https://www.freedesktop.org/software/systemd/man/latest/systemd.exec.html",
+      "sections": "WorkingDirectory; EnvironmentFile; UMask",
+      "adaptation": "path/config/permission restore"
+    },
+    {
+      "url": "https://docs.docker.com/compose/how-tos/startup-order/",
+      "sections": "service_healthy; service_completed_successfully",
+      "adaptation": "auth app DB migration graph"
+    },
+    {
+      "url": "https://docs.docker.com/reference/cli/docker/container/exec/",
+      "sections": "command; inherited environment",
+      "adaptation": "own service archive tools without secret argv"
+    },
+    {
+      "url": "https://docs.github.com/en/actions/tutorials/use-containerized-services/create-postgresql-service-containers",
+      "sections": "Running jobs directly on runner",
+      "adaptation": "fresh required PostgreSQL18 rehearsal"
+    },
+    {
+      "url": "https://docs.github.com/en/actions/reference/workflows-and-actions/contexts#job-context",
+      "sections": "job.services.id",
+      "adaptation": "trusted exact own container ID"
+    },
+    {
+      "url": "https://www.postgresql.org/docs/18/app-pgdump.html",
+      "sections": "custom format; version compatibility",
+      "adaptation": "major18 private archive"
+    },
+    {
+      "url": "https://www.postgresql.org/docs/18/app-pgrestore.html",
+      "sections": "exit-on-error; no-owner; no-acl",
+      "adaptation": "new database restore data/schema checks"
+    }
+  ],
+  "sourceSha256": {
+    "learning/examples/C08/quality-bridge/auth_app.py": "0738861020aa6ae74288a698857c5d3590993a8fa6de4e56b768a1cbbeb5eff3",
+    "learning/examples/C08/quality-bridge/auth_domain.py": "1ba3ece283141edd3281d6484efe9e61e05b6de06f88baeca17cdb45bb3558f0",
+    "learning/examples/C08/quality-bridge/auth_service.py": "52fe76fec40ab3ec8f5450f7880c2ca5ee8806a69d137e202fec4a0c186123eb",
+    "learning/examples/C08/quality-bridge/auth_store.py": "b83502aef8690389f50b51aa833179cddf2fa4c65a981a56e8c48599e8a65896",
+    "learning/examples/C08/quality-bridge/001_auth.sql": "bcd700548e2b56482dff8d1c8ed222f6e9c921372ccf34cd3fd9c7981e8383fd",
+    "learning/examples/C08/quality-bridge/qa_cluster.py": "758a3072edfb6e21eb8e3388876607939dea67a42f0f2210952bdf3b476a54ab",
+    "learning/examples/C11/quality-bridge/runtime_ops.py": "c5fd2454f10879e682bacfc1ae84b3c5f71ff0a365c3242572bb45278984f072",
+    "learning/examples/C11/quality-bridge/service_app.py": "263d0d08d3f2000db09b83c02dfcef734382212f82fc96d36fa411730add8834",
+    "learning/examples/C11/quality-bridge/rehearsal.py": "6857f1dad12d843f8630d9215b9970370bd146163cc413011cb7b20dbce21052",
+    "learning/examples/C11/quality-bridge/test_rehearsal.py": "00c3ec392a1021aa119725d053ab6c32f6ac535cb4fe7dc080b0c27ad6946361",
+    "learning/examples/C11/quality-bridge/test_real_operations.py": "44cf71c89a98079fe0053109118323e313cb436bff78c231bd61b512831f90d2",
+    "learning/examples/C11/quality-bridge/compose.yml": "a47867ad6e796e7d6b8c2d7c72fd432502d9c04452a6b612d2874cb2c5830e9e",
+    "learning/examples/C11/quality-bridge/Dockerfile": "1691b3344ad1790b6af75b79a70e9ff1315517e22ecc553930f70bdf98d81fe1",
+    "learning/examples/C11/quality-bridge/ci.example.yml": "0da08aa53e53802571f65a943bec70f60eee79041978eefc019f9b43a583a787",
+    "learning/examples/C11/quality-bridge/browser-check.mjs": "f37818ed089a841b6c8955e04c519735e90f43dff1106d344240943e9b4ce5c6"
+  }
+}

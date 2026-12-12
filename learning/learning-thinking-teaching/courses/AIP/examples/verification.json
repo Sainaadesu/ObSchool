@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-14",
+  "status": "passed",
+  "scope": "Author fixture file contents, Python CSV calculation, isolated byte restore only",
+  "csvInputRows": 5,
+  "actual": {
+    "knownSubtotal": 11000,
+    "completeTotalKnown": false,
+    "exactDuplicateRowsExcluded": 1,
+    "unresolvedIds": [
+      "P03"
+    ],
+    "knownLineTotals": {
+      "P01": 6000,
+      "P02": 5000,
+      "P04": 0
+    }
+  },
+  "expectedMatched": true,
+  "noticeReadback": true,
+  "isolatedRestore": {
+    "path": ".obsidian/library-audit/learning-thinking-teaching-authoring-20261114/restore-demo/notice.md",
+    "changedOnlyHeading": true,
+    "restoredBytesEqual": true,
+    "sha256": "9a125fa847e11f0958e8f27ec42e5f60c38a1998d10f7ce86bcfcb2d4b9f01e1"
+  },
+  "notVerified": [
+    "live external AI call",
+    "native rendering of example file",
+    "learner work or mastery",
+    "spreadsheet app execution",
+    "production file restore"
+  ]
+}

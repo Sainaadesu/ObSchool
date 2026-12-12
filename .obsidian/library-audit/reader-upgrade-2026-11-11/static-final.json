@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-11",
+  "sourceCount": 325,
+  "protectedFilesChecked": 333,
+  "protectedFilesChanged": [],
+  "documentsChecked": 73,
+  "localLinksChecked": 271,
+  "courseCount": 61,
+  "courseSourceRefsChecked": 158,
+  "errors": [],
+  "documentedReadOnlyCommand": {
+    "exitCode": 0,
+    "output": "{ lessons: 325, activeId: 'C00-01', records: 0, sessions: 0 }"
+  },
+  "validatedState": {
+    "progress": {
+      "activeId": "C00-01",
+      "records": 0,
+      "sessions": 0
+    },
+    "reading": {
+      "schemaVersion": 1,
+      "activeId": "C00-01",
+      "preferences": {
+        "fontSize": 18,
+        "width": "comfortable",
+        "spacing": "relaxed"
+      },
+      "entries": {}
+    },
+    "qa": {
+      "activeId": null,
+      "entries": 0
+    }
+  },
+  "moduleLineCounts": {
+    "Library/System/dashboard-data.js": 143,
+    "Library/System/dashboard-embed.js": 99,
+    "Library/System/dashboard-library.js": 79,
+    "Library/System/dashboard-monitoring.js": 110,
+    "Library/System/dashboard-ui.js": 737,
+    "Library/System/dashboard-widgets.js": 110,
+    "Library/System/library-discovery.js": 273,
+    "Library/System/progress-core.js": 244,
+    "Library/System/reader-render.js": 82,
+    "Library/System/reader-ui.js": 360,
+    "Library/System/reading-core.js": 180,
+    "Library/System/reading-store.js": 91
+  }
+}

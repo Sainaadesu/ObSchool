@@ -1,0 +1,48 @@
+{
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "headless": true,
+  "browser": "chromium",
+  "steps": [
+    {
+      "url": "http://127.0.0.1:8897",
+      "action": "goto"
+    },
+    {
+      "selector": "[data-testid=\"current-source\"]",
+      "action": "waitForSelector"
+    },
+    {
+      "selector": "[data-testid=\"quick-log\"]",
+      "action": "click"
+    },
+    {
+      "selector": "[data-testid=\"session-minutes\"]",
+      "action": "fill",
+      "value": "35"
+    },
+    {
+      "selector": "[data-testid=\"session-save\"]",
+      "action": "click"
+    },
+    {
+      "selector": "[data-testid=\"metric-week-minutes\"]:text-is(\"35\")",
+      "action": "waitForSelector"
+    },
+    {
+      "selector": "[data-testid=\"tab-progress\"]",
+      "action": "click"
+    },
+    {
+      "ms": 400,
+      "action": "waitForTimeout"
+    },
+    {
+      "action": "screenshot",
+      "path": "output/playwright/ui-redesign-progress.png",
+      "fullPage": true
+    }
+  ]
+}

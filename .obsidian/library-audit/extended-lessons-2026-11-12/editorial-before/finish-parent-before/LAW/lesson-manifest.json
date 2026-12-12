@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "course": "LAW",
+  "preparedDate": "2026-11-12",
+  "lessonCount": 8,
+  "entries": [
+    {
+      "id": "LAW-01",
+      "title": "Хууль, журам, гэрээ, байгууллагын тайлбарын ялгаа",
+      "path": "lessons/LAW-01.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "Иргэний хууль",
+          "url": "https://legalinfo.mn/mn/detail?lawId=299",
+          "section": "2.1; 3.5–3.6: хууль тогтоомж ба нөхөн зохицуулах акт",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending",
+      "plannedArtifact": "Албан эхийг олох зам, хувилбар/огнооны бүртгэл, мэдэхгүй зүйл",
+      "runtimeLimits": "Official full texts opened in Chromium HTTP200; selected provisions/date/amendment notes checked. General education, no legal service or actual dispute decision."
+    },
+    {
+      "id": "LAW-02",
+      "title": "Баримт ба эрх зүйн асуулт; талууд, эрх, үүрэг, хугацаа",
+      "path": "lessons/LAW-02.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "Иргэний хууль",
+          "url": "https://legalinfo.mn/mn/detail?lawId=299",
+          "section": "8.1; 9.4: харилцаа үүсэх үндэслэл ба хамгаалалтын арга",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending",
+      "plannedArtifact": "Үйл явдлын цагийн шугам, талууд, дутуу баримт, 3 асуулт",
+      "runtimeLimits": "Official full texts opened in Chromium HTTP200; selected provisions/date/amendment notes checked. General education, no legal service or actual dispute decision."
+    },
+    {
+      "id": "LAW-03",
+      "title": "Гэрээг унших: зүйл, үнэ, хугацаа, үүрэг, дуусгах нөхцөл",
+      "path": "lessons/LAW-03.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "Иргэний хууль",
+          "url": "https://legalinfo.mn/mn/detail?lawId=299",
+          "section": "189.1–189.4; 243.1–243.2; 189.2–.3-ын2022өөрчлөлтийн тэмдэглэл",
+          "checkedDate": "2026-11-12"
+        },
+        {
+          "name": "Хэрэглэгчийн эрхийг хамгаалах тухай",
+          "url": "https://legalinfo.mn/mn/detail?lawId=551",
+          "section": "3.1.6; 11.2: ажил/үйлчилгээний cross-reference ба дордуулсан нөхцөл",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending",
+      "plannedArtifact": "Хоёрдмол утга, эрсдэл, тодруулах асуултын хүснэгт",
+      "runtimeLimits": "Official full texts opened in Chromium HTTP200; selected provisions/date/amendment notes checked. General education, no legal service or actual dispute decision."
+    },
+    {
+      "id": "LAW-04",
+      "title": "Хэрэглэгчийн мэдээлэл, чанар, шаардлага тавих үндэс",
+      "path": "lessons/LAW-04.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "Хэрэглэгчийн эрхийг хамгаалах тухай",
+          "url": "https://legalinfo.mn/mn/detail?lawId=551",
+          "section": "3.1.1; 5.1/5.3; 6.3–6.5; 7.1–7.2: хамрах хүрээ/чанар/бараа ба үйлчилгээ/мэдээлэл",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending",
+      "plannedArtifact": "Баримт, боломжит шаардлага, нэмэлт шалгалтыг ялгасан кейсийн хуудас",
+      "runtimeLimits": "Official full texts opened in Chromium HTTP200; selected provisions/date/amendment notes checked. General education, no legal service or actual dispute decision."
+    },
+    {
+      "id": "LAW-05",
+      "title": "Хувийн мэдээлэл, зөвшөөрөл, зорилго, мэдээллийн эзэн",
+      "path": "lessons/LAW-05.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "Хүний хувийн мэдээлэл хамгаалах тухай",
+          "url": "https://legalinfo.mn/mn/detail?lawId=16390288615991",
+          "section": "4.1.5/.8/.11/.14; 8.1–8.12; 15; 16; 32.1",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending",
+      "plannedArtifact": "Цуглуулах мэдээлэл, зорилго, зөвшөөрөл/өөр үндэслэл, асуух зүйл",
+      "runtimeLimits": "Official full texts opened in Chromium HTTP200; selected provisions/date/amendment notes checked. General education, no legal service or actual dispute decision."
+    },
+    {
+      "id": "LAW-06",
+      "title": "Хариуцлага ба нотолгоо; гомдол, хүсэлт гаргах зам",
+      "path": "lessons/LAW-06.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "Иргэний хууль",
+          "url": "https://legalinfo.mn/mn/detail?lawId=299",
+          "section": "9.4: хамгаалалтын өөр аргууд",
+          "checkedDate": "2026-11-12"
+        },
+        {
+          "name": "Хэрэглэгчийн эрхийг хамгаалах тухай",
+          "url": "https://legalinfo.mn/mn/detail?lawId=551",
+          "section": "20.1; 21.1: хяналтын байгууллагын хүрээ ба хариуцлагын cross-reference",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending",
+      "plannedArtifact": "Огноо/баримттай төвийг сахисан хүсэлтийн төсөл; хувийн өгөгдлийг халхлах",
+      "runtimeLimits": "Official full texts opened in Chromium HTTP200; selected provisions/date/amendment notes checked. General education, no legal service or actual dispute decision."
+    },
+    {
+      "id": "LAW-07",
+      "title": "Олон хууль, өөрчлөлт, харьяалал, тусламжийн хил",
+      "path": "lessons/LAW-07.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "Иргэний хууль",
+          "url": "https://legalinfo.mn/mn/detail?lawId=299",
+          "section": "5; нэмэлт өөрчлөлтийн таб2026-07-03; inline2027-01-01үйлчлэх тэмдэглэл",
+          "checkedDate": "2026-11-12"
+        },
+        {
+          "name": "Иргэний хуулийг дагаж мөрдөх журмын тухай",
+          "url": "https://legalinfo.mn/mn/detail?lawId=348",
+          "section": "1.1: Иргэний хуулийг2002-09-01-ээс мөрдөх",
+          "checkedDate": "2026-11-12"
+        },
+        {
+          "name": "Хэрэглэгчийн эрхийг хамгаалах тухай",
+          "url": "https://legalinfo.mn/mn/detail?lawId=551",
+          "section": "Нэмэлт өөрчлөлтийн табын5мөр, хамгийн шинэ2024-01-12",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending",
+      "plannedArtifact": "Юуг одоогоор дүгнэж болохгүй, хэнээс юу асуух төлөвлөгөө",
+      "runtimeLimits": "Official full texts opened in Chromium HTTP200; selected provisions/date/amendment notes checked. General education, no legal service or actual dispute decision."
+    },
+    {
+      "id": "LAW-08",
+      "title": "Нэгдсэн зохиомол кейс ба хамгаалалт",
+      "path": "lessons/LAW-08.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "Иргэний хууль",
+          "url": "https://legalinfo.mn/mn/detail?lawId=299",
+          "section": "8–9; 189; 243: шинэ кейсийн харилцаа/гэрээ/барааны нөхцөлийг тулгах",
+          "checkedDate": "2026-11-12"
+        },
+        {
+          "name": "Хэрэглэгчийн эрхийг хамгаалах тухай",
+          "url": "https://legalinfo.mn/mn/detail?lawId=551",
+          "section": "3.1.1; 5–7; 11.2: шинэ кейсийн хэрэглэгч/чанар/мэдээллийн нөхцөл",
+          "checkedDate": "2026-11-12"
+        },
+        {
+          "name": "Хүний хувийн мэдээлэл хамгаалах тухай",
+          "url": "https://legalinfo.mn/mn/detail?lawId=16390288615991",
+          "section": "4; 8; 15–16: шинэ кейсийн мэдээллийн урсгал ба эрхийн нөхцөл",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending",
+      "plannedArtifact": "Баримтын хавтас, албан эхийн бүртгэл, асуудлын зураг, асуулт/хүсэлтийн төсөл",
+      "runtimeLimits": "Official full texts opened in Chromium HTTP200; selected provisions/date/amendment notes checked. General education, no legal service or actual dispute decision."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "expected_units": 60,
+  "actual_units": 60,
+  "modules": 18,
+  "markdown": 321,
+  "python_syntax": 91,
+  "javascript_syntax": 34,
+  "errors": [],
+  "warnings": [],
+  "limits": "Structure/links/Python and plain-JS syntax only; no TS/JSX build, dependency install, runtime or learner assessment."
+}

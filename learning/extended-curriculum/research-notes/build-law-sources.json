@@ -1,0 +1,62 @@
+{
+  "date": "2026-11-12",
+  "method": "Normal existing Playwright Chromium page navigation; TLS verification enabled; HTTP200 for three main official laws",
+  "fullTextGate": "opened",
+  "checkedScope": "Selected statutory sections and inline effect/amendment notes, not every legal source or a real dispute",
+  "mainLawAmendmentTabCaptured": [
+    "299",
+    "551"
+  ],
+  "civilFutureEffectiveNoteDistinguished": true,
+  "rows": {
+    "299": {
+      "url": "https://legalinfo.mn/mn/detail?lawId=299",
+      "sha256": "1bd55673c36dbeefcc14c1f2d5beacb1a937fdbfa5880e8762f63802341829ed",
+      "characters": 464403,
+      "sectionsLocated": {
+        "2 дугаар зүйл": 1301,
+        "3 дугаар зүйл": 1600,
+        "5 дугаар зүйл": 3300,
+        "8 дугаар зүйл": 4771,
+        "9 дүгээр зүйл": 5388,
+        "189 дүгээр зүйл": 162003,
+        "243 дугаар зүйл": 220426
+      }
+    },
+    "551": {
+      "url": "https://legalinfo.mn/mn/detail?lawId=551",
+      "sha256": "a37ac5b7b5e69c63a046da7fd6e3b0809fddcab9327f43f5740829279d48c64e",
+      "characters": 22237,
+      "sectionsLocated": {
+        "3 дугаар зүйл": 1161,
+        "5 дугаар зүйл": 3151,
+        "6 дугаар зүйл": 4631,
+        "7 дугаар зүйл": 7519,
+        "11 дүгээр зүйл": 9463,
+        "20 дугаар зүйл": 20182,
+        "21 дүгээр зүйл": 20537
+      }
+    },
+    "16390288615991": {
+      "url": "https://legalinfo.mn/mn/detail?lawId=16390288615991",
+      "sha256": "b665750d52637802cf817e0e48a35c799a9ba2e091577e77d51509476d0e2635",
+      "characters": 36442,
+      "sectionsLocated": {
+        "4 дүгээр зүйл": 2686,
+        "8 дугаар зүйл": 7911,
+        "15 дугаар зүйл": 15971,
+        "16 дугаар зүйл.Мэдээллийн эзний эрх": 16689,
+        "32 дугаар зүйл": 34879
+      }
+    },
+    "348": {
+      "url": "https://legalinfo.mn/mn/detail?lawId=348",
+      "sha256": "f4eaf27e0184cc2ecbcc73f8ccc152f819eb911b28a90af72852e1c440419d2d",
+      "characters": 2572,
+      "sectionsLocated": {
+        "1 дүгээр зүйл": 444
+      }
+    }
+  },
+  "professionalHumanLegalReview": false
+}

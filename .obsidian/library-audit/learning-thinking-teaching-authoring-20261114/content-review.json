@@ -1,0 +1,71 @@
+{
+  "date": "2026-11-14",
+  "scope": "All80lessons and course supportdocs, independent editorial reading vs plans",
+  "reviews": [
+    {
+      "scope": [
+        "SDL",
+        "READ"
+      ],
+      "reviewer": "think_work_author",
+      "units": 16,
+      "supportRead": 12,
+      "finding": "READ-04 actual graph missing",
+      "resolution": "Added actual0/2/4/6 graph,2/6/4 bars and table trace; reread closed",
+      "openMaterial": 0
+    },
+    {
+      "scope": [
+        "AIP"
+      ],
+      "reviewer": "sdl_read_author",
+      "units": 18,
+      "supportRead": 5,
+      "finding": "AIP-01 distinct task classification gap",
+      "resolution": "Added3distinct taskcomparison and explicit3task independentoutcome; reread closed. Root also aligned titleandaddedfileaction example.",
+      "openMaterial": 0
+    },
+    {
+      "scope": [
+        "TEACH"
+      ],
+      "reviewer": "sdl_read_author",
+      "units": 12,
+      "supportRead": 5,
+      "finding": "08/09 actual unsolved cards missing;04 dates ambiguous;10 two vs3 columns",
+      "resolution": "Concrete cards added,dates labeled,threecolumns fixed; reread closed",
+      "openMaterial": 0
+    },
+    {
+      "scope": [
+        "EXPL",
+        "SPEAK"
+      ],
+      "reviewer": "think_work_author",
+      "units": 18,
+      "supportRead": 10,
+      "finding": null,
+      "resolution": "Full review found no materialgap",
+      "openMaterial": 0
+    },
+    {
+      "scope": [
+        "THINK",
+        "WORK"
+      ],
+      "reviewer": "final_content_review",
+      "units": 16,
+      "supportRead": 10,
+      "finding": "THINK-06 planning-only substitutedforactualsecondattempt",
+      "resolution": "Added8row event/date/reader/file newinputcard; CHECKPOINT requires actualsecondoutput; reread closed",
+      "openMaterial": 0
+    }
+  ],
+  "totalUnitsReviewed": 80,
+  "openMaterialFindings": 0,
+  "limits": [
+    "reviewers did not independently refetch every source",
+    "not learner work, live AI, native UI, audio or human trial",
+    "static count does not prove teaching quality"
+  ]
+}

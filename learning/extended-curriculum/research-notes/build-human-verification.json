@@ -1,0 +1,120 @@
+{
+  "date": "2026-11-12",
+  "scope": "96 authored human/life lessons; not full factual or native runtime certification",
+  "courses": [
+    {
+      "course": "NEURO",
+      "lessons": 8,
+      "minWhitespaceTokens": 519,
+      "maxWhitespaceTokens": 702,
+      "totalWhitespaceTokens": 4449
+    },
+    {
+      "course": "SOCPSY",
+      "lessons": 8,
+      "minWhitespaceTokens": 503,
+      "maxWhitespaceTokens": 523,
+      "totalWhitespaceTokens": 4084
+    },
+    {
+      "course": "BEHAV",
+      "lessons": 8,
+      "minWhitespaceTokens": 493,
+      "maxWhitespaceTokens": 585,
+      "totalWhitespaceTokens": 4244
+    },
+    {
+      "course": "MIND",
+      "lessons": 8,
+      "minWhitespaceTokens": 510,
+      "maxWhitespaceTokens": 695,
+      "totalWhitespaceTokens": 4370
+    },
+    {
+      "course": "LING",
+      "lessons": 8,
+      "minWhitespaceTokens": 491,
+      "maxWhitespaceTokens": 662,
+      "totalWhitespaceTokens": 4288
+    },
+    {
+      "course": "RES",
+      "lessons": 8,
+      "minWhitespaceTokens": 504,
+      "maxWhitespaceTokens": 542,
+      "totalWhitespaceTokens": 4119
+    },
+    {
+      "course": "NEG",
+      "lessons": 8,
+      "minWhitespaceTokens": 503,
+      "maxWhitespaceTokens": 727,
+      "totalWhitespaceTokens": 4305
+    },
+    {
+      "course": "ECON",
+      "lessons": 8,
+      "minWhitespaceTokens": 506,
+      "maxWhitespaceTokens": 812,
+      "totalWhitespaceTokens": 4585
+    },
+    {
+      "course": "MEDIA",
+      "lessons": 8,
+      "minWhitespaceTokens": 511,
+      "maxWhitespaceTokens": 583,
+      "totalWhitespaceTokens": 4235
+    },
+    {
+      "course": "PRIV",
+      "lessons": 8,
+      "minWhitespaceTokens": 493,
+      "maxWhitespaceTokens": 594,
+      "totalWhitespaceTokens": 4246
+    },
+    {
+      "course": "PHYS",
+      "lessons": 8,
+      "minWhitespaceTokens": 506,
+      "maxWhitespaceTokens": 592,
+      "totalWhitespaceTokens": 4437
+    },
+    {
+      "course": "SLEEP",
+      "lessons": 8,
+      "minWhitespaceTokens": 502,
+      "maxWhitespaceTokens": 604,
+      "totalWhitespaceTokens": 4378
+    }
+  ],
+  "lessonCount": 96,
+  "localLinksChecked": 916,
+  "arithmeticChecks": {
+    "neuro_frequency_2_per_0_1": true,
+    "neuro_frequency_5_per_0_1": true,
+    "behav_annual_costs": true,
+    "econ_costs": true,
+    "econ_productivity": true,
+    "econ_step_cost": true,
+    "econ_nominal_real": true,
+    "econ_unemployment": true,
+    "media_percentage_points": true,
+    "research_means": true,
+    "phys_flow_liters": true,
+    "sleep_minutes": true
+  },
+  "restoreEvidence": {
+    "date": "2026-11-12",
+    "scope": "manual local synthetic overwrite propagation and separate-copy restore",
+    "fixturePath": "C:\\Users\\sotgo\\AppData\\Local\\Temp\\course-privacy-demo-b1d153d915bd48358ef885665527ad77",
+    "originalHash": "A6992ECE23795E9058D208CC5BB9DBB838801EFD7AEF26DF8B625BC493906DC4",
+    "afterOverwriteABytes": 0,
+    "afterPropagationBBytes": 0,
+    "restoredHash": "A6992ECE23795E9058D208CC5BB9DBB838801EFD7AEF26DF8B625BC493906DC4",
+    "restoredMatches": true,
+    "cloudOrSyncClientTested": false,
+    "learnerOrProductionDataChanged": false
+  },
+  "errors": [],
+  "passed": true
+}

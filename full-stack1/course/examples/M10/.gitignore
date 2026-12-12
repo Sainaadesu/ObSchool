@@ -1,0 +1,9 @@
+node_modules/
+.npm-cache/
+coverage/
+dist/
+playwright-report/
+test-results/
+test-results-red/
+artifacts/
+.env

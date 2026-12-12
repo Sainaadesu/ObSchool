@@ -1,0 +1,83 @@
+{
+  "status": "verified_complete",
+  "checkedAt": "2026-11-11T00:01:26.972Z",
+  "userLocalDate": "2026-11-11",
+  "reference": {
+    "mediumPublicPreview": "https://beingpax.medium.com/new-obsidian-showcases-dashboards-kanban-habit-tracking-more-5ea2cac835e4",
+    "publicShowcase": "https://forum.obsidian.md/t/obsidian-homepage-showcase-minimal-and-aesthetic-template-with-unique-features/40367"
+  },
+  "views": [
+    "Өнөөдөр",
+    "Хичээлүүд",
+    "Миний ахиц"
+  ],
+  "sources": {
+    "checked": 325,
+    "changed": []
+  },
+  "canonicalProgress": {
+    "onlyExistingSelectionChangedDuringWork": true,
+    "previousActiveId": "LC-01",
+    "currentActiveId": "C00-01",
+    "records": 0,
+    "sessions": 0,
+    "rootUnaffectedByNativeQa": true
+  },
+  "plugins": {
+    "enabled": [
+      "dataview",
+      "homepage",
+      "obsidian-tasks-plugin"
+    ],
+    "originalAssetsMatch": true
+  },
+  "unit": {
+    "passed": 65,
+    "failed": 0,
+    "lines": 99.01,
+    "branches": 95.73,
+    "functions": 98.16
+  },
+  "native": {
+    "version": "Obsidian 1.15.0",
+    "report": ".obsidian/library-audit/dashboard-native-runtime.json",
+    "runId": "native-dashboard-ui-2026-11-11-3",
+    "passed": 17,
+    "fixtureRestored": true,
+    "checks": [
+      "initial material and mastery separated",
+      "today opens with catalog separated",
+      "search and course filters compose",
+      "selection writes no learner evidence",
+      "choosing a lesson returns to today",
+      "independent without evidence rejected",
+      "dated review appears",
+      "time persists without certifying mastery",
+      "monitoring calendar shows the recorded study day",
+      "evidence-backed result updates mastery and started counts",
+      "learning status filter selects the recorded lesson",
+      "native catalog metadata projection is indexed",
+      "native Tasks query rendered",
+      "checkbox writes completed source task",
+      "weekly recurrence creates exactly one next task",
+      "Tasks completion preserves learning status",
+      "embedded all mode shows the next recurring task"
+    ],
+    "visualReview": [
+      "Actual main Today pane and native empty Tasks text",
+      "Catalog 325 entries, Technical English shortcut filtered to8; reset returned325",
+      "Progress calendar, weekday labels and status rows rendered",
+      "Final active view Today; QA tab closed"
+    ]
+  },
+  "browser": {
+    "scope": "In-memory UI preview and form workflow",
+    "screenshots": [
+      "output/playwright/ui-redesign-desktop.png",
+      "output/playwright/ui-redesign-mobile.png",
+      "output/playwright/ui-redesign-progress.png",
+      "output/playwright/ui-redesign-forms.png"
+    ]
+  },
+  "backup": ".obsidian/library-audit/ui-redesign-backup-2026-11-11"
+}

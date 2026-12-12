@@ -1,0 +1,11 @@
+**
+!learning/
+!learning/examples/
+!learning/examples/C08/
+!learning/examples/C08/requirements.lock
+!learning/examples/C08/quality-bridge/
+!learning/examples/C08/quality-bridge/auth_*.py
+!learning/examples/C08/quality-bridge/001_auth.sql
+!learning/examples/C11/
+!learning/examples/C11/quality-bridge/
+!learning/examples/C11/quality-bridge/runtime_ops.py

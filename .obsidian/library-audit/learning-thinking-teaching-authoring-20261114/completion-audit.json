@@ -1,0 +1,87 @@
+{
+  "date": "2026-11-14",
+  "objective": "Prepare full lessons from the approved7course62unit plan and standalone18unitAIP plan",
+  "materialAuthoringStatus": "complete",
+  "requirements": [
+    {
+      "requirement": "All planned62+18 IDs authored",
+      "evidence": "verification-final.json; exact PLAN/H1/source/card match for all80",
+      "status": "proved"
+    },
+    {
+      "requirement": "Substantive explanations, worked different cases, guided hints, unsolved new cases, feedback and later tasks",
+      "evidence": "content-review.json; all80 independently read vs plans; concrete missing cards/graph/tasks repaired and reread",
+      "status": "proved for authored material; not efficacy tested"
+    },
+    {
+      "requirement": "Current primary/official source checks and honest boundaries",
+      "evidence": "courses/CODE/SOURCES.md and each lesson source section; live/fixture/manual/runtime distinctions",
+      "status": "documented by author tool work; reviewers did notrefetchall"
+    },
+    {
+      "requirement": "Course README/SOURCES/SESSIONS/CHECKPOINT/BUILD_STATUS",
+      "evidence": "all8support packages; verification-final.json targets",
+      "status": "proved"
+    },
+    {
+      "requirement": "Separate AIP without forced7course/programming prerequisite;3differentcapstoneartifacts",
+      "evidence": "AI_WORK_PLAN, AIP README/CHECKPOINT/18; independentreview",
+      "status": "proved"
+    },
+    {
+      "requirement": "Obsidian JSON+Markdown catalogs,courseoverview+entrance,shelf/home routes",
+      "evidence": "integration.json; verification-final.json all80cards/8entrances; tests143pass",
+      "status": "proved for files and integration; native representativespartial"
+    },
+    {
+      "requirement": "Preserve existing629entries/95overviews and learner evidence",
+      "evidence": "oldarray equality and PROGRESS/READING SHA; state-parse.json",
+      "status": "proved"
+    },
+    {
+      "requirement": "No false learner/live/runtime claims",
+      "evidence": "percourse and parent BUILD_STATUS; fixture receipts; native-check partial",
+      "status": "reviewed boundaries recorded"
+    }
+  ],
+  "static": {
+    "lessons": 80,
+    "catalog": 709,
+    "courses": 103,
+    "localMarkdownLinks": 815,
+    "anchors": 33,
+    "wikiLinks": 924,
+    "errors": 0
+  },
+  "tests": {
+    "date": "2026-11-14",
+    "command": "npm test",
+    "cwd": "Library/System",
+    "exitCode": 0,
+    "tests": 143,
+    "pass": 143,
+    "fail": 0,
+    "skipped": 0,
+    "coverage": {
+      "lines": 99.36,
+      "branches": 94.46,
+      "functions": 97.65
+    },
+    "toolSessionId": 7598,
+    "limits": [
+      "existing dashboard/reader/catalog unit and integration checks",
+      "not all80lesson learning outcomes or native UI proof"
+    ]
+  },
+  "nativeStatus": "partial",
+  "notClaimed": [
+    "opening individualnewlesson source inapp",
+    "newcourse overview rendering inapp",
+    "Bases rows and cardnavigation inapp",
+    "all80native renders",
+    "learner mastery or retained performance",
+    "live external AI commissioning",
+    "all80humanlearningoutcomes",
+    "allWord/PDF/spreadsheet/audio runtimes"
+  ]
+}

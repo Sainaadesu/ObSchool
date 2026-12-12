@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "course": "INFO",
+  "preparedOn": "2026-11-12",
+  "lessonCount": 8,
+  "lessons": [
+    {
+      "id": "INFO-01",
+      "unitId": "INFO-01",
+      "title": "Сонголт, bit, probability, log",
+      "path": "learning/extended-curriculum/courses/INFO/lessons/INFO-01.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "MIT6.441 Chapter1 Entropy and Divergence",
+          "url": "https://ocw.mit.edu/courses/6-441-information-theory-spring-2016/2243edffb30f57181ed97dcb77691580_MIT6_441S16_chapter_1.pdf",
+          "section": "§1.1 Entropy; joint/conditional definitions; §1.2 Divergence",
+          "scope": "13 хуудаст PDF-ийн тодорхойлолт, log суурь ба support нөхцөл"
+        }
+      ],
+      "runtimeScope": "2026-11-13-нд finite probability normalization, entropy, H(X|Y), MI, prefix code round-trip ба invalid/truncated stream, deterministic parity/majority fixture-ийн тестийг бодитоор ажиллуулав. Huffman модын гар тооцоо, coding/capacity theorem-ийн тайлбар нь тусдаа; real channel, asymptotic proof эсвэл cryptographic integrity шалгаагүй.",
+      "plannedArtifact": "Боломж→бит, давтамж→магадлалын жижиг хүснэгт",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "INFO-02",
+      "unitId": "INFO-02",
+      "title": "Entropy ба дундаж тодорхойгүй байдал",
+      "path": "learning/extended-curriculum/courses/INFO/lessons/INFO-02.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "MIT6.441 Chapter1 Entropy and Divergence",
+          "url": "https://ocw.mit.edu/courses/6-441-information-theory-spring-2016/2243edffb30f57181ed97dcb77691580_MIT6_441S16_chapter_1.pdf",
+          "section": "§1.1 Entropy; joint/conditional definitions; §1.2 Divergence",
+          "scope": "13 хуудаст PDF-ийн тодорхойлолт, log суурь ба support нөхцөл"
+        }
+      ],
+      "runtimeScope": "2026-11-13-нд finite probability normalization, entropy, H(X|Y), MI, prefix code round-trip ба invalid/truncated stream, deterministic parity/majority fixture-ийн тестийг бодитоор ажиллуулав. Huffman модын гар тооцоо, coding/capacity theorem-ийн тайлбар нь тусдаа; real channel, asymptotic proof эсвэл cryptographic integrity шалгаагүй.",
+      "plannedArtifact": "Энтропийн нэгж, тэг магадлалын хязгаарын тайлбар, жижиг код/тооцоо",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "INFO-03",
+      "unitId": "INFO-03",
+      "title": "Joint/conditional entropy",
+      "path": "learning/extended-curriculum/courses/INFO/lessons/INFO-03.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "MIT6.441 Chapter1 Entropy and Divergence",
+          "url": "https://ocw.mit.edu/courses/6-441-information-theory-spring-2016/2243edffb30f57181ed97dcb77691580_MIT6_441S16_chapter_1.pdf",
+          "section": "§1.1 Entropy; joint/conditional definitions; §1.2 Divergence",
+          "scope": "13 хуудаст PDF-ийн тодорхойлолт, log суурь ба support нөхцөл"
+        }
+      ],
+      "runtimeScope": "2026-11-13-нд finite probability normalization, entropy, H(X|Y), MI, prefix code round-trip ба invalid/truncated stream, deterministic parity/majority fixture-ийн тестийг бодитоор ажиллуулав. Huffman модын гар тооцоо, coding/capacity theorem-ийн тайлбар нь тусдаа; real channel, asymptotic proof эсвэл cryptographic integrity шалгаагүй.",
+      "plannedArtifact": "Joint table, conditional тооцоо, хамаарал/үл хамаарлын кейс",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "INFO-04",
+      "unitId": "INFO-04",
+      "title": "Mutual information ба divergence-ийн эхлэл",
+      "path": "learning/extended-curriculum/courses/INFO/lessons/INFO-04.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "MIT6.441 Chapter1 Entropy and Divergence",
+          "url": "https://ocw.mit.edu/courses/6-441-information-theory-spring-2016/2243edffb30f57181ed97dcb77691580_MIT6_441S16_chapter_1.pdf",
+          "section": "§1.1 Entropy; joint/conditional definitions; §1.2 Divergence",
+          "scope": "13 хуудаст PDF-ийн тодорхойлолт, log суурь ба support нөхцөл"
+        },
+        {
+          "title": "MIT6.441 Chapter2 Mutual Information",
+          "url": "https://ocw.mit.edu/courses/6-441-information-theory-spring-2016/184197ca5d5418da2415d37e929860b9_MIT6_441S16_chapter_2.pdf",
+          "section": "§2.1 Divergence main inequality; §2.3 Mutual information",
+          "scope": "12 хуудаст PDF-ийн MI ба divergence-ийн холбоо"
+        }
+      ],
+      "runtimeScope": "2026-11-13-нд finite probability normalization, entropy, H(X|Y), MI, prefix code round-trip ба invalid/truncated stream, deterministic parity/majority fixture-ийн тестийг бодитоор ажиллуулав. Huffman модын гар тооцоо, coding/capacity theorem-ийн тайлбар нь тусдаа; real channel, asymptotic proof эсвэл cryptographic integrity шалгаагүй.",
+      "plannedArtifact": "MI-ийн утга, probability support-ийн анхаарах нөхцөл; causal дүгнэлт хийхгүй",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "INFO-05",
+      "unitId": "INFO-05",
+      "title": "Lossless compression, prefix code",
+      "path": "learning/extended-curriculum/courses/INFO/lessons/INFO-05.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "MIT6.441 Chapter6 Variable-length Lossless Compression",
+          "url": "https://ocw.mit.edu/courses/6-441-information-theory-spring-2016/67d8e68cd8fda55366e3f9f0a9465c17_MIT6_441S16_chapter_6.pdf",
+          "section": "§6.1 variable-length coding; §6.2 prefix/Huffman codes",
+          "scope": "14 хуудаст PDF-ийн prefix code ба дундаж уртын хэсэг"
+        }
+      ],
+      "runtimeScope": "2026-11-13-нд finite probability normalization, entropy, H(X|Y), MI, prefix code round-trip ба invalid/truncated stream, deterministic parity/majority fixture-ийн тестийг бодитоор ажиллуулав. Huffman модын гар тооцоо, coding/capacity theorem-ийн тайлбар нь тусдаа; real channel, asymptotic proof эсвэл cryptographic integrity шалгаагүй.",
+      "plannedArtifact": "Жижиг Huffman/prefix code, round-trip тест, overhead оролцуулсан тайлан",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "INFO-06",
+      "unitId": "INFO-06",
+      "title": "Noise, error detection/correction",
+      "path": "learning/extended-curriculum/courses/INFO/lessons/INFO-06.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "MIT6.441 Chapter14 Channel Coding",
+          "url": "https://ocw.mit.edu/courses/6-441-information-theory-spring-2016/8d9b42a8d43e28ca4a75e09fb4a89371_MIT6_441S16_chapter_14.pdf",
+          "section": "§14.1 Channel Coding; §14.2 Basic Results",
+          "scope": "8 хуудаст PDF-ийн encoder/channel/decoder загвар"
+        },
+        {
+          "title": "MIT6.441 Chapter16 Channel Capacity",
+          "url": "https://ocw.mit.edu/courses/6-441-information-theory-spring-2016/f417578e714d472cb08d463825e45f03_MIT6_441S16_chapter_16.pdf",
+          "section": "§16.2 Channels and channel capacity; §16.4 DMC examples",
+          "scope": "15 хуудаст PDF-ийн memoryless channel ба capacity-ийн нөхцөл"
+        }
+      ],
+      "runtimeScope": "2026-11-13-нд finite probability normalization, entropy, H(X|Y), MI, prefix code round-trip ба invalid/truncated stream, deterministic parity/majority fixture-ийн тестийг бодитоор ажиллуулав. Huffman модын гар тооцоо, coding/capacity theorem-ийн тайлбар нь тусдаа; real channel, asymptotic proof эсвэл cryptographic integrity шалгаагүй.",
+      "plannedArtifact": "Тогтсон noise model дээр алдаа илрүүлэх/засах хязгаарласан туршилт",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "INFO-07",
+      "unitId": "INFO-07",
+      "title": "Channel capacity, lossy coding",
+      "path": "learning/extended-curriculum/courses/INFO/lessons/INFO-07.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "MIT6.441 Chapter16 Channel Capacity",
+          "url": "https://ocw.mit.edu/courses/6-441-information-theory-spring-2016/f417578e714d472cb08d463825e45f03_MIT6_441S16_chapter_16.pdf",
+          "section": "§16.2 Channels and channel capacity; §16.4 DMC examples",
+          "scope": "15 хуудаст PDF-ийн memoryless channel ба capacity-ийн нөхцөл"
+        },
+        {
+          "title": "MIT6.441 Chapter23 Rate-Distortion",
+          "url": "https://ocw.mit.edu/courses/6-441-information-theory-spring-2016/880c39878ba7dc35a5fbb35758d42a69_MIT6_441S16_chapter_23.pdf",
+          "section": "§23.1 Scalar quantization; §23.2 vector quantization",
+          "scope": "11 хуудаст PDF-ийн distortion бүхий loss-ийн загвар"
+        }
+      ],
+      "runtimeScope": "2026-11-13-нд finite probability normalization, entropy, H(X|Y), MI, prefix code round-trip ба invalid/truncated stream, deterministic parity/majority fixture-ийн тестийг бодитоор ажиллуулав. Huffman модын гар тооцоо, coding/capacity theorem-ийн тайлбар нь тусдаа; real channel, asymptotic proof эсвэл cryptographic integrity шалгаагүй.",
+      "plannedArtifact": "Capacity theorem-ийн таамаглалтай үгэн тайлбар; compression-ийн алдагдлын хэмжүүр",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "INFO-08",
+      "unitId": "INFO-08",
+      "title": "Зурвасын жижиг судалгаа",
+      "path": "learning/extended-curriculum/courses/INFO/lessons/INFO-08.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "MIT6.441 Chapter1 Entropy and Divergence",
+          "url": "https://ocw.mit.edu/courses/6-441-information-theory-spring-2016/2243edffb30f57181ed97dcb77691580_MIT6_441S16_chapter_1.pdf",
+          "section": "§1.1 Entropy; joint/conditional definitions; §1.2 Divergence",
+          "scope": "13 хуудаст PDF-ийн тодорхойлолт, log суурь ба support нөхцөл"
+        },
+        {
+          "title": "MIT6.441 Chapter2 Mutual Information",
+          "url": "https://ocw.mit.edu/courses/6-441-information-theory-spring-2016/184197ca5d5418da2415d37e929860b9_MIT6_441S16_chapter_2.pdf",
+          "section": "§2.1 Divergence main inequality; §2.3 Mutual information",
+          "scope": "12 хуудаст PDF-ийн MI ба divergence-ийн холбоо"
+        },
+        {
+          "title": "MIT6.441 Chapter6 Variable-length Lossless Compression",
+          "url": "https://ocw.mit.edu/courses/6-441-information-theory-spring-2016/67d8e68cd8fda55366e3f9f0a9465c17_MIT6_441S16_chapter_6.pdf",
+          "section": "§6.1 variable-length coding; §6.2 prefix/Huffman codes",
+          "scope": "14 хуудаст PDF-ийн prefix code ба дундаж уртын хэсэг"
+        },
+        {
+          "title": "MIT6.441 Chapter14 Channel Coding",
+          "url": "https://ocw.mit.edu/courses/6-441-information-theory-spring-2016/8d9b42a8d43e28ca4a75e09fb4a89371_MIT6_441S16_chapter_14.pdf",
+          "section": "§14.1 Channel Coding; §14.2 Basic Results",
+          "scope": "8 хуудаст PDF-ийн encoder/channel/decoder загвар"
+        },
+        {
+          "title": "MIT6.441 Chapter16 Channel Capacity",
+          "url": "https://ocw.mit.edu/courses/6-441-information-theory-spring-2016/f417578e714d472cb08d463825e45f03_MIT6_441S16_chapter_16.pdf",
+          "section": "§16.2 Channels and channel capacity; §16.4 DMC examples",
+          "scope": "15 хуудаст PDF-ийн memoryless channel ба capacity-ийн нөхцөл"
+        },
+        {
+          "title": "MIT6.441 Chapter23 Rate-Distortion",
+          "url": "https://ocw.mit.edu/courses/6-441-information-theory-spring-2016/880c39878ba7dc35a5fbb35758d42a69_MIT6_441S16_chapter_23.pdf",
+          "section": "§23.1 Scalar quantization; §23.2 vector quantization",
+          "scope": "11 хуудаст PDF-ийн distortion бүхий loss-ийн загвар"
+        }
+      ],
+      "runtimeScope": "2026-11-13-нд finite probability normalization, entropy, H(X|Y), MI, prefix code round-trip ба invalid/truncated stream, deterministic parity/majority fixture-ийн тестийг бодитоор ажиллуулав. Huffman модын гар тооцоо, coding/capacity theorem-ийн тайлбар нь тусдаа; real channel, asymptotic proof эсвэл cryptographic integrity шалгаагүй.",
+      "plannedArtifact": "Дахин тайлагдах notebook/хүснэгт, assumption, шинэ кейс, дараах давтлага",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    }
+  ],
+  "learnerProgressChanged": false,
+  "reviewedOn": "2026-11-13",
+  "verificationReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+}

@@ -1,0 +1,139 @@
+{
+  "date": "2026-11-10T15:26:38.525Z",
+  "status": "verified_complete",
+  "catalogEntries": 325,
+  "sourceHashesChecked": 325,
+  "changedSources": [],
+  "legacyProgressBytes": 11220,
+  "legacyProgressExactPrefix": true,
+  "learnerState": {
+    "activeId": "LC-01",
+    "records": 0,
+    "sessions": 0,
+    "totalMinutes": 0
+  },
+  "plugins": {
+    "enabled": [
+      "dataview",
+      "homepage",
+      "obsidian-tasks-plugin"
+    ],
+    "assets": [
+      {
+        "plugin": "dataview",
+        "file": "manifest.json",
+        "match": true
+      },
+      {
+        "plugin": "dataview",
+        "file": "main.js",
+        "match": true
+      },
+      {
+        "plugin": "dataview",
+        "file": "styles.css",
+        "match": true
+      },
+      {
+        "plugin": "obsidian-tasks-plugin",
+        "file": "manifest.json",
+        "match": true
+      },
+      {
+        "plugin": "obsidian-tasks-plugin",
+        "file": "main.js",
+        "match": true
+      },
+      {
+        "plugin": "obsidian-tasks-plugin",
+        "file": "styles.css",
+        "match": true
+      },
+      {
+        "plugin": "homepage",
+        "file": "manifest.json",
+        "match": true
+      },
+      {
+        "plugin": "homepage",
+        "file": "main.js",
+        "match": true
+      },
+      {
+        "plugin": "homepage",
+        "file": "styles.css",
+        "match": true
+      }
+    ]
+  },
+  "unitAndIntegration": {
+    "command": "cd Library/System && npm test",
+    "passed": 44,
+    "failed": 0,
+    "coverage": {
+      "lines": 99.68,
+      "branches": 95.27,
+      "functions": 97.32
+    },
+    "scope": "Node test runner: pure state, helpers, DOM adapter and Dataview loader"
+  },
+  "browserPreview": {
+    "scope": "in-memory Obsidian adapter, actual dashboard UI/CSS",
+    "desktop": [
+      1440,
+      1000
+    ],
+    "mobile": [
+      390,
+      844
+    ],
+    "formFlow": "35min, started remains0, add dated task - passed",
+    "artifacts": [
+      "output/playwright/dashboard-desktop.png",
+      "output/playwright/dashboard-mobile.png",
+      "output/playwright/dashboard-forms.png"
+    ]
+  },
+  "nativeObsidian": {
+    "version": "1.15.0",
+    "verified": [
+      "325-row Bases table",
+      "topic-grouped cards",
+      "325-card status Kanban; untracked325, introduced0",
+      "Updated Kanban card body link opened learning/lessons/C00/C00-01.md directly",
+      "Homepage opened AI Course Library on app launch in Reading view and kept the existing C00-01 tab",
+      "Dataview rendered real home with 100 ready materials, 0 mastery and 0 minutes",
+      "Both real-home Tasks queries rendered 0 tasks without errors",
+      "13 native DOM/vault/metadata/Tasks checks passed and both fixtures restored",
+      "Positive evidence-backed mastery and status filtering rendered correctly",
+      "Actual home catalog repair completed325 entries without adding learner evidence",
+      "Five corrected shelf links rendered as native links",
+      "CSS rendered three metric columns in644px note pane",
+      "Existing mounted home updated local date to2026-11-11 after midnight",
+      "Final active tab is AI Course Library; temporary QA tab closed;325 lessons visible after clearing filters"
+    ],
+    "pending": [],
+    "runtimeReport": ".obsidian/library-audit/dashboard-native-runtime.json",
+    "runtimeChecks": 13,
+    "runtimePassed": true
+  },
+  "approval": {
+    "autoReviewRejected": [
+      "broad Trust author and enable plugins",
+      "Command line interface persistent access"
+    ],
+    "userActionRequested": "Enable only Dataview, Tasks, Homepage in Obsidian Community plugins",
+    "cliRequired": false,
+    "userEnabledRequestedPlugins": true
+  },
+  "lastChecked": "2026-11-10T16:08:01.731Z",
+  "userTimezone": "Asia/Ulaanbaatar",
+  "localVerifiedDate": "2026-11-11",
+  "nativeProgressExactBytesPreserved": true,
+  "catalogProjection": {
+    "entriesChecked": 325,
+    "wrongCache": [],
+    "nativeRepairNotice": "325 хичээлийн каталогийн төлөв шинэчлэгдлээ.",
+    "scope": "Actual home repair button executed native project() across all325 canonical-zero catalog notes. Positive projection/indexing tested on dedicated native QA fixture; record write wiring covered by integration tests."
+  }
+}

@@ -1,0 +1,73 @@
+import assert from 'node:assert/strict';
+import { randomBytes } from 'node:crypto';
+import { once } from 'node:events';
+import { mkdir } from 'node:fs/promises';
+import { fileURLToPath, pathToFileURL } from 'node:url';
+import { resolve } from 'node:path';
+import { createSecurityDemo } from './src/app.mjs';
+import { createDemoPool } from './src/db.mjs';
+
+if (!process.argv[2]) throw new Error('Pass an existing playwright/index.mjs path.');
+const { chromium } = await import(pathToFileURL(resolve(process.argv[2])).href);
+const pool = createDemoPool();
+const marker = randomBytes(8).toString('hex');
+const table = `sessions_test_${marker}`;
+const emails = [`browser-a-${marker}@example.invalid`, `browser-b-${marker}@example.invalid`];
+const password = randomBytes(24).toString('base64url');
+const base = 'http://127.0.0.1:5179';
+let demo; let server; let browser;
+try {
+  demo = await createSecurityDemo({ pool, sessionTable: table, log: () => {} });
+  server = demo.app.listen(5179, '127.0.0.1'); await once(server, 'listening');
+  browser = await chromium.launch({ headless: true });
+  const a = await browser.newContext(); const b = await browser.newContext();
+  const pages = [await a.newPage(), await b.newPage()];
+  const errors = []; pages.forEach((page) => page.on('pageerror', (error) => errors.push(error.message)));
+  for (const [index, page] of pages.entries()) {
+    await page.goto(base);
+    await page.getByLabel('Бүртгэх email', { exact: true }).fill(emails[index]);
+    await page.getByLabel('Шинэ demo нууц үг', { exact: true }).fill(password);
+    await page.getByRole('button', { name: 'Бүртгэх', exact: true }).click();
+    await page.getByRole('status').filter({ hasText: 'Бүртгэлийн хүсэлт боловсруулагдлаа' }).waitFor();
+    await page.getByLabel('Нэвтрэх email', { exact: true }).fill(emails[index]);
+    await page.getByLabel('Demo нууц үг', { exact: true }).fill(password);
+    await page.getByRole('button', { name: 'Нэвтрэх', exact: true }).click();
+    await page.getByRole('status').filter({ hasText: 'Нэвтэрлээ.' }).waitFor();
+  }
+  const scriptTitle = '<img src=x onerror="window.m09Probe=1">';
+  await pages[0].getByLabel('Ажлын нэр', { exact: true }).fill(scriptTitle);
+  await pages[0].getByRole('button', { name: 'Ажил үүсгэх', exact: true }).click();
+  await pages[0].getByRole('listitem').filter({ hasText: scriptTitle }).waitFor();
+  assert.equal(await pages[0].locator('#tasks img').count(), 0);
+  assert.equal(await pages[0].evaluate(() => window.m09Probe), undefined);
+  assert.equal(await pages[0].evaluate(() => document.cookie.includes('m09.sid')), false);
+  assert.equal(await pages[0].evaluate(() => localStorage.length), 0);
+  const cookie = (await a.cookies()).find((item) => item.name === 'm09.sid');
+  assert.ok(cookie?.httpOnly && cookie.sameSite === 'Lax' && cookie.path === '/');
+  const bToken = (await (await b.request.get(`${base}/api/csrf`)).json()).data.csrfToken;
+  const created = await b.request.post(`${base}/api/tasks`, { headers: { Origin: base, 'X-CSRF-Token': bToken }, data: { title: 'B browser хувийн ажил' } });
+  assert.equal(created.status(), 201);
+  const bId = (await created.json()).data.id;
+  const aToken = (await (await a.request.get(`${base}/api/csrf`)).json()).data.csrfToken;
+  assert.equal((await a.request.get(`${base}/api/tasks/${bId}`)).status(), 404);
+  assert.equal((await a.request.patch(`${base}/api/tasks/${bId}`, { headers: { Origin: base, 'X-CSRF-Token': aToken }, data: { title: 'stolen' } })).status(), 404);
+  assert.equal((await a.request.delete(`${base}/api/tasks/${bId}`, { headers: { Origin: base, 'X-CSRF-Token': aToken } })).status(), 404);
+  await mkdir(new URL('./output/playwright/', import.meta.url), { recursive: true });
+  await pages[0].setViewportSize({ width: 320, height: 900 });
+  assert.equal(await pages[0].evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth), true);
+  await pages[0].screenshot({ path: fileURLToPath(new URL('./output/playwright/demo-320.png', import.meta.url)), fullPage: true });
+  const captured = `${cookie.name}=${cookie.value}`;
+  await pages[0].getByRole('button', { name: 'Гарах', exact: true }).click();
+  await pages[0].getByRole('status').filter({ hasText: 'Гарлаа.' }).waitFor();
+  assert.equal((await fetch(`${base}/api/auth/me`, { headers: { Cookie: captured } })).status, 401);
+  assert.deepEqual(errors, []);
+  console.log('PASS: browser signup/login/create/literal-XSS text/logout, HttpOnly cookie, no localStorage token, separate A/B GET/PATCH/DELETE, narrow layout; no page errors.');
+} finally {
+  if (browser) await browser.close();
+  if (server?.listening) await new Promise((done) => server.close(done));
+  if (demo) await demo.store.close();
+  await pool.query('DELETE FROM m09_demo.users WHERE email = ANY($1::text[])', [emails]);
+  if (!/^sessions_test_[a-f0-9]{16}$/.test(table)) throw new Error('Unsafe cleanup target');
+  await pool.query(`DROP TABLE IF EXISTS m09_demo."${table}"`);
+  await pool.end();
+}

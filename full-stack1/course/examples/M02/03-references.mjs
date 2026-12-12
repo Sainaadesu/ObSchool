@@ -1,0 +1,15 @@
+const task = { id: 11, title: "Ном унших", done: false };
+const alias = task;
+const copy = { ...task };
+console.log("same object:", alias === task, copy === task);
+const original = [task, { id: 22, title: "Код бичих", done: true }];
+const shallow = [...original];
+console.log("shallow:", shallow === original, shallow[0] === original[0]);
+const [first, second] = original;
+const { id, title } = first;
+const changed = [{ ...first, done: true }, second];
+const added = [...changed, { id: 33, title: "Алхах", done: false }];
+console.log("fields:", id, title);
+console.log("states:", original[0].done, changed[0].done);
+console.log("sharing:", changed[0] === original[0], changed[1] === original[1]);
+console.log("lengths:", original.length, changed.length, added.length);

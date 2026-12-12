@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="mn">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSS нөхөх жишээ — өрөөний захиалга</title>
+<link rel="stylesheet" href="style.css">
+<main class="panel">
+  <h1>Өрөөний цаг сонгох</h1>
+  <p class="note">Сургалтын зохиомол form. CSS нь байрлал/харагдац; захиалга хадгалахгүй.</p>
+  <form method="get">
+    <div class="fields">
+      <div class="field"><label for="room-name">Өрөөний нэр</label><input id="room-name" name="room" required maxlength="40" aria-describedby="room-help"><p id="room-help">1–40 тэмдэгт. Өө Үү ялгаатай.</p></div>
+      <div class="field"><label for="slot">Цагийн сонголт</label><select id="slot" name="slot"><option value="morning">Өглөө</option><option value="afternoon">Үдээс хойш</option></select></div>
+    </div>
+    <button>Нөхцөлийг URL-д харах</button>
+  </form>
+  <p class="long-name">МашуртзайгүйзохиомолнэрийгжижигдэлгэцэдхэрхэнбагтаажбуйгэндшалганаӨөҮүӨөҮүӨөҮүӨөҮүӨөҮү</p>
+</main>
+</html>

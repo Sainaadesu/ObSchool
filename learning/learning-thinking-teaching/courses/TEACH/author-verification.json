@@ -1,0 +1,25 @@
+{
+  "lessons": 12,
+  "support_files": 5,
+  "local_links_checked": 74,
+  "identity_and_source_sections": true,
+  "native_runtime_or_learner_mastery": false,
+  "files_sha256": {
+    "CHECKPOINT.md": "6d6f1d69227eba68af55f46fc87342b1080f3db4c572c96f53925d233dcd1813",
+    "README.md": "d3a61541720bc1aef428aa7cc799c993c9d3b96b9e5a97b2b30c11583b6dcebf",
+    "SESSIONS.md": "9bd34379a91b2ce58d746f054aba51b298e3988bce5f9b3dae5afc0d40774473",
+    "SOURCES.md": "47f0120ef6012bf6a2fb7b6522bb2339de11b93bdc8f0bd2ad55f777950a483c",
+    "lessons/TEACH-01.md": "6003315cf8c840c4830a47fccb56363684aa21adb53888febb57c196a2e65279",
+    "lessons/TEACH-02.md": "ece32350bd0d3f3c53e1895132535e8bad15b2774092c9f0bd52ddc899bfcdfb",
+    "lessons/TEACH-03.md": "36106b3b010eec5b1fc8da64aa6b91202ded9548ffdd8b29a56bdb96a5730b7b",
+    "lessons/TEACH-04.md": "9fa83bade720e4eabdcd74e89e9cfa1f291f62055c4d1890b9ec21367e084819",
+    "lessons/TEACH-05.md": "11033a29e81eb672b82e2f439e63e0fab6da84ea08c516f5e89e037bae2e8896",
+    "lessons/TEACH-06.md": "832ea9ac3300ea0bf9da552b59d6fc155fce84e435bca3a48bcaa2184234fb02",
+    "lessons/TEACH-07.md": "7727eeed4941c4a0980e0212567bc216df3dbe96bde9e92d6d0a4010f093587e",
+    "lessons/TEACH-08.md": "6c0d13f6d9f09ff6408870d8c616f38c57aeb44af635c076b67f62fd5a361514",
+    "lessons/TEACH-09.md": "c6a466320cd3344a7b37c7f745f8e1b8b457f917409776a971aaf34f25aa1232",
+    "lessons/TEACH-10.md": "08b41ba61eadb761d3c83039fdac8205025d0359c2db1a8e80c46b5e891bb4a3",
+    "lessons/TEACH-11.md": "b982b80969274cb791b7f2729b236f8d5b9c9bc93dd167be3d2ada3cdd1a6b6a",
+    "lessons/TEACH-12.md": "c0fdcda49ea5f32bf0ef8a0e11d3de630a77adb9c064e7409501b4cd566f662c"
+  }
+}

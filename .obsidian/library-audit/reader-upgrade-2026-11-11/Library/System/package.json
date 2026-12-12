@@ -1,0 +1,9 @@
+{
+  "name": "course-library-dashboard-core",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Vault-local pure tracking state checks; no network dependencies",
+  "scripts": {
+    "test": "node --test --experimental-test-coverage --test-coverage-include=progress-core.js --test-coverage-include=dashboard-*.js --test-coverage-lines=80 --test-coverage-branches=80 --test-coverage-functions=80 tests/*.test.cjs"
+  }
+}

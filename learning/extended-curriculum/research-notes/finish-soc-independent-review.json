@@ -1,0 +1,309 @@
+{
+  "date": "2026-11-13",
+  "reviewerRole": "Independent pedagogical reviewer; did not author SOC",
+  "reviewedLessons": [
+    "SOC-01",
+    "SOC-02",
+    "SOC-03",
+    "SOC-05",
+    "SOC-06",
+    "SOC-07",
+    "SOC-08"
+  ],
+  "notReviewed": [
+    "SOC-04 substantive text (parent reviewed separately)",
+    "All original source editions/complete lecture videos/books",
+    "Obsidian native UI or learner mastery"
+  ],
+  "readOnlySourceScope": true,
+  "filesWritten": [
+    "learning/extended-curriculum/research-notes/finish-soc-independent-review.md",
+    "learning/extended-curriculum/research-notes/finish-soc-independent-review.json"
+  ],
+  "protectedFilesEdited": false,
+  "findings": [
+    {
+      "id": "SOC-R01",
+      "severity": "medium",
+      "path": "learning/extended-curriculum/courses/SOC/lessons/SOC-02.md",
+      "line": 32,
+      "kind": "worked-example time-window mismatch",
+      "observed": "Worked example gives previous-month 60 requests/18 cancellations, then question says this-month cancellations.",
+      "impact": "Research population/time window and available sample no longer refer to the same cohort.",
+      "suggestedReplacement": {
+        "from": "энэ сарын цуцлагдсан",
+        "to": "өнгөрсөн сарын цуцлагдсан"
+      },
+      "statusAtReview": "resolved by parent; changed text read again by independent reviewer on2026-11-13",
+      "resolvedOn": "2026-11-13"
+    },
+    {
+      "id": "SOC-R02",
+      "severity": "low",
+      "path": "learning/extended-curriculum/courses/SOC/lessons/SOC-06.md",
+      "line": 24,
+      "kind": "terminology ambiguity",
+      "observed": "Ажлын хуваарь can mean work timetable, while this paragraph teaches specialized division of labor.",
+      "impact": "The stable earlier library opening-hours example makes timetable a plausible unintended reading.",
+      "suggestedReplacement": {
+        "from": "Ажлын хуваарь ба харилцан хамаарлаас",
+        "to": "Ажлын төрөлжсөн хуваарилалт ба харилцан хамаарлаас"
+      },
+      "statusAtReview": "resolved by parent; changed text read again by independent reviewer on2026-11-13",
+      "resolvedOn": "2026-11-13"
+    },
+    {
+      "id": "HSCI-SPACING-HSCI-03",
+      "severity": "low",
+      "path": "learning/extended-curriculum/courses/HSCI/CHECKPOINT.md",
+      "line": 11,
+      "kind": "glued words in checkpoint criterion",
+      "suggestedCriterion": "Ажиглалт ба онол ялгаатай, нотолгооноос хэтрээгүй, хуучин загварыг зөвхөн мунхаглал гэж тайлбарлаагүй байх.",
+      "statusAtReview": "resolved by parent; changed text read again by independent reviewer on2026-11-13",
+      "resolvedOn": "2026-11-13"
+    },
+    {
+      "id": "HSCI-SPACING-HSCI-04",
+      "severity": "low",
+      "path": "learning/extended-curriculum/courses/HSCI/CHECKPOINT.md",
+      "line": 12,
+      "kind": "glued words in checkpoint criterion",
+      "suggestedCriterion": "Багаж/ажиглалт/тайлбар ялгаатай, түүхэн ба орчин үеийн шалгалт холилдоогүй, зохиомол туршилтыг эхийн баримт болгоогүй байх.",
+      "statusAtReview": "resolved by parent; changed text read again by independent reviewer on2026-11-13",
+      "resolvedOn": "2026-11-13"
+    },
+    {
+      "id": "HSCI-SPACING-HSCI-08",
+      "severity": "low",
+      "path": "learning/extended-curriculum/courses/HSCI/CHECKPOINT.md",
+      "line": 16,
+      "kind": "glued words in checkpoint criterion",
+      "suggestedCriterion": "6–10 timeline мөр эхтэй, анхдагч ба хожмын тайлбар ялгаатай, presentism-гүй, нийгмийн/материаллаг нөхцөл ба counterfactual-ийн хил ил байх.",
+      "statusAtReview": "resolved by parent; changed text read again by independent reviewer on2026-11-13",
+      "resolvedOn": "2026-11-13"
+    },
+    {
+      "id": "HSCI-SPACING-01-extra",
+      "severity": "low",
+      "path": "learning/extended-curriculum/courses/HSCI/CHECKPOINT.md",
+      "line": 9,
+      "kind": "glued English/Mongolian boundary",
+      "suggestedReplacement": {
+        "from": "presentismбаэхийн",
+        "to": "presentism ба эхийн"
+      },
+      "statusAtReview": "resolved by parent; changed text read again by independent reviewer on2026-11-13",
+      "resolvedOn": "2026-11-13"
+    }
+  ],
+  "criticalHighFindings": 0,
+  "planAlignment": {
+    "SOC-01": {
+      "plan": "Three-level possible explanation map",
+      "example": "Opening hours + commute, then club invitation flow; person/interaction vs organization vs wider structure.",
+      "guided": "Change Nomin commute15→45min; supplied times suffice; fact2/hypothesis2/missing1 plus120–180words.",
+      "transfer": "Equal devices in home education; learner selects hypothetical mechanisms and disconfirming observations.",
+      "judgment": "Aligned, assumptions explicit; no observed behavior or culture diagnosis manufactured."
+    },
+    "SOC-02": {
+      "plan": "Question-method-sample-ethics card",
+      "example": "Interview plan after18/60 previous-month cancellations; arithmetic30% correct.",
+      "guided": "After-hours pickup-box question; central neutral question, population, omitted group, no private data,5–7lines.",
+      "transfer": "Aggregate attendance80%/55% cannot assign individual irresponsibility; design a plan, no actual research.",
+      "judgment": "Aligned; SOC-R01 time-window repair re-read and resolved."
+    },
+    "SOC-03": {
+      "plan": "Bounded explanation about culture/norms/socialization",
+      "example": "Quiet room vs story room, then craft-club consent-to-feedback norm.",
+      "guided": "Quiet sign vs staff phone use; compare rule/action/learning signal and competing explanations.",
+      "transfer": "Same meme supported/deleted in two groups;200–300words; no invented demographic facts.",
+      "judgment": "Aligned; values/beliefs/norm/formal rule/action/intention distinguishable; positive/negative sanction explained."
+    },
+    "SOC-05": {
+      "plan": "Indicators and comparison proposal with rival explanation",
+      "example": "12/20=60%,6/20=30%,difference30pp; request-level, distance vs rare-tool explanation.",
+      "guided": "30/40=75%,30/60=50%,difference25pp; denominator and unit supplied.",
+      "transfer": "Equal devices but participation gap persists; select two mechanisms/metrics without inventing results.",
+      "judgment": "Aligned; income/wealth/resource distinction, within-group variation, descriptive-vs-causal boundary explicit."
+    },
+    "SOC-06": {
+      "plan": "Marx/Weber/Durkheim questions-explanations-evidence table",
+      "example": "Work control vs legitimacy vs complementary tasks; allowed historical-to-local transfer is bounded.",
+      "guided": "Library double-work case, voting condition change, all three questions and blindspots.",
+      "transfer": "Leaderless volunteer group, password/content control; two lenses plus third question without forcing factory model.",
+      "judgment": "Aligned; SOC-R02 specialized division-of-labor wording re-read and resolved."
+    },
+    "SOC-07": {
+      "plan": "Audit technological determinism over time and networks",
+      "example": "Digital registration plus evening class40→60;20increase does not identify app-caused50%.",
+      "guided": "Explicitly invent a labeled hypothetical before/after process, remove/add barrier, propose two differentiating data.",
+      "transfer": "Digital service closes; phone/in-person network, language/staff/time dimensions changed.",
+      "judgment": "Aligned; social network nodes/edges defined before interpretation, material/organizational/relational mechanisms separated."
+    },
+    "SOC-08": {
+      "plan": "500–800word capstone,levels diagram,changed-condition defense",
+      "example": "Archive request-preparation-notification-handover,role gap vs legitimacy hypothesis; new notification role does not prove all causes solved.",
+      "guided": "Review own prior draft claim; fact→mechanism→conclusion and label missing middle as hypothesis.",
+      "transfer": "Construct fictional library gap, equal devices persists;two theories,two methods,2–4academic/officialsources,scope/defense.",
+      "judgment": "Aligned; existing work prerequisite and student-vs-AI work boundaries explicit; teacher short example labeled as a short method illustration, not full student capstone solution."
+    }
+  },
+  "sourceValidation": {
+    "lessonReceipts": "URL/section/date and fictional-case boundary present in all seven; author receipts dated2026-11-13",
+    "independentlyReopenedOnly": [
+      {
+        "url": "https://oyc.yale.edu/sociology/socy-151/lecture-9",
+        "scope": "Overview;Chapter5alienation/materialconditions"
+      },
+      {
+        "url": "https://oyc.yale.edu/sociology/socy-151/lecture-18",
+        "scope": "Chapters1–3power/domination/legitimacy"
+      },
+      {
+        "url": "https://oyc.yale.edu/sociology/socy-151/lecture-22",
+        "scope": "Overview;divisionoflabor;mechanical/organicsolidarity"
+      }
+    ],
+    "limit": "No blanket claim that all OpenStax/SEP source text was independently reopened in this review."
+  },
+  "arithmetic": {
+    "SOC02_cancellation": "3/10",
+    "SOC05_teacher_A": "3/5",
+    "SOC05_teacher_B": "3/10",
+    "SOC05_teacher_pp": 30,
+    "SOC05_guided_A": "3/4",
+    "SOC05_guided_B": "1/2",
+    "SOC05_guided_pp": 25,
+    "SOC07_absolute_increase": 20,
+    "SOC07_relative_increase": "1/2"
+  },
+  "inputFingerprints": [
+    {
+      "path": "learning/extended-curriculum/courses/SOC/PLAN.md",
+      "sha256": "33afc5455261b509af83337ffe7cd6addb2f320e35bc630407908ea5bbbc9edd"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/SOC/SOURCES.md",
+      "sha256": "478ef9f5ad87bef1807153c7a0841c4b466902867ab55bb9ca8020de9a263b41"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/SOC/SESSIONS.md",
+      "sha256": "5d45013dc46a5dedf7efde60979ffa0a69d4758227863c62a62c3a0be496ee05"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/SOC/CHECKPOINT.md",
+      "sha256": "9f1d259110bf23cbe0bb90cfddd64548dd75269f1a7dd320245e02c8f12cd6ed"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/SOC/README.md",
+      "sha256": "e11aee26046656e086cf6f6c1439172a5e02de6ae1a9101cb0791fa253675c31"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/SOC/BUILD_STATUS.md",
+      "sha256": "6f715c451e0b001d5dadb015c3a8d0170fed5d90f09f1dac0fd78d8e2120d26c"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/SOC/lessons/SOC-01.md",
+      "sha256": "45d021bbced62ab78361d43c55cd112630cb59402dfdae18d3cbb546e9e67fbf"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/SOC/lessons/SOC-02.md",
+      "sha256": "c6cc16cbc3cd871e6cea0f4b35a7f0650a192064716cf5c307c249bf4b60e77c"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/SOC/lessons/SOC-03.md",
+      "sha256": "eb80985c1ac62dee38d147fd2a820bd2c1c60cbd32c5ac123017e075364257ee"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/SOC/lessons/SOC-05.md",
+      "sha256": "2ea7d219bdbf1d3261488429af0150ceccfdb420e44f2c95d8b3c60f3afbd212"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/SOC/lessons/SOC-06.md",
+      "sha256": "bde965005b3ff2340e668e2f221dd424800d4e596aa64791ccced295970fb9a1"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/SOC/lessons/SOC-07.md",
+      "sha256": "869d5cecec672cbe20758b72321b960c979a4b1604e50762c002028e0f928af2"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/SOC/lessons/SOC-08.md",
+      "sha256": "d47a304c2431f17cf71f17162a043b2703d7fcb31bb8e5afd2a4ee718c97504d"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/HSCI/CHECKPOINT.md",
+      "sha256": "1eefe28482b550848f5e76b1950ec0b08b947dcd1f381a6f4978a45966fa61a2"
+    }
+  ],
+  "outstandingFindings": 0,
+  "closureReview": {
+    "date": "2026-11-13T08:32:13.392970",
+    "directTextRechecked": [
+      "SOC-02 previous-month cohort consistent",
+      "SOC-03 positive conformity and negative violation sanctions explicitly separated",
+      "SOC-06 specialized division of labor; unprovided on-time work outcome now hypothetical",
+      "SOC-08 both mechanisms explicitly hypotheses; records/interviews proposed as evidence, not observed proof",
+      "HSCI CHECKPOINT01/03/04/08 spacing and plain-Mongolian equivalents"
+    ],
+    "result": "No remaining blocking or open scoped finding.",
+    "reviewerEdits": "Reports only; no lesson/metadata/catalog/progress edits."
+  },
+  "afterFixFingerprints": [
+    {
+      "path": "learning/extended-curriculum/courses/SOC/PLAN.md",
+      "sha256": "33afc5455261b509af83337ffe7cd6addb2f320e35bc630407908ea5bbbc9edd"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/SOC/SOURCES.md",
+      "sha256": "478ef9f5ad87bef1807153c7a0841c4b466902867ab55bb9ca8020de9a263b41"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/SOC/SESSIONS.md",
+      "sha256": "5d45013dc46a5dedf7efde60979ffa0a69d4758227863c62a62c3a0be496ee05"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/SOC/CHECKPOINT.md",
+      "sha256": "9f1d259110bf23cbe0bb90cfddd64548dd75269f1a7dd320245e02c8f12cd6ed"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/SOC/README.md",
+      "sha256": "e11aee26046656e086cf6f6c1439172a5e02de6ae1a9101cb0791fa253675c31"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/SOC/BUILD_STATUS.md",
+      "sha256": "6f715c451e0b001d5dadb015c3a8d0170fed5d90f09f1dac0fd78d8e2120d26c"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/SOC/lessons/SOC-01.md",
+      "sha256": "45d021bbced62ab78361d43c55cd112630cb59402dfdae18d3cbb546e9e67fbf"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/SOC/lessons/SOC-02.md",
+      "sha256": "c6cc16cbc3cd871e6cea0f4b35a7f0650a192064716cf5c307c249bf4b60e77c"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/SOC/lessons/SOC-03.md",
+      "sha256": "cb0491d66a87d6aab6ca0fdf8419bfdd77bf7bf9e93a55b8d74af36ef218d59c"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/SOC/lessons/SOC-05.md",
+      "sha256": "2ea7d219bdbf1d3261488429af0150ceccfdb420e44f2c95d8b3c60f3afbd212"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/SOC/lessons/SOC-06.md",
+      "sha256": "bde965005b3ff2340e668e2f221dd424800d4e596aa64791ccced295970fb9a1"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/SOC/lessons/SOC-07.md",
+      "sha256": "869d5cecec672cbe20758b72321b960c979a4b1604e50762c002028e0f928af2"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/SOC/lessons/SOC-08.md",
+      "sha256": "d47a304c2431f17cf71f17162a043b2703d7fcb31bb8e5afd2a4ee718c97504d"
+    },
+    {
+      "path": "learning/extended-curriculum/courses/HSCI/CHECKPOINT.md",
+      "sha256": "1eefe28482b550848f5e76b1950ec0b08b947dcd1f381a6f4978a45966fa61a2"
+    }
+  ]
+}

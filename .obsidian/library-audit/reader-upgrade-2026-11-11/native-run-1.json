@@ -1,0 +1,152 @@
+{
+  "runId": "reader-upgrade-2026-11-11-1",
+  "status": "passed",
+  "startedAt": "2026-11-11T05:05:06.029Z",
+  "checks": [
+    {
+      "name": "newcomer entrance offers grounded starting routes",
+      "passed": true,
+      "elapsedMs": 7
+    },
+    {
+      "name": "native course entrance exposes every catalogue course",
+      "passed": true,
+      "elapsedMs": 147,
+      "courseCount": 61
+    },
+    {
+      "name": "course introduction includes audience prerequisites and ordered route",
+      "passed": true,
+      "elapsedMs": 269
+    },
+    {
+      "name": "course reader action identifies the original lesson",
+      "passed": true,
+      "elapsedMs": 391
+    },
+    {
+      "name": "actual lesson uses native code rendering and relative source link context",
+      "passed": true,
+      "elapsedMs": 436
+    },
+    {
+      "name": "reader preferences persist via native vault process",
+      "passed": true,
+      "elapsedMs": 842
+    },
+    {
+      "name": "native headings build a navigable contents list",
+      "passed": true,
+      "elapsedMs": 842
+    },
+    {
+      "name": "contents navigation selects the explicit bookmark heading",
+      "passed": true,
+      "elapsedMs": 965
+    },
+    {
+      "name": "explicit heading bookmark records the selected reading section",
+      "passed": true,
+      "elapsedMs": 1106,
+      "heading": "Function: нэг оролтыг нэг үр дүнд холбох"
+    },
+    {
+      "name": "saved heading can be resumed",
+      "passed": true,
+      "elapsedMs": 1106
+    },
+    {
+      "name": "notes shortcut opens the private writing area",
+      "passed": true,
+      "elapsedMs": 1241
+    },
+    {
+      "name": "note question and next step persist as private text",
+      "passed": true,
+      "elapsedMs": 1368
+    },
+    {
+      "name": "save for later is persisted separately from learner mastery",
+      "passed": true,
+      "elapsedMs": 1504
+    },
+    {
+      "name": "first lesson has a bounded previous action",
+      "passed": true,
+      "elapsedMs": 1504
+    },
+    {
+      "name": "next action stays within its course and stops at the final lesson",
+      "passed": true,
+      "elapsedMs": 1769
+    },
+    {
+      "name": "disabled final action cannot cross to another course",
+      "passed": true,
+      "elapsedMs": 1925
+    },
+    {
+      "name": "disposing and remounting resumes persisted heading and notes",
+      "passed": true,
+      "elapsedMs": 2210
+    },
+    {
+      "name": "study action delegates its selected lesson without adding evidence",
+      "passed": true,
+      "elapsedMs": 2342
+    },
+    {
+      "name": "native source example checkbox is disabled before interaction",
+      "passed": true,
+      "elapsedMs": 2349
+    },
+    {
+      "name": "read-only source checkbox cannot alter the source lesson",
+      "passed": true,
+      "elapsedMs": 2514
+    },
+    {
+      "name": "main dashboard exposes four usable sections",
+      "passed": true,
+      "elapsedMs": 2627
+    },
+    {
+      "name": "welcome surfaces the private next step and remaining question",
+      "passed": true,
+      "elapsedMs": 2627
+    },
+    {
+      "name": "personal desk shows saved lessons and safe personal text",
+      "passed": true,
+      "elapsedMs": 2749
+    },
+    {
+      "name": "courses are reachable inside the lesson catalogue",
+      "passed": true,
+      "elapsedMs": 2883
+    },
+    {
+      "name": "dashboard resume opens only the isolated QA reader note",
+      "passed": true,
+      "elapsedMs": 3128
+    },
+    {
+      "name": "reading flow leaves existing progress records sessions and tasks byte-identical",
+      "passed": true,
+      "elapsedMs": 3129
+    }
+  ],
+  "scope": "Native Markdown renderer, actual Obsidian vault.process and real DOM actions; fixture reading state only. Study/source-navigation callbacks captured; no learner mastery or minutes created.",
+  "plugins": {
+    "dataview": "0.5.68",
+    "obsidian-tasks-plugin": "8.6.0"
+  },
+  "fixtureRestored": true,
+  "rootProgressUnchanged": true,
+  "personalReadingUnchanged": true,
+  "sourceUnchanged": true,
+  "sourceFilesChecked": 325,
+  "changedSources": [],
+  "finishedAt": "2026-11-11T05:05:09.320Z",
+  "durationMs": 3291
+}

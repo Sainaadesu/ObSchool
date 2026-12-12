@@ -1,0 +1,361 @@
+{
+  "date": "2026-11-12",
+  "status": "authored_and_locally_verified_pending_root_review",
+  "scope": {
+    "newLessons": [
+      "C06-04",
+      "C07-04",
+      "C09-04"
+    ],
+    "shelf": "01",
+    "scopeLimit": "Only delegated P2 bridges. This is not completion of the full library audit or all other bridge implementation."
+  },
+  "ownership": {
+    "lessonPaths": [
+      "learning/lessons/C06/C06-04.md",
+      "learning/lessons/C07/C07-04.md",
+      "learning/lessons/C09/C09-04.md"
+    ],
+    "exampleRoots": [
+      "learning/examples/C06/quality-bridge",
+      "learning/examples/C07/quality-bridge",
+      "learning/examples/C09/quality-bridge"
+    ],
+    "existingLessonsSessionsCheckpointsCatalogMasterEditedByThisAgent": false,
+    "progressUpdated": false,
+    "memoryUpdated": false
+  },
+  "pedagogy": {
+    "contentFirst": true,
+    "hardHourOrSessionCap": false,
+    "workedVsLearnerSeparated": true,
+    "guidedPracticeHintsUnsolvedChangedCase": true,
+    "sessionAndRetentionBoundaries": true,
+    "secondEditorialPass": "Re-read concept-before-property flow, diagnostic branch, URLs, lesson/readme runtime boundaries; fixed graph caption overlap and own diagnostic numeric case so worked arithmetic is a different case.",
+    "C07Condition": "Only diagnostic-failed prerequisites; demonstrated prior HTML/CSS/JS is not assigned again. Selected old JS explanation sections mapped; old lesson IDs/progress not transferred."
+  },
+  "environments": {
+    "python": "3.14.3",
+    "matplotlib": "3.11.2",
+    "node": "24.13.1",
+    "react": "19.3.1",
+    "vite": "8.3.5",
+    "typescript": "6.0.3",
+    "playwright": "1.58.2",
+    "chromium": "145.0.7632.6",
+    "dependencyChanges": "Existing C06 venv checked first: Matplotlib absent. New isolated quality-bridge/.venv received Matplotlib plus its11-package resolved graph; requirements.lock saved. Existing global/C06/C08/C09 dependency environments not installed into or rewritten.",
+    "coverageToolReuse": "Python measurement imported installed Coverage.py from existing C08 tooling; browser conversion reused existing ast-v8-to-istanbul/ViteAST/@vitest/istanbul-lib-coverage. No new JS package/router installed."
+  },
+  "checks": [
+    {
+      "course": "C06",
+      "command": "quality-bridge/.venv python -m unittest discover ... test_plot_report.py",
+      "red": "Existing stub:4methods,10assertion failures (summary/validation behavior); not import failures.",
+      "green": "5unittest methods pass",
+      "cases": [
+        "source unchanged",
+        "unit/header contract",
+        "real exact-format date",
+        "duplicate day/room",
+        "missing versus known0",
+        "nonfinite/negative/invalid number",
+        "room/extra column",
+        "empty table",
+        "known totals10/known5/missing1",
+        "plot unit/height/gap",
+        "PNG/SVG export",
+        "existing target refusal"
+      ],
+      "coverage": {
+        "scope": [
+          "learning/examples/C06/quality-bridge/plot_report.py"
+        ],
+        "statements": {
+          "covered": 84,
+          "total": 90,
+          "percent": 93.3333333333
+        },
+        "branches": {
+          "covered": 22,
+          "total": 24,
+          "percent": 91.6666666667
+        },
+        "combinedPercent": 92.9824561404,
+        "sourceOmitted": false,
+        "report": "learning/examples/C06/quality-bridge/coverage.json"
+      },
+      "render": {
+        "output": "learning/examples/C06/quality-bridge/rendered-reviewed-2026-11-12",
+        "formats": [
+          "PNG",
+          "SVG"
+        ],
+        "imagesViewed": [
+          "known-total.png",
+          "daily-reading.png"
+        ],
+        "totals": [
+          {
+            "room": "Өрөө А",
+            "known": 2,
+            "missing": 1,
+            "known_kwh": 6
+          },
+          {
+            "room": "Өрөө Б",
+            "known": 3,
+            "missing": 0,
+            "known_kwh": 4
+          }
+        ],
+        "repair": "Initial caption overlapped axis label; used figure-level layout caption and re-rendered/reopened both PNGs.",
+        "limits": "Synthetic daily energy; not real meters, prices, efficiency or causation; SVG export exists but not all downstream publishers visually audited."
+      }
+    },
+    {
+      "course": "C07",
+      "red": "Empty CSS fixture produced rgb(0,0,0), failed expected class color rgb(22,78,99).",
+      "green": "Real Chromium browser checks pass",
+      "cases": [
+        "class/type cascade result",
+        "320px no horizontal overflow",
+        "focus-visible outline",
+        "Tab/Shift+Tab input/select order",
+        "1000px fields share row"
+      ],
+      "visualReview": [
+        "learning/examples/C09/quality-bridge/output/playwright/css-320.png",
+        "learning/examples/C09/quality-bridge/output/playwright/css-1000.png"
+      ],
+      "runtimeCoverage": "CSS/HTML checked by real browser behavior and visual inspection; no fabricated line/function percentage."
+    },
+    {
+      "course": "C09",
+      "unit": {
+        "red": "3route/identity/stale-response tests failed on stub",
+        "green": "3tests pass",
+        "nativeNodeCoverage": {
+          "scope": "routes.mjs",
+          "lines": 100,
+          "functions": 100,
+          "branches": 100
+        }
+      },
+      "browser": {
+        "command": "node learning/examples/C09/quality-bridge/browser-check.cjs",
+        "result": "pass",
+        "cases": [
+          "direct valid detail URL",
+          "refresh",
+          "list/detail",
+          "Back/Forward",
+          "URLfilter",
+          "Alice/Bob data clear with404",
+          "guest401",
+          "invalid URL",
+          "uncaught page errors0"
+        ],
+        "visualReview": "router-invalid.png opened; HTML text readable.",
+        "actualBackend": false
+      },
+      "sourceMappedCoverage": {
+        "command": "node learning/examples/C09/quality-bridge/coverage-report.mjs",
+        "method": "Actual Playwright Chromium JS coverage across navigations, inline source map + Vite AST via ast-v8-to-istanbul; merge Istanbul maps. sourceMap.sourcesContent must equal current file, or tool rejects stale coverage.",
+        "maintainedRuntimeFiles": [
+          "app.tsx",
+          "routes.mjs"
+        ],
+        "sourceOmissions": [],
+        "files": {
+          "app.tsx": {
+            "lines": {
+              "covered": 64,
+              "total": 68,
+              "percent": 94.11
+            },
+            "statements": {
+              "covered": 80,
+              "total": 90,
+              "percent": 88.88
+            },
+            "functions": {
+              "covered": 19,
+              "total": 21,
+              "percent": 90.47
+            },
+            "branches": {
+              "covered": 47,
+              "total": 56,
+              "percent": 83.92
+            }
+          },
+          "routes.mjs": {
+            "lines": {
+              "covered": 17,
+              "total": 18,
+              "percent": 94.44
+            },
+            "statements": {
+              "covered": 25,
+              "total": 28,
+              "percent": 89.28
+            },
+            "functions": {
+              "covered": 6,
+              "total": 6,
+              "percent": 100
+            },
+            "branches": {
+              "covered": 18,
+              "total": 21,
+              "percent": 85.71
+            }
+          }
+        },
+        "allFourMetricsAtLeast80PerFile": true,
+        "reports": [
+          "learning/examples/C09/quality-bridge/output/playwright/source-coverage.json",
+          "learning/examples/C09/quality-bridge/output/playwright/istanbul-coverage.json",
+          "learning/examples/C09/quality-bridge/output/playwright/browser-coverage.json"
+        ],
+        "scopeExclusions": "Test/QA helpers,config,type declaration,vendor,build artifacts and CSS are not executable runtime UI source; root mount remains included in app.tsx.",
+        "limits": "Catch/unavailable/modifier/unmount and some boundary branches remain. Coverage is this synthetic UI, not W3/auth/DB proof."
+      },
+      "typecheck": {
+        "command": "node learning/examples/C09/node_modules/typescript/bin/tsc -p learning/examples/C09/quality-bridge/tsconfig.json",
+        "strict": true,
+        "result": "pass",
+        "resolved": "Initial standalone missing-CSS-type error fixed by scoped env.d.ts/tsconfig; actual strict check passed."
+      },
+      "build": {
+        "command": "node learning/examples/C09/node_modules/vite/bin/vite.js build learning/examples/C09/quality-bridge --outDir build-final-2026-11-12",
+        "result": "pass",
+        "output": "learning/examples/C09/quality-bridge/build-final-2026-11-12"
+      }
+    }
+  ],
+  "sourcesChecked": [
+    {
+      "date": "2026-11-12",
+      "url": "https://matplotlib.org/stable/users/explain/quick_start.html",
+      "parts": [
+        "A simple example",
+        "Figure/Axes"
+      ],
+      "adaptation": "Daily energy CSV,known-only aggregation,two different questions,missing gap and labeled exports."
+    },
+    {
+      "date": "2026-11-12",
+      "url": "https://matplotlib.org/stable/api/_as_gen/matplotlib.figure.Figure.savefig.html",
+      "parts": [
+        "fname",
+        "format",
+        "dpi",
+        "bbox_inches"
+      ],
+      "adaptation": "PNG/SVG export and target overwrite refusal; local3.11.2 matches reference."
+    },
+    {
+      "date": "2026-11-12",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascade/Specificity",
+      "parts": [
+        "Selector weight",
+        "Matching selector"
+      ],
+      "adaptation": "Class/type deliberate conflict in two-field Mongolian room form."
+    },
+    {
+      "date": "2026-11-12",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascade/Introduction",
+      "parts": [
+        "Cascading order",
+        "Origin and importance"
+      ],
+      "adaptation": "Constrained plain-author scope with caution about origin/layer/importance."
+    },
+    {
+      "date": "2026-11-12",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Box_model",
+      "parts": [
+        "Standard/alternative box model"
+      ],
+      "adaptation": "Concrete width arithmetic plus responsive form."
+    },
+    {
+      "date": "2026-11-12",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Flexbox",
+      "parts": [
+        "Flex items",
+        "Wrapping",
+        "Flexible sizing"
+      ],
+      "adaptation": "Two fields wide,stacked narrow,long-name/focus preserved."
+    },
+    {
+      "date": "2026-11-12",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/History_API/Working_with_the_History_API",
+      "parts": [
+        "pushState",
+        "popstate",
+        "replaceState"
+      ],
+      "adaptation": "Native query list/detail,filter,Back/Forward and refresh."
+    },
+    {
+      "date": "2026-11-12",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/History/pushState",
+      "parts": [
+        "Same-origin URL",
+        "Parameters",
+        "Description"
+      ],
+      "adaptation": "History entry update separated from React address state; no secrets in URL/state."
+    },
+    {
+      "date": "2026-11-12",
+      "url": "https://react.dev/reference/react/useEffect",
+      "parts": [
+        "External system",
+        "Fetching data with Effects",
+        "Cleanup"
+      ],
+      "adaptation": "Synthetic actor,epoch/request/address gates; no new router."
+    }
+  ],
+  "structuralChecks": {
+    "lessonAndReadmeRelativeLinks": "0missing across3newlessons+3READMEs",
+    "jsonReport": "validated",
+    "runtimeResultsNotLearnerProgress": true
+  },
+  "cleanup": {
+    "ownedServers": [
+      8321,
+      8322
+    ],
+    "method": "Ctrl+C only through the two known exec sessions; then read-only Get-NetTCPConnection returned no loopback listeners on8321/8322.",
+    "browser": "closed by finally",
+    "dataDestruction": false
+  },
+  "handoff": [
+    "Root peer review of3newlessons and maintained example source",
+    "Root integration into SESSIONS/checkpoints/manifest/catalog/overviews after review; outside this agent's write scope"
+  ],
+  "remainingRuntimeLimits": [
+    "No actual backend authentication/authorization or FastAPI/PostgreSQL persistence in C09fixture; all synthetic records are client-visible.",
+    "No hosted CI/cloud/public publish or real learner trial.",
+    "No all-browser/screen-reader/actual200%browserzoom audit.",
+    "C06SVGfiles exported; PNGs visually inspected after repair,not every downstreamSVGpublisher.",
+    "Coverage remaining branches honestly recorded; source-scope gate meets80 for all maintained new runtime Python/UI source."
+  ],
+  "hashes": {
+    "learning/lessons/C06/C06-04.md": "715a044ccb64226eb8b4b1eec220fc6f559b46b50574d13849201d75d388784b",
+    "learning/lessons/C07/C07-04.md": "7f9cdde3a6561d81632717977f281a678a0687bb2ca55889eb5432b228172d66",
+    "learning/lessons/C09/C09-04.md": "0a6afab90bfc0e641f6cb109999cb5e641cf4eed70af060dc40b73c4bc06cfd5",
+    "learning/examples/C06/quality-bridge/plot_report.py": "778f875b28db03be44b97327d3e18f39f6299f0fd9384c6cfc81186cf415955a",
+    "learning/examples/C06/quality-bridge/energy.csv": "4a6106f6df759e45338b80f722f73bf688b3e6886ae5a92f69dba0f3b1e16336",
+    "learning/examples/C07/quality-bridge/index.html": "737c53ab264519364e3c527c055e71edc62db547e9a855441bd83b848636ef95",
+    "learning/examples/C07/quality-bridge/style.css": "5e1f2ee661385467a9a2d79cc6afb8c538b64e8a89f96269b8ebbdcd2d831592",
+    "learning/examples/C09/quality-bridge/app.tsx": "8c0cc46be8743b5e1e861940670370dfb931ddd956f12e4ecaf9e56029246040",
+    "learning/examples/C09/quality-bridge/routes.mjs": "3c110ff5e2e381b3ae583f6cce00558524ff884a9b929b528ddb26d629262906"
+  }
+}

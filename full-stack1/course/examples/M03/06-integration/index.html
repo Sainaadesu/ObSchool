@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="mn">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>M03-06 Жижиг нэгтгэл</title><link rel="stylesheet" href="/base.css">
+<h1>Нэг сургалтын зорилго</h1>
+<form id="goal-form" novalidate>
+  <label for="goal">Өнөөдрийн зорилго</label>
+  <input id="goal" required maxlength="80" aria-describedby="goal-error">
+  <p id="goal-error" role="alert"></p>
+  <button type="submit">Хадгалах</button>
+</form>
+<p id="saved-goal" role="status"></p>
+<script type="module" src="app.js"></script>
+</html>

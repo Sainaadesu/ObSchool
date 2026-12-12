@@ -1,0 +1,55 @@
+name: course-c11-auth-bridge
+services:
+  db:
+    image: postgres:18
+    environment:
+      POSTGRES_USER: course_bootstrap
+      POSTGRES_DB: course_auth_bridge
+      POSTGRES_PASSWORD_FILE: /run/secrets/db_bootstrap.secret
+    secrets: [db_bootstrap.secret]
+    volumes: ["auth_data:/var/lib/postgresql"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U course_bootstrap -d course_auth_bridge"]
+      interval: 3s
+      timeout: 2s
+      retries: 10
+    # No host DB port. db:5432 is the private Compose service-name address.
+  migrate:
+    user: "${COURSE_CONTAINER_UID:-10001}:${COURSE_CONTAINER_GID:-10001}"
+    build:
+      context: ../../../..
+      dockerfile: learning/examples/C11/quality-bridge/Dockerfile
+    command: ["python", "runtime_ops.py", "migrate"]
+    depends_on:
+      db: {condition: service_healthy}
+    secrets: [db_bootstrap.secret, db_app.secret, password_a.secret, password_b.secret]
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+  web:
+    user: "${COURSE_CONTAINER_UID:-10001}:${COURSE_CONTAINER_GID:-10001}"
+    build:
+      context: ../../../..
+      dockerfile: learning/examples/C11/quality-bridge/Dockerfile
+    depends_on:
+      db: {condition: service_healthy}
+      migrate: {condition: service_completed_successfully}
+    secrets: [db_app.secret, jwt_key.secret]
+    ports: ["127.0.0.1:8189:8189"]
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    restart: "on-failure:3"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8189/health/ready',timeout=3)"]
+      interval: 5s
+      timeout: 4s
+      retries: 3
+secrets:
+  db_bootstrap.secret: {file: ./.qa/secrets/db_bootstrap.secret}
+  db_app.secret: {file: ./.qa/secrets/db_app.secret}
+  jwt_key.secret: {file: ./.qa/secrets/jwt_key.secret}
+  password_a.secret: {file: ./.qa/secrets/password_a.secret}
+  password_b.secret: {file: ./.qa/secrets/password_b.secret}
+volumes:
+  auth_data:

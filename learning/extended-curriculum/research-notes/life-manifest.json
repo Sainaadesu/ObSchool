@@ -1,0 +1,10 @@
+[
+  {"code":"RES","title":"Судалгааны арга зүй","group":"practical-life","units":8,"minHours":16,"maxHours":24,"prerequisites":["Богино эх уншиж, асуултаа бичих; хувь ба хүснэгтийг шаардлагатай үед нөхнө"],"path":"courses/RES/PLAN.md"},
+  {"code":"NEG","title":"Харилцаа ба хэлэлцээр","group":"practical-life","units":8,"minHours":16,"maxHours":24,"prerequisites":["Монгол хэлээр богино хүсэлт, тайлбар илэрхийлэх"],"path":"courses/NEG/PLAN.md"},
+  {"code":"LAW","title":"Монгол Улсын эрх зүйн суурь мэдлэг","group":"practical-life","units":8,"minHours":16,"maxHours":24,"prerequisites":["Монгол эх унших; хууль тайлбарласан нэгжийн өмнө хүчинтэй бүтэн эхийн нэвтрэх шалгуурыг нээх"],"path":"courses/LAW/PLAN.md","sourceGate":"needs_full_text_verification"},
+  {"code":"ECON","title":"Эдийн засгийн суурь ойлголт","group":"practical-life","units":8,"minHours":16,"maxHours":24,"prerequisites":["Хувь, харьцаа, энгийн графикийг хэрэгтэй үед нөхнө"],"path":"courses/ECON/PLAN.md"},
+  {"code":"MEDIA","title":"Хэвлэл мэдээлэл ба мэдээллийн суурь боловсрол","group":"practical-life","units":8,"minHours":16,"maxHours":24,"prerequisites":["Богино эх унших, URL болон огноог харах; хайлтын дадлыг эхэнд нөхнө"],"path":"courses/MEDIA/PLAN.md"},
+  {"code":"PRIV","title":"Дижитал нууцлал ба хувийн мэдээллийн хамгаалалт","group":"practical-life","units":8,"minHours":16,"maxHours":24,"prerequisites":["Файл нээх/хадгалах, browser ашиглах"],"path":"courses/PRIV/PLAN.md"},
+  {"code":"PHYS","title":"Хүний физиологийн суурь","group":"practical-life","units":8,"minHours":16,"maxHours":24,"prerequisites":["Богино эх унших; эс, энерги, нэгжийн суурийг дотроос нь нөхнө"],"path":"courses/PHYS/PLAN.md"},
+  {"code":"SLEEP","title":"Нойрны шинжлэх ухааны суурь","group":"practical-life","units":8,"minHours":16,"maxHours":24,"prerequisites":["Цаг, хугацаа, энгийн график унших; биологийн суурийг дотроос нь нөхнө"],"path":"courses/SLEEP/PLAN.md"}
+]

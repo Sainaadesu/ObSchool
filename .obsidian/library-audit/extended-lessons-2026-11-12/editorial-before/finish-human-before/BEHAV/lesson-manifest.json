@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "course": "BEHAV",
+  "preparedDate": "2026-11-12",
+  "lessonCount": 8,
+  "lessons": [
+    {
+      "id": "BEHAV-01",
+      "title": "Сонголтын суурь загвар",
+      "path": "lessons/BEHAV-01.md",
+      "sources": [
+        {
+          "name": "OpenStax Principles of Economics 3e",
+          "url": "https://openstax.org/books/principles-economics-3e/pages/6-1-consumption-choices",
+          "section": "6.1, budget constraint, utility ба marginal utility",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending_parent_review",
+      "runtimeLimits": "220,216,4 гэсэн багшийн тооцоог гараар мөрдсөн; бодит гэрээ, төлбөрийн үйлчилгээ ажиллуулаагүй."
+    },
+    {
+      "id": "BEHAV-02",
+      "title": "Хязгаарлагдмал мэдээлэл ба тооцоолол",
+      "path": "lessons/BEHAV-02.md",
+      "sources": [
+        {
+          "name": "Noba — Max H. Bazerman, Judgment and Decision Making",
+          "url": "https://nobaproject.com/modules/judgment-and-decision-making",
+          "section": "Bounded rationality, rational decision process, bounded awareness",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending_parent_review",
+      "runtimeLimits": "document_only_no_human_experiment"
+    },
+    {
+      "id": "BEHAV-03",
+      "title": "Эрсдэл ба лавлах цэг",
+      "path": "lessons/BEHAV-03.md",
+      "sources": [
+        {
+          "name": "Kahneman & Tversky (1979), Prospect Theory",
+          "url": "https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Behavioral_Decision_Theory/Kahneman_Tversky_1979_Prospect_theory.pdf",
+          "section": "pp.263–264, introduction; reference-dependent gains/losses-ийн хүрээ",
+          "scope": "29 хуудастай анхдагч өгүүллийн abstract/оршил, эхний онолын нөхцөл нээгдсэн. Бүх өгөгдөл дахин шинжлээгүй, нэг тогтмол loss multiplier хүн бүрт оноогоогүй.",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending_parent_review",
+      "runtimeLimits": "document_only_no_human_experiment"
+    },
+    {
+      "id": "BEHAV-04",
+      "title": "Өнөөдөр ба ирээдүйн сонголт",
+      "path": "lessons/BEHAV-04.md",
+      "sources": [
+        {
+          "name": "OpenStax Principles of Economics 3e",
+          "url": "https://openstax.org/books/principles-economics-3e/pages/6-3-behavioral-economics-an-alternative-framework-for-consumer-choice",
+          "section": "6.3, intertemporal choices, mental accounting, default/nudge",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending_parent_review",
+      "runtimeLimits": "document_only_no_human_experiment"
+    },
+    {
+      "id": "BEHAV-05",
+      "title": "Анхаарал, хүргэлт, default",
+      "path": "lessons/BEHAV-05.md",
+      "sources": [
+        {
+          "name": "OpenStax Principles of Economics 3e",
+          "url": "https://openstax.org/books/principles-economics-3e/pages/6-3-behavioral-economics-an-alternative-framework-for-consumer-choice",
+          "section": "6.3, intertemporal choices, mental accounting, default/nudge",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending_parent_review",
+      "runtimeLimits": "document_only_no_human_experiment"
+    },
+    {
+      "id": "BEHAV-06",
+      "title": "Шударга байдал ба бусдын сонголт",
+      "path": "lessons/BEHAV-06.md",
+      "sources": [
+        {
+          "name": "OpenStax Principles of Economics 3e",
+          "url": "https://openstax.org/books/principles-economics-3e/pages/6-1-consumption-choices",
+          "section": "6.1, budget constraint, utility ба marginal utility",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending_parent_review",
+      "runtimeLimits": "document_only_no_human_experiment"
+    },
+    {
+      "id": "BEHAV-07",
+      "title": "Зан үйлийн оролцоог үнэлэх",
+      "path": "lessons/BEHAV-07.md",
+      "sources": [
+        {
+          "name": "OpenStax Psychology 2e",
+          "url": "https://openstax.org/books/psychology-2e/pages/2-3-analyzing-findings",
+          "section": "2.3, assignment, dependent variables ба alternative explanations",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending_parent_review",
+      "runtimeLimits": "document_only_no_human_experiment"
+    },
+    {
+      "id": "BEHAV-08",
+      "title": "Нэгдсэн бүтээл ба хамгаалалт",
+      "path": "lessons/BEHAV-08.md",
+      "sources": [
+        {
+          "name": "Noba — Max H. Bazerman, Judgment and Decision Making",
+          "url": "https://nobaproject.com/modules/judgment-and-decision-making",
+          "section": "Bounded rationality, rational decision process, bounded awareness",
+          "checkedDate": "2026-11-12"
+        }
+      ],
+      "materialStatus": "source_checked",
+      "editorialReview": "author_second_pass",
+      "independentReview": "pending_parent_review",
+      "runtimeLimits": "document_only_no_human_experiment"
+    }
+  ]
+}

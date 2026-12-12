@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-09",
+  "scope": "CP_author_structural_and_arithmetic_audit",
+  "lessons": 8,
+  "h2_per_lesson": 8,
+  "session_rows": 24,
+  "session_heading_endpoints": "matched_to_actual_lessons_contiguous1to8",
+  "example_arithmetic": "passed",
+  "own_editorial_coverage_review": "AUTHOR_REVIEW.md",
+  "independent_peer_review": "pending",
+  "runtime": "not_applicable_no_executable_lesson_code",
+  "learner_mastery_assessed": false,
+  "live_obsidian_check": false,
+  "errors": []
+}

@@ -1,0 +1,10 @@
+{
+  "date": "2026-11-13",
+  "command": "node --test tests/extended-curriculum.test.cjs",
+  "workdir": "Library/System",
+  "exitCode": 1,
+  "passed": 1,
+  "failed": 2,
+  "reason": "Beforeintegration: shelf06entries empty and new34courseoverviews absent; canonicalstateparsealready passes",
+  "scope": "New metadata/source/navigation contracts; not runtimeorlearnerproof"
+}

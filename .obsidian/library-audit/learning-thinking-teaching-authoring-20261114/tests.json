@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-14",
+  "command": "npm test",
+  "cwd": "Library/System",
+  "exitCode": 0,
+  "tests": 143,
+  "pass": 143,
+  "fail": 0,
+  "skipped": 0,
+  "coverage": {
+    "lines": 99.36,
+    "branches": 94.46,
+    "functions": 97.65
+  },
+  "toolSessionId": 7598,
+  "limits": [
+    "existing dashboard/reader/catalog unit and integration checks",
+    "not all80lesson learning outcomes or native UI proof"
+  ]
+}

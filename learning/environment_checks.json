@@ -1,0 +1,151 @@
+{
+  "C09-report.json": {
+    "source": "learning/examples/C09",
+    "fresh_copy": true,
+    "dependency_junction": false,
+    "install": "npm install: 125 packages; 28s; exit0",
+    "clean_install": "npm ci: 125 packages; 15s; exit0",
+    "build": "tsc --noEmit + Vite: pass",
+    "tests": 14,
+    "coverage": {
+      "statements": "49/49",
+      "branches": "23/24",
+      "functions": "18/18",
+      "lines": "34/34"
+    },
+    "lock_sha256": "6f1f11d056f906ecb83e325f4f42a357001152caca6868c9e73bae1131dd47d3",
+    "chromium_e2e": "2 passed; exit0; installed browser binary reused",
+    "own_server_stopped": true
+  },
+  "bridge-frontend-report.json": {
+    "date": "2026-11-07",
+    "node_modules_is_junction": false,
+    "clean_install": "npm ci125packages9s exit0",
+    "tests": 26,
+    "build": "tsc --noEmit + Vite pass",
+    "coverage": {
+      "lines": {
+        "total": 68,
+        "covered": 68,
+        "skipped": 0,
+        "pct": 100
+      },
+      "statements": {
+        "total": 73,
+        "covered": 73,
+        "skipped": 0,
+        "pct": 100
+      },
+      "functions": {
+        "total": 27,
+        "covered": 27,
+        "skipped": 0,
+        "pct": 100
+      },
+      "branches": {
+        "total": 60,
+        "covered": 60,
+        "skipped": 0,
+        "pct": 100
+      },
+      "branchesTrue": {
+        "total": 0,
+        "covered": 0,
+        "skipped": 0,
+        "pct": "Unknown"
+      }
+    },
+    "lock_sha256": "b02a26b0cbe2fdbba0d69fd882137ff071f0cf9286ec5cd7295176c475c365d5",
+    "runtime_credential_output_hits": 0,
+    "credential_scan_files": 26
+  },
+  "bridge-e2e-report.json": {
+    "exit_code": 0,
+    "browser": "Playwright Chromium; trace/screenshots/video off",
+    "scope": "real API/PostgreSQL ownership+reload+revoke; separate intercepted network failure",
+    "credential_output_redacted": true
+  },
+  "python": {
+    "fresh_venv": "learning/.qa/clean-python/.venv",
+    "requirements": "examples/C08/requirements.lock",
+    "pip_check": "passed",
+    "python": "3.14.3",
+    "no_global_install": true,
+    "lock_sha256": "b3d4b4200d1ce217e5ba931c600686651e9613e80549fa1987666bed192b2c0d"
+  },
+  "postgres": {
+    "initdb": "passed",
+    "auth": "scram-sha-256",
+    "input_mode": "temporary pwfile; native -W needs a Windows console, pipe timed out",
+    "port": 55443,
+    "limited_role": "passed",
+    "password_setup": "driver ALTER ROLE; native console prompt not automated",
+    "wrong_password_rejected": true,
+    "c05_sql_scripts": 5,
+    "dump_restore": "passed",
+    "student_datadir_untouched": true
+  },
+  "C09_current_directory": {
+    "dependency_junction": false,
+    "fresh_dependencies_moved_from_qa": true,
+    "legacy_dependency_modified": false,
+    "post_move_tests": 14,
+    "post_move_build": "passed"
+  },
+  "sessions": {
+    "modules": 18,
+    "units": 52,
+    "rows": 212,
+    "retrieval_transfer_prompts": 104,
+    "hint_ladders": 52,
+    "observation_forms": 18,
+    "learner_attempts_observed": false
+  },
+  "bridge_backend": {
+    "tests": 22,
+    "real_postgres_tests": 4,
+    "all_own_source": "6 executable Python files",
+    "statements": "187/200",
+    "branches": "34/42",
+    "combined_coverage": 91.32231404958677
+  },
+  "bridge_target_guard": {
+    "node_tests": 2,
+    "allowed": "http://127.0.0.1:8290 or 8291 only",
+    "remote_refused": true
+  },
+  "powershell_parser": {
+    "blocks": 116,
+    "errors": 0,
+    "scope": "lesson markdown and module/example READMEs including teacher frontend; native parser only"
+  },
+  "session_heading_audit": {
+    "units": 52,
+    "lesson_h2_headings": 526,
+    "errors": [],
+    "scope": "Exact ordered heading ranges; no inference of learner understanding"
+  },
+  "bridge_public_e2e_runner": {
+    "exit_code": 0,
+    "tests": 2,
+    "runtime_token_output_hits": 0,
+    "node_guard_tests": 8,
+    "owned_timeout_child_cleanup": "passed",
+    "runner": "permanent Node CLI, no Python requirement for users"
+  },
+  "final_credential_artifact_scan": {
+    "files": 284,
+    "literal_hits": 0,
+    "scope": "own published source/docs/dist/reports; .qa and dependencies excluded",
+    "synthetic_sessions_remaining_valid": 0
+  },
+  "qa_cleanup": {
+    "api8290_stopped": true,
+    "postgres55443_stopped": true,
+    "no_owned_8179_8290_8291_55443_listener": true,
+    "synthetic_sessions_revoked": true,
+    "temporary_credential_files_removed": 3,
+    "student_pgdata_untouched": true,
+    "legacy_dependency_backup_link_retained": true
+  }
+}

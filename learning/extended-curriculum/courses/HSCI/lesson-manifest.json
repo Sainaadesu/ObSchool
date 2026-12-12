@@ -1,0 +1,262 @@
+{
+  "schemaVersion": 1,
+  "course": "HSCI",
+  "preparedDate": "2026-11-12",
+  "entries": [
+    {
+      "id": "HSCI-01",
+      "title": "Түүхэн асуулт ба эх",
+      "path": "lessons/HSCI-01.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "Galileo 1610 · Sidereal Messenger, Carlos 1880 English translation",
+          "url": "https://www.gutenberg.org/cache/epub/46036/pg46036-images.html",
+          "section": "Title/dedication; construction of telescope; January 1610 Jupiter observations and concluding argument; translator notes distinguished"
+        },
+        {
+          "name": "SEP · Scientific Revolutions",
+          "url": "https://plato.stanford.edu/entries/scientific-revolutions/",
+          "section": "1–3 revolution concepts; 6 Other Revolution Claims and Examples"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Historical facts from cited texts; teacher analysis and labeled illustrative cases; no new empirical study or learner evidence.",
+      "outcome": "Эхийн зохиогч–огноо–зорилго–хязгаарын карт.",
+      "independentTask": "Шинжлэх ухааны нэг түүхэн мэдэгдэлд анхдагч эх ба хожмын тайлбар сонго. Зохиогч/огноо/зорилго/төрөл/орчуулга/хязгаарын хүснэгт гаргаж өнөөгийн ямар мэдлэгийг буцааж оруулж болохгүйг хэл.",
+      "editorialRepairDate": "2026-11-13",
+      "independentReview": "parent_full_text_pedagogical_review_completed",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewEvidence": "../../research-notes/finish-parent-review.md",
+      "independentReviewScope": "All8 substantive bodies read against PLAN; 06/07/08 worked output strengthened; selected primary-text rechecks, not all historical editions or empirical reproduction"
+    },
+    {
+      "id": "HSCI-02",
+      "title": "Мэдлэгийн уламжлал ба солилцоо",
+      "path": "lessons/HSCI-02.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "UNESCO · About the Silk Roads",
+          "url": "https://www.unesco.org/en/silk-roads/about-silk-roads?hub=196704",
+          "section": "About the Silk Roads; Routes of Dialogue and exchange of knowledge"
+        },
+        {
+          "name": "PAL · Ptolemy Almagesti, Work A.1.2",
+          "url": "https://ptolemaeus.badw.de/work/3",
+          "section": "Translation from Arabic; dating of1175 colophon; versions",
+          "checkedDate": "2026-11-13"
+        },
+        {
+          "name": "Qatar Digital Library · Arabic Translations of Ptolemy’s Almagest",
+          "url": "https://qdl.qa/en/arabic-translations-ptolemys-almagest",
+          "section": "Overview; Arabic Translations; Translators and Comparison of the Texts",
+          "checkedDate": "2026-11-13"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Historical facts from cited texts; teacher analysis and labeled illustrative cases; no new empirical study or learner evidence.",
+      "outcome": "Эхэд тулгуурласан солилцооны зураг; батлагдаагүй холбоог тэмдэглэх.",
+      "independentTask": "Мэдлэг эсвэл багаж дамжсан нэг нарийн түүхэн асуулт сонго. Нээгдсэн анхдагч/академик эхээр нотлох боломжтой хоёр холбоо, нотлогдоогүй нэг холбоог ялгаж зурагла; олдоогүй эхийг зохиохгүй.",
+      "editorialRepairDate": "2026-11-13",
+      "independentReview": "parent_full_text_pedagogical_review_completed",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewEvidence": "../../research-notes/finish-parent-review.md",
+      "independentReviewScope": "All8 substantive bodies read against PLAN; 06/07/08 worked output strengthened; selected primary-text rechecks, not all historical editions or empirical reproduction"
+    },
+    {
+      "id": "HSCI-03",
+      "title": "Тэнгэрийн загвар ба ажиглалт",
+      "path": "lessons/HSCI-03.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "Galileo 1610 · Sidereal Messenger, Carlos 1880 English translation",
+          "url": "https://www.gutenberg.org/cache/epub/46036/pg46036-images.html",
+          "section": "Title/dedication; construction of telescope; January 1610 Jupiter observations and concluding argument; translator notes distinguished"
+        },
+        {
+          "name": "SEP · Thomas Kuhn",
+          "url": "https://plato.stanford.edu/entries/thomas-kuhn/",
+          "section": "2 Development of Science; 3 Paradigm; 4 Incommensurability; 7 Criticism"
+        },
+        {
+          "name": "SEP · Nicolaus Copernicus",
+          "url": "https://plato.stanford.edu/entries/copernicus/",
+          "section": "2.1 Pre-Copernican Astronomy;2.2 Commentariolus;2.3 On the Revolutions",
+          "checkedDate": "2026-11-13"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Historical facts from cited texts; teacher analysis and labeled illustrative cases; no new empirical study or learner evidence.",
+      "outcome": "Хоёр загварын ашигласан нотолгоо, асуудлын хүснэгт.",
+      "independentTask": "Дэлхий/Нар төвтэй сонгосон нэг асуултыг хоёр загварын зорилго, ашигласан баримт, үлдсэн асуудал, тухайн үеийн боломжийн хүснэгтээр харьцуул. Бүх сансрын түүхийг хамарсан гэж зарлахгүй.",
+      "editorialRepairDate": "2026-11-13",
+      "sourceRecheckedDate": "2026-11-13",
+      "independentReview": "parent_full_text_pedagogical_review_completed",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewEvidence": "../../research-notes/finish-parent-review.md",
+      "independentReviewScope": "All8 substantive bodies read against PLAN; 06/07/08 worked output strengthened; selected primary-text rechecks, not all historical editions or empirical reproduction"
+    },
+    {
+      "id": "HSCI-04",
+      "title": "Туршилт, хэмжилт, багаж",
+      "path": "lessons/HSCI-04.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "Galileo 1610 · Sidereal Messenger, Carlos 1880 English translation",
+          "url": "https://www.gutenberg.org/cache/epub/46036/pg46036-images.html",
+          "section": "Title/dedication; construction of telescope; January 1610 Jupiter observations and concluding argument; translator notes distinguished"
+        },
+        {
+          "name": "SEP · Scientific Method",
+          "url": "https://plato.stanford.edu/entries/scientific-method/",
+          "section": "3 Logic of Method and Critical Responses; 5–6 Method in Practice and Discourse"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Өмнө/дараа асууж болох болсон асуултын зураг.",
+      "independentTask": "Нэг хэмжих багажийн түүхэн өөрчлөлтийг эхээр сонгож өмнө/дараах асуулт, баримтын чанар, тайлбарын зөрүү, тухайн үед боломжгүй нэг шалгалтыг тайлбарла.",
+      "editorialRepairDate": "2026-11-13",
+      "sourceRecheckedDate": "2026-11-13",
+      "independentReview": "parent_full_text_pedagogical_review_completed",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewEvidence": "../../research-notes/finish-parent-review.md",
+      "independentReviewScope": "All8 substantive bodies read against PLAN; 06/07/08 worked output strengthened; selected primary-text rechecks, not all historical editions or empirical reproduction"
+    },
+    {
+      "id": "HSCI-05",
+      "title": "Амьд бие ба өвчний тухай өөрчлөлт",
+      "path": "lessons/HSCI-05.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "Darwin Correspondence Project · Abstract of Darwins Theory",
+          "url": "https://www.darwinproject.ac.uk/people/about-darwin/origin-species/abstract-darwin-s-theory",
+          "section": "5 September 1857 abstract to Asa Gray; editorial introduction, numbered 1–6 text and apparatus"
+        },
+        {
+          "name": "Darwin Correspondence Project · Wallace Essay on Varieties",
+          "url": "https://www.darwinproject.ac.uk/people/about-darwin/origin-species/alfred-russel-wallace-s-essay-varieties",
+          "section": "Editorial introduction and transcription of 1858 essay"
+        },
+        {
+          "name": "Cambridge · On the Origin of Species",
+          "url": "https://www.darwinproject.ac.uk/origin-species",
+          "section": "Composition, Wallace correspondence, 1858 announcement and 1859 publication"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Historical facts from cited texts; teacher analysis and labeled illustrative cases; no new empirical study or learner evidence.",
+      "outcome": "Шинэ нотолгоо нэмэгдэхэд тайлбар хэрхэн өөрчлөгдсөн timeline.",
+      "independentTask": "Дарвин/Уоллесын сонгосон нарийн асуултад анхдагч текст ба академик тайлбар ашиглан 4–6 мөрийн он цагийн шугам гарга. Ямар шинэ баримт/нийтлэл тайлбарын хүрээг өөрчилсөн, юуг одоогоор эхээс дүгнэж болохгүйг бич.",
+      "editorialRepairDate": "2026-11-13",
+      "independentReview": "parent_full_text_pedagogical_review_completed",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewEvidence": "../../research-notes/finish-parent-review.md",
+      "independentReviewScope": "All8 substantive bodies read against PLAN; 06/07/08 worked output strengthened; selected primary-text rechecks, not all historical editions or empirical reproduction"
+    },
+    {
+      "id": "HSCI-06",
+      "title": "Мэргэжил, институт, эрх мэдэл",
+      "path": "lessons/HSCI-06.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "Galileo 1610 · Sidereal Messenger, Carlos 1880 English translation",
+          "url": "https://www.gutenberg.org/cache/epub/46036/pg46036-images.html",
+          "section": "Title/dedication; construction of telescope; January 1610 Jupiter observations and concluding argument; translator notes distinguished",
+          "lastRecheckedDate": "2026-11-13",
+          "recheckedSection": "1880 title page (Carlos, Rivingtons); 1610 dedication (Cosmo de Medici II)"
+        },
+        {
+          "name": "Cambridge · On the Origin of Species",
+          "url": "https://www.darwinproject.ac.uk/origin-species",
+          "section": "Composition, Wallace correspondence, 1858 announcement and 1859 publication"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Historical facts from cited texts; teacher analysis and labeled illustrative cases; no new empirical study or learner evidence.",
+      "outcome": "Хүмүүс–нөөц–институт–үр дүнгийн холбоосын зураг.",
+      "independentTask": "Нэг лаборатори, ном, нийгэмлэг эсвэл санхүүжилтийн түүхэн кейс сонго. Хүн–нөөц–институт–үр дүнгийн зурагт хоёр батлагдсан холбоо, нэг үл мэдэгдэх холбоо, нэр хүнд хуваарилах асуулт бич.",
+      "editorialRepairDate": "2026-11-13",
+      "independentReview": "parent_full_text_pedagogical_review_completed",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewEvidence": "../../research-notes/finish-parent-review.md",
+      "independentReviewScope": "All8 substantive bodies read against PLAN; 06/07/08 worked output strengthened; selected primary-text rechecks, not all historical editions or empirical reproduction"
+    },
+    {
+      "id": "HSCI-07",
+      "title": "Ахиц, хувьсгал, тасралтгүй өөрчлөлт",
+      "path": "lessons/HSCI-07.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "SEP · Scientific Revolutions",
+          "url": "https://plato.stanford.edu/entries/scientific-revolutions/",
+          "section": "1–3 revolution concepts; 6 Other Revolution Claims and Examples"
+        },
+        {
+          "name": "Darwin Correspondence Project · Abstract of Darwins Theory",
+          "url": "https://www.darwinproject.ac.uk/people/about-darwin/origin-species/abstract-darwin-s-theory",
+          "section": "5 September 1857 abstract to Asa Gray; editorial introduction, numbered 1–6 text and apparatus",
+          "lastRecheckedDate": "2026-11-13"
+        },
+        {
+          "name": "Darwin Correspondence Project · Wallace Essay on Varieties",
+          "url": "https://www.darwinproject.ac.uk/people/about-darwin/origin-species/alfred-russel-wallace-s-essay-varieties",
+          "section": "Editorial introduction and transcription of 1858 essay"
+        },
+        {
+          "name": "Cambridge · On the Origin of Species",
+          "url": "https://www.darwinproject.ac.uk/origin-species",
+          "section": "Composition, Wallace correspondence, 1858 announcement and 1859 publication",
+          "lastRecheckedDate": "2026-11-13"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Historical facts from cited texts; teacher analysis and labeled illustrative cases; no new empirical study or learner evidence.",
+      "outcome": "Хоёр түүхэн өгүүлэмжийн нотолгоо ба орхигдсон зүйл.",
+      "independentTask": "Нэг өөрчлөлтийг «гэнэт хувьсгал» ба «удаан хамтын өөрчлөлт» гэсэн хоёр түүхээр шинжил. Эхээр дэмжсэн 3 мэдэгдэл, тус бүрийн хязгаар, илүү хэрэгтэй нэмэлт эхийг бич.",
+      "editorialRepairDate": "2026-11-13",
+      "independentReview": "parent_full_text_pedagogical_review_completed",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewEvidence": "../../research-notes/finish-parent-review.md",
+      "independentReviewScope": "All8 substantive bodies read against PLAN; 06/07/08 worked output strengthened; selected primary-text rechecks, not all historical editions or empirical reproduction"
+    },
+    {
+      "id": "HSCI-08",
+      "title": "Нэгдсэн бүтээл ба хамгаалалт",
+      "path": "lessons/HSCI-08.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "Galileo 1610 · Sidereal Messenger, Carlos 1880 English translation",
+          "url": "https://www.gutenberg.org/cache/epub/46036/pg46036-images.html",
+          "section": "Title/dedication; construction of telescope; January 1610 Jupiter observations and concluding argument; translator notes distinguished"
+        },
+        {
+          "name": "SEP · Scientific Revolutions",
+          "url": "https://plato.stanford.edu/entries/scientific-revolutions/",
+          "section": "1–3 revolution concepts; 6 Other Revolution Claims and Examples"
+        },
+        {
+          "name": "SEP · Thomas Kuhn",
+          "url": "https://plato.stanford.edu/entries/thomas-kuhn/",
+          "section": "2 Development of Science; 3 Paradigm; 4 Incommensurability; 7 Criticism"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "600–800 үгтэй кейс, 6–10 тэмдэглэгээтэй timeline, эхийн аудит.",
+      "independentTask": "Галилеогийн 1610 оны Бархасбадийн ажиглалтын нарийн кейсийг сонго. Эхийн 1 сарын 7, 8, 10, 11-ний хэсэг, дараах дөрвөн биетийн дүгнэлт, 1610 оны хэвлэл гэсэн 6 тэмдэглэгээний эхийг өөрөө тулга; эсвэл нэмэлт 2 мөр оруул. Анхдагч орчуулгын текст ба SEP-ийн академик тайлбартай 600–800 үгт баримт/дүгнэлт/багаж/нийгмийн нөхцөл/үлдсэн хязгаарыг шинжил. Үнэлэгч дуран байгаагүй эсвэл нэг шөнийн тэмдэглэл дутсан нөхцөл өгвөл юу дүгнэх боломжгүйг хамгаал.",
+      "editorialRepairDate": "2026-11-13",
+      "independentReview": "parent_full_text_pedagogical_review_completed",
+      "independentReviewDate": "2026-11-13",
+      "independentReviewEvidence": "../../research-notes/finish-parent-review.md",
+      "independentReviewScope": "All8 substantive bodies read against PLAN; 06/07/08 worked output strengthened; selected primary-text rechecks, not all historical editions or empirical reproduction"
+    }
+  ]
+}

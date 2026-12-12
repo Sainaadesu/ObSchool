@@ -1,0 +1,137 @@
+{
+  "date": "2026-11-13",
+  "status": "completed_with_limits",
+  "completionProvenForScope": true,
+  "scope": "Current closure full read of all32 substantive bodies and all32 PLAN rows; prior repairs preserved; local file/headings/source metadata and selected arithmetic checked. Not a fresh factual audit of every external source.",
+  "currentReviewerFullReadIds": [
+    "EPI-01",
+    "EPI-02",
+    "EPI-03",
+    "EPI-04",
+    "EPI-05",
+    "EPI-06",
+    "EPI-07",
+    "EPI-08",
+    "ETH-01",
+    "ETH-02",
+    "ETH-03",
+    "ETH-04",
+    "ETH-05",
+    "ETH-06",
+    "ETH-07",
+    "ETH-08",
+    "EXIST-01",
+    "EXIST-02",
+    "EXIST-03",
+    "EXIST-04",
+    "EXIST-05",
+    "EXIST-06",
+    "EXIST-07",
+    "EXIST-08",
+    "PHSCI-01",
+    "PHSCI-02",
+    "PHSCI-03",
+    "PHSCI-04",
+    "PHSCI-05",
+    "PHSCI-06",
+    "PHSCI-07",
+    "PHSCI-08"
+  ],
+  "counts": {
+    "lessons": 32,
+    "markdownFiles": 56,
+    "localLinks": 418,
+    "headingLinks": 0,
+    "sourceReferences": 59
+  },
+  "currentClosureChanges": [
+    "EPI06 repeated-word cleanup",
+    "EPI07 missing method/source facts explicitly remain unknown in guided work",
+    "PHSCI01 repeated phrase cleanup"
+  ],
+  "priorRepairsVerified": [
+    "EPI04 actual diagrams",
+    "ETH01 actual5 statements",
+    "ETH02 explicit policiesA/B",
+    "PHSCI01 supplied5in2out",
+    "PHSCI04 exact arrival times",
+    "PHSCI05 historical sequence separated from authored philosophical reading",
+    "PHSCI08 explicit inductive/falsification approaches",
+    "spacing and canonical independentTask reconciliation"
+  ],
+  "freshSelectedSourceChecks": [
+    {
+      "url": "https://plato.stanford.edu/entries/knowledge-analysis/",
+      "section": "Propositional knowledge;3 Gettier Problem;4 No False Lemmas",
+      "date": "2026-11-13"
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/consequentialism/",
+      "section": "Introduction;1 Classic Utilitarianism;actual/expected and act/rule distinctions",
+      "date": "2026-11-13"
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/sartre/",
+      "section": "4.1 facticity/freedom;4.2 bad faith",
+      "date": "2026-11-13"
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/scientific-method/",
+      "section": "Introduction;3.3 Popper/falsification and auxiliary hypotheses",
+      "date": "2026-11-13"
+    }
+  ],
+  "arithmetic": {
+    "ETH02_A": 20,
+    "ETH02_B": 80,
+    "ETH07_detection": 0.8,
+    "ETH07_false_positive": 0.2,
+    "PHSCI01_daily_balance": 3,
+    "PHSCI04_burst_wait_minutes": [
+      0,
+      15,
+      30,
+      45
+    ]
+  },
+  "protectedRecordsUnchanged": {
+    "PROGRESS.md": true,
+    "Library/Personal/READING.md": true
+  },
+  "errors": [],
+  "lessonSha256": {
+    "courses/EPI/lessons/EPI-01.md": "b5c30dbd6e002de423037d26894534a9d9adca5dc409e98b5bfd2c88e9ad4f5e",
+    "courses/EPI/lessons/EPI-02.md": "a64915129417a40dada3eebf96bd004ed6de0cfbad8272ed0c314464ff41dc28",
+    "courses/EPI/lessons/EPI-03.md": "f4fd9c5509b5142e385abf6d7a958634a8a80db83f48f62921e835620f7dc8f9",
+    "courses/EPI/lessons/EPI-04.md": "f0747c2011367aa458cca4c51eb63645773df9ebf4bec05fd08f96f0235a5ad6",
+    "courses/EPI/lessons/EPI-05.md": "83e9768464a48059bc76f12c11e05d812024dcdb31b8f1ac16053df0d0771372",
+    "courses/EPI/lessons/EPI-06.md": "134b94ba99c6505a6e2fa9eb2b6c97c23af5b5347a110eef0e0266cb1b7a5b97",
+    "courses/EPI/lessons/EPI-07.md": "a1fb95b1a154755212480c1f827a8393634baae3b008dbab9ba6595fa0220d25",
+    "courses/EPI/lessons/EPI-08.md": "4a5bf369c252231e61cb8eb6556b1c37af131ab63535801ad625f0e0047e55dc",
+    "courses/ETH/lessons/ETH-01.md": "a5cea621cd3224d7235e0c9a36a0d1b1769c6cda3677deaa5015618e82538af5",
+    "courses/ETH/lessons/ETH-02.md": "7f2f442f27eaa0a950fef122022b4c25b6f32f3ca07072f6dd4f755ff4c97b6c",
+    "courses/ETH/lessons/ETH-03.md": "bba43a52049f6e834ba2a96569a07be50bb343166300756f7c6f7235e733c34f",
+    "courses/ETH/lessons/ETH-04.md": "70335f7c1b965de6947518eccb6bb416edd39117816f86a170d4d0fa021a8a8c",
+    "courses/ETH/lessons/ETH-05.md": "c109684ca6c88413f1eddb9ea833861a60bac0866e3944c38c24728dcefa9cb8",
+    "courses/ETH/lessons/ETH-06.md": "2641066564e290b55b0e892385864f6f9b5681a33b0ddbb08036d7a65b1199eb",
+    "courses/ETH/lessons/ETH-07.md": "eb7ba10dba2d973a570e9608688f52a1a180d2dec8504466c37af0cbb673c8eb",
+    "courses/ETH/lessons/ETH-08.md": "eb14646879b2beae3894a93f76edd7e91f40ed574d5ef07fe383d48b911d2d3e",
+    "courses/EXIST/lessons/EXIST-01.md": "8a21a26387e291ec7fc85a8e5d8f38489f9360cc6e50841e0fd7b03b9dcc6718",
+    "courses/EXIST/lessons/EXIST-02.md": "38c069d51513ff7ad00a0e8a0cc67721eec29ed3dfe806e8160021dc3c7884fa",
+    "courses/EXIST/lessons/EXIST-03.md": "945bd0e2373debf12ec5e58dbf917feef562e6cdf986ad75a1369193ffcb37e1",
+    "courses/EXIST/lessons/EXIST-04.md": "dfd43bf7292395e4bce1f4437d9fbc46485e99da43b578b60e961b3c3e3b8a71",
+    "courses/EXIST/lessons/EXIST-05.md": "5e804dfb982ea9fa00f322fa8e77030b1fddc7eb6758f74d46c3434b9cdb6ce3",
+    "courses/EXIST/lessons/EXIST-06.md": "40b504d9d5d5260382213684d68025e9e4e702ef56c130d870d44fa8b09dd2b3",
+    "courses/EXIST/lessons/EXIST-07.md": "9676f1a881f7d0e98879ad636176fce5c4762a5f1e501ff2635d2fe9919f82fe",
+    "courses/EXIST/lessons/EXIST-08.md": "5c7ab3cc5fcbec4c2291e9e76a3ef642a2d3c07989a7f18c6666b4d362f7120d",
+    "courses/PHSCI/lessons/PHSCI-01.md": "04c45d1b5500d3f04b4b7ef8196ac526cc459c11abdd86231a61d9ae999f4e08",
+    "courses/PHSCI/lessons/PHSCI-02.md": "ce4affa07211586aa27a729ca91e12669a8afeafeef60681e3499a1b43869b79",
+    "courses/PHSCI/lessons/PHSCI-03.md": "2c5d5c77d46a1546b6a03b67b636dd91f607e2d2893159dff3947149eb4220bf",
+    "courses/PHSCI/lessons/PHSCI-04.md": "2fc87d8922c249114ec0da56af15b78bf435ac3b1d41ebec9017296079636d2a",
+    "courses/PHSCI/lessons/PHSCI-05.md": "a5a396dc2e976bd2659a6c99f6304398083a1e6397d31a09fd94c8ac721643ba",
+    "courses/PHSCI/lessons/PHSCI-06.md": "833f1ef49735bcedbec7b8eb2a1793c6cd80d766b93c2b13a54e2573dfde2736",
+    "courses/PHSCI/lessons/PHSCI-07.md": "e5512b23a8c5d0947821a94d79aec382900555b5c39215bf74e7c76269d6dfbc",
+    "courses/PHSCI/lessons/PHSCI-08.md": "d1b1bf152936e966bbc06349126dc74e559bbd62df75e67553fce4d1841d58f5"
+  },
+  "limits": "No blanket source-access date promotion; no new empirical experiment, clinical/legal conclusion, production runtime, or learner mastery."
+}

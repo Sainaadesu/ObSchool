@@ -1,0 +1,102 @@
+{
+  "date": "2026-11-12",
+  "method": "append_only_to_original_plan_and_sources",
+  "files": [
+    {
+      "path": "courses\\NEURO\\SOURCES.md",
+      "sha256BeforeAppend": "144b0f9bda18f8ed35834a1a7828a568180b36e01f506c2ec364055f00c63af8"
+    },
+    {
+      "path": "courses\\NEURO\\PLAN.md",
+      "sha256BeforeAppend": "dedb1e1e067f5d7a4eee01284003bcdc2893f412796b5d2bec5aa1a740db0417"
+    },
+    {
+      "path": "courses\\SOCPSY\\SOURCES.md",
+      "sha256BeforeAppend": "5a46c6549d94e60291d6248aced92d7213946b06b36d09a8ffe738b2cf1b9deb"
+    },
+    {
+      "path": "courses\\SOCPSY\\PLAN.md",
+      "sha256BeforeAppend": "67f75999a22d2702319e9f4bb2a654912d8207880ff098f48a01718ebd8b2ed3"
+    },
+    {
+      "path": "courses\\BEHAV\\SOURCES.md",
+      "sha256BeforeAppend": "d320c4db6861267aa6aed05784cdb75176ab2dcb199acce029595ff0132ee1a2"
+    },
+    {
+      "path": "courses\\BEHAV\\PLAN.md",
+      "sha256BeforeAppend": "45f17706d9dddba9c1e3d49a686702e566c58e8e59f91fcfc019b3e53b8f73c8"
+    },
+    {
+      "path": "courses\\MIND\\SOURCES.md",
+      "sha256BeforeAppend": "fafa52a558467cdd0e5fb63fdf099e7ad48afc1a7774cb296d3a3cb4c541a56a"
+    },
+    {
+      "path": "courses\\MIND\\PLAN.md",
+      "sha256BeforeAppend": "9cea3b45918feb77d20cd011e9ef6ecbd4fc48745b4a2343f92b40482dcdb6c0"
+    },
+    {
+      "path": "courses\\LING\\SOURCES.md",
+      "sha256BeforeAppend": "35f6574970a8ab57b5c8b9dc516811c329ce157336462a65a6e78d820716887c"
+    },
+    {
+      "path": "courses\\LING\\PLAN.md",
+      "sha256BeforeAppend": "8175bff93144c17511e79e3259b4728e99db5e5577b03b7651b0a4a26ee3d0af"
+    },
+    {
+      "path": "courses\\RES\\SOURCES.md",
+      "sha256BeforeAppend": "46d7547f90739b225103cbf9706cac3aa1c686a709b899e7f7e0dffa79396443"
+    },
+    {
+      "path": "courses\\RES\\PLAN.md",
+      "sha256BeforeAppend": "6c702230b6a8a03214fcc4a9a2236de3c3ba005f901ebcf56bcd2449b11c5ec1"
+    },
+    {
+      "path": "courses\\NEG\\SOURCES.md",
+      "sha256BeforeAppend": "a017f3b2b5e9b8ec93634df8ed21501c6a6e23dc650330cf9f3cedd0aea085f3"
+    },
+    {
+      "path": "courses\\NEG\\PLAN.md",
+      "sha256BeforeAppend": "5eba6ea1ca42e15fec1c7d8f326ec407244ac3a1284122e2ede882f691586e68"
+    },
+    {
+      "path": "courses\\ECON\\SOURCES.md",
+      "sha256BeforeAppend": "c3867be28d7415cd403e381a2fee86c03e7c5945c840f6e39673ad68919b1e5f"
+    },
+    {
+      "path": "courses\\ECON\\PLAN.md",
+      "sha256BeforeAppend": "d1b91d2483d6718ec241c1007de4119e5349e8d3d7c20509316ed635f5f88877"
+    },
+    {
+      "path": "courses\\MEDIA\\SOURCES.md",
+      "sha256BeforeAppend": "3b31b91971463ea238ea313e024bb002a2a5e7ea042175f2c195d35ee4d5505b"
+    },
+    {
+      "path": "courses\\MEDIA\\PLAN.md",
+      "sha256BeforeAppend": "b6ce51b8d054ceffa360085b0a02704b2125c0df706475bdcb6cad0eb2bcfcc3"
+    },
+    {
+      "path": "courses\\PRIV\\SOURCES.md",
+      "sha256BeforeAppend": "42159e03b4868d8532eae904976ac91606d8813658dd5a4dd7a2662578b5d243"
+    },
+    {
+      "path": "courses\\PRIV\\PLAN.md",
+      "sha256BeforeAppend": "ac8ea0a53de710d45e6cbabccde041e9094870e9e93d7b72f1438962fb58c01f"
+    },
+    {
+      "path": "courses\\PHYS\\SOURCES.md",
+      "sha256BeforeAppend": "b204f547e890e8d0133505d3ebf19fbcd2663cca8a66945a70c85e091c94510f"
+    },
+    {
+      "path": "courses\\PHYS\\PLAN.md",
+      "sha256BeforeAppend": "2fec4ac2674718a41f5673738b0a32580c284a788e03236cf31676ef5d9648ff"
+    },
+    {
+      "path": "courses\\SLEEP\\SOURCES.md",
+      "sha256BeforeAppend": "da5d7913dc3d01b142b95ef76e5c0d6805700d72ef2ba516309d16ba49bfa5af"
+    },
+    {
+      "path": "courses\\SLEEP\\PLAN.md",
+      "sha256BeforeAppend": "5ba782df84f038b19bf1d4f028aa29c4a0519b24bcec8a99cb2bee97bf2753a2"
+    }
+  ]
+}

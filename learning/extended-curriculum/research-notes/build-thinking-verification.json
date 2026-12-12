@@ -1,0 +1,183 @@
+{
+  "date": "2026-11-12",
+  "phase": "thinking_courses_50_complete_philosophy_48_pending",
+  "lessonCounts": {
+    "SYS": 8,
+    "DEC": 8,
+    "GAME": 8,
+    "CAUS": 10,
+    "PROB": 8,
+    "MENT": 8
+  },
+  "lessons": 50,
+  "markdownChecked": 74,
+  "localLinksChecked": 578,
+  "errors": [],
+  "workedArithmeticChecks": {
+    "SYS_balance": true,
+    "SYS_alternative": true,
+    "SYS_queue_wait": true,
+    "DEC_posterior": true,
+    "DEC_negative_signal": true,
+    "DEC_utility_example": true,
+    "DEC_value_information": true,
+    "DEC_weight_threshold": true,
+    "GAME_mixed": true,
+    "GAME_repeated_threshold": true,
+    "CAUS_ATE": true,
+    "CAUS_standardization": true,
+    "CAUS_DiD": true,
+    "CAUS_missingness_bounds": true,
+    "MENT_posterior": true
+  },
+  "protectedComparedTo2026_11_11": {
+    "PROGRESS.md": true,
+    "Library/Personal/READING.md": true
+  },
+  "minLessonUtf8Bytes": 5653,
+  "maxLessonUtf8Bytes": 7393,
+  "sourcesOpenedFresh": {
+    "SYS": {
+      "name": "Open University · Thinking in systems",
+      "url": "https://www.open.edu/openlearn/digital-computing/systems-thinking-and-practice/content-section-4.1",
+      "section": "4.1 Thinking in systems: connectedness and different perspectives"
+    },
+    "PERS": {
+      "name": "Open University · Perspectives",
+      "url": "https://www.open.edu/openlearn/digital-computing/systems-thinking-and-practice/content-section-3.6",
+      "section": "3.6 Perspectives"
+    },
+    "DEC": {
+      "name": "SEP · Decision Theory",
+      "url": "https://plato.stanford.edu/entries/decision-theory/",
+      "section": "1 Preferences over prospects; 2 Utility measures; 3 Making real decisions; 5 Challenges"
+    },
+    "BOUND": {
+      "name": "SEP · Bounded Rationality",
+      "url": "https://plato.stanford.edu/entries/bounded-rationality/",
+      "section": "1.5 Descriptions, Prescriptions, and Normative Standards; 2.1 Accuracy and Effort; 2.2 Satisficing"
+    },
+    "G1": {
+      "name": "Yale ECON159 · Lecture1",
+      "url": "https://oyc.yale.edu/economics/econ-159/lecture-1",
+      "section": "Chapter4 Elements of a Game; Chapter5 Strictly Dominant versus Strictly Dominated Strategies; Chapter7 Prisoner's Dilemma"
+    },
+    "G2": {
+      "name": "Yale ECON159 · Lecture2",
+      "url": "https://oyc.yale.edu/economics/econ-159/lecture-2",
+      "section": "Chapters2–5 Formal Ingredients, Weakly Dominant Strategies, Rationality and Common Knowledge"
+    },
+    "G3": {
+      "name": "Yale ECON159 · Lecture3",
+      "url": "https://oyc.yale.edu/economics/econ-159/lecture-3",
+      "section": "Chapter4 Best Response"
+    },
+    "G9": {
+      "name": "Yale ECON159 · Lecture9",
+      "url": "https://oyc.yale.edu/economics/econ-159/lecture-9",
+      "section": "Chapters1–4 Mixed Strategies: Definition, Examples and Nash equilibrium"
+    },
+    "G15": {
+      "name": "Yale ECON159 · Lecture15",
+      "url": "https://oyc.yale.edu/economics/econ-159/lecture-15",
+      "section": "Chapters5–6 Games of Perfect Information and credible threats discussion"
+    },
+    "G22": {
+      "name": "Yale ECON159 · Lecture22",
+      "url": "https://oyc.yale.edu/economics/econ-159/lecture-22",
+      "section": "Chapters1–3 Grim trigger, repeated interaction and one-period punishment"
+    },
+    "C3": {
+      "name": "Scott Cunningham · Causal Inference The Remix",
+      "url": "https://mixtape.scunning.com/03-potential_outcomes_and_randomization",
+      "section": "3.2 Potential Outcomes; 3.3 Treatment Assignment; 3.4 Randomization; 3.5 SUTVA"
+    },
+    "C4": {
+      "name": "Scott Cunningham · Directed Acyclic Graphs",
+      "url": "https://mixtape.scunning.com/04-directed_acyclical_graphs",
+      "section": "4.1 DAG Notation; 4.2 Backdoor Criterion; 4.3 Collider Bias"
+    },
+    "C9": {
+      "name": "Scott Cunningham · Difference-in-Differences",
+      "url": "https://mixtape.scunning.com/09-difference_in_differences",
+      "section": "9.2 Four Averages and Three Subtractions; 9.3 Potential Outcomes and Identification; 9.5–9.6 evidence and falsification"
+    },
+    "DEBUG": {
+      "name": "MIT Missing Semester · Debugging and Profiling",
+      "url": "https://missing.csail.mit.edu/2020/debugging-profiling/",
+      "section": "Debugging; Logging; Debuggers; Profiling; Resource Monitoring"
+    },
+    "WHY": {
+      "name": "IHI · 5 Whys",
+      "url": "https://www.ihi.org/library/tools/5-whys-finding-root-cause",
+      "section": "5 Whys: Finding the Root Cause; multiple root causes and different perspectives"
+    },
+    "MODEL": {
+      "name": "SEP · Models in Science",
+      "url": "https://plato.stanford.edu/entries/models-science/",
+      "section": "1 Semantics: Models and Representation; 2 Ontology; 3 Epistemology: Learning with Models"
+    },
+    "STOCK": {
+      "name": "MIT15.871 · Mapping Stock and Flow Structure",
+      "url": "https://ocw.mit.edu/courses/15-871-introduction-to-system-dynamics-fall-2013/b950bd7b4f565b7b19145fb16bd55c8e_MIT15_871F13_ass3.pdf",
+      "section": "Assignment3, A Identifying Stock and Flow Variables; B Mapping Networks; C Dynamics of Accumulation; D Goal-Seeking Processes (PDF text opened)"
+    },
+    "LOOP": {
+      "name": "MIT15.871 · Problem Definition and Model Conceptualization",
+      "url": "https://ocw.mit.edu/courses/15-871-introduction-to-system-dynamics-fall-2013/1f9b8af34891791c665527b64abb5ec5_MIT15_871F13_ass2.pdf",
+      "section": "Assignment2, pp1–3, time horizon, causal-loop polarities, dimensional consistency; A growth and limits (PDF text opened)"
+    },
+    "BAYES": {
+      "name": "SEP · Bayes Theorem",
+      "url": "https://plato.stanford.edu/entries/bayes-theorem/",
+      "section": "1 Conditional Probabilities and Bayes Theorem; 2 Special Forms"
+    },
+    "G5": {
+      "name": "Yale ECON159 · Lecture5",
+      "url": "https://oyc.yale.edu/economics/econ-159/lecture-5",
+      "section": "Chapters1–3 Nash Equilibrium definition, examples, relation to dominance"
+    },
+    "G23": {
+      "name": "Yale ECON159 · Lecture23",
+      "url": "https://oyc.yale.edu/economics/econ-159/lecture-23",
+      "section": "Asymmetric Information: Silence, Signaling and Suffering Education; signaling model transcript"
+    },
+    "C5": {
+      "name": "Scott Cunningham · Unconfoundedness",
+      "url": "https://mixtape.scunning.com/05-causal_cross_sectional_designs",
+      "section": "Unconfoundedness; conditioning and matching; propensity scores; estimation and sensitivity"
+    },
+    "ASSUME": {
+      "name": "Joseph A Bulbulia · Methods in causal inference Part1",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11588567/",
+      "section": "Fundamental assumptions: causal consistency, positivity, conditional exchangeability; Summary of Part1"
+    },
+    "RD": {
+      "name": "Scott Cunningham · Regression Discontinuity",
+      "url": "https://mixtape.scunning.com/06-regression_discontinuity",
+      "section": "6.1 Birds Eye View; 6.2 Identification Assumptions; 6.4 Challenges to Identification"
+    },
+    "IV": {
+      "name": "Scott Cunningham · Instrumental Variables",
+      "url": "https://mixtape.scunning.com/07-instrumental_variables",
+      "section": "7.2 IV and Wald Estimator; 7.5 LATE: independence, exclusion, nonzero first stage, monotonicity"
+    }
+  },
+  "pendingCourses": [
+    "EPI",
+    "ETH",
+    "EXIST",
+    "PHSCI",
+    "HSCI",
+    "SOC"
+  ],
+  "pendingUnits": 48,
+  "independentReview": "parent SYS-01 pilot read; further independent review pending",
+  "limits": [
+    "No code lab or empirical study claimed",
+    "No learner progress or personal reading writes",
+    "HTML/PDF text source sections opened; not whole-source fact checking",
+    "No current native Obsidian runtime QA by this subagent",
+    "Original PLAN/SOURCES left as historical files"
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "date": "2026-11-12",
+  "port": 55457,
+  "main_service_used": false,
+  "cluster": ".qa\\c32167c17f0548c88b5b79b8bc230acd",
+  "test_exit": 0,
+  "cleanup": true,
+  "postgres_version": "18.6",
+  "limited_role": true,
+  "raw": {
+    "bad": {
+      "read_values": [
+        1,
+        1
+      ],
+      "backend_pids": [
+        1112,
+        14240
+      ],
+      "remaining": 0,
+      "confirmations": 2
+    },
+    "good": {
+      "results": [
+        "sold_out",
+        "confirmed"
+      ],
+      "receipts": [
+        {
+          "event": "talk",
+          "quantity": 1,
+          "result": "sold_out",
+          "remaining_at_decision": 0
+        },
+        {
+          "event": "talk",
+          "quantity": 1,
+          "result": "confirmed",
+          "remaining_at_decision": 0
+        }
+      ],
+      "backend_pids": [
+        4932,
+        15692
+      ]
+    },
+    "same_key": {
+      "results": [
+        "confirmed",
+        "confirmed"
+      ],
+      "receipts": [
+        {
+          "event": "talk",
+          "quantity": 1,
+          "result": "confirmed",
+          "remaining_at_decision": 0
+        },
+        {
+          "event": "talk",
+          "quantity": 1,
+          "result": "confirmed",
+          "remaining_at_decision": 0
+        }
+      ],
+      "backend_pids": [
+        2760,
+        18788
+      ]
+    },
+    "serialization": {
+      "final_value": 2,
+      "results": [
+        1,
+        2
+      ],
+      "read_values": [
+        0,
+        0,
+        1
+      ],
+      "backend_pids": [
+        9760,
+        13728,
+        1728
+      ],
+      "retries": [
+        [
+          1,
+          "40001"
+        ]
+      ]
+    },
+    "deadlock": {
+      "final_values": [
+        2,
+        2
+      ],
+      "backend_pids": [
+        19844,
+        21220,
+        10368
+      ],
+      "retries": [
+        [
+          1,
+          "40P01"
+        ]
+      ]
+    },
+    "receipt": {
+      "event": "talk",
+      "quantity": 1,
+      "result": "confirmed",
+      "remaining_at_decision": 0
+    },
+    "new_connection_replay_equal": true
+  },
+  "bootstrap_password_file_removed": true
+}

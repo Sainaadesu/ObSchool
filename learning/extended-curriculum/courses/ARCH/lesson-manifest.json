@@ -1,0 +1,325 @@
+{
+  "schemaVersion": 1,
+  "course": "ARCH",
+  "preparedOn": "2026-11-12",
+  "lessonCount": 10,
+  "lessons": [
+    {
+      "id": "ARCH-01",
+      "unitId": "ARCH-01",
+      "title": "Хэрэгцээ, boundary, quality attributes",
+      "path": "learning/extended-curriculum/courses/ARCH/lessons/ARCH-01.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "Google SRE Service Level Objectives",
+          "url": "https://sre.google/sre-book/service-level-objectives/",
+          "section": "Indicators; Objectives; Collecting Indicators",
+          "scope": "хэрэглэгчийн үр дүнтэй SLI/SLO холбоход хэрэглэсэн; манай uptime батлаагүй"
+        },
+        {
+          "title": "OWASP Authorization Cheat Sheet",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html",
+          "section": "Deny by Default;Validate Permissions on Every Request;Test Cases",
+          "scope": "request-level permission ба negative tests; certification биш"
+        },
+        {
+          "title": "W3C Labeling Controls",
+          "url": "https://www.w3.org/WAI/tutorials/forms/labels/",
+          "section": "Associating labels explicitly;Labeling buttons",
+          "scope": "human-readable label ба control relation; бүх WCAG audit биш"
+        }
+      ],
+      "runtimeScope": "2026-11-13-нд synthetic scoped-cache prototype-ийн request бүрийн эрх шалгалт, cross-user deny, revoked/deleted source deny, TTL expiry ба input хадгалах тестийг бодитоор ажиллуулав. Capacity formula-ийн арифметик шалгасан; real HTTP/DB load, latency SLO, cloud, replica, backup/restore, keyboard/WCAG conformance, production permission audit хийгдээгүй.",
+      "plannedArtifact": "Functional/nonfunctional шаардлага, scope, assumption, acceptance",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "ARCH-02",
+      "unitId": "ARCH-02",
+      "title": "Ачаалал, latency, capacity",
+      "path": "learning/extended-curriculum/courses/ARCH/lessons/ARCH-02.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "Google SRE Service Level Objectives",
+          "url": "https://sre.google/sre-book/service-level-objectives/",
+          "section": "Indicators; Objectives; Collecting Indicators",
+          "scope": "хэрэглэгчийн үр дүнтэй SLI/SLO холбоход хэрэглэсэн; манай uptime батлаагүй"
+        },
+        {
+          "title": "Google SRE Monitoring Distributed Systems",
+          "url": "https://sre.google/sre-book/monitoring-distributed-systems/",
+          "section": "The Four Golden Signals; Worrying About Your Tail",
+          "scope": "latency/traffic/errors/saturation ба tail; monitoring platform суулгаагүй"
+        }
+      ],
+      "runtimeScope": "2026-11-13-нд synthetic scoped-cache prototype-ийн request бүрийн эрх шалгалт, cross-user deny, revoked/deleted source deny, TTL expiry ба input хадгалах тестийг бодитоор ажиллуулав. Capacity formula-ийн арифметик шалгасан; real HTTP/DB load, latency SLO, cloud, replica, backup/restore, keyboard/WCAG conformance, production permission audit хийгдээгүй.",
+      "plannedArtifact": "Хоёр зохиомол workload, хэмжих төлөвлөгөө, тооцооны хязгаар",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "ARCH-03",
+      "unitId": "ARCH-03",
+      "title": "Энгийн architecture ба interface",
+      "path": "learning/extended-curriculum/courses/ARCH/lessons/ARCH-03.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "OWASP Authorization Cheat Sheet",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html",
+          "section": "Deny by Default;Validate Permissions on Every Request;Test Cases",
+          "scope": "request-level permission ба negative tests; certification биш"
+        }
+      ],
+      "runtimeScope": "2026-11-13-нд synthetic scoped-cache prototype-ийн request бүрийн эрх шалгалт, cross-user deny, revoked/deleted source deny, TTL expiry ба input хадгалах тестийг бодитоор ажиллуулав. Capacity formula-ийн арифметик шалгасан; real HTTP/DB load, latency SLO, cloud, replica, backup/restore, keyboard/WCAG conformance, production permission audit хийгдээгүй.",
+      "plannedArtifact": "Context/component/data-flow зураг, API гэрээ, ADR",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "ARCH-04",
+      "unitId": "ARCH-04",
+      "title": "Data model, transaction, consistency",
+      "path": "learning/extended-curriculum/courses/ARCH/lessons/ARCH-04.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "PostgreSQL18 Constraints",
+          "url": "https://www.postgresql.org/docs/18/ddl-constraints.html",
+          "section": "5.5.1 CHECK;5.5.3 UNIQUE;5.5.5 Foreign Keys",
+          "scope": "row/relation constraint-ийн текст; шинэ production DB үүсгээгүй"
+        },
+        {
+          "title": "PostgreSQL18 Transaction Isolation",
+          "url": "https://www.postgresql.org/docs/18/transaction-iso.html",
+          "section": "13.2.1 Read Committed;13.2.3 Serializable",
+          "scope": "transaction concurrency ба retry нөхцөл; actual isolation evidence тусдаа"
+        },
+        {
+          "title": "OWASP Authorization Cheat Sheet",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html",
+          "section": "Deny by Default;Validate Permissions on Every Request;Test Cases",
+          "scope": "request-level permission ба negative tests; certification биш"
+        }
+      ],
+      "runtimeScope": "2026-11-13-нд synthetic scoped-cache prototype-ийн request бүрийн эрх шалгалт, cross-user deny, revoked/deleted source deny, TTL expiry ба input хадгалах тестийг бодитоор ажиллуулав. Capacity formula-ийн арифметик шалгасан; real HTTP/DB load, latency SLO, cloud, replica, backup/restore, keyboard/WCAG conformance, production permission audit хийгдээгүй.",
+      "plannedArtifact": "Schema/constraint, transaction boundary, permission matrix",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "ARCH-05",
+      "unitId": "ARCH-05",
+      "title": "Cache, queue, async workflow",
+      "path": "learning/extended-curriculum/courses/ARCH/lessons/ARCH-05.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "RFC9111 HTTP Caching",
+          "url": "https://www.rfc-editor.org/rfc/rfc9111.html",
+          "section": "§3 Storing Responses;§4.2 Freshness;§5.2 Cache-Control",
+          "scope": "fresh/stale/private/no-store-ийн утга; манай synthetic cache HTTP conformant cache биш"
+        },
+        {
+          "title": "OWASP Authorization Cheat Sheet",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html",
+          "section": "Deny by Default;Validate Permissions on Every Request;Test Cases",
+          "scope": "request-level permission ба negative tests; certification биш"
+        }
+      ],
+      "runtimeScope": "2026-11-13-нд synthetic scoped-cache prototype-ийн request бүрийн эрх шалгалт, cross-user deny, revoked/deleted source deny, TTL expiry ба input хадгалах тестийг бодитоор ажиллуулав. Capacity formula-ийн арифметик шалгасан; real HTTP/DB load, latency SLO, cloud, replica, backup/restore, keyboard/WCAG conformance, production permission audit хийгдээгүй.",
+      "plannedArtifact": "Cache invalidation/TTL эсвэл queue retry-ийн нэг сонголт ба тест",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "ARCH-06",
+      "unitId": "ARCH-06",
+      "title": "Replication, partitioning, scaling",
+      "path": "learning/extended-curriculum/courses/ARCH/lessons/ARCH-06.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "Google SRE Service Level Objectives",
+          "url": "https://sre.google/sre-book/service-level-objectives/",
+          "section": "Indicators; Objectives; Collecting Indicators",
+          "scope": "хэрэглэгчийн үр дүнтэй SLI/SLO холбоход хэрэглэсэн; манай uptime батлаагүй"
+        },
+        {
+          "title": "Google SRE Monitoring Distributed Systems",
+          "url": "https://sre.google/sre-book/monitoring-distributed-systems/",
+          "section": "The Four Golden Signals; Worrying About Your Tail",
+          "scope": "latency/traffic/errors/saturation ба tail; monitoring platform суулгаагүй"
+        },
+        {
+          "title": "PostgreSQL18 Transaction Isolation",
+          "url": "https://www.postgresql.org/docs/18/transaction-iso.html",
+          "section": "13.2.1 Read Committed;13.2.3 Serializable",
+          "scope": "transaction concurrency ба retry нөхцөл; actual isolation evidence тусдаа"
+        }
+      ],
+      "runtimeScope": "2026-11-13-нд synthetic scoped-cache prototype-ийн request бүрийн эрх шалгалт, cross-user deny, revoked/deleted source deny, TTL expiry ба input хадгалах тестийг бодитоор ажиллуулав. Capacity formula-ийн арифметик шалгасан; real HTTP/DB load, latency SLO, cloud, replica, backup/restore, keyboard/WCAG conformance, production permission audit хийгдээгүй.",
+      "plannedArtifact": "Нэг scale хувилбарын нөхцөл, consistency/failure trade-off",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "ARCH-07",
+      "unitId": "ARCH-07",
+      "title": "Reliability, recovery, observability",
+      "path": "learning/extended-curriculum/courses/ARCH/lessons/ARCH-07.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "Google SRE Service Level Objectives",
+          "url": "https://sre.google/sre-book/service-level-objectives/",
+          "section": "Indicators; Objectives; Collecting Indicators",
+          "scope": "хэрэглэгчийн үр дүнтэй SLI/SLO холбоход хэрэглэсэн; манай uptime батлаагүй"
+        },
+        {
+          "title": "Google SRE Monitoring Distributed Systems",
+          "url": "https://sre.google/sre-book/monitoring-distributed-systems/",
+          "section": "The Four Golden Signals; Worrying About Your Tail",
+          "scope": "latency/traffic/errors/saturation ба tail; monitoring platform суулгаагүй"
+        },
+        {
+          "title": "OWASP Authorization Cheat Sheet",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html",
+          "section": "Deny by Default;Validate Permissions on Every Request;Test Cases",
+          "scope": "request-level permission ба negative tests; certification биш"
+        }
+      ],
+      "runtimeScope": "2026-11-13-нд synthetic scoped-cache prototype-ийн request бүрийн эрх шалгалт, cross-user deny, revoked/deleted source deny, TTL expiry ба input хадгалах тестийг бодитоор ажиллуулав. Capacity formula-ийн арифметик шалгасан; real HTTP/DB load, latency SLO, cloud, replica, backup/restore, keyboard/WCAG conformance, production permission audit хийгдээгүй.",
+      "plannedArtifact": "Хэмжүүр/alert, restore rehearsal-ийн төлөвлөгөө, failure matrix",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "ARCH-08",
+      "unitId": "ARCH-08",
+      "title": "Security, privacy, accessibility, cost",
+      "path": "learning/extended-curriculum/courses/ARCH/lessons/ARCH-08.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "OWASP Authorization Cheat Sheet",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html",
+          "section": "Deny by Default;Validate Permissions on Every Request;Test Cases",
+          "scope": "request-level permission ба negative tests; certification биш"
+        },
+        {
+          "title": "W3C Labeling Controls",
+          "url": "https://www.w3.org/WAI/tutorials/forms/labels/",
+          "section": "Associating labels explicitly;Labeling buttons",
+          "scope": "human-readable label ба control relation; бүх WCAG audit биш"
+        }
+      ],
+      "runtimeScope": "2026-11-13-нд synthetic scoped-cache prototype-ийн request бүрийн эрх шалгалт, cross-user deny, revoked/deleted source deny, TTL expiry ба input хадгалах тестийг бодитоор ажиллуулав. Capacity formula-ийн арифметик шалгасан; real HTTP/DB load, latency SLO, cloud, replica, backup/restore, keyboard/WCAG conformance, production permission audit хийгдээгүй.",
+      "plannedArtifact": "Threat/permission/өгөгдөл хадгалах дүрэм, keyboard урсгал, зардлын хувьсагч",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "ARCH-09",
+      "unitId": "ARCH-09",
+      "title": "Prototype ба хэмжилт",
+      "path": "learning/extended-curriculum/courses/ARCH/lessons/ARCH-09.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "Google SRE Service Level Objectives",
+          "url": "https://sre.google/sre-book/service-level-objectives/",
+          "section": "Indicators; Objectives; Collecting Indicators",
+          "scope": "хэрэглэгчийн үр дүнтэй SLI/SLO холбоход хэрэглэсэн; манай uptime батлаагүй"
+        },
+        {
+          "title": "Google SRE Monitoring Distributed Systems",
+          "url": "https://sre.google/sre-book/monitoring-distributed-systems/",
+          "section": "The Four Golden Signals; Worrying About Your Tail",
+          "scope": "latency/traffic/errors/saturation ба tail; monitoring platform суулгаагүй"
+        },
+        {
+          "title": "OWASP Authorization Cheat Sheet",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html",
+          "section": "Deny by Default;Validate Permissions on Every Request;Test Cases",
+          "scope": "request-level permission ба negative tests; certification биш"
+        }
+      ],
+      "runtimeScope": "2026-11-13-нд synthetic scoped-cache prototype-ийн request бүрийн эрх шалгалт, cross-user deny, revoked/deleted source deny, TTL expiry ба input хадгалах тестийг бодитоор ажиллуулав. Capacity formula-ийн арифметик шалгасан; real HTTP/DB load, latency SLO, cloud, replica, backup/restore, keyboard/WCAG conformance, production permission audit хийгдээгүй.",
+      "plannedArtifact": "Команд, хэмжилт, environment, ажигласан ба туршаагүй хүрээ",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    },
+    {
+      "id": "ARCH-10",
+      "unitId": "ARCH-10",
+      "title": "Architecture review ба шинэ нөхцөл",
+      "path": "learning/extended-curriculum/courses/ARCH/lessons/ARCH-10.md",
+      "materialStatus": "ready",
+      "qualityStage": "verified_with_limits",
+      "sources": [
+        {
+          "title": "Google SRE Service Level Objectives",
+          "url": "https://sre.google/sre-book/service-level-objectives/",
+          "section": "Indicators; Objectives; Collecting Indicators",
+          "scope": "хэрэглэгчийн үр дүнтэй SLI/SLO холбоход хэрэглэсэн; манай uptime батлаагүй"
+        },
+        {
+          "title": "Google SRE Monitoring Distributed Systems",
+          "url": "https://sre.google/sre-book/monitoring-distributed-systems/",
+          "section": "The Four Golden Signals; Worrying About Your Tail",
+          "scope": "latency/traffic/errors/saturation ба tail; monitoring platform суулгаагүй"
+        },
+        {
+          "title": "PostgreSQL18 Constraints",
+          "url": "https://www.postgresql.org/docs/18/ddl-constraints.html",
+          "section": "5.5.1 CHECK;5.5.3 UNIQUE;5.5.5 Foreign Keys",
+          "scope": "row/relation constraint-ийн текст; шинэ production DB үүсгээгүй"
+        },
+        {
+          "title": "PostgreSQL18 Transaction Isolation",
+          "url": "https://www.postgresql.org/docs/18/transaction-iso.html",
+          "section": "13.2.1 Read Committed;13.2.3 Serializable",
+          "scope": "transaction concurrency ба retry нөхцөл; actual isolation evidence тусдаа"
+        },
+        {
+          "title": "RFC9111 HTTP Caching",
+          "url": "https://www.rfc-editor.org/rfc/rfc9111.html",
+          "section": "§3 Storing Responses;§4.2 Freshness;§5.2 Cache-Control",
+          "scope": "fresh/stale/private/no-store-ийн утга; манай synthetic cache HTTP conformant cache биш"
+        },
+        {
+          "title": "OWASP Authorization Cheat Sheet",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html",
+          "section": "Deny by Default;Validate Permissions on Every Request;Test Cases",
+          "scope": "request-level permission ба negative tests; certification биш"
+        },
+        {
+          "title": "W3C Labeling Controls",
+          "url": "https://www.w3.org/WAI/tutorials/forms/labels/",
+          "section": "Associating labels explicitly;Labeling buttons",
+          "scope": "human-readable label ба control relation; бүх WCAG audit биш"
+        }
+      ],
+      "runtimeScope": "2026-11-13-нд synthetic scoped-cache prototype-ийн request бүрийн эрх шалгалт, cross-user deny, revoked/deleted source deny, TTL expiry ба input хадгалах тестийг бодитоор ажиллуулав. Capacity formula-ийн арифметик шалгасан; real HTTP/DB load, latency SLO, cloud, replica, backup/restore, keyboard/WCAG conformance, production permission audit хийгдээгүй.",
+      "plannedArtifact": "Зураг, ADR, нотолгоо, шинэчилсэн шийдвэр, дараах давтлага",
+      "reviewedOn": "2026-11-13",
+      "evidenceReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+    }
+  ],
+  "learnerProgressChanged": false,
+  "reviewedOn": "2026-11-13",
+  "verificationReport": "learning/extended-curriculum/research-notes/finish-cs-verification.md"
+}

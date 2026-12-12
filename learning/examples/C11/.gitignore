@@ -1,0 +1,4 @@
+course-db-password.txt
+*.dump
+backups/
+__pycache__/

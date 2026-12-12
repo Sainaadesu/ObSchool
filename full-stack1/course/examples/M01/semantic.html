@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="mn">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="HTML бүтэц ба form-ийн сургалтын жижиг жишээ.">
+    <title>Суралцах самбар — HTML жишээ</title>
+  </head>
+  <body>
+    <header>
+      <p>Миний сургалт</p>
+      <nav aria-label="Хуудасны хэсгүүд">
+        <a href="#tasks">Ажлууд</a>
+        <a href="#practice-form">Form турших</a>
+      </nav>
+    </header>
+    <main>
+      <h1>Суралцах ажлын самбар</h1>
+      <p>Энэ бол зохиомол хоёр ажилтай, хадгалалтгүй жишээ.</p>
+      <section id="tasks" aria-labelledby="tasks-heading">
+        <h2 id="tasks-heading">Өнөөдрийн ажлууд</h2>
+        <ul>
+          <li>HTML давтах — Дуусаагүй</li>
+          <li>Git тэмдэглэл унших — Дууссан</li>
+        </ul>
+      </section>
+      <section aria-labelledby="form-heading">
+        <h2 id="form-heading">Ажлын нэр илгээж турших</h2>
+        <form id="practice-form" action="/semantic" method="get">
+          <label for="task-title">Ажлын нэр (заавал)</label>
+          <input id="task-title" name="title" type="text" required
+                 minlength="2" maxlength="60" aria-describedby="title-help">
+          <p id="title-help">2–60 тэмдэгт. Зөвхөн demo текст ашиглана.</p>
+          <button type="submit">Хүсэлт илгээх</button>
+        </form>
+        <p>Илгээсний дараа URL өөрчлөгдөнө. Жагсаалтад ажил нэмэгдэхгүй.</p>
+      </section>
+      <section aria-labelledby="note-heading">
+        <h2 id="note-heading">Давтах тэмдэглэл</h2>
+        <img src="/study-note.svg" width="240" height="120"
+             alt="Тэмдэглэлийн хуудсан дээр гурван ажлаас эхнийх нь тэмдэглэгдсэн байна.">
+        <p><a href="https://www.w3.org/WAI/tutorials/forms/labels/">Form-ийн label холбох WAI тайлбар</a></p>
+      </section>
+    </main>
+    <footer><p>M01 сургалтын жишээ · Бодит хувийн мэдээлэл ашиглахгүй.</p></footer>
+  </body>
+</html>

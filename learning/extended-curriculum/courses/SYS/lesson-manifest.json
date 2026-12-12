@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 1,
+  "course": "SYS",
+  "preparedDate": "2026-11-12",
+  "entries": [
+    {
+      "id": "SYS-01",
+      "title": "Асуудал ба системийн хил",
+      "path": "lessons/SYS-01.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "Open University · Thinking in systems",
+          "url": "https://www.open.edu/openlearn/digital-computing/systems-thinking-and-practice/content-section-4.1",
+          "section": "4.1 Thinking in systems: connectedness and different perspectives"
+        },
+        {
+          "name": "Open University · Perspectives",
+          "url": "https://www.open.edu/openlearn/digital-computing/systems-thinking-and-practice/content-section-3.6",
+          "section": "3.6 Perspectives"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Хил ба хоёр өөр оролцогчийн харах өнцөг",
+      "independentTask": "Эмнэлгийн цаг захиалга давхар болсон зохиомол кейст системийн хил сонго. Өвчтөн ба бүртгэлийн ажилтны хоёр өөр өнцөг, гадна үлдээсэн хоёр зүйл, хилээ өөрчлөх нэг баримтыг нэрлэ.",
+      "independentReview": "full_text_pedagogical_review_completed",
+      "independentReviewDate": "2026-11-14",
+      "independentReviewEvidence": "../../research-notes/finish-thinking-review.md",
+      "independentReviewScope": "All24 SYS/PROB/MENT substantive bodies read; seven findings closed after repairs; conceptual arithmetic and stated source/runtime limits, not empirical study or mastery"
+    },
+    {
+      "id": "SYS-02",
+      "title": "Хуримтлал ба урсгал",
+      "path": "lessons/SYS-02.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "MIT15.871 · Mapping Stock and Flow Structure",
+          "url": "https://ocw.mit.edu/courses/15-871-introduction-to-system-dynamics-fall-2013/b950bd7b4f565b7b19145fb16bd55c8e_MIT15_871F13_ass3.pdf",
+          "section": "Assignment3, A Identifying Stock and Flow Variables; B Mapping Networks; C Dynamics of Accumulation; D Goal-Seeking Processes (PDF text opened)"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Нэгжтэй, баланс нь таарсан хүснэгт",
+      "independentTask": "Засварын газрын «хүлээгдэж байгаа» ба «оношилж байгаа» хоёр хуримтлалыг тусад нь бүртгэ. Оношлох руу шилжсэн ажил нийт дууссан ажил биш гэдгийг 3 өдрийн өөрийн жижиг өгөгдлөөр харуул.",
+      "independentReview": "full_text_pedagogical_review_completed",
+      "independentReviewDate": "2026-11-14",
+      "independentReviewEvidence": "../../research-notes/finish-thinking-review.md",
+      "independentReviewScope": "All24 SYS/PROB/MENT substantive bodies read; seven findings closed after repairs; conceptual arithmetic and stated source/runtime limits, not empirical study or mastery"
+    },
+    {
+      "id": "SYS-03",
+      "title": "Буцах холбоо",
+      "path": "lessons/SYS-03.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "MIT15.871 · Problem Definition and Model Conceptualization",
+          "url": "https://ocw.mit.edu/courses/15-871-introduction-to-system-dynamics-fall-2013/1f9b8af34891791c665527b64abb5ec5_MIT15_871F13_ass2.pdf",
+          "section": "Assignment2, pp1–3, time horizon, causal-loop polarities, dimensional consistency; A growth and limits (PDF text opened)"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Өсгөх ба тэнцвэржүүлэх хоёр хүрд",
+      "independentTask": "Номын сангийн санал болгох системд нэг өсгөх, нэг тэнцвэржүүлэх хүрд байгуул. Цөөн хэрэглэгчтэй эсвэл хэт олон саналтай үед холбоосын чиглэл солигдож болохыг хэл.",
+      "independentReview": "full_text_pedagogical_review_completed",
+      "independentReviewDate": "2026-11-14",
+      "independentReviewEvidence": "../../research-notes/finish-thinking-review.md",
+      "independentReviewScope": "All24 SYS/PROB/MENT substantive bodies read; seven findings closed after repairs; conceptual arithmetic and stated source/runtime limits, not empirical study or mastery"
+    },
+    {
+      "id": "SYS-04",
+      "title": "Саатал ба хугацааны явц",
+      "path": "lessons/SYS-04.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "MIT15.871 · Problem Definition and Model Conceptualization",
+          "url": "https://ocw.mit.edu/courses/15-871-introduction-to-system-dynamics-fall-2013/1f9b8af34891791c665527b64abb5ec5_MIT15_871F13_ass2.pdf",
+          "section": "Assignment2, pp1–3, time horizon, causal-loop polarities, dimensional consistency; A growth and limits (PDF text opened)"
+        },
+        {
+          "name": "MIT15.871 · Mapping Stock and Flow Structure",
+          "url": "https://ocw.mit.edu/courses/15-871-introduction-to-system-dynamics-fall-2013/b950bd7b4f565b7b19145fb16bd55c8e_MIT15_871F13_ass3.pdf",
+          "section": "Assignment3, A Identifying Stock and Flow Variables; B Mapping Networks; C Dynamics of Accumulation; D Goal-Seeking Processes (PDF text opened)"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Хугацааны график, саатлын тайлбар",
+      "independentTask": "Засварын газрын нэмэлт ажилтан сургах 3 өдрийн сааталтай кейс байгуул. Хоёр өөр хүлээх хугацаанд ямар шийдвэр эртэдсэн болохыг тоон мөр ба тайлбараар харуул.",
+      "independentReview": "full_text_pedagogical_review_completed",
+      "independentReviewDate": "2026-11-14",
+      "independentReviewEvidence": "../../research-notes/finish-thinking-review.md",
+      "independentReviewScope": "All24 SYS/PROB/MENT substantive bodies read; seven findings closed after repairs; conceptual arithmetic and stated source/runtime limits, not empirical study or mastery"
+    },
+    {
+      "id": "SYS-05",
+      "title": "Шугаман бус байдал, хязгаар",
+      "path": "lessons/SYS-05.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "MIT15.871 · Mapping Stock and Flow Structure",
+          "url": "https://ocw.mit.edu/courses/15-871-introduction-to-system-dynamics-fall-2013/b950bd7b4f565b7b19145fb16bd55c8e_MIT15_871F13_ass3.pdf",
+          "section": "Assignment3, A Identifying Stock and Flow Variables; B Mapping Networks; C Dynamics of Accumulation; D Goal-Seeking Processes (PDF text opened)"
+        },
+        {
+          "name": "Open University · Thinking in systems",
+          "url": "https://www.open.edu/openlearn/digital-computing/systems-thinking-and-practice/content-section-4.1",
+          "section": "4.1 Thinking in systems: connectedness and different perspectives"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Нэг bottleneck, хязгаар ба өөр тайлбар",
+      "independentTask": "Гурван шаттай материал бэлтгэлийн урсгал зохио. Хязгаарлагч шат, түүнээс өмнөх хуримтлал, хоёр өөр сайжруулалтын шууд ба хожуу нөлөөг харьцуул.",
+      "independentReview": "full_text_pedagogical_review_completed",
+      "independentReviewDate": "2026-11-14",
+      "independentReviewEvidence": "../../research-notes/finish-thinking-review.md",
+      "independentReviewScope": "All24 SYS/PROB/MENT substantive bodies read; seven findings closed after repairs; conceptual arithmetic and stated source/runtime limits, not empirical study or mastery"
+    },
+    {
+      "id": "SYS-06",
+      "title": "Оролцоо ба дагалдах үр дагавар",
+      "path": "lessons/SYS-06.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "Open University · Perspectives",
+          "url": "https://www.open.edu/openlearn/digital-computing/systems-thinking-and-practice/content-section-3.6",
+          "section": "3.6 Perspectives"
+        },
+        {
+          "name": "MIT15.871 · Problem Definition and Model Conceptualization",
+          "url": "https://ocw.mit.edu/courses/15-871-introduction-to-system-dynamics-fall-2013/1f9b8af34891791c665527b64abb5ec5_MIT15_871F13_ass2.pdf",
+          "section": "Assignment2, pp1–3, time horizon, causal-loop polarities, dimensional consistency; A growth and limits (PDF text opened)"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Ашиг, өртөг, хожуу нөлөөний хүснэгт",
+      "independentTask": "Эмнэлгийн цаг захиалга эсвэл сургалтын багийн ажилд нэг өөрчлөлт санал болго. Давуу тал, хоёр өөр оролцогчийн өртөг, саатсан нөлөө, буцаах босго бүхий туршилтын төлөв гарга.",
+      "independentReview": "full_text_pedagogical_review_completed",
+      "independentReviewDate": "2026-11-14",
+      "independentReviewEvidence": "../../research-notes/finish-thinking-review.md",
+      "independentReviewScope": "All24 SYS/PROB/MENT substantive bodies read; seven findings closed after repairs; conceptual arithmetic and stated source/runtime limits, not empirical study or mastery"
+    },
+    {
+      "id": "SYS-07",
+      "title": "Загвараа шалгах",
+      "path": "lessons/SYS-07.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "MIT15.871 · Mapping Stock and Flow Structure",
+          "url": "https://ocw.mit.edu/courses/15-871-introduction-to-system-dynamics-fall-2013/b950bd7b4f565b7b19145fb16bd55c8e_MIT15_871F13_ass3.pdf",
+          "section": "Assignment3, A Identifying Stock and Flow Variables; B Mapping Networks; C Dynamics of Accumulation; D Goal-Seeking Processes (PDF text opened)"
+        },
+        {
+          "name": "SEP · Models in Science",
+          "url": "https://plato.stanford.edu/entries/models-science/",
+          "section": "1 Semantics: Models and Representation; 2 Ontology; 3 Epistemology: Learning with Models"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Таамаглал–ажиглалт–зөрүү–засварын тэмдэглэл",
+      "independentTask": "Засварын урсгалын загварт таамаглал, ажигласан зохиомол хүснэгт, зөрүү, дараагийн шалгалт гэсэн бүртгэл байгуул. Нэг зөрүүг тайлбарлах хоёр өөр механизм санал болгоод ялгах хэмжүүр сонго.",
+      "independentReview": "full_text_pedagogical_review_completed",
+      "independentReviewDate": "2026-11-14",
+      "independentReviewEvidence": "../../research-notes/finish-thinking-review.md",
+      "independentReviewScope": "All24 SYS/PROB/MENT substantive bodies read; seven findings closed after repairs; conceptual arithmetic and stated source/runtime limits, not empirical study or mastery"
+    },
+    {
+      "id": "SYS-08",
+      "title": "Өөр системд шилжүүлэх бүтээл",
+      "path": "lessons/SYS-08.md",
+      "materialStatus": "source_checked",
+      "sources": [
+        {
+          "name": "Open University · Thinking in systems",
+          "url": "https://www.open.edu/openlearn/digital-computing/systems-thinking-and-practice/content-section-4.1",
+          "section": "4.1 Thinking in systems: connectedness and different perspectives"
+        },
+        {
+          "name": "Open University · Perspectives",
+          "url": "https://www.open.edu/openlearn/digital-computing/systems-thinking-and-practice/content-section-3.6",
+          "section": "3.6 Perspectives"
+        },
+        {
+          "name": "MIT15.871 · Mapping Stock and Flow Structure",
+          "url": "https://ocw.mit.edu/courses/15-871-introduction-to-system-dynamics-fall-2013/b950bd7b4f565b7b19145fb16bd55c8e_MIT15_871F13_ass3.pdf",
+          "section": "Assignment3, A Identifying Stock and Flow Variables; B Mapping Networks; C Dynamics of Accumulation; D Goal-Seeking Processes (PDF text opened)"
+        },
+        {
+          "name": "MIT15.871 · Problem Definition and Model Conceptualization",
+          "url": "https://ocw.mit.edu/courses/15-871-introduction-to-system-dynamics-fall-2013/1f9b8af34891791c665527b64abb5ec5_MIT15_871F13_ass2.pdf",
+          "section": "Assignment2, pp1–3, time horizon, causal-loop polarities, dimensional consistency; A growth and limits (PDF text opened)"
+        }
+      ],
+      "sourceCheckedDate": "2026-11-12",
+      "runtimeLimits": "Conceptual worked examples; no empirical study or learner evidence.",
+      "outcome": "Системийн зураг, тоон мөр, туршилтын санал, хязгаар",
+      "independentTask": "Зохиомол засварын үйлчилгээ эсвэл өөрийн сурах ажлын урсгалд хил ба хоёр өнцөг, нэг балансын 5 мөр, хоёр хүрд, нэг саатал, нэг өөрчлөлтийн жижиг туршилт бие даан бэлтгэ. Дараа нь багш оролтын урсгалыг хоёр дахин өсгөх эсвэл ажилтны хугацааг өөрчилнө; та өмнөх дүгнэлтээ дахин хамгаал.",
+      "independentReview": "full_text_pedagogical_review_completed",
+      "independentReviewDate": "2026-11-14",
+      "independentReviewEvidence": "../../research-notes/finish-thinking-review.md",
+      "independentReviewScope": "All24 SYS/PROB/MENT substantive bodies read; seven findings closed after repairs; conceptual arithmetic and stated source/runtime limits, not empirical study or mastery"
+    }
+  ]
+}

@@ -1,0 +1,458 @@
+{
+  "date": "2026-11-14",
+  "objective": "Prepare all 34 planned courses / 288 full units and Obsidian integration, without learner-progress invention",
+  "status": "complete_with_stated_limits",
+  "plannedCourses": 34,
+  "plannedUnits": 288,
+  "writtenLessonFiles": 288,
+  "completionProven": true,
+  "remaining": [],
+  "courses": [
+    {
+      "code": "SYS",
+      "planned": 8,
+      "writtenFiles": 8,
+      "missingIds": [],
+      "supportFiles": {
+        "README.md": true,
+        "SESSIONS.md": true,
+        "CHECKPOINT.md": true,
+        "BUILD_STATUS.md": true,
+        "lesson-manifest.json": true
+      }
+    },
+    {
+      "code": "DEC",
+      "planned": 8,
+      "writtenFiles": 8,
+      "missingIds": [],
+      "supportFiles": {
+        "README.md": true,
+        "SESSIONS.md": true,
+        "CHECKPOINT.md": true,
+        "BUILD_STATUS.md": true,
+        "lesson-manifest.json": true
+      }
+    },
+    {
+      "code": "GAME",
+      "planned": 8,
+      "writtenFiles": 8,
+      "missingIds": [],
+      "supportFiles": {
+        "README.md": true,
+        "SESSIONS.md": true,
+        "CHECKPOINT.md": true,
+        "BUILD_STATUS.md": true,
+        "lesson-manifest.json": true
+      }
+    },
+    {
+      "code": "CAUS",
+      "planned": 10,
+      "writtenFiles": 10,
+      "missingIds": [],
+      "supportFiles": {
+        "README.md": true,
+        "SESSIONS.md": true,
+        "CHECKPOINT.md": true,
+        "BUILD_STATUS.md": true,
+        "lesson-manifest.json": true
+      }
+    },
+    {
+      "code": "PROB",
+      "planned": 8,
+      "writtenFiles": 8,
+      "missingIds": [],
+      "supportFiles": {
+        "README.md": true,
+        "SESSIONS.md": true,
+        "CHECKPOINT.md": true,
+        "BUILD_STATUS.md": true,
+        "lesson-manifest.json": true
+      }
+    },
+    {
+      "code": "MENT",
+      "planned": 8,
+      "writtenFiles": 8,
+      "missingIds": [],
+      "supportFiles": {
+        "README.md": true,
+        "SESSIONS.md": true,
+        "CHECKPOINT.md": true,
+        "BUILD_STATUS.md": true,
+        "lesson-manifest.json": true
+      }
+    },
+    {
+      "code": "COMP",
+      "planned": 10,
+      "writtenFiles": 10,
+      "missingIds": [],
+      "supportFiles": {
+        "README.md": true,
+        "SESSIONS.md": true,
+        "CHECKPOINT.md": true,
+        "BUILD_STATUS.md": true,
+        "lesson-manifest.json": true
+      }
+    },
+    {
+      "code": "PLT",
+      "planned": 8,
+      "writtenFiles": 8,
+      "missingIds": [],
+      "supportFiles": {
+        "README.md": true,
+        "SESSIONS.md": true,
+        "CHECKPOINT.md": true,
+        "BUILD_STATUS.md": true,
+        "lesson-manifest.json": true
+      }
+    },
+    {
+      "code": "DIST",
+      "planned": 10,
+      "writtenFiles": 10,
+      "missingIds": [],
+      "supportFiles": {
+        "README.md": true,
+        "SESSIONS.md": true,
+        "CHECKPOINT.md": true,
+        "BUILD_STATUS.md": true,
+        "lesson-manifest.json": true
+      }
+    },
+    {
+      "code": "INFO",
+      "planned": 8,
+      "writtenFiles": 8,
+      "missingIds": [],
+      "supportFiles": {
+        "README.md": true,
+        "SESSIONS.md": true,
+        "CHECKPOINT.md": true,
+        "BUILD_STATUS.md": true,
+        "lesson-manifest.json": true
+      }
+    },
+    {
+      "code": "PAR",
+      "planned": 8,
+      "writtenFiles": 8,
+      "missingIds": [],
+      "supportFiles": {
+        "README.md": true,
+        "SESSIONS.md": true,
+        "CHECKPOINT.md": true,
+        "BUILD_STATUS.md": true,
+        "lesson-manifest.json": true
+      }
+    },
+    {
+      "code": "FORM",
+      "planned": 8,
+      "writtenFiles": 8,
+      "missingIds": [],
+      "supportFiles": {
+        "README.md": true,
+        "SESSIONS.md": true,
+        "CHECKPOINT.md": true,
+        "BUILD_STATUS.md": true,
+        "lesson-manifest.json": true
+      }
+    },
+    {
+      "code": "ARCH",
+      "planned": 10,
+      "writtenFiles": 10,
+      "missingIds": [],
+      "supportFiles": {
+        "README.md": true,
+        "SESSIONS.md": true,
+        "CHECKPOINT.md": true,
+        "BUILD_STATUS.md": true,
+        "lesson-manifest.json": true
+      }
+    },
+    {
+      "code": "REV",
+      "planned": 8,
+      "writtenFiles": 8,
+      "missingIds": [],
+      "supportFiles": {
+        "README.md": true,
+        "SESSIONS.md": true,
+        "CHECKPOINT.md": true,
+        "BUILD_STATUS.md": true,
+        "lesson-manifest.json": true
+      }
+    },
+    {
+      "code": "NEURO",
+      "planned": 8,
+      "writtenFiles": 8,
+      "missingIds": [],
+      "supportFiles": {
+        "README.md": true,
+        "SESSIONS.md": true,
+        "CHECKPOINT.md": true,
+        "BUILD_STATUS.md": true,
+        "lesson-manifest.json": true
+      }
+    },
+    {
+      "code": "SOCPSY",
+      "planned": 8,
+      "writtenFiles": 8,
+      "missingIds": [],
+      "supportFiles": {
+        "README.md": true,
+        "SESSIONS.md": true,
+        "CHECKPOINT.md": true,
+        "BUILD_STATUS.md": true,
+        "lesson-manifest.json": true
+      }
+    },
+    {
+      "code": "BEHAV",
+      "planned": 8,
+      "writtenFiles": 8,
+      "missingIds": [],
+      "supportFiles": {
+        "README.md": true,
+        "SESSIONS.md": true,
+        "CHECKPOINT.md": true,
+        "BUILD_STATUS.md": true,
+        "lesson-manifest.json": true
+      }
+    },
+    {
+      "code": "MIND",
+      "planned": 8,
+      "writtenFiles": 8,
+      "missingIds": [],
+      "supportFiles": {
+        "README.md": true,
+        "SESSIONS.md": true,
+        "CHECKPOINT.md": true,
+        "BUILD_STATUS.md": true,
+        "lesson-manifest.json": true
+      }
+    },
+    {
+      "code": "LING",
+      "planned": 8,
+      "writtenFiles": 8,
+      "missingIds": [],
+      "supportFiles": {
+        "README.md": true,
+        "SESSIONS.md": true,
+        "CHECKPOINT.md": true,
+        "BUILD_STATUS.md": true,
+        "lesson-manifest.json": true
+      }
+    },
+    {
+      "code": "EPI",
+      "planned": 8,
+      "writtenFiles": 8,
+      "missingIds": [],
+      "supportFiles": {
+        "README.md": true,
+        "SESSIONS.md": true,
+        "CHECKPOINT.md": true,
+        "BUILD_STATUS.md": true,
+        "lesson-manifest.json": true
+      }
+    },
+    {
+      "code": "ETH",
+      "planned": 8,
+      "writtenFiles": 8,
+      "missingIds": [],
+      "supportFiles": {
+        "README.md": true,
+        "SESSIONS.md": true,
+        "CHECKPOINT.md": true,
+        "BUILD_STATUS.md": true,
+        "lesson-manifest.json": true
+      }
+    },
+    {
+      "code": "EXIST",
+      "planned": 8,
+      "writtenFiles": 8,
+      "missingIds": [],
+      "supportFiles": {
+        "README.md": true,
+        "SESSIONS.md": true,
+        "CHECKPOINT.md": true,
+        "BUILD_STATUS.md": true,
+        "lesson-manifest.json": true
+      }
+    },
+    {
+      "code": "PHSCI",
+      "planned": 8,
+      "writtenFiles": 8,
+      "missingIds": [],
+      "supportFiles": {
+        "README.md": true,
+        "SESSIONS.md": true,
+        "CHECKPOINT.md": true,
+        "BUILD_STATUS.md": true,
+        "lesson-manifest.json": true
+      }
+    },
+    {
+      "code": "HSCI",
+      "planned": 8,
+      "writtenFiles": 8,
+      "missingIds": [],
+      "supportFiles": {
+        "README.md": true,
+        "SESSIONS.md": true,
+        "CHECKPOINT.md": true,
+        "BUILD_STATUS.md": true,
+        "lesson-manifest.json": true
+      }
+    },
+    {
+      "code": "SOC",
+      "planned": 8,
+      "writtenFiles": 8,
+      "missingIds": [],
+      "supportFiles": {
+        "README.md": true,
+        "SESSIONS.md": true,
+        "CHECKPOINT.md": true,
+        "BUILD_STATUS.md": true,
+        "lesson-manifest.json": true
+      }
+    },
+    {
+      "code": "RES",
+      "planned": 8,
+      "writtenFiles": 8,
+      "missingIds": [],
+      "supportFiles": {
+        "README.md": true,
+        "SESSIONS.md": true,
+        "CHECKPOINT.md": true,
+        "BUILD_STATUS.md": true,
+        "lesson-manifest.json": true
+      }
+    },
+    {
+      "code": "NEG",
+      "planned": 8,
+      "writtenFiles": 8,
+      "missingIds": [],
+      "supportFiles": {
+        "README.md": true,
+        "SESSIONS.md": true,
+        "CHECKPOINT.md": true,
+        "BUILD_STATUS.md": true,
+        "lesson-manifest.json": true
+      }
+    },
+    {
+      "code": "LAW",
+      "planned": 8,
+      "writtenFiles": 8,
+      "missingIds": [],
+      "supportFiles": {
+        "README.md": true,
+        "SESSIONS.md": true,
+        "CHECKPOINT.md": true,
+        "BUILD_STATUS.md": true,
+        "lesson-manifest.json": true
+      }
+    },
+    {
+      "code": "ECON",
+      "planned": 8,
+      "writtenFiles": 8,
+      "missingIds": [],
+      "supportFiles": {
+        "README.md": true,
+        "SESSIONS.md": true,
+        "CHECKPOINT.md": true,
+        "BUILD_STATUS.md": true,
+        "lesson-manifest.json": true
+      }
+    },
+    {
+      "code": "MEDIA",
+      "planned": 8,
+      "writtenFiles": 8,
+      "missingIds": [],
+      "supportFiles": {
+        "README.md": true,
+        "SESSIONS.md": true,
+        "CHECKPOINT.md": true,
+        "BUILD_STATUS.md": true,
+        "lesson-manifest.json": true
+      }
+    },
+    {
+      "code": "PRIV",
+      "planned": 8,
+      "writtenFiles": 8,
+      "missingIds": [],
+      "supportFiles": {
+        "README.md": true,
+        "SESSIONS.md": true,
+        "CHECKPOINT.md": true,
+        "BUILD_STATUS.md": true,
+        "lesson-manifest.json": true
+      }
+    },
+    {
+      "code": "PHYS",
+      "planned": 8,
+      "writtenFiles": 8,
+      "missingIds": [],
+      "supportFiles": {
+        "README.md": true,
+        "SESSIONS.md": true,
+        "CHECKPOINT.md": true,
+        "BUILD_STATUS.md": true,
+        "lesson-manifest.json": true
+      }
+    },
+    {
+      "code": "SLEEP",
+      "planned": 8,
+      "writtenFiles": 8,
+      "missingIds": [],
+      "supportFiles": {
+        "README.md": true,
+        "SESSIONS.md": true,
+        "CHECKPOINT.md": true,
+        "BUILD_STATUS.md": true,
+        "lesson-manifest.json": true
+      }
+    },
+    {
+      "code": "AIWEB",
+      "planned": 16,
+      "writtenFiles": 16,
+      "missingIds": [],
+      "supportFiles": {
+        "README.md": true,
+        "SESSIONS.md": true,
+        "CHECKPOINT.md": true,
+        "BUILD_STATUS.md": true,
+        "lesson-manifest.json": true
+      }
+    }
+  ],
+  "completionAudit": "../COMPLETION_AUDIT.md",
+  "finalVerification": "finish-global-verification.json",
+  "nativeVerification": "finish-native-obsidian.json",
+  "finalLibraryTestLog": "finish-library-tests-final.txt"
+}

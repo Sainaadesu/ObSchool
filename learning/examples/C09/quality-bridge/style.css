@@ -1,0 +1,8 @@
+body { margin: 0; padding: 1rem; font: 1rem/1.6 system-ui, sans-serif; color: #1f2937; }
+main { max-width: 46rem; margin-inline: auto; }
+label { display: block; font-weight: 650; }
+input, select, button { font: inherit; padding: .4rem; max-width: 100%; }
+nav, form { margin-block: 1rem; }
+.warning { padding: .7rem; border: 2px solid #9a5318; background: #fff9eb; }
+:focus-visible { outline: 3px solid #a54c13; outline-offset: 3px; }
+* { box-sizing: border-box; overflow-wrap: anywhere; }

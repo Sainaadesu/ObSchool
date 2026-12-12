@@ -1,0 +1,48 @@
+{
+  "date": "2026-11-10",
+  "scope": "full_48_unit_material_preparation_and_independent_editorial_review",
+  "material_status": "material_ready",
+  "courses": 6,
+  "full_lessons_authored": 48,
+  "session_rows": 144,
+  "exact_heading_endpoints_checked": 288,
+  "lesson_h2_sections_assigned": 384,
+  "course_checkpoints": 6,
+  "course_example_readmes": 6,
+  "course_author_reviews": 6,
+  "orientation_and_integrated_capstone": "authored_and_independently_reviewed",
+  "original_requested_concepts_mapped": 37,
+  "index_actual_lesson_targets": 48,
+  "independent_reviews": {
+    "LC_ST_and_shared": ".obsidian/library-audit/reviews/lc-st-and-shared-lessons.md",
+    "CP_LS": ".obsidian/library-audit/reviews/cp-ls-lessons.md",
+    "FL_TC": ".obsidian/library-audit/reviews/fl-tc-lessons.md"
+  },
+  "independent_review_remaining_blocking_findings": 0,
+  "source_checks_period": [
+    "2026-11-09",
+    "2026-11-10"
+  ],
+  "source_scope": "selected sections of official or primary sources; full text, abstract, index and failed access distinguished in registries and lessons",
+  "calculation_evidence": [
+    "LC/example-checks.json",
+    "CP/author-checks.json",
+    "LS/author-checks.json",
+    "ST/example-checks.json",
+    "FL/arithmetic-checks.json",
+    "shared-example-checks.json"
+  ],
+  "time_budget_arithmetic": "passed;105–158 hours,126–190 with20percent reserve",
+  "static_evidence": "static-checks.json",
+  "local_file_and_heading_links_checked": 842,
+  "protected_existing_documents_compared": 360,
+  "changed_or_missing_protected_documents": [],
+  "historical_plan_verification": ".obsidian/library-audit/transferable-plan-verification-2026-11-09.json",
+  "obsidian_live_visual_check": "not_performed_for_new_materials",
+  "external_financial_calculator_or_fictional_app_ui_executed": false,
+  "human_study_or_delayed_retention_test_performed": false,
+  "learner_mastery_assessed": false,
+  "learner_progress_changed": false,
+  "student_independent_answer_key_published": false,
+  "errors": []
+}

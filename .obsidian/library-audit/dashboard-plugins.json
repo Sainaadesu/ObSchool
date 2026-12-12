@@ -1,0 +1,196 @@
+{
+  "date": "2026-11-10",
+  "scope": "official_stable_plugin_assets_staged_only",
+  "registry_url": "https://raw.githubusercontent.com/obsidianmd/obsidian-releases/master/community-plugins.json",
+  "plugins": [
+    {
+      "id": "dataview",
+      "name": "Dataview",
+      "repo": "blacksmithgu/obsidian-dataview",
+      "tag": "0.5.70",
+      "manifest_version": "0.5.68",
+      "release_manifest_version_mismatch": true,
+      "mismatch_note": "Official0.5.70releaseassets ship manifest0.5.68; publisher bytes preserved",
+      "minAppVersion": "0.13.11",
+      "isDesktopOnly": false,
+      "published_at": "2025-04-07T19:17:30Z",
+      "release_url": "https://github.com/blacksmithgu/obsidian-dataview/releases/tag/0.5.70",
+      "release_api": "https://api.github.com/repos/blacksmithgu/obsidian-dataview/releases/latest",
+      "registry_match": {
+        "id": "dataview",
+        "name": "Dataview",
+        "author": "blacksmithgu",
+        "description": "Run advanced queries over your vault.",
+        "repo": "blacksmithgu/obsidian-dataview"
+      },
+      "assets": [
+        {
+          "file": "manifest.json",
+          "bytes": 357,
+          "sha256": "9235db47112da81b85591c79ecb9ae2574e5e72207056e976472f90616286185",
+          "download_url": "https://github.com/blacksmithgu/obsidian-dataview/releases/download/0.5.70/manifest.json",
+          "github_asset_digest": null,
+          "upstream_digest_verified": false
+        },
+        {
+          "file": "main.js",
+          "bytes": 2377634,
+          "sha256": "6bb1cf7010afad830e73575fca0e2bfbd3279c562e3d9d24f2d2f45161eb7d00",
+          "download_url": "https://github.com/blacksmithgu/obsidian-dataview/releases/download/0.5.70/main.js",
+          "github_asset_digest": null,
+          "upstream_digest_verified": false
+        },
+        {
+          "file": "styles.css",
+          "bytes": 2965,
+          "sha256": "3306dd9032e00f989ba7233a37fd255bc4d3f4340cee661762e952f3f6aa1de9",
+          "download_url": "https://github.com/blacksmithgu/obsidian-dataview/releases/download/0.5.70/styles.css",
+          "github_asset_digest": null,
+          "upstream_digest_verified": false
+        }
+      ],
+      "main_js_syntax_checked": true,
+      "backup": null
+    },
+    {
+      "id": "obsidian-tasks-plugin",
+      "name": "Tasks",
+      "repo": "obsidian-tasks-group/obsidian-tasks",
+      "tag": "8.6.0",
+      "manifest_version": "8.6.0",
+      "release_manifest_version_mismatch": false,
+      "mismatch_note": null,
+      "minAppVersion": "1.13.1",
+      "isDesktopOnly": false,
+      "published_at": "2026-10-16T21:40:25Z",
+      "release_url": "https://github.com/obsidian-tasks-group/obsidian-tasks/releases/tag/8.6.0",
+      "release_api": "https://api.github.com/repos/obsidian-tasks-group/obsidian-tasks/releases/latest",
+      "registry_match": {
+        "id": "obsidian-tasks-plugin",
+        "name": "Tasks",
+        "author": "obsidian-tasks-group",
+        "description": "Track tasks across your vault. Supports due dates, recurring tasks, done dates, sub-set of checklist items, and filtering. Maintained by Clare Macrae and Ilyas Landikov, created by Martin Schenck.",
+        "repo": "obsidian-tasks-group/obsidian-tasks"
+      },
+      "assets": [
+        {
+          "file": "manifest.json",
+          "bytes": 518,
+          "sha256": "2efc88df9e973247360d486b420791c266c8824516919303b948d0192e159127",
+          "download_url": "https://github.com/obsidian-tasks-group/obsidian-tasks/releases/download/8.6.0/manifest.json",
+          "github_asset_digest": "sha256:2efc88df9e973247360d486b420791c266c8824516919303b948d0192e159127",
+          "upstream_digest_verified": true
+        },
+        {
+          "file": "main.js",
+          "bytes": 1051096,
+          "sha256": "500f8106d05ddb483bbfec135cac7948022bf6ba7386d1851b28f4d087866e8f",
+          "download_url": "https://github.com/obsidian-tasks-group/obsidian-tasks/releases/download/8.6.0/main.js",
+          "github_asset_digest": "sha256:500f8106d05ddb483bbfec135cac7948022bf6ba7386d1851b28f4d087866e8f",
+          "upstream_digest_verified": true
+        },
+        {
+          "file": "styles.css",
+          "bytes": 28060,
+          "sha256": "d70d8ebd41fc23bfd5d59873b1a93ed9554b154546a3e637bd4e042e62d1cf23",
+          "download_url": "https://github.com/obsidian-tasks-group/obsidian-tasks/releases/download/8.6.0/styles.css",
+          "github_asset_digest": "sha256:d70d8ebd41fc23bfd5d59873b1a93ed9554b154546a3e637bd4e042e62d1cf23",
+          "upstream_digest_verified": true
+        }
+      ],
+      "main_js_syntax_checked": true,
+      "backup": null
+    },
+    {
+      "id": "homepage",
+      "name": "Homepage",
+      "repo": "mirnovov/obsidian-homepage",
+      "tag": "4.6.0",
+      "manifest_version": "4.6.0",
+      "release_manifest_version_mismatch": false,
+      "mismatch_note": null,
+      "minAppVersion": "1.13.0",
+      "isDesktopOnly": false,
+      "published_at": "2026-10-25T10:04:28Z",
+      "release_url": "https://github.com/mirnovov/obsidian-homepage/releases/tag/4.6.0",
+      "release_api": "https://api.github.com/repos/mirnovov/obsidian-homepage/releases/latest",
+      "registry_match": {
+        "id": "homepage",
+        "name": "Homepage",
+        "author": "mirnovov",
+        "description": "Open a note, base, or workspace on startup, or set it for quick access later.",
+        "repo": "mirnovov/obsidian-homepage"
+      },
+      "assets": [
+        {
+          "file": "manifest.json",
+          "bytes": 344,
+          "sha256": "519783c5a913d4e3591b1cc9896d84bc8d5e4a210cf032d92fabe0ceaf6d731c",
+          "download_url": "https://github.com/mirnovov/obsidian-homepage/releases/download/4.6.0/manifest.json",
+          "github_asset_digest": "sha256:519783c5a913d4e3591b1cc9896d84bc8d5e4a210cf032d92fabe0ceaf6d731c",
+          "upstream_digest_verified": true
+        },
+        {
+          "file": "main.js",
+          "bytes": 60213,
+          "sha256": "9c6c5eb0914a1d507ae391ddb9ef05eeffcd56b730ed6679a7755c72fcaba2f6",
+          "download_url": "https://github.com/mirnovov/obsidian-homepage/releases/download/4.6.0/main.js",
+          "github_asset_digest": "sha256:9c6c5eb0914a1d507ae391ddb9ef05eeffcd56b730ed6679a7755c72fcaba2f6",
+          "upstream_digest_verified": true
+        },
+        {
+          "file": "styles.css",
+          "bytes": 3685,
+          "sha256": "bf346def46e6626446c54983f7e6ce4775b84b01159cd046301e9be5c3407589",
+          "download_url": "https://github.com/mirnovov/obsidian-homepage/releases/download/4.6.0/styles.css",
+          "github_asset_digest": "sha256:bf346def46e6626446c54983f7e6ce4775b84b01159cd046301e9be5c3407589",
+          "upstream_digest_verified": true
+        }
+      ],
+      "main_js_syntax_checked": true,
+      "backup": null
+    }
+  ],
+  "runtime_activation_not_performed_by_this_agent": true,
+  "configuration_files_outside_plugin_directories_modified": false,
+  "syntax_check_tool": "Node.js v24.13.1 --check; parsing only, plugin modules not executed",
+  "fresh_primary_settings_sources": {
+    "dataview": "https://raw.githubusercontent.com/blacksmithgu/obsidian-dataview/0.5.70/src/settings.ts",
+    "dv_view": "https://blacksmithgu.github.io/obsidian-dataview/api/code-reference/#dvviewpath-input",
+    "tasks": "https://raw.githubusercontent.com/obsidian-tasks-group/obsidian-tasks/8.6.0/src/Config/Settings.ts",
+    "tasks_statuses": "https://raw.githubusercontent.com/obsidian-tasks-group/obsidian-tasks/8.6.0/src/Config/StatusSettings.ts",
+    "homepage_settings": "https://raw.githubusercontent.com/mirnovov/obsidian-homepage/4.6.0/src/settings.ts",
+    "homepage_enums_and_default_key": "https://raw.githubusercontent.com/mirnovov/obsidian-homepage/4.6.0/src/homepage.ts"
+  },
+  "settings_contract": {
+    "dataview": {
+      "enableDataviewJs": true,
+      "enableInlineDataviewJs": false,
+      "refreshEnabled": true,
+      "refreshInterval": 2500
+    },
+    "tasks": {
+      "globalFilter": "#study",
+      "removeGlobalFilter": true,
+      "setDoneDate": true,
+      "setCreatedDate": false
+    },
+    "homepage": {
+      "version": 5,
+      "homepages": {
+        "Main Homepage": {
+          "value": "AI Course Library.md",
+          "kind": "File",
+          "openOnStartup": true,
+          "openMode": "Keep open notes",
+          "manualOpenMode": "Keep open notes",
+          "view": "Reading view",
+          "refreshDataview": true,
+          "autoCreate": false
+        }
+      },
+      "separateMobile": false
+    }
+  },
+  "settings_contract_note": "Suggested minimal overrides from freshly read tagged source; data.json not written by installer; plugin defaults fill omitted keys. Main Homepage key and enum strings are exact."
+}

@@ -1,0 +1,8 @@
+{
+  "name": "sainaa-m11-operations-fixtures", "private": true, "type": "module",
+  "scripts": {
+    "start": "node ops-app.mjs", "backup:verify": "node backup-restore.mjs",
+    "ops:verify": "node verify-ops.mjs", "verify": "node guard-check.mjs && node backup-restore.mjs && node verify-ops.mjs"
+  },
+  "dependencies": { "pg": "8.16.3" }
+}

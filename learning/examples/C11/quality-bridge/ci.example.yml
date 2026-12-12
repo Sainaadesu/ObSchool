@@ -1,0 +1,53 @@
+name: course-auth-db-browser-gate
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  actual-db-and-browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    services:
+      db:
+        image: postgres:18
+        env:
+          POSTGRES_USER: course_bootstrap
+          POSTGRES_DB: course_auth_bridge
+          # Set this synthetic CI-only secret before enabling this example.
+          # Empty/missing configuration fails; no trust-auth fallback.
+          POSTGRES_PASSWORD: ${{ secrets.COURSE_CI_DB_PASSWORD }}
+        ports: ["127.0.0.1:55446:5432"]
+        options: >-
+          --health-cmd "pg_isready -U course_bootstrap -d course_auth_bridge"
+          --health-interval 3s --health-timeout 2s --health-retries 10
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.14'
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: learning/examples/bridge_demo/frontend/package-lock.json
+      - run: python -m pip install -r learning/examples/C08/requirements.lock
+      - run: python -m pip check
+      - run: npm ci
+        working-directory: learning/examples/bridge_demo/frontend
+      - run: npm run test:coverage && npm run build
+        working-directory: learning/examples/bridge_demo/frontend
+      - run: npx playwright install --with-deps chromium
+        working-directory: learning/examples/bridge_demo/frontend
+      - name: Required DB, migration, actual HTTP and browser gate
+        env:
+          COURSE_QA_ADMIN: course_bootstrap
+          COURSE_QA_PASSWORD: ${{ secrets.COURSE_CI_DB_PASSWORD }}
+          # Trusted job metadata; never select a container by a loose name.
+          # Archive clients run inside this own postgres:18 service, avoiding
+          # an incompatible ubuntu-latest host pg_dump/pg_restore version.
+          COURSE_QA_DB_CONTAINER: ${{ job.services.db.id }}
+        run: |
+          python -m pytest learning/examples/C11/quality-bridge/test_rehearsal.py -q
+          python learning/examples/C11/quality-bridge/rehearsal.py
+      # No deploy step. Any failed required test/coverage/browser command fails job.
+      # Existing React example is component/build-tested; browser-check exercises
+      # the password API directly in Chromium, not a completed W3 React product.

@@ -1,0 +1,5 @@
+.qa/
+*.secret
+__pycache__/
+.coverage
+.pytest_cache/

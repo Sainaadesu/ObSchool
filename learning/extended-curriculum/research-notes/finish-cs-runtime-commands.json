@@ -1,0 +1,128 @@
+{
+  "runs": [
+    {
+      "name": "tests",
+      "date": "2026-11-13T08:15:33.922972",
+      "command": [
+        "C:\\Users\\sotgo\\full-stack\\learning\\course-quality-review\\.qa-venv\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "-m",
+        "coverage",
+        "run",
+        "--branch",
+        "--data-file=C:\\Users\\sotgo\\full-stack\\learning\\extended-curriculum\\research-notes\\finish-cs.coverage",
+        "--source=C:\\Users\\sotgo\\full-stack\\learning\\extended-curriculum\\courses\\COMP\\examples,C:\\Users\\sotgo\\full-stack\\learning\\extended-curriculum\\courses\\PLT\\examples,C:\\Users\\sotgo\\full-stack\\learning\\extended-curriculum\\courses\\DIST\\examples,C:\\Users\\sotgo\\full-stack\\learning\\extended-curriculum\\courses\\INFO\\examples,C:\\Users\\sotgo\\full-stack\\learning\\extended-curriculum\\courses\\PAR\\examples,C:\\Users\\sotgo\\full-stack\\learning\\extended-curriculum\\courses\\ARCH\\examples,C:\\Users\\sotgo\\full-stack\\learning\\extended-curriculum\\courses\\REV\\examples",
+        "C:\\Users\\sotgo\\full-stack\\learning\\extended-curriculum\\research-notes\\build-cs-run-tests.py"
+      ],
+      "cwd": "C:\\Users\\sotgo\\full-stack",
+      "exitCode": 0,
+      "expectedExitCode": 0
+    },
+    {
+      "name": "demos",
+      "date": "2026-11-13T08:15:34.050247",
+      "command": [
+        "C:\\Users\\sotgo\\full-stack\\learning\\course-quality-review\\.qa-venv\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "C:\\Users\\sotgo\\full-stack\\learning\\extended-curriculum\\research-notes\\build-cs-runtime-demos.py"
+      ],
+      "cwd": "C:\\Users\\sotgo\\full-stack",
+      "exitCode": 0,
+      "expectedExitCode": 0
+    },
+    {
+      "name": "benchmark",
+      "date": "2026-11-13T08:15:37.493652",
+      "command": [
+        "C:\\Users\\sotgo\\full-stack\\learning\\course-quality-review\\.qa-venv\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "-m",
+        "coverage",
+        "run",
+        "--append",
+        "--branch",
+        "--data-file=C:\\Users\\sotgo\\full-stack\\learning\\extended-curriculum\\research-notes\\finish-cs.coverage",
+        "--source=C:\\Users\\sotgo\\full-stack\\learning\\extended-curriculum\\courses\\COMP\\examples,C:\\Users\\sotgo\\full-stack\\learning\\extended-curriculum\\courses\\PLT\\examples,C:\\Users\\sotgo\\full-stack\\learning\\extended-curriculum\\courses\\DIST\\examples,C:\\Users\\sotgo\\full-stack\\learning\\extended-curriculum\\courses\\INFO\\examples,C:\\Users\\sotgo\\full-stack\\learning\\extended-curriculum\\courses\\PAR\\examples,C:\\Users\\sotgo\\full-stack\\learning\\extended-curriculum\\courses\\ARCH\\examples,C:\\Users\\sotgo\\full-stack\\learning\\extended-curriculum\\courses\\REV\\examples",
+        "C:\\Users\\sotgo\\full-stack\\learning\\extended-curriculum\\courses\\PAR\\examples\\benchmark.py"
+      ],
+      "cwd": "C:\\Users\\sotgo\\full-stack",
+      "exitCode": 0,
+      "expectedExitCode": 0
+    },
+    {
+      "name": "coverage",
+      "date": "2026-11-13T08:15:37.940539",
+      "command": [
+        "C:\\Users\\sotgo\\full-stack\\learning\\course-quality-review\\.qa-venv\\Scripts\\python.exe",
+        "-m",
+        "coverage",
+        "json",
+        "--data-file=C:\\Users\\sotgo\\full-stack\\learning\\extended-curriculum\\research-notes\\finish-cs.coverage",
+        "--omit=*/test_*.py",
+        "-o",
+        "C:\\Users\\sotgo\\full-stack\\learning\\extended-curriculum\\research-notes\\finish-cs-coverage.json"
+      ],
+      "cwd": "C:\\Users\\sotgo\\full-stack",
+      "exitCode": 0,
+      "expectedExitCode": 0
+    },
+    {
+      "name": "ReservationBroken",
+      "date": "2026-11-13T08:15:47.116006",
+      "command": [
+        "java",
+        "-Xmx256m",
+        "-XX:+UseParallelGC",
+        "-cp",
+        "C:\\Users\\sotgo\\AppData\\Local\\Temp\\ai-course-tla2tools-1.7.4.jar",
+        "tlc2.TLC",
+        "-workers",
+        "1",
+        "-metadir",
+        "C:\\Users\\sotgo\\AppData\\Local\\Temp\\ai-course-tlc-20261113081537-ReservationBroken",
+        "-config",
+        "Reservation.cfg",
+        "ReservationBroken"
+      ],
+      "cwd": "C:\\Users\\sotgo\\full-stack\\learning\\extended-curriculum\\courses\\FORM\\examples",
+      "exitCode": 12,
+      "expectedExitCode": 12
+    },
+    {
+      "name": "Reservation",
+      "date": "2026-11-13T08:15:56.136718",
+      "command": [
+        "java",
+        "-Xmx256m",
+        "-XX:+UseParallelGC",
+        "-cp",
+        "C:\\Users\\sotgo\\AppData\\Local\\Temp\\ai-course-tla2tools-1.7.4.jar",
+        "tlc2.TLC",
+        "-workers",
+        "1",
+        "-metadir",
+        "C:\\Users\\sotgo\\AppData\\Local\\Temp\\ai-course-tlc-20261113081537-Reservation",
+        "-config",
+        "Reservation.cfg",
+        "Reservation"
+      ],
+      "cwd": "C:\\Users\\sotgo\\full-stack\\learning\\extended-curriculum\\courses\\FORM\\examples",
+      "exitCode": 0,
+      "expectedExitCode": 0
+    }
+  ],
+  "nativeCommands": {
+    "clang": null,
+    "clang-cl": null,
+    "llc": null,
+    "llvm-config": null,
+    "cl": null,
+    "gcc": null
+  },
+  "jarSHA1": "bee4a54f3ee3d4afc347c3240ec2d9e93b075104",
+  "jarSHA256": "936a262061c914694dfd669a543be24573c45d5aa0ff20a8b96b23d01e050e88",
+  "coverageScope": "All eight teacher Python source files, tests omitted; includes parent-executed functions and benchmark. Spawned child coverage is not automatically collected."
+}

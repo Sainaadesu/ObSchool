@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-11",
+  "status": "passed",
+  "scope": "plans_and_document_navigation_only",
+  "courseCount": 34,
+  "plannedUnitCount": 288,
+  "unitIdsUnique": true,
+  "hours": [
+    748,
+    1140
+  ],
+  "markdownFilesChecked": 82,
+  "localLinksChecked": 595,
+  "headingLinksChecked": 1,
+  "externalUrlsReferenced": 99,
+  "protectedFilesChecked": 473,
+  "protectedFilesChanged": [],
+  "lessonsAuthored": 0,
+  "runtimeTestsRun": false,
+  "nativeAppVerified": false,
+  "independentReview": "completed_no_high_findings_three_low_clarifications_fixed",
+  "sourceGateExceptions": [
+    "LAW_full_text_not_accessible",
+    "CAUS_WhatIf_large_pdf_not_opened"
+  ],
+  "errors": []
+}

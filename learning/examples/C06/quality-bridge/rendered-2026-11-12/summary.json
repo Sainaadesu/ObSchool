@@ -1,0 +1,20 @@
+{
+  "synthetic": true,
+  "unit": "kWh per room per calendar day",
+  "source_sha256": "4a6106f6df759e45338b80f722f73bf688b3e6886ae5a92f69dba0f3b1e16336",
+  "summary": [
+    {
+      "room": "Өрөө А",
+      "known": 2,
+      "missing": 1,
+      "known_kwh": 6.0
+    },
+    {
+      "room": "Өрөө Б",
+      "known": 3,
+      "missing": 0,
+      "known_kwh": 4.0
+    }
+  ],
+  "causal_claim": false
+}

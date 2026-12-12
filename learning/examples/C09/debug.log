@@ -1,0 +1,5 @@
+[1106/000603.506:ERROR:net\base\network_change_notifier_win.cc:194] WSALookupServiceBegin failed with: -1
+[1106/000604.055:ERROR:gpu\ipc\client\command_buffer_proxy_impl.cc:287] ContextResult::kTransientFailure: Failed to send GpuControl.CreateCommandBuffer.
+[1106/122519.725:ERROR:net\base\network_change_notifier_win.cc:194] WSALookupServiceBegin failed with: -1
+[1106/180004.697:ERROR:net\base\network_change_notifier_win.cc:194] WSALookupServiceBegin failed with: -1
+[1106/180927.043:ERROR:net\base\network_change_notifier_win.cc:194] WSALookupServiceBegin failed with: -1

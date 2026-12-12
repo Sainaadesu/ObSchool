@@ -1,0 +1,102 @@
+{
+  "date": "2026-11-13",
+  "scope": "24 human manifest/status files",
+  "before": [
+    {
+      "path": "courses\\NEURO\\lesson-manifest.json",
+      "sha256Before": "c0d82f23904c482d9730eb96a01b32f4bb88e9db1eb17549e41329ee763bb023"
+    },
+    {
+      "path": "courses\\NEURO\\BUILD_STATUS.md",
+      "sha256Before": "0a1d76a52724f306c6f956d68c2f52543795dda327ef6a30827acefee1dfa24d"
+    },
+    {
+      "path": "courses\\SOCPSY\\lesson-manifest.json",
+      "sha256Before": "da72b7ea251f40b88e5b801fe7bc33d506204e11bafda004c9f1385f1e6abfd9"
+    },
+    {
+      "path": "courses\\SOCPSY\\BUILD_STATUS.md",
+      "sha256Before": "8a0e39bf2b1d75feb26ee8e55b7d3db82f7d8d39dca28564ac8a94687075691f"
+    },
+    {
+      "path": "courses\\BEHAV\\lesson-manifest.json",
+      "sha256Before": "397317abb989b2007e0294ec636d6420313e030c1045537d063b459c4edb6023"
+    },
+    {
+      "path": "courses\\BEHAV\\BUILD_STATUS.md",
+      "sha256Before": "31099a90a78eb9de9eb278e7b5ba0e08c2d2f2a13e37500f7614d36eea863f3d"
+    },
+    {
+      "path": "courses\\MIND\\lesson-manifest.json",
+      "sha256Before": "4e0503e152fbcb8d3106349d30df20ef005c630f8d2892f4ce23fcee409dfde8"
+    },
+    {
+      "path": "courses\\MIND\\BUILD_STATUS.md",
+      "sha256Before": "3d56ff4b88a826f8169bf5df1da5f16842780ef6bda544399a23ef1d0138bda9"
+    },
+    {
+      "path": "courses\\LING\\lesson-manifest.json",
+      "sha256Before": "53b9bf7636cb426bde10ed6b8ff8c4aeb84883999889c8442a21cc55644dffe4"
+    },
+    {
+      "path": "courses\\LING\\BUILD_STATUS.md",
+      "sha256Before": "d8acaf536676711b6f5a22830a4eed0b409f1ba071052ad38a7c20c7625223e5"
+    },
+    {
+      "path": "courses\\RES\\lesson-manifest.json",
+      "sha256Before": "56d96cda41e8c63d76e4a4eac776aa6b83f778b7d35dd2822d1bd6055f52eab4"
+    },
+    {
+      "path": "courses\\RES\\BUILD_STATUS.md",
+      "sha256Before": "58f8958f36cd396314726567f4ceca9cff73deede24b0b1c9d2f31d9c66d7913"
+    },
+    {
+      "path": "courses\\NEG\\lesson-manifest.json",
+      "sha256Before": "1c48e4f9e6b6a9323745ef6688dd9aaaf3574c388af8bcc5f1c11e83717002fa"
+    },
+    {
+      "path": "courses\\NEG\\BUILD_STATUS.md",
+      "sha256Before": "0179cdb2453806527180b8c2e16b6ae75d72d410483b491ed4fe58a664054f9d"
+    },
+    {
+      "path": "courses\\ECON\\lesson-manifest.json",
+      "sha256Before": "ea80dc2052177566cc2b652499a35af05554e46c0843bdc5c0bcb943eb615e42"
+    },
+    {
+      "path": "courses\\ECON\\BUILD_STATUS.md",
+      "sha256Before": "8f0a67903fb086b98cabd3789fb211108800e5ac34c747e3a1937a5b3c51979d"
+    },
+    {
+      "path": "courses\\MEDIA\\lesson-manifest.json",
+      "sha256Before": "2bcbf61725650cd2c5bbe9fcca0db02c54ebb8e222e153214579c6727230216f"
+    },
+    {
+      "path": "courses\\MEDIA\\BUILD_STATUS.md",
+      "sha256Before": "6e34970a0013a22e93fbb02ad02682fabfde0927243a2bb91f22979982970e29"
+    },
+    {
+      "path": "courses\\PRIV\\lesson-manifest.json",
+      "sha256Before": "890a9bd644c6105b9c53106af2ebe5758595363448f739fc3e595fab8021aeca"
+    },
+    {
+      "path": "courses\\PRIV\\BUILD_STATUS.md",
+      "sha256Before": "f2fdcc57f0f511506f37f9764b93026fe91cb3b351482a69ea4a6d656a613829"
+    },
+    {
+      "path": "courses\\PHYS\\lesson-manifest.json",
+      "sha256Before": "f46d8a53fd6e58c3b7cd87dfc9e4226d3f2595c1120a86e15e6014035ddc0f50"
+    },
+    {
+      "path": "courses\\PHYS\\BUILD_STATUS.md",
+      "sha256Before": "bbb14c022333e8afa341281cb4e2ccf9e9bb68ef6511af17f282fd8b47b6c974"
+    },
+    {
+      "path": "courses\\SLEEP\\lesson-manifest.json",
+      "sha256Before": "1f26bda2ad3ca73e2db9f02f0b852a4b187bf1fb082b26aba51c8f03bd8af7e7"
+    },
+    {
+      "path": "courses\\SLEEP\\BUILD_STATUS.md",
+      "sha256Before": "bccf3fffab7c0603910e9494761d1807c8f5ce5b9d4021854e29ce773fd5edd0"
+    }
+  ]
+}

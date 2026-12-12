@@ -1,0 +1,13 @@
+{
+  "runId": "native-dashboard-2026-11-10-3",
+  "status": "running",
+  "startedAt": "2026-11-10T16:01:35.601Z",
+  "scope": "Actual dashboard DOM events, native vault API and rendered Tasks checkbox; QA fixture only",
+  "plugins": {
+    "dataview": "0.5.68",
+    "obsidian-tasks-plugin": "8.6.0",
+    "homepage": "4.6.0"
+  },
+  "dataviewAutoRefresh": false,
+  "checks": []
+}

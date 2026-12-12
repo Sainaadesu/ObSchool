@@ -1,0 +1,12 @@
+{
+  "date": "2026-11-12",
+  "requiredDbSuitePassed": true,
+  "browserPassed": true,
+  "actualDependencyFailure503Live200Recovery200": true,
+  "separateRestoreRowsConstraintsVersionPassed": true,
+  "archiveBackend": "windows-installed-postgres18",
+  "dockerRuntime": false,
+  "linuxSystemdRuntime": false,
+  "hostedCi": false,
+  "output": ".qa\\e2b6c5c3737242d0a07388a2abd7c19c"
+}

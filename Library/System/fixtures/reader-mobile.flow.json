@@ -1,0 +1,162 @@
+{
+  "browser": "chromium",
+  "headless": true,
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "steps": [
+    {
+      "action": "goto",
+      "url": "http://127.0.0.1:8897"
+    },
+    {
+      "action": "waitForSelector",
+      "selector": "[data-testid=welcome-course-05-LC]"
+    },
+    {
+      "action": "click",
+      "selector": "[data-testid=welcome-course-05-LC]"
+    },
+    {
+      "action": "waitForSelector",
+      "selector": "[data-testid=course-detail]"
+    },
+    {
+      "action": "click",
+      "selector": "[data-testid=course-read-LC-01]"
+    },
+    {
+      "action": "waitForSelector",
+      "selector": "#preview-reader:not([hidden]) [data-testid=reader-heading-choice]",
+      "state": "attached"
+    },
+    {
+      "action": "waitForSelector",
+      "selector": "#qa-state[data-overflow='false']",
+      "state": "attached"
+    },
+    {
+      "action": "waitForTimeout",
+      "ms": 300
+    },
+    {
+      "action": "screenshot",
+      "path": "output/playwright/reader-upgrade-mobile.png",
+      "fullPage": false
+    },
+    {
+      "action": "click",
+      "selector": "[data-testid=reader-bookmark] > summary"
+    },
+    {
+      "action": "press",
+      "selector": "[data-testid=reader-heading-choice]",
+      "key": "ArrowDown"
+    },
+    {
+      "action": "press",
+      "selector": "[data-testid=reader-heading-choice]",
+      "key": "Enter"
+    },
+    {
+      "action": "click",
+      "selector": "[data-testid=reader-save-position]"
+    },
+    {
+      "action": "waitForSelector",
+      "selector": "#qa-state[data-heading='1. Бодит асуудал ба оролт']",
+      "state": "attached"
+    },
+    {
+      "action": "click",
+      "selector": "[data-testid=reader-bookmark] > summary"
+    },
+    {
+      "action": "click",
+      "selector": "[data-testid=reader-open-notes]"
+    },
+    {
+      "action": "fill",
+      "selector": "[data-testid=reader-note]",
+      "value": "Гар утасны өргөнд тэмдэглэл нээж, өөрийн үгээр бичив."
+    },
+    {
+      "action": "fill",
+      "selector": "[data-testid=reader-question]",
+      "value": "Хоёр өгүүлбэрийн холбоог дахин шалгах."
+    },
+    {
+      "action": "fill",
+      "selector": "[data-testid=reader-next-step]",
+      "value": "Дараагийн жишээний үндэслэлийг олох."
+    },
+    {
+      "action": "click",
+      "selector": "[data-testid=reader-notes-form] button[type=submit]"
+    },
+    {
+      "action": "waitForSelector",
+      "selector": "#qa-state[data-has-note='true'][data-records='0'][data-sessions='0'][data-mastered='0'][data-overflow='false']",
+      "state": "attached"
+    },
+    {
+      "action": "waitForTimeout",
+      "ms": 300
+    },
+    {
+      "action": "screenshot",
+      "path": "output/playwright/reader-upgrade-mobile-notes.png",
+      "fullPage": false
+    },
+    {
+      "action": "click",
+      "selector": "[data-testid=reader-saved-toggle]"
+    },
+    {
+      "action": "click",
+      "selector": "[data-testid=reader-home]"
+    },
+    {
+      "action": "waitForSelector",
+      "selector": "#preview-home:not([hidden]) [data-testid=welcome-resume]",
+      "state": "attached"
+    },
+    {
+      "action": "click",
+      "selector": "[data-testid=tab-desk]"
+    },
+    {
+      "action": "waitForSelector",
+      "selector": "[data-note-entry='LC-01']:has-text('Дараагийн жишээний')"
+    },
+    {
+      "action": "waitForSelector",
+      "selector": "#qa-state[data-overflow='false']",
+      "state": "attached"
+    },
+    {
+      "action": "waitForTimeout",
+      "ms": 300
+    },
+    {
+      "action": "screenshot",
+      "path": "output/playwright/reader-upgrade-mobile-desk.png",
+      "fullPage": false
+    },
+    {
+      "action": "click",
+      "selector": "[data-testid=desk-saved-LC-01]"
+    },
+    {
+      "action": "waitForSelector",
+      "selector": "#preview-reader:not([hidden]) [data-testid=reader-saved-position]:has-text('1. Бодит асуудал ба оролт')",
+      "state": "attached"
+    },
+    {
+      "action": "waitForSelector",
+      "selector": "#qa-state[data-records='0'][data-sessions='0'][data-mastered='0'][data-overflow='false']",
+      "state": "attached"
+    }
+  ]
+}
